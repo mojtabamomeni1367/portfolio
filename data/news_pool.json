@@ -1,657 +1,6 @@
 {
- "updated": "2026-11-28T17:42:35Z",
+ "updated": "2026-11-28T23:45:15Z",
  "items": [
-  {
-   "id": "39bf977e2159",
-   "title": "Death-sentenced Sheikh Hasina's planned return puts Bangladesh on edge - and India in a bind",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cx30g71rev23o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T00:47:43Z",
-   "countries": [
-    "BGD",
-    "IND"
-   ],
-   "desc": "The ousted prime minister's December homecoming plan deepens Dhaka-Delhi tensions and risks fresh unrest.",
-   "score": 8
-  },
-  {
-   "id": "3980a4e9d9d7",
-   "title": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
-   "date": "2026-11-27T00:00:00Z",
-   "countries": [
-    "IRN",
-    "KWT"
-   ],
-   "desc": "Iran's FM Abbas Araghchi says the deadly Kuwait incident is \"suspicious\" and looks like a \"pre-cooked recipe\" for war.",
-   "score": 7
-  },
-  {
-   "id": "92bd584fd1f0",
-   "title": "Georgian police clash with Turkiye’s Besiktas fans over Palestinian flag",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag?traffic_source=rss",
-   "date": "2026-11-26T23:37:17Z",
-   "countries": [
-    "PSE",
-    "TUR"
-   ],
-   "desc": "Match between Besiktas and Hapoel Beer-Sheva suspended for 30 minutes after confrontation between fans and police.",
-   "score": 3
-  },
-  {
-   "id": "aa11c033bf20",
-   "title": "Israeli settlers damage Palestinian family’s homes in West Bank attack",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss",
-   "date": "2026-11-26T23:07:36Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "The Tubasi family was forced out months ago and has been denied a return by settlers despite an Israeli court order.",
-   "score": 4
-  },
-  {
-   "id": "2797e26eadd8",
-   "title": "Two Italians killed in drone attack in Kuwait",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/drone-attack-kuwait-us-iran-war-death-november-27-2026/article71748337.ece",
-   "date": "2026-11-26T23:39:13Z",
-   "countries": [
-    "IRN",
-    "KWT"
-   ],
-   "desc": "‘Around 2:00 p.m. today, several Iranian-made drones targeted Kuwaiti military installations, including an air-defence detection station where two Italian technicians from Rheinmetall were working,’ Italian FM Antonio Tajani said",
-   "score": 8,
-   "dup_of": "ad5279f11e86"
-  },
-  {
-   "id": "1e75fd934e90",
-   "title": "عراقچی: آماده همکاری با کویت و ایتالیا برای روشن شدن جزییات این حمله هستیم",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.co.uk/persian/live/ck8dvee181dmt?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T01:44:22Z",
-   "countries": [
-    "KWT"
-   ],
-   "desc": "عباس عراقچی می‌گوید در تماس تلفنی با وزرای خارجه کویت و ایتالیا به همتایان خود گفته تهران آماده همکاری است تا جزییات حمله‌ای که منجر به کشته شدن دو شهروند ایتالیایی در کویت شده معلوم شود. ایران می‌گوید این حمله‌ پهپادی از سوی نیروهای نظامی این کشور صورت نگرفته و می‌تواند تلاش برای راه‌اندازی مجدد جنگ در منطقه باشد. با این حال کویت، اتحادیه اروپا و چند کشور دیگر ضمن محکوم کردن آن خواستار تشدید فشار بر ایران شده‌اند.",
-   "score": 7,
-   "dup_of": "3980a4e9d9d7"
-  },
-  {
-   "id": "12ee752887f9",
-   "title": "إيران تنفي مسؤوليتها عن مقتل إيطالييْن في هجوم بالكويت",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c32l57epjy74o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-26T22:50:49Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "وزارة الخارجية الإيطالية تقول إن الضحيتين كانا فنيين يعملان لدى شركة \"راينميتال\" الألمانية لتصنيع الأسلحة.",
-   "score": 7,
-   "dup_of": "3980a4e9d9d7"
-  },
-  {
-   "id": "a07a9d9c0aff",
-   "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T06:04:51Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "desc": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-   "score": 7
-  },
-  {
-   "id": "ae655af5ec45",
-   "title": "Italians killed in Kuwait: Why is Iran denying responsibility?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/italians-killed-in-kuwait-why-is-iran-denying-responsibility?traffic_source=rss",
-   "date": "2026-11-27T11:51:26Z",
-   "countries": [
-    "IRN",
-    "KWT"
-   ],
-   "desc": "Iran has openly claimed its strikes on Gulf states throughout the war. So why is it denying an attack on Kuwait?",
-   "score": 7,
-   "dup_of": "ad5279f11e86"
-  },
-  {
-   "id": "59205f400da5",
-   "title": "Israeli attacks on women and girls meant ‘to destroy life’ in Gaza: Amnesty",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/israeli-attacks-on-women-and-girls-meant-to-destroy-life-in-gaza-amnesty?traffic_source=rss",
-   "date": "2026-11-27T11:15:03Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Israel seeking 'to prevent births' and destroy Palestinians in Gaza by targeting women and girls, rights group says.",
-   "score": 8,
-   "dup_of": "5ad39cf0c2d2"
-  },
-  {
-   "id": "0e0499702b28",
-   "title": "Pakistan’s viral cricket catch star hopes to launch career",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/27-11-sv-pakistan-viral-cricket-catch?traffic_source=rss",
-   "date": "2026-11-27T11:12:54Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "The motorbike passenger who went viral for his stunning cricket catch in Pakistan says he hopes to play for his country.",
-   "score": 1
-  },
-  {
-   "id": "61ad1341a32b",
-   "title": "Why Benjamin Netanyahu’s corruption trial could be unravelling",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/why-benjamin-netanyahus-corruption-trial-could-be-unravelling?traffic_source=rss",
-   "date": "2026-11-27T10:54:16Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Could Netanyahu escape his most serious corruption charges? Al Jazeera's Lina-Serene explains.",
-   "score": 6,
-   "dup_of": "01c5afa572c4"
-  },
-  {
-   "id": "4dc1a8ffe2d4",
-   "title": "Australia sanctions suspects in Iran-linked anti-Semitic attacks",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks?traffic_source=rss",
-   "date": "2026-11-27T10:31:20Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Sanctions aim to restrict funds for two men alleged to have planned attacks for IRGC.",
-   "score": 6
-  },
-  {
-   "id": "4e2852ca03eb",
-   "title": "‘I cannot go to work’: Iranians contend with pollution as well as US war",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/11/27/i-cannot-go-to-work-iranians-contend-with-pollution-as-well-as-us-war?traffic_source=rss",
-   "date": "2026-11-27T10:15:44Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Hospital admissions for respiratory ailments have soared as the winter smog sets in.",
-   "score": 6
-  },
-  {
-   "id": "5495dc7c761f",
-   "title": "Democrats want to end Trump’s Iran war. But how different are they?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/democrats-want-to-end-trumps-iran-war-but-how-different-are-they?traffic_source=rss",
-   "date": "2026-11-27T09:43:01Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Decades of bipartisan pressure on Tehran raises questions about how far Democrats are willing to change US policy.",
-   "score": 7
-  },
-  {
-   "id": "0d3aa66da511",
-   "title": "India upbeat about first Olympic Games after ‘very good’ 2036 presentation",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/sports/2026/11/27/india-upbeat-about-first-olympics-after-very-good-2036-presentation?traffic_source=rss",
-   "date": "2026-11-27T08:57:37Z",
-   "countries": [
-    "IND",
-    "QAT"
-   ],
-   "desc": "India makes Ahmedabad pitch for 2036 Games as it bids to host first Olympics, but Qatar and South Africa strong rivals.",
-   "score": 1
-  },
-  {
-   "id": "e6f8f58e5c19",
-   "title": "‘Will I get taller?’: Gaza’s children suffer stunting amid war, blockade",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/11/27/will-i-get-taller-gazas-children-suffer-stunting-amid-war-blockade?traffic_source=rss",
-   "date": "2026-11-27T08:37:52Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "One in eight children is stunted. Many have bones that have not matured the way they should. Treatment is elusive.",
-   "score": 7
-  },
-  {
-   "id": "a8b432a1d879",
-   "title": "Can the Mecca pact turn its collective defence promise into real support?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/11/27/can-the-mecca-pact-turn-its-collective-defence-promise-into-real-support?traffic_source=rss",
-   "date": "2026-11-27T07:16:30Z",
-   "countries": [
-    "IRN",
-    "PAK",
-    "SAU",
-    "TUR",
-    "YEM"
-   ],
-   "desc": "Pakistan, Saudi Arabia and Turkiye meet in Islamabad as Houthi attacks on the kingdom continue and Iran talks stay open.",
-   "score": 7,
-   "dup_of": "2b6b03d4149e"
-  },
-  {
-   "id": "d1c4fb1f29a3",
-   "title": "Momentous decision awaits after judges’ call for Netanyahu charges to be dropped",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-   "date": "2026-11-27T10:48:29Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Dropping of corruption charges against Israeli PM after unusual intervention could set damaging precedent The Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on prosecutors to end proceedings, a highly unusual intervention that leaves the attorney general facing a momentous political decision. The prime minister has been charged with bribery, fraud and breach of trust in three complex and overlapping criminal cases that hinge on his relationship with telecoms magnates and other wealthy businessmen. Ending the trial without a ruling could set damaging precedents ",
-   "score": 6,
-   "dup_of": "01c5afa572c4"
-  },
-  {
-   "id": "2c7ac4dceef3",
-   "title": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank",
-   "date": "2026-11-27T06:00:57Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Human rights groups report increasing attacks on Palestinian healthcare workers Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when they heard shots crack and bullets whistle past their heads. Less than an hour earlier, armed Israeli settlers had attacked the village of Qusra, killing three Palestinians and wounding several more . They were now shooting at the paramedics who had come to help. Continue reading...",
-   "score": 7
-  },
-  {
-   "id": "6a2bb63a3e7c",
-   "title": "Israel's Eisenkot agrees to coalition deal with left-wing Democrats",
-   "lang": "en",
-   "source": "France 24",
-   "url": "https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats",
-   "date": "2026-11-27T06:46:42Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Israel's former military chief Gadi Eisenkot on Thursday struck a coalition deal with Yair Golan's left-leaning Democrats, bringing the country's opposition closer to forming a government after no single bloc secured a majority in the October elections.",
-   "score": 7,
-   "dup_of": "b3da66ccdc91"
-  },
-  {
-   "id": "ba4096f6306b",
-   "title": "Makkah Defence Alliance meeting in Islamabad begins with Yemen conflict also on agenda",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047415/makkah-defence-alliance-meeting-in-islamabad-begins-with-yemen-conflict-also-on-agenda",
-   "date": "2026-11-27T12:13:49Z",
-   "countries": [
-    "PAK",
-    "SAU",
-    "YEM"
-   ],
-   "desc": "A meeting of the tripartite Makkah Defence Alliance’s top decision-making body has begun in Islamabad, with discussions also expected to feature the conflict between Saudi Arabia and Houthi fighters in Yemen. The third session of the Strategic Political and Defence Committee (SPDC) is being held in the federal capital, where authorities have announced a public holiday today and imposed special movement restrictions in view of the high-level gathering. A local holiday has also been announced in Rawalpindi. The SPDC comprises the foreign and defence ministers and top military officials of the th",
-   "score": 7,
-   "dup_of": "2b6b03d4149e"
-  },
-  {
-   "id": "ab6760b0a4bd",
-   "title": "FO says reports of boat carrying Pakistani migrants capsizing off Libya remain unverified",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047463/fo-says-reports-of-boat-carrying-pakistani-migrants-capsizing-off-libya-remain-unverified",
-   "date": "2026-11-27T10:39:40Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "The Foreign Office said on Friday that there had been no “independent verification” of the reports of a boat carrying Pakistani migrants capsizing off the coast of Libya and that Pakistan’s embassy in Libya was “actively pursuing the matter” to ascertain facts. It was reported earlier this week that at least 25 people from Khyber Pakhtunkhwa’s Bajaur district were feared dead or missing after a migrant boat capsized near Libya. According to reports, the victims’ families said they had received information from the agents who arranged the travel that a migrant boat en route to Europe had report",
-   "score": 5
-  },
-  {
-   "id": "f06e33d9412a",
-   "title": "Pakistan seeks deeper cooperation with IAEA on nuclear security",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047472/pakistan-seeks-deeper-cooperation-with-iaea-on-nuclear-security",
-   "date": "2026-11-27T11:14:28Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Pakistan looks forward to further deepening cooperation with the International Atomic Energy Agency (IAEA) and international partners in support of sustainable nuclear security, the Foreign Office (FO) said on Friday. The statement came as the 15th annual meeting of the International Network for Nuclear Security Training and Support Centres (NSSC Network), hosted by Pakistan in collaboration with the IAEA, concluded in Islamabad. The meeting, held from Nov 23 to 26, brought together international delegates to discuss nuclear security training, capacity building and cooperation, the statement a",
-   "score": 6
-  },
-  {
-   "id": "25b916b2db81",
-   "title": "Karachi traffic police announce diversions near press club ahead of protest",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047473/karachi-traffic-police-announce-diversions-near-press-club-ahead-of-protest",
-   "date": "2026-11-27T11:32:31Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Karachi traffic police on Friday announced diversions around the Karachi Press Club (KPC) ahead of an expected protest, advising commuters to use alternative routes to avoid inconvenience. According to a press release, the traffic heading from MR Kiyani Chowk towards Saddar and Zainab Market would be diverted left from Coast Guards Mess towards the Sindh High Court (SHC) and Passport Office. It added that Sharea Faisal could be closed temporarily at Avari traffic signal. Traffic travelling from Sharea Faisal towards the airport would be diverted right from Avari traffic signal onto Fatima Jinn",
-   "score": 2
-  },
-  {
-   "id": "c2ec62d68471",
-   "title": "PM calls for effective guidance, simplified procedures for SMEs seeking financial support",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047481/pm-calls-for-effective-guidance-simplified-procedures-for-smes-seeking-financial-support",
-   "date": "2026-11-27T11:59:05Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: Prime Minister Shehbaz Sharif on Friday called for better guidance for small and medium-sized enterprises (SMEs) seeking financing from banks, enabling access to loans through simplified procedures. Presiding over a meeting on facilitating access to credit for SMEs, the premier termed these enterprises the “backbone” of the country’s economy. “Facilitating them will boost economic activity, employment and business opportunities,” the prime minister said. The prime minister directed the provision of effective guidance and support to SMEs to improve their access to financial resources",
-   "score": 3
-  },
-  {
-   "id": "606dcc7b17b8",
-   "title": "Quetta Gladiators dismiss sale rumours, reaffirm commitment to PSL",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047470/quetta-gladiators-dismiss-sale-rumours-reaffirm-commitment-to-psl",
-   "date": "2026-11-27T10:38:08Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Quetta Gladiators have dismissed speculation about a possible sale of the franchise or an exit from the Pakistan Super League (PSL), reaffirming their financial stability and commitment to the competition. In a statement issued on Friday, the franchise said rumours circulating on social media and in some media reports had been “taken out of context, misconstrued or were entirely without foundation”. It added that remarks attributed to owner Nadeem Omar in a recent interview did not accurately reflect the franchise’s financial position. “Over its history, Quetta Gladiators has been one of the m",
-   "score": 1
-  },
-  {
-   "id": "ef30ab21ff5d",
-   "title": "Death toll from Baloch Colony building collapse in Karachi rises to seven",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047440/death-toll-from-baloch-colony-building-collapse-in-karachi-rises-to-seven",
-   "date": "2026-11-27T08:16:23Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: Death toll from the collapse of an under-construction six-storey building near Karachi’s Baloch Colony area rose to seven on Friday after rescue workers recovered three more bodies from the rubble. On Wednesday, three people were killed and 14 others injured when an under-construction building — reportedly being constructed illegally on a residential plot — collapsed . Another body was recovered on Thursday, taking the death toll to four. A Rescue 1122 spokesperson said the operation to recover bodies was underway. “Rescue 1122 has located the bodies of more people trapped beneath the",
-   "score": 2
-  },
-  {
-   "id": "dc90f16f9478",
-   "title": "Islamabad police announce road closures, traffic diversions ahead of foreign delegations' arrival",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047461/islamabad-police-announce-road-closures-traffic-diversions-ahead-of-foreign-delegations-arrival",
-   "date": "2026-11-27T09:13:12Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Ahead of the arrival of foreign delegations in the federal capital on Friday, Islamabad police issued traffic advisories outlining road closures and alternative routes for commuters. The district administration also previously declared Friday a local holiday in the twin cities. Police said on Friday that entry and exit routes to and from the Red Zone, including those around Serena Hotel, Nadra Chowk, Ayub Chowk and Express Chowk, would remain closed from Thursday until 12:30am on Saturday. Residents were advised to use Margalla Road to travel to and from the Red Zone during this period. Police",
-   "score": 2
-  },
-  {
-   "id": "63603d20c159",
-   "title": "ECP says it cannot force parties to field women on winnable seats",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047464/ecp-says-it-cannot-force-parties-to-field-women-on-winnable-seats",
-   "date": "2026-11-27T09:30:03Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: The Election Commission of Pakistan (ECP) on Friday made it clear that the allocation of party tickets was an internal matter for political parties and that it had no legal authority to intervene. The ECP explained its position a day after a National Assembly panel directed it to ensure that the five per cent quota for women on general seats under Section 206 of the Elections Act, 2017, is implemented in a manner that women are fielded on seats where their victory is certain. The ECP said it had informed the Sub-Committee of the National Assembly’s Special Committee on Gender Mainst",
-   "score": 4
-  },
-  {
-   "id": "c2cdbb5ce229",
-   "title": "Erdogan completes Turkiye's ratification of Makkah defence pact",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047450/erdogan-completes-turkiyes-ratification-of-makkah-defence-pact",
-   "date": "2026-11-27T07:50:55Z",
-   "countries": [
-    "PAK",
-    "SAU",
-    "TUR"
-   ],
-   "desc": "President Tayyip Erdogan has formally approved the Makkah Joint Defence Agreement with Pakistan and Saudi Arabia, the country’s Official Gazette said on Friday, completing Turkiye’s ratification after parliament ratified it earlier this month. Turkiye’s parliament ratified the agreement on November 5, paving the way for Ankara to support Riyadh amid attacks by Yemen’s Houthi militia against the kingdom. Under the agreement, an attack on one party constitutes an attack on all. The approval comes as Pakistan hosts a two-day meeting of the tripartite alliance’s top decision-making body from Frida",
-   "score": 7,
-   "dup_of": "2b6b03d4149e"
-  },
-  {
-   "id": "518e5d4fe127",
-   "title": "India-US trade agreement nearing completion: Indian commerce minister",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047459/india-us-trade-agreement-nearing-completion-indian-commerce-minister",
-   "date": "2026-11-27T08:08:29Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India said Friday it was close to finalising a long-awaited trade deal with the United States after Washington proposed higher tariffs on the country’s goods if negotiations fail. “The US trade deal is close to culmination,” Commerce Minister Piyush Goyal told an industry conference, adding that differences were beginning to be resolved. “The process and pathway, which was always something which held back finalising the deal, is now taking some shape,” he said. Goyal’s comments came after US Trade Representative Jamieson Greer on Wednesday said Indian goods would face tariffs of 17 per cent if",
-   "score": 6
-  },
-  {
-   "id": "c524294ac750",
-   "title": "LHC seeks replies on plea by five Afghan medical students over MBBS registration",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047447/lhc-seeks-replies-on-plea-by-five-afghan-medical-students-over-mbbs-registration",
-   "date": "2026-11-27T06:47:02Z",
-   "countries": [
-    "AFG",
-    "PAK"
-   ],
-   "desc": "LAHORE: The Lahore High Court (LHC) on Friday issued notices to the Pakistan Medical and Dental Council (PMDC) and other respondents on a petition filed by five Afghan medical students seeking registration to sit their first professional MBBS examination in January. The petitioners — Forough Dihqanpur, Shahira Sharif, Zahra Nabawi, Faiza Noori and Shabana Rahimi — are enrolled in the first year of the MBBS programme at Sheikh Khalifa Bin Zayed Al Nahyan Medical and Dental College, Lahore, under the Allama Muhammad Iqbal Scholarship Programme run by the Higher Education Commission (HEC). Advoca",
-   "score": 4
-  },
-  {
-   "id": "276205ed6b4c",
-   "title": "26th, 27th Amendments sparked judicial conflict: ex-IHC judge",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047372/26th-27th-amendments-sparked-judicial-conflict-ex-ihc-judge",
-   "date": "2026-11-27T00:48:11Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "• Kayani calls for parliamentary intervention to resolve judicial conflict • Urges authorities not to issue notices to media under Peca ISLAMABAD: Former Islam­abad High Court (IHC) judge reti­red Justice Mohsin Akhtar Kayani has said that the 26th and 27th Constitutional Amendments have triggered a conflict between two superior courts, warning that the disregard for established judicial precedents and the creation of new ones have further complicated the constitutional and legal framework. Speaking at a seminar titled ‘Personal Safety and Justice in a Digital World’, organised by the Institut",
-   "score": 5
-  },
-  {
-   "id": "2bfa2f5a6d1f",
-   "title": "Makers step up rollout of electric bikes",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047353/makers-step-up-rollout-of-electric-bikes",
-   "date": "2026-11-27T03:35:37Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: Amid the falling trend in petrol prices, a growing number of stakeholders have stepped up efforts to test their new electric bikes in the market. But some assemblers are still enjoying robust sales of petrol-run bikes. For instance, Atlas Honda posted record sales of 173,152 units last month, jacking up the aggregate to 643,561 units in 4MFY27 from 505,269 units. It was followed by United Motorcycle, with sales rising to 82,474 from 56,519 in the same period. Millat Tractors Ltd (MTL) is set to launch its EV two-wheelers on Nov 29. It has already designated its dealers and production ",
-   "score": 2
-  },
-  {
-   "id": "325b421d7d3f",
-   "title": "Amid talk of new provinces, Sindh CM announces consultations on local govt empowerment",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047338/amid-talk-of-new-provinces-sindh-cm-announces-consultations-on-local-govt-empowerment",
-   "date": "2026-11-27T02:16:21Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "• Forms body to meet opposition; says next local govt elections to be held on time KARACHI: Chief Minister Syed Murad Ali Shah on Thursday announced a comprehensive consultation process for a new local government law and formed a two-member ministerial committee to hold talks with all stakeholders and submit its report within three months. The announcement comes against the backdrop of talk of creating new provinces and administrative units across the country, including in Sindh — a demand that the Pakistan Peoples Party has been vociferously opposing. Addressing a press conference at the CM H",
-   "score": 4
-  },
-  {
-   "id": "16cd9797ebd3",
-   "title": "Big fat wedding in India draws 400,000 guests",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047357/big-fat-wedding-in-india-draws-400000-guests",
-   "date": "2026-11-27T04:44:19Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "PATNA: Some 400,000 guests attended a wedding hosted by a politician in India’s poorest state, choking roads and sending spectators scrambling up electricity pylons for a glimpse of the lavish celebrations. Anant Singh, a six-time lawmaker who faces dozens of criminal cases including murder charges, invited villagers, political allies and VIPs to his daughter’s wedding in the eastern state of Bihar on Wednesday. The scale was staggering even by the standards of India’s famed extravagant weddings that last for days. Guests were treated to 500,000 pieces of traditional sweets and a vegetarian fe",
-   "score": 1
-  },
-  {
-   "id": "82fea28e8348",
-   "title": "PHC orders Rs10m compensation for man imprisoned for a decade without trial",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047269/phc-orders-rs10m-compensation-for-man-imprisoned-for-a-decade-without-trial",
-   "date": "2026-11-27T00:50:16Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "PESHAWAR: A single-member Peshawar High Court bench has ordered the Khyber Pakhtunkhwa government to pay Rs10 million in compensation to a petitioner who remained imprisoned in the Karachi Central Prison for a decade without trial due to the failure of the relevant officials to arrange his transfer here. Chief Justice SM Attique Shah declared that the petitioner’s continued detention in Karachi Central Prison from May 24, 2016, until his transfer to Kurram tribal district in May 2026, without being produced before the competent court, was unlawful. He held that the omissions of the relevant pu",
-   "score": 3
-  },
-  {
-   "id": "7ca8ce04ebba",
-   "title": "Is Pakhtunkhwa stuck between a rock and a hard place?",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047448/is-pakhtunkhwa-stuck-between-a-rock-and-a-hard-place",
-   "date": "2026-11-27T10:27:58Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Khyber Pakhtunkhwa has been simmering for months and the crisis has all the markers of a national one. It ticks most boxes: An emergency was declared; a provincial government was suspended. Governor’s rule was imposed. The army was deployed . Protests were managed . A constitutional court clipped the powers of a provincial court. A president withdrew protection against preventive detention for provincial lawmakers. A chief minister became a chief-minister-under-preventive-detention. A federal oversight committee was formed . A technocratic council replaced the provincial cabinet. The bureaucra",
-   "score": 5
-  },
-  {
-   "id": "d4d07a519cf1",
-   "title": "Hasina has become a ‘thorn’ in Bangladesh-India ties: Minister Humaiun Kobir",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/hasina-has-become-a-thorn-in-bangladesh-india-ties-minister-humaiun-kobir/article71750164.ece",
-   "date": "2026-11-27T11:32:49Z",
-   "countries": [
-    "BGD",
-    "IND"
-   ],
-   "desc": "State Minister for Foreign Affairs Humaiun Kobir says New Delhi is beginning to realise the strain the former Prime Minister’s presence in India is causing to bilateral relations",
-   "score": 7,
-   "dup_of": "39bf977e2159"
-  },
-  {
-   "id": "67f0f969f935",
-   "title": "Pakistan set to host talks with Saudi Arabia, Turkey under trilateral defence pact",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/pakistan-set-to-host-talks-with-saudi-arabia-turkey-under-trilateral-defence-pact/article71750047.ece",
-   "date": "2026-11-27T10:21:47Z",
-   "countries": [
-    "PAK",
-    "SAU",
-    "TUR",
-    "YEM"
-   ],
-   "desc": "The talks in Islamabad will focus on West Asia and the Houthi attacks on Saudi Arabia, two security officials said, with Pakistan’s Defence and Foreign Ministers and army chief attending",
-   "score": 7,
-   "dup_of": "2b6b03d4149e"
-  },
-  {
-   "id": "64d5dd8e1fe5",
-   "title": "Bangladesh’s Opposition party blasts Australian media reports over leader’s visit",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/bangladeshs-opposition-party-blasts-australian-media-reports-over-leaders-visit/article71749303.ece",
-   "date": "2026-11-27T07:36:06Z",
-   "countries": [
-    "BGD"
-   ],
-   "desc": "The party said the legal notice sent to The Australian newspaper pointed out ‘seven defamatory imputations and demands corrections, retraction of the report, an apology and the preservation of relevant documents’",
-   "score": 4
-  },
-  {
-   "id": "303994980531",
-   "title": "One dead, three missing after cargo ship sinks off Cuba",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/one-dead-three-missing-after-cargo-ship-sinks-off-cuba/article71749410.ece",
-   "date": "2026-11-27T04:38:51Z",
-   "countries": [
-    "TUR"
-   ],
-   "desc": "The Halima, operated by Turkish company Sidra Line and carrying 208 containers, sank early on November 26 near Cabanas Bay in Artemisa province",
-   "score": 1
-  },
-  {
-   "id": "71f35674a6ca",
-   "title": "روابط «بلاتکلیف» ایران و چین",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/cq62pnvmjne2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T06:00:07Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "متغیر کلیدی روابط ایران و چین، نه مبانی نظری این روابط، که «بلاتکلیفی مستمر» بوده است؛ بلاتکلیفی‌ای در حدی که هم در زمان رهبر سابق و هم در زمان جانشین او، افرادی که قرار بوده «نماینده تام‌الاختیار نظام» در پرونده چین باشند، به‌طور غیرمنتظره ــو در بالاترین سطح حکومت- بی‌اعتبار شده‌اند.",
-   "score": 6
-  },
-  {
-   "id": "2332bfff694d",
-   "title": "«جنگ خاموش» در ایران؛ نان گران، برق سهمیه‌ای و زمستانی که در راه است",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/c6782mjn1ej7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T08:50:20Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "رسانه‌های آمریکایی می‌گویند فشار اقتصادی بر ایران وارد مرحله تازه‌ای شده است؛ از نان گران‌تر و سهمیه‌بندی برق گرفته تا نگرانی از زمستانی که ممکن است با کمبود انرژی و افزایش ریاضت اقتصادی همراه باشد. همزمان، تحلیلگران درباره تاثیر این فشارها بر ثبات سیاسی ایران و سرنوشت مذاکرات تردید دارند.",
-   "score": 6
-  },
-  {
-   "id": "e4368af188f3",
-   "title": "تركيا تصادق على اتفاقية مكة للدفاع المشترك قبيل اجتماع ثلاثي في إسلام آباد",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c3dx1yz9q2nko?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T08:23:33Z",
-   "countries": [
-    "PAK",
-    "TUR"
-   ],
-   "desc": "الرئيس التركي يصادق رسمياً على اتفاقية مكة للدفاع المشترك بين تركيا والسعودية وباكستان، بالتزامن مع اجتماعات مرتقبة للدول الثلاث في العاصمة الباكستانية إسلام آباد يومي الجمعة والسبت.",
-   "score": 7,
-   "dup_of": "c2cdbb5ce229"
-  },
-  {
-   "id": "5f958da7636d",
-   "title": "كيف تتسبب هجمات الحوثيين في فوضى عارمة في السعودية؟ - مقال في الإندبندنت",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/cr15el0nk085o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T11:17:42Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "desc": "ما أهم تبعات هجمات الحوثيين على السعودية؟ وكيف تتراجع معايير السلامة في شركات التكنولوجيا الكبرى وسط سباق الذكاء الاصطناعي؟ وما هي أبعاد الشعور بالوحدة على البالغين في عامهم الأخير؟",
-   "score": 7,
-   "dup_of": "a07a9d9c0aff"
-  },
   {
    "id": "3aeba5acc6f2",
    "title": "US military says it disabled merchant ship trying to breach Iran blockade",
@@ -664,370 +13,6 @@
    ],
    "desc": "The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.",
    "score": 9
-  },
-  {
-   "id": "d2c8e8a9de3d",
-   "title": "Why are families going hungry in northern Yemen even where food is on sale?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
-   "date": "2026-11-27T21:11:27Z",
-   "countries": [
-    "YEM"
-   ],
-   "desc": "Flour and oil still reach markets in Hodeidah and Sanaa. But high costs and lack of work and aid put it out of reach.",
-   "score": 6
-  },
-  {
-   "id": "0527ff8c8975",
-   "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-   "date": "2026-11-27T20:18:45Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Hamas leader Khalil al-Hayya's last surviving son Izzeldeen survived an Israeli assassination attempt on Friday.",
-   "score": 8
-  },
-  {
-   "id": "1c3cdafc4375",
-   "title": "UN Gaza rapporteur Francesca Albanese denied entry into Costa Rica",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica?traffic_source=rss",
-   "date": "2026-11-27T20:10:30Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "Costa Rica has barred UN special rapporteur Francesca Albanese, citing unfounded ‘links to terrorist acts’.",
-   "score": 5
-  },
-  {
-   "id": "a2f6aca9cd45",
-   "title": "Is Iraq facing renewed instability?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/11/27/is-iraq-facing-renewed-instability?traffic_source=rss",
-   "date": "2026-11-27T19:56:35Z",
-   "countries": [
-    "IRQ"
-   ],
-   "desc": "PM asserts state control over resources in semi-autonomous Kurdish region",
-   "score": 6
-  },
-  {
-   "id": "f15707cb84bf",
-   "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-   "date": "2026-11-27T19:53:25Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Four of Khalil al-Hayya's other sons were previously killed by Israeli forces, according to the Palestinian group.",
-   "score": 8,
-   "dup_of": "0527ff8c8975"
-  },
-  {
-   "id": "1ec37a1640c8",
-   "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss",
-   "date": "2026-11-27T17:41:24Z",
-   "countries": [
-    "PAK",
-    "SAU",
-    "TUR",
-    "YEM"
-   ],
-   "desc": "Officials from Pakistan, Saudi Arabia and Turkiye pledge to protect the kingdom's security during talks in Islamabad.",
-   "score": 8
-  },
-  {
-   "id": "3c9aa92483d4",
-   "title": "Why India’s captain wants saliva back in cricket",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/why-indias-captain-wants-saliva-back-in-cricket?traffic_source=rss",
-   "date": "2026-11-27T17:39:57Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India captain Shubman Gill wants cricket’s Covid-era saliva ban relaxed after a five-day Test in Wellington.",
-   "score": 1
-  },
-  {
-   "id": "2d2ace62a37d",
-   "title": "Syria debates citizenship rights for children of foreign fighters",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_syria-mulls-citizenship-children-foreign-fighters-271126?traffic_source=rss",
-   "date": "2026-11-27T16:47:35Z",
-   "countries": [
-    "SYR"
-   ],
-   "desc": "Syria may amend its nationality law to grant citizenship to children of Syrian mothers and foreign fighters.",
-   "score": 7
-  },
-  {
-   "id": "a4f28ede952d",
-   "title": "Israel’s Eisenkot accuses Netanyahu’s party of stalling coalition talks",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/israels-eisenkot-accuses-netanyahus-party-of-stalling-coalition-talks?traffic_source=rss",
-   "date": "2026-11-27T16:33:21Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Yashar party chief says Likud wants to drag Israel into another election under the outgoing government.",
-   "score": 5
-  },
-  {
-   "id": "54f6034c0262",
-   "title": "Trump backs Iraqi PM’s oil smuggling crackdown",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/11/27/trump-backs-iraqi-pms-oil-smuggling-crackdown?traffic_source=rss",
-   "date": "2026-11-27T16:13:07Z",
-   "countries": [
-    "IRQ"
-   ],
-   "desc": "Baghdad closes border crossings as Kurdish authorities warn of constitutional violations and call for meeting.",
-   "score": 7
-  },
-  {
-   "id": "16d0c819285a",
-   "title": "Jerusalem Daily: Kushner calls Gaza rebuilding ‘act of kindness’",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/jerusalem-daily-kushner-calls-gaza-rebuilding-act-of?traffic_source=rss",
-   "date": "2026-11-27T16:01:44Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "As Gaza remains under Israeli bombardment, US envoy Jared Kushner calls its reconstruction a ‘huge act of kindness'.",
-   "score": 4,
-   "dup_of": "fcf159b69460"
-  },
-  {
-   "id": "0f2496ba9c92",
-   "title": "'From bad to catastrophic: Iran's justice system was already unfair for many decades'",
-   "lang": "en",
-   "source": "France 24",
-   "url": "https://www.france24.com/en/from-bad-to-catastrophic-iran-s-justice-system-was-already-unfair-for-many-decades",
-   "date": "2026-11-27T18:18:46Z",
-   "countries": [
-    "IRN",
-    "ISR"
-   ],
-   "desc": "Amid war with the US and Israel, Iranian protesters continue to face death sentences following what Amnesty International describes as grossly unfair, torture-tainted trials. “The situation has changed from bad to catastrophic,” says Raha Bahreini, Iranian-Canadian human rights lawyer and Amnesty International's researcher on Iran. Bahreini discusses the aftermath of the January 2026 protests, the authorities' efforts to equate peaceful dissent with treason and espionage, and the extrajudicial killings of peaceful protesters. Amnesty International is calling for an international criminal justi",
-   "score": 5
-  },
-  {
-   "id": "593b60e40bac",
-   "title": "With new law, Iraq sees rise in child marriage, custody battles",
-   "lang": "en",
-   "source": "France 24",
-   "url": "https://www.france24.com/en/tv-shows/focus/20261127-with-new-law-iraq-sees-rise-in-child-marriage-custody-battles",
-   "date": "2026-11-27T14:48:28Z",
-   "countries": [
-    "IRQ"
-   ],
-   "desc": "In January 2025, Iraq's parliament passed an amendment allowing families to place their household under religious law, governing all issues around marriage, divorce and inheritance. The new Ja'fari law, a Shiite law, came into force in October 2025. One year on, its consequences have been raising serious alarm, especially among women, who say they've seen a major rollback of their rights. FRANCE 24's Marie-Charlotte Roupie reports, with Josh Vardey.",
-   "score": 6
-  },
-  {
-   "id": "fe20a0987ff8",
-   "title": "Makkah pact nations review regional security, condemn Houthi attacks on Saudi Arabia",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047415/makkah-pact-nations-review-regional-security-condemn-houthi-attacks-on-saudi-arabia",
-   "date": "2026-11-27T18:28:04Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "desc": "A meeting of the Makkah Joint Defence Agreement’s top decision-making body on Friday reviewed the regional security situation and condemned “persistent and heinous” Houthi attacks on Saudi Arabia. A meeting of the Strategic Political and Defence Committee (SPDC) was held in the federal capital, where authorities announced a public holiday and imposed special movement restrictions in view of the high-level gathering. A local holiday was also announced in Rawalpindi. The SPDC comprises the foreign and defence ministers and top military officials of the three countries. Friday’s meeting lasted ap",
-   "score": 8,
-   "dup_of": "1ec37a1640c8"
-  },
-  {
-   "id": "a359185dcf1e",
-   "title": "Man buried under rubble rescued alive 2 days after building collapse in Karachi’s Baloch Colony",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047440/man-buried-under-rubble-rescued-alive-2-days-after-building-collapse-in-karachis-baloch-colony",
-   "date": "2026-11-27T15:34:42Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: A man buried under the rubble from the collapse of an under-construction six-storey building near Karachi’s Baloch Colony was rescued alive on Friday, two days after the incident occurred. On Wednesday, three people were killed and 14 others injured when the under-construction building — reportedly being constructed illegally on a residential plot — collapsed . Another body was recovered on Thursday, taking the death toll to four. On Friday, four more bodies were recovered, taking the toll to eight. Rescue 1122 said on Friday that 28-year-old Muhammad Adil was rescued alive from the r",
-   "score": 2
-  },
-  {
-   "id": "d9a798cba2c0",
-   "title": "Petrol price reduced by Re1 per litre, diesel price kept unchanged",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047500/petrol-price-reduced-by-re1-per-litre-diesel-price-kept-unchanged",
-   "date": "2026-11-27T17:15:23Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
-   "score": 3
-  },
-  {
-   "id": "8de6e7a274b8",
-   "title": "Govt increases wheat import ceiling to curb price increases",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047509/govt-increases-wheat-import-ceiling-to-curb-price-increases",
-   "date": "2026-11-27T18:51:24Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: The government on Friday decided to increase the wheat import ceiling by 150 per cent to 2.5 million tonnes to check continuously rising prices of wheat and wheat flour in the market. The decision was taken at a hurriedly called and virtually conducted meeting of the Economic Coordination Committee (ECC) of the Cabinet late at night, presided over by Finance Minister Muhammad Aurangzeb. The meeting was called in view of continuous increases in flour prices by 5-6pc on a weekly basis amid supply constraints. The ECC “approved in principle the enhancement of the wheat import ceiling t",
-   "score": 3
-  },
-  {
-   "id": "aca7e9c31ce7",
-   "title": "Pakistan Shaheens cruise into Asia Cup Rising Stars final with five-wicket win over Bangladesh ‘A’",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047510/pakistan-shaheens-cruise-into-asia-cup-rising-stars-final-with-five-wicket-win-over-bangladesh-a",
-   "date": "2026-11-27T18:56:18Z",
-   "countries": [
-    "BGD",
-    "PAK"
-   ],
-   "desc": "Pakistan Shaheens produced a composed five-wicket victory over Bangladesh ‘A’ in the second semi-final of the Asia Cup Rising Stars on Friday, chasing down a target of 233 with 28 balls to spare to book their place in Sunday’s final against Sri Lanka ‘A’. The defending champions reached 233-5 in 45.2 overs after Bangladesh ‘A’ had posted 232-8 in their 50 overs. Hasan Nawaz, who made 62 and claimed two wickets, was named player of the match. The chase was shaped by a measured third-wicket partnership between Hasan and Shahzaib Khan, who steadied the innings after Pakistan had lost both openers",
-   "score": 1
-  },
-  {
-   "id": "959886ba0202",
-   "title": "3 convicted of taking woman from UK to Pakistan, forcing her into marriage: police",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047503/3-convicted-of-taking-woman-from-uk-to-pakistan-forcing-her-into-marriage-police",
-   "date": "2026-11-27T17:09:19Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Police in the United Kingdom said on Friday that three people had been convicted of taking a young woman from the country to Pakistan and forcing her into marriage. A statement issued by West Midlands Police noted that the woman was “particularly vulnerable” to exploitation as she did not have the capacity to consent to marriage. “This conviction is understood to be the first in the UK which centres around a victim not being deemed to have capacity to consent to marriage,” police said. “Mohammad Bashir, Khatoon Bi and Mobeen Akhtar, all from Birmingham, took advantage of a vulnerable woman in ",
-   "score": 3
-  },
-  {
-   "id": "339e000035a6",
-   "title": "President Zardari, PML-Q chief Shujaat discuss country's political situation",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047504/president-zardari-pml-q-chief-shujaat-discuss-countrys-political-situation",
-   "date": "2026-11-27T17:35:51Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "President Asif Ali Zardari on Friday discussed the country’s political situation in a meeting with former prime minister and Pakistan Muslim League-Quaid (PML-Q) chief Chaudhry Shujaat Hussain. In a statement, the Presidency said that President Zardari held the meeting with Shujaat at the latter’s residence in Lahore, where Interior Minister Mohsin Naqvi was also present. “National affairs and the political situation were discussed during the meeting,” the statement said. The president wished the PML-Q leader a speedy recovery, it added. According to the statement, Punjab Governor Sardar Salee",
-   "score": 4
-  },
-  {
-   "id": "22b97140db30",
-   "title": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047462/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy",
-   "date": "2026-11-27T13:26:27Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Airline Norse Atlantic’s Norwegian operating unit has declared bankruptcy, the long-haul budget carrier said on Friday, succumbing to soaring fuel costs wrought by the war on Iran. Norse Atlantic ASA, which is listed on the Oslo Euronext Expand bourse, and other group companies are not part of the filing and are still attempting to stay in business, the company said in a statement. Norse Atlantic, which launched in 2022, on Wednesday warned that its financial situation was “critical” , and the following day said it had suspended all flights and that the board could file for bankruptcy unless i",
-   "score": 1
-  },
-  {
-   "id": "1b42bbdaa77e",
-   "title": "Indian police say they rescued 164 foreigners trafficked for cyber fraud",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047493/indian-police-say-they-rescued-164-foreigners-trafficked-for-cyber-fraud",
-   "date": "2026-11-27T13:46:51Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Indian police said they had rescued 164 foreign nationals allegedly trafficked into the country and forced to commit online fraud, in a rare case involving victims from overseas. Fraud compounds, where international scammers lure internet users into fake romantic relationships, cryptocurrency investments and betting platforms, are common in Southeast Asia. While similar crimes are also widespread in India, it is much less common for the ringleaders to traffic foreigners into the country to perpetrate them. A police crackdown on an international cybercrime network in a suburb of the capital New",
-   "score": 4
-  },
-  {
-   "id": "c4f7e2526732",
-   "title": "SBP issues Rs200 commemorative coin to mark Mata Sahib Hasi Devi’s 200th birth anniversary",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047495/sbp-issues-rs200-commemorative-coin-to-mark-mata-sahib-hasi-devis-200th-birth-anniversary",
-   "date": "2026-11-27T14:25:58Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "The State Bank of Pakistan (SBP) has issued a Rs200 commemorative coin to mark the 200th birth anniversary of Pujya Mata Sahib Hasi Devi, the bank said in a statement on Friday. Mata Sahib Hasi Devi was the fifth head of the historic Shadani Darbar located in the Hayat Pitafi area of Sukkur division’s Ghotki district. According to the statement, the coin has been issued through the exchange counters of all field offices of the SBP Banking Services Corporation from Friday. The coin is made of cupro-nickel, comprising 75 per cent copper and 25pc nickel. It measures 30 millimetres in diameter and",
-   "score": 1
-  },
-  {
-   "id": "85f58f7a6d63",
-   "title": "Roads blocked, traffic congested in Karachi for 2nd consecutive day",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047473/roads-blocked-traffic-congested-in-karachi-for-2nd-consecutive-day",
-   "date": "2026-11-27T13:37:28Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Karachi saw blocked roads and congested traffic for a second consecutive day on Friday as road closure alerts caused traffic to be diverted due to a protest around the Karachi Press Club (KPC). The city’s traffic police earlier announced diversions around KPC ahead of an expected protest, advising commuters to use alternative routes to avoid inconvenience. According to a press release, the traffic heading from MR Kiyani Chowk towards Saddar and Zainab Market would be diverted left from Coast Guards Mess towards the Sindh High Court (SHC) and Passport Office. It added that Sharea Faisal could b",
-   "score": 2
-  },
-  {
-   "id": "6034a5dae8c2",
-   "title": "ADB approves $468m in loans to boost water, agriculture management in KP and Punjab",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047486/adb-approves-468m-in-loans-to-boost-water-agriculture-management-in-kp-and-punjab",
-   "date": "2026-11-27T12:48:19Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: The Asian Development Bank (ADB) on Friday approved two loans totalling $468 million to improve water and agriculture management in Khyber Pakhtunkhwa and Punjab. According to the bank, the financing will strengthen community resilience to shocks related to the changing climate, boost rural livelihoods and enhance food security for about 728,000 people. In a statement, the ADB said these included a $208m concessional loan for the Khyber Pakhtunkhwa Resilient Irrigated Agriculture Livelihoods Development Project that will help scale up agricultural productivity and increase incomes f",
-   "score": 4
-  },
-  {
-   "id": "a1dc78464667",
-   "title": "Short-term inflation clocks in at 9.49pc driven by wheat flour prices",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047490/short-term-inflation-clocks-in-at-949pc-driven-by-wheat-flour-prices",
-   "date": "2026-11-27T13:31:10Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: Short-term inflation was recorded at 9.49 per cent year-on-year in the week ending on Nov 26, driven largely by wheat flour prices, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collected from 50 markets in 17 cities, and is calculated weekly to track changes in the prices of essential commodities and services. The data showed that the prices of 20 commodities increased, while those of nine items declined. Meanwhile, the prices of 22 items remained unchanged from the previous week. Short-term infla",
-   "score": 3
-  },
-  {
-   "id": "790d8a2f743f",
-   "title": "What is Modi's automated takedown law, which has embroiled Meta in a political storm?",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2047485/what-is-modis-automated-takedown-law-which-has-embroiled-meta-in-a-political-storm",
-   "date": "2026-11-27T12:28:20Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Meta’s content restrictions in India surged more than 130-fold in the first half of this year after a new government rule meant single takedown orders initiated an automated sweep to root out copies, embroiling the US company in a political battle with the Congress opposition party. Congress’ youth wing has sued Meta and the government in an Indian court to strike down the rule, alleging that the automated system the company has deployed is wiping out the party’s social media footprint by blocking political posts including those carrying the name or photograph of party leader Rahul Gandhi. The",
-   "score": 5,
-   "dup_of": "665287bad4ac"
   },
   {
    "id": "e40f9649db97",
@@ -1060,61 +45,6 @@
    "dup_of": "0527ff8c8975"
   },
   {
-   "id": "ffb2821e9815",
-   "title": "U.S. disables ship trying to leave Iran, as Tehran vows to confront blockade",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/us-military-says-it-disabled-commercial-ship-trying-to-run-iran-blockade/article71752214.ece",
-   "date": "2026-11-27T19:35:02Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Mohammad Mokhber, an adviser to ⁠Iran’s Supreme Leader Ayatollah Mojtaba Khamenei, said: “Neither will the Strait of Hormuz be ‌reopened, nor will we allow the blockade to remain in place,” Iranian state media reported",
-   "score": 9,
-   "dup_of": "3aeba5acc6f2"
-  },
-  {
-   "id": "9fafe89b7a98",
-   "title": "Global fashion brands shift orders from Bangladesh to India amid unrest",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/business/global-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest/article71752292.ece",
-   "date": "2026-11-27T19:27:54Z",
-   "countries": [
-    "BGD",
-    "IND"
-   ],
-   "desc": "Between November 1 and 18, brands diverted about $254 million worth ⁠of orders from Bangladesh, with most moving to neighbouring India, the owners said",
-   "score": 6
-  },
-  {
-   "id": "2ece827c401a",
-   "title": "Saudi strike kills 11 in Yemen, reports Houthi media",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/saudi-strike-kills-11-in-yemen-reports-houthi-media/article71752134.ece",
-   "date": "2026-11-27T17:52:06Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "desc": "The latest incidents came a day after a deadly Houthi attack on a Saudi oil refinery, and add to a growing tally of violence since Yemen's civil war reignited over the summer",
-   "score": 8
-  },
-  {
-   "id": "af8cf94c8a2d",
-   "title": "Is stubble burning in Punjab affecting Sri Lanka’s air quality?",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/science/is-stubble-burning-in-punjab-affecting-sri-lankas-air-quality/article71750848.ece",
-   "date": "2026-11-27T15:48:55Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Pollution from northern India and the wider region travels over the Bay of Bengal to Sri Lanka during the northeast monsoon, and crop burning is part of that mix",
-   "score": 3
-  },
-  {
    "id": "a549932ee532",
    "title": "چرا سفر خلیفه حفتر، فرمانده ارتش ملی لیبی، به ترکیه اهمیت دارد؟",
    "lang": "fa",
@@ -1126,101 +56,6 @@
    ],
    "desc": "سفر خلیفه حفتر، فرمانده کل ارتش ملی لیبی، و سه پسرش به آنکارا در روزهای ۲۴ و ۲۵ نوامبر از این جهت اهمیت داشت که نشان می‌داد ترکیه پس از تقویت روابط خود با دولت طرابلس، اکنون در حال تحکیم روابط با رهبران بنغازی نیز هست.",
    "score": 6
-  },
-  {
-   "id": "3f749e0c08f2",
-   "title": "سند تحول بسیج؛ برنامه گسترش اختیارات این نهاد در ایران چیست؟",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/cqvg23ep3yyro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T15:08:30Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "هم‌‌زمان با هفته بسیج، در پیامی که رسانه‌های ایران به مجتبی خامنه‌ای، رهبر جمهوری اسلامی، نسبت داده‌اند، بر ضرورت تحول در مأموریت‌های این سازمان و گسترش فعالیت آن در بخش‌های مختلف جامعه تأکید شده است. در این پیام، تحقق شعار «هر ایرانی، یک بسیجی» به‌ عنوان یکی از اهداف دوره جدید مطرح شده است.",
-   "score": 7
-  },
-  {
-   "id": "066a7ce028d4",
-   "title": "گسترش مسمومیت‌های الکلی در ایران؛ صدها مسموم و ده‌ها قربانی",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/c6rmg4pv13lvo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T12:29:39Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "موج جدید مسمومیت‌های الکلی اکنون به شهرهای بیشتری گسترش یافته است. در روزهای اخیر، گزارش‌هایی از وقوع موارد جدید مسمومیت و مرگ‌ومیر ناشی از مصرف مشروبات الکلی آلوده به متانول در چند استان ایران منتشر شده است. گزارش‌ها حاکی از ادامه روند مراجعه افراد مسموم به مراکز درمانی است.",
-   "score": 4
-  },
-  {
-   "id": "fcfba7a071cf",
-   "title": "رئیس سازمان امور مالیاتی ایران: مالیات عملکرد سال گذشته حدود ۱۰ میلیون نفر را صفر کردیم",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/c68j4pvx414go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T13:38:39Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "محمدهادی سبحانیان، رئیس سازمان امور مالیاتی ایران اعلام کرده است امسال مالیات حدود ۱۰ میلیون نفر از اصناف و بازاریان «صفر» تعیین شده است.",
-   "score": 3
-  },
-  {
-   "id": "c5e03698a474",
-   "title": "ترامب يدعم إجراءات الزيدي لمكافحة تهريب النفط وسط تصاعد الخلاف بين بغداد وأربيل",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/ckyvdn2rqnypo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T17:18:39Z",
-   "countries": [
-    "IRQ"
-   ],
-   "desc": "الرئيس الأمريكي يعلن دعمه جهود رئيس الوزراء العراقي لبسط سلطة الدولة ومكافحة تهريب النفط والفساد وحصر السلاح بيد الدولة، وسط تصاعد الخلافات بين بغداد وأربيل بشأن إدارة الحقول النفطية والمنافذ الحدودية، وإغلاق معابر غير رسمية مع إيران وسوريا.",
-   "score": 7,
-   "dup_of": "54f6034c0262"
-  },
-  {
-   "id": "eb5cbe974564",
-   "title": "عودة الشيخة حسينة المرتقبة تضع بنغلاديش على حافة الهاوية، وتحرج الهند",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/cq20x6y3z8jyo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T16:48:17Z",
-   "countries": [
-    "BGD",
-    "IND"
-   ],
-   "desc": "الشيخة حسينة، رئيسة وزراء بنغلاديش المحكوم عليها بالإعدام، تتعهد بالعودة إلى بلادها في تحد لقوى انتفاضة يوليو/تموز، مما قد يزيد من توتر العلاقات مع الهند.",
-   "score": 7,
-   "dup_of": "39bf977e2159"
-  },
-  {
-   "id": "d9627ecf3d38",
-   "title": "الشرطة الهندية تنقذ 164 أجنبياً احتجزتهم شبكة احتيال إلكتروني واتجار بالبشر",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6y4j027dz8mo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T12:51:10Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "استُدرج الضحايا بوعود بالحصول على وظائف في قطاع تكنولوجيا المعلومات، لكنهم أُجبروا على ممارسة جرائم إلكترونية، بحسب الشرطة.",
-   "score": 4,
-   "dup_of": "1b42bbdaa77e"
-  },
-  {
-   "id": "cb79431962b9",
-   "title": "النحاس في بلا قيود: السعودية آمنة تماما.",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/watch/credqv7w67l5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-11-27T17:43:26Z",
-   "countries": [
-    "SAU"
-   ],
-   "desc": "يرى إبراهيم النحاس عضو مجلس الشورى السعودي السابق أنّ جماعة أنصار الله الحوثية في اليمن ليست لديها أجندة مستقلة وأنّها تنفذ أجندة إيران بشكل غير مباشر ضد السعودية والمنطقة وضد الولايات المتحدة الأمريكية.",
-   "score": 4
   },
   {
    "id": "3941eb83ee81",
@@ -2097,6 +932,184 @@
    ],
    "desc": "عرض الصحف يتناول تداعيات هجمات الحوثيين على الاقتصاد السعودي؛ وتراجع الهجرة والإنجاب في بريطانيا وما يثيره من مخاوف ديموغرافية؛ كما يناقش الجدل الأمريكي بشأن أضرار وسائل التواصل الاجتماعي على المراهقين وسُبل تعزيز السلامة الرقمية.",
    "score": 6
+  },
+  {
+   "id": "fcea3327e1ec",
+   "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+   "date": "2026-11-28T22:01:23Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+   "score": 3
+  },
+  {
+   "id": "5540829c990f",
+   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+   "date": "2026-11-28T22:00:22Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+   "score": 4,
+   "dup_of": "1c3cdafc4375"
+  },
+  {
+   "id": "079283ee3434",
+   "title": "Afghan school rocked by deadly blast",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "date": "2026-11-28T20:41:24Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+   "score": 8,
+   "dup_of": "ffbf778222ce"
+  },
+  {
+   "id": "7113b9cc2632",
+   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+   "date": "2026-11-28T18:48:52Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
+   "score": 8,
+   "dup_of": "993c82de58c2"
+  },
+  {
+   "id": "2162f02bfc7a",
+   "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+   "date": "2026-11-28T20:04:23Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival The Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu’s party said he would meet Eisenkot for coalition talks early on Sunday. Continue reading...",
+   "score": 8,
+   "dup_of": "993c82de58c2"
+  },
+  {
+   "id": "dd6d4b532533",
+   "title": "France, UK, six other countries call for Palestinian elections in early 2027",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2047703/france-uk-six-other-countries-call-for-palestinian-elections-in-early-2027",
+   "date": "2026-11-28T18:18:12Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "France, Britain and six other countries on Saturday issued a joint statement calling for postponed Palestinian legislative elections to take place in the first three months of 2027. The vote was “essential” for a “democratic renewal” in the Palestinian territories and “is inseparable from the preservation of the two State solution, which we remain steadfastly committed to”, they said. The other countries behind the joint statement were Canada, Australia, Belgium, Luxembourg, Norway and Poland. Last month, Palestinian president Mahmoud Abbas postponed legislative elections to September next yea",
+   "score": 7
+  },
+  {
+   "id": "4861433333c7",
+   "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2047699/at-risk-of-losing-power-netanyahu-makes-long-shot-unity-appeal-to-rival-eisenkot",
+   "date": "2026-11-28T17:39:43Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli Prime Minister Benjamin Netanyahu said on Saturday he would be willing to relinquish his role in a unity government led first by Gadi Eisenkot, the latest sign that the former military chief may be close to forming an opposition-backed coalition intent on ousting Netanyahu. Netanyahus announcement underscores the pressure Israel’s longest-serving leader is under as Eisenkot wins support from potential partners that could hand him a governing majority or allow him to form a coalition government. Netanyahu offered to go second in a rotation agreement with Eisenkot in a proposed unity gov",
+   "score": 8,
+   "dup_of": "993c82de58c2"
+  },
+  {
+   "id": "b2a75de7f1ed",
+   "title": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+   "date": "2026-11-28T22:14:07Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party. Together, they have a combined total of 36 lawmakers — far short of the 61 needed for a majority in Israel's 120-seat parliament",
+   "score": 8,
+   "dup_of": "993c82de58c2"
+  },
+  {
+   "id": "5647cebe7540",
+   "title": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
+   "date": "2026-11-28T20:56:07Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi authorities also issued security alerts in Jazan and other parts of ‌the kingdom, including the Eastern Province, where the Houthis also ​claimed to have struck the Hawiyah gas plant",
+   "score": 8
+  },
+  {
+   "id": "732df6abd1c8",
+   "title": "At least 10 killed in explosion at school in eastern Afghanistan; over 100 injured",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/explosion-at-school-in-eastern-afghanistan-kunar-death-toll-injuries/article71755715.ece",
+   "date": "2026-11-28T19:31:34Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "Initial information indicated the blast happened due to negligence at the depot storing explosives belonging to mining companies, Kunar Culture and Information Director said",
+   "score": 8,
+   "dup_of": "ffbf778222ce"
+  },
+  {
+   "id": "ead7fcdf3b9a",
+   "title": "در مراسم «صداهای ایرانی» در پاریس چه گذشت و چرا جنجالی شد؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ck205vpjll5qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T18:47:51Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "مراسم «صداهای ایرانی» در پاریس که با صحنه‌هایی از تنش و اعتراض همراه شد، بار دیگر اختلاف‌های سیاسی میان مخالفان جمهوری اسلامی در خارج از کشور را نمایان کرد.",
+   "score": 3
+  },
+  {
+   "id": "18ae94ecf74e",
+   "title": "دلار آمریکا در ایران به قیمت تاریخی ۳۰۰ هزار تومان نزدیک شد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6n0lx5rx9kko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T19:22:03Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "هر دلار آمریکا در بازار غیررسمی ارز تهران امروز هفتم آذر، بار دیگر رکورد شکست و نزدیک به۳۰۰ هزار تومان شد.",
+   "score": 7
+  },
+  {
+   "id": "636459c4a38e",
+   "title": "نتنياهو يعرض على آيزنكوت تولي رئاسة الوزراء في إطار اتفاق تناوبي",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwe9krrp88yzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-28T21:06:39Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "عرض رئيس الوزراء الإسرائيلي بنيامين نتنياهو المنتهية ولايته على رئيس الوزراء الإسرائيلي المكلف غادي آيزنكوت تولي رئاسة الوزراء أولاً في إطار اتفاق تناوبي، وبدوره دعا آيزنكوت نتنياهو إلى إجراء محادثات مباشرة \"لاختبار مدى جدية\" عرضه، وفق ما نقلت صحيفة هآرتس.",
+   "score": 8,
+   "dup_of": "993c82de58c2"
   }
  ]
 }
