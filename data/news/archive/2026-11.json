@@ -1,7 +1,916 @@
 {
  "month": "2026-11",
- "count": 510,
+ "count": 540,
  "items": [
+  {
+   "id": "c3261a1d086e",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-18T20:14:57Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 9,
+   "title": "Israeli military launches rare ground operation in Gaza beyond Yellow Line",
+   "title_en": "Israeli military launches rare ground operation in Gaza beyond Yellow Line",
+   "summary_en": "Israeli forces have launched a rare ground operation in the central Gaza Strip beyond the Yellow Line, prompting evacuation orders and fierce condemnation from Hamas.",
+   "body_en": [
+    "Tanks advanced east of the Nuseirat refugee camp onto the main north-south road under artillery cover, with the military stating the objective was to dismantle a tunnel. Hamas denounced the incursion as a flagrant violation of the October 2025 ceasefire agreement.",
+    "Displaced residents reported intense shelling and chaotic scenes as families fled the area. Meanwhile, the UN and local health agencies noted that the broader humanitarian crisis in the enclave remains severe, with widespread displacement and stalled reconstruction."
+   ],
+   "title_fa": "ارتش اسرائیل عملیات زمینی کم‌سابقه‌ای را در خارج از خط زرد در غزه آغاز کرد",
+   "summary_fa": "نیروهای اسرائیلی عملیات زمینی کم‌سابقه‌ای را در بخش مرکزی نوار غزه در خارج از خط زرد آغاز کردند که با دستور تخلیه و محکومیت شدید حماس مواجه شد.",
+   "body_fa": [
+    "تک‌وان‌ها در شرق اردوگاه آوارگان نصیرات و تحت پوشش آتش توپخانه به سمت جاده اصلی شمال به جنوب پیشروی کردند و ارتش هدف از این اقدام را انهدام یک تونل اعلام کرد. حماس این تهاجم را نقض آشکار توافق آتش‌بس اکتبر ۲۰۲۵ دانست.",
+    "ساکنان آواره از گلوله‌باران شدید و شرایط آشفته همزمان با فرار خانواده‌ها از منطقه خبر دادند. در همین حال، سازمان ملل و نهادهای بهداشتی محلی خاطرنشان کردند که بحران انسانی در این باریکه همچنان وخیم است و آوارگی گسترده و توقف بازسازی ادامه دارد."
+   ],
+   "title_ar": "الجيش الإسرائيلي يشن عملية برية نادرة في غزة خارج الخط الأصفر",
+   "summary_ar": "شنت القوات الإسرائيلية عملية برية نادرة في وسط قطاع غزة خارج الخط الأصفر، مما أدى إلى صدور أوامر إخلاء وإدانة واسعة من حماس.",
+   "body_ar": [
+    "تقدمت الدبابات شرق مخيم النصيرات للاجئين نحو الطريق الرئيسي الرابط بين شمال القطاع وجنوبه تحت غطاء مدفعي، حيث أكد الجيش أن الهدف هو تفكيك نفق. واعتبرت حماس هذا التوغل انتهاكاً صارخاً لاتفاق وقف إطلاق النار المبرم في أكتوبر 2025.",
+    "أفاد سكان نزحوا من المنطقة بوقوع قشصف مكثف وحالة من الفوضى مع فرار العائلات. وفي الوقت نفسه، أشارت الأمم المتحدة والجهات الصحية المحلية إلى أن الأزمة الإنسانية الواسعة في القطاع لا تزال חادّة وسط نزوح واسع النطاق وتعطل إعادة الإعمار."
+   ]
+  },
+  {
+   "id": "c38836769a39",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cq98x3geznjzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-18T19:34:21Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "التحالف يُعلن اعتراض مسيرتين أطلقتا باتجاه السعودية، والحوثيون يقولون إن الطيران السعودي شن 87 غارة على اليمن خلال 24 ساعة",
+   "title_en": "Saudi-led coalition intercepts drones as Houthis report extensive airstrikes in Yemen",
+   "summary_en": "The Saudi-led coalition announced the interception of drones and missiles launched toward Saudi territory, while the Houthis reported numerous airstrikes across Yemen.",
+   "body_en": [
+    "The coalition stated it intercepted and destroyed drones over Riyadh and the southern region, following earlier reports of intercepted cruise missiles. Meanwhile, Houthi military spokesperson Yahya Saree claimed that Saudi-led airstrikes targeted several Yemeni provinces over a 24-hour period.",
+    "Western officials noted that Saudi Arabia is preparing for the conflict with the Houthis to potentially extend into next year, aiming to secure ground gains before entering negotiations. The ongoing hostilities follow the collapse of a previous truce earlier in the year."
+   ],
+   "title_fa": "ائتلاف به رهبری عربستان پهپادها را رهگیری کرد و حوثی‌ها از حملات هوایی گسترده در یمن خبر دادند",
+   "summary_fa": "ائتلاف به رهبری عربستان از رهگیری پهپادها و موشک‌های شلیک شده به سمت خاک عربستان خبر داد، در حالی که حوثی‌ها از حملات هوایی متعدد در سراسر یمن گزارش دادند.",
+   "body_fa": [
+    "این ائتلاف اعلام کرد که پهپادها را بر فراز ریاض و منطقه جنوبی رهگیری و منهدم کرده است که به دنبال گزارش‌های قبلی درباره رهگیری موشک‌های کروز انجام شد. در همین حال، یحیی سریع، سخنگوی نظامی حوثی‌ها، مدعی شد که حملات هوایی ائتلاف به رهبری عربستان چندین استان یمن را طی یک دوره ۲۴ ساعته هدف قرار داده است.",
+    "مقامات غربی خاطرنشان کردند که عربستان سعودی در حال آماده‌سازی برای احتمال ادامه درگیری با حوثی‌ها تا سال آینده است تا پیش از ورود به مذاکرات، دستاوردهایی در میدان کسب کند. این درگیری‌های جاری به دنبال فروپاشی آتش‌بس قبلی در اوایل سال رخ داده است."
+   ],
+   "title_ar": "التحالف يُعلن اعتراض مسيرتين أطلقتا باتجاه السعودية، والحوثيون يقولون إن الطيران السعودي شن 87 غارة على اليمن خلال 24 ساعة",
+   "summary_ar": "أعلن التحالف بقيادة السعودية اعتراض طائرات مسيرة وصواريخ أطلقت باتجاه الأراضي السعودية، بينما أفاد الحوثيون بوقوع غارات جوية عديدة في أنحاء اليمن.",
+   "body_ar": [
+    "أعلن التحالف أنه اعترض ودمر طائرات مسيرة فوق الرياض والمنطقة الجنوبية، وذلك بعد تقارير سابقة عن اعتراض صواريخ كروز. وفي الوقت نفسه، ادعى المتحدث العسكري باسم الحوثيين يحيى سريع أن الغارات الجوية بقيادة السعودية استهدفت عدة محافظات يمنية خلال 24 ساعة.",
+    "أشار مسؤولون غربيون إلى أن السعودية تستعد لاحتمال امتداد النزاع مع الحوثيين حتى العام المقبل، بهدف تحقيق مكاسب ميدانية قبل الدخول في مفاوضات. وتأتي هذه الأعمال العدائية المستمرة في أعقاب انهيار هدنة سابقة في وقت سابق من العام."
+   ]
+  },
+  {
+   "id": "7512ebe45fae",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/18/israeli-court-extends-gaza-doctor-abu-safias-detention-without-charge?traffic_source=rss",
+   "date": "2026-11-18T18:22:26Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli court extends Gaza doctor Abu Safia’s detention without charge",
+   "title_en": "Israeli court extends Gaza doctor Abu Safia’s detention without charge",
+   "summary_en": "An Israeli court has extended the detention of Dr. Hussam Abu Safia, director of Kamal Adwan Hospital in Gaza, for another six months without charge. International agencies and human rights groups have repeatedly called for his release amid reports of mistreatment in detention.",
+   "body_en": [
+    "Abu Safia’s lawyer stated that a court in Beersheba ruled on Wednesday to prolong the physician’s detention, with the court alleging that he poses a threat to Israel. The Israeli military detained Abu Safia in December 2024 during a raid on Kamal Adwan Hospital in northern Gaza.",
+    "The Office of the United Nations High Commissioner for Human Rights stated in July that Abu Safia must be immediately released or charged, citing information that he has faced torture and denial of medical care. Physicians for Human Rights Israel also reported that independent medical records show a significant decline in his health."
+   ],
+   "title_fa": "دادگاه اسرائیل بازداشت ابوسفیان، پزشک غزه‌ای را بدون طرح اتهام تمدید کرد",
+   "summary_fa": "یک دادگاه اسرائیلی بازداشت دکتر حسام ابوسفیان، رئیس بیمارستان کمال عدوان در غزه را به مدت شش ماه دیگر و بدون طرح اتهام تمدید کرد. نهادهای بین‌المللی و گروه‌های حقوق بشری بارها خواستار آزادی او در پی گزارش‌هایی درباره بدرفتاری در دوران بازداشت شده‌اند.",
+   "body_fa": [
+    "وکیل ابوسفیان اظهار داشت که دادگاهی در بئرالسبع روز چهارشنبه حکم به تمدید بازداشت این پزشک داد و دادگاه مدعی شد که او برای اسرائیل تهدید محسوب می‌شود. ارتش اسرائیل ابوسفیان را در دسامبر ۲۰۲۴ طی یورش به بیمارستان کمال عدوان در شمال غزه بازداشت کرد.",
+    "دفتر کمیساریای عالی حقوق بشر سازمان ملل متحد در ماه ژوئیه اعلام کرد که ابوسفیان باید فوراً آزاد یا تفهیم اتهام شود و به اطلاعاتی درباره شکنجه و محرومیت وی از مراقبت‌های پزشکی اشاره کرد. پزشکان حقوق بشر اسرائیل نیز گزارش دادند که سوابق پزشکی مستقل نشان‌دهنده افت شدید وضعیت سلامتی اوست."
+   ],
+   "title_ar": "محكمة إسرائيلية تمدد اعتقال طبيب غزة أبو صفية دون توجيه تهمة",
+   "summary_ar": "مددت محكمة إسرائيلية اعتقال الدكتور حسام أبو صفية، مدير مستشفى كمال عدوان في غزة، لمدة ستة أشهر أخرى دون توجيه تهمة. وقد دعت وكالات دولية ومجموعات حقوقية مراراً وتكراراً إلى الإفراج عنه وسط تقارير تفيد بتعرضه سوء معاملة أثناء الاحتجاز.",
+   "body_ar": [
+    "ذكر محامي أبو صفية أن محكمة في بئر السبع قررت يوم الأربعاء تمديد احتجاز الطبيب، بدعوى أنه يمثل تهديداً لإسرائيل. وكان الجيش الإسرائيلي قد اعتقل أبو صفية في ديسمبر/كانون الأول 2024 خلال مداهمة لمستشفى كمال عدوان في شمال غزة.",
+    "ذكر مكتب مفوض الأمم المتحدة السامي لحقوق الإنسان في يوليو/تموز أنه يجب الإفراج الفوري عن أبو صفية أو توجيه اتهام رسمي له، مشيراً إلى تلقي معلومات تفيد بتعرضه للتعذيب والحرمان من الرعاية الطبية. كما أفادت منظمة أطباء لحقوق الإنسان في إسرائيل أن السجلات الطبية المستقلة تظهر تراجعاً ملحوظاً في صحته."
+   ]
+  },
+  {
+   "id": "044b00745a25",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ck4gn3r5gqjjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-18T18:09:38Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 10,
+   "title": "نشست تاریخی ترامپ، شی و پوتین؛ آیا سرنوشت جنگ ایران رقم می‌خورد؟",
+   "title_en": "Historic summit of Trump, Xi and Putin: Is the fate of the Iran war being shaped?",
+   "summary_en": "Donald Trump, Xi Jinping, and Vladimir Putin are set to hold a rare trilateral summit in Shenzhen, China, during the APEC summit, with discussions expected to touch on nuclear arsenals, the Ukraine war, and the ongoing conflict involving Iran.",
+   "body_en": [
+    "The meeting marks the first trilateral summit at the current leaders' level between the three nuclear powers, reminiscent of World War II conferences like Tehran and Yalta, though the leaders represent competing interests rather than an alliance. A senior U.S. official confirmed that President Trump plans to raise the Iran issue, aiming to leverage China and Russia's ties with Tehran to seek a ceasefire or end to the conflict.",
+    "However, analysts note that Beijing and Moscow have distinct goals, with China seeking to protect its energy imports and economic relations with the U.S., while Russia balances strategic ties with Tehran against its own focus on the Ukraine war. Any concrete outcome regarding Iran remains uncertain due to the differing interests and complexities involved."
+   ],
+   "title_fa": "نشست تاریخی ترامپ، شی و پوتین؛ آیا سرنوشت جنگ ایران رقم می‌خورد؟",
+   "summary_fa": "دونالد ترامپ، شی جین‌پینگ و ولادیمیر پوتین در حاشیه اجلاس اپک در شنژن چین نشستی سه‌جانبه برگزار می‌کنند و انتظار می‌رود درباره زرادخانه‌های هسته‌ای، جنگ اوکراین و جنگ ایران گفتگو کنند.",
+   "body_fa": [
+    "این دیدار نخستین نشست سه‌جانبه در سطح رهبران کنونی این سه قدرت هسته‌ای است و یادآور کنفرانس‌های جنگ جهانی دوم مانند تهران و یالتاست، هرچند رهبران به جای اتحاد، نمایندگان منافع رقابتی هستند. یک مقام ارشد آمریکایی تأیید کرد که رئیس‌جمهور ترامپ قصد دارد موضوع ایران را مطرح کند و هدف آن استفاده از روابط چین و روسیه با تهران برای دستیابی به آتش‌بس یا پایان درگیری است.",
+    "با این حال، تحلیلگران خاطرنشان می‌کنند که پکن و مسکو اهداف متفاوتی دارند؛ چین به دنبال حفاظت از واردات انرژی و روابط اقتصادی با آمریکاست، در حالی که روسیه روابط راهبردی با تهران را با تمرکز خود بر جنگ اوکراین متعادل می‌کند. هرگونه نتیجه ملموس درباره ایران به دلیل تفاوت منافع و پیچیدگی‌هایinvolved نامشخص باقی می‌ماند."
+   ],
+   "title_ar": "قمة تاريخية لترامب، شي بوتين: هل يُصاغ مصير الحرب الإيرانية؟",
+   "summary_ar": "من المقرر أن يعقد دونالد ترامب، وشي جین‌پینگ، وبلاديمير بوتين قمة ثلاثية نادرة في شنجن بالصين على هامش قمة أبيك، ومن المتوقع أن تتطرق المناقشات إلى التרسانات النووية وحرب أوكرانيا والصراع المستمر الذي يشارك فيه إيران.",
+   "body_ar": [
+    "يمثل اللقاء أول قمة ثلاثية على مستوى الزعماء الحاليين بين القوى النووية الثلاث، مما يذكر بمؤتمرات الحرب العالمية الثانية مثل طهران ويالتا، رغم أن الزعماء يمثلون مصالح متنافسة بدلاً من التحالف. وأكد مسؤول أمريكي كبير أن الرئيس ترامب يخطط لإثارة قضية إيران بهدف الاستفادة من علاقات الصين وروسيا مع طهران للسعي نحو وقف إطلاق النار أو إنهاء الصراع.",
+    "ومع ذلك، يشير المحللون إلى أن بكين وموسكو لهما أهداف متميزة، حيث تسعى الصين لحماية وارداتها من الطاقة وعلاقاتها الاقتصادية مع الولايات المتحدة، بينما توازن روسيا علاقاتها الاستراتيجية مع طهران مقابل تركيزها الخاص على حرب أوكرانيا. ولا تزال أي نتيجة ملموسة بشأن إيران غير مؤكدة بسبب تضارب المصالح والتعقيدات المعنية."
+   ]
+  },
+  {
+   "id": "90f4b66e1a16",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-deploys-paramilitary-as-unrest-grows-overhasinas-return/article71717353.ece",
+   "date": "2026-11-18T17:43:26Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 8,
+   "title": "Bangladesh deploys paramilitary as unrest grows over Hasina's return",
+   "title_en": "Bangladesh deploys paramilitary as unrest grows over Hasina's return",
+   "summary_en": "Bangladesh has stepped up security and deployed hundreds of paramilitary troops nationwide following violent protests, bomb blasts, and arson attacks sparked by the planned December return of ousted former Prime Minister Sheikh Hasina.",
+   "body_en": [
+    "Ms. Hasina, living in exile in India since her August 2024 ouster, requested a new passport to return, which the government has rejected. Her banned Awami League party announced a week of protests and a nationwide lockdown, leading to widespread unrest that included crude bomb blasts, vehicle torching, and attacks on Grameen Bank branches.",
+    "Authorities reported multiple casualties, including the death of a ruling party activist and a bus helper. Police have arrested dozens of members of banned organisations, while the Home Minister accused exiled party leaders of inciting the violence."
+   ],
+   "title_fa": "بنگلادش در پی افزایش ناآرامی‌ها بر سر بازگشت حسینا نیروی شبه‌نظامی مستقر کرد",
+   "summary_fa": "بنگلادش به دنبال اعتراضات خشونت‌آمیز، انفجارهای بمب و حملات آتش‌سوزی ناشی از برنامه‌ریزی برای بازگشت شیخ حسینا، نخست‌وزیر پیشین برکنارشده، امنیت را افزایش داده و صدها نیروی شبه‌نظامی در سراسر کشور مستقر کرده است.",
+   "body_fa": [
+    "خانم حسینا که از زمان برکناری در اوت ۲۰۲۴ در تبعید در هند زندگی می‌کند، خواستار گذرنامه جدیدی برای بازگشت شده که دولت آن را رد کرده است. حزب ممنوعه «عوامی لیگ» او یک هفته اعتراض و قرنطینه سراسری اعلام کرد که منجر به ناآرامی‌های گسترده از جمله انفجارهای بمب دست‌ساز، آتش زدن خودروها و حملات به شعب بانک گرامین شد.",
+    "مقام‌ها از تلفات متعددی از جمله مرگ یک فعال حزب حاکم و یک کمک‌راننده اتوبوس خبر دادند. پلیس ده‌ها تن از اعضای سازمان‌های ممنوعه را بازداشت کرده و وزیر کشور رهبران تبعیدی حزب را به تحریک خشونت متهم کرد."
+   ],
+   "title_ar": "بنغلاديش نشر قوات شبه عسكرية مع تزايد الاضطرابات بسبب عودة حسينة",
+   "summary_ar": "عززت بنغلاديش الأمن ونشرت مئات القوات شبه العسكرية في جميع أنحاء البلاد في أعقاب الاحتجاجات العنيفة، وتفجيرات القنابل، وهجمات الإحراق المتعمد التي أثارتها خطط عودة رئيسة الوزراء السابقة المخلوعة شيخ حسينة في ديسمبر.",
+   "body_ar": [
+    "طلبت السيد حسينة، التي تعيش في المنفى بالهند منذ الإطاحة بها في أغسطس 2024، جواز سفر جديداً للعودة، وهو ما رفضته الحكومة. وأعلن حزب رابطة عوامي المحظور عن أسبوع من الاحتجاجات وإغلاق وطني، مما أدى إلى اضطرابات واسعة النطاق شملت تفجيرات بقنابل بدائية، وإحراق المركبات، وهجمات على فروع بنك غرامين.",
+    "أبلغت السلطات عن وقوع إصابات متعددة، بما في ذلك مقتل ناشط في الحزب الحاكم ومساعد حافلة. واعتقلت الشرطة العشرات من أعضاء المنظمات المحظورة، بينما اتهم وزير الداخلية قادة الحزب في المنفى بتحريض العنف."
+   ]
+  },
+  {
+   "id": "a4f29d842b8e",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/saudis-prepare-for-houthi-war-to-last-well-into-2027/article71717227.ece",
+   "date": "2026-11-18T17:25:36Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Saudis prepare for Houthi war to last well into 2027",
+   "title_en": "Saudis prepare for Houthi war to last well into 2027",
+   "summary_en": "Saudi Arabia is preparing for its conflict with Yemen's Houthis to continue well into 2027, aiming for military gains by allied forces before entering any negotiations.",
+   "body_en": [
+    "According to Western officials, Riyadh aims to secure ground gains through its Yemeni allies over the next six months. The conflict has escalated following Houthi advances along the Red Sea coast and attacks on Saudi infrastructure, including the Aramco headquarters in Riyadh and the city's airport, which caused disruptions to major events and sports tournaments.",
+    "While U.S. offensive support has been withheld, Saudi Arabia has reorganised its military leadership and coalition command. Public messaging in the kingdom has increasingly reflected the war's impact, appearing in state media, official statements, and Friday mosque sermons."
+   ],
+   "title_fa": "عربستان سعودی برای جنگ با حوثی‌ها تا اواخر سال ۲۰۲۷ آماده می‌شود",
+   "summary_fa": "عربستان سعودی در حال آماده شدن برای ادامه درگیری خود با حوثی‌های یمن تا سال ۲۰۲۷ است و هدف آن کسب دستاوردهای نظامی توسط نیروهای متحد پیش از ورود به هرگونه مذاکره است.",
+   "body_fa": [
+    "به گفته مقام‌های غربی، ریاض قصد دارد طی شش ماه آینده از طریق متحدان یمنی خود دستاوردهایی در میدان جنگ کسب کند. این درگیری به دنبال پیشروی‌های حوثی‌ها در سواحل دریای سرخ و حملات به زیرساخت‌های عربستان، از جمله مقر آرامکو در ریاض و فرودگاه این شهر که باعث اختلال در رویدادهای بزرگ و تورنمنت‌های ورزشی شد، تشدید یافته است.",
+    "در حالی که حمایت تهاجمی ایالات متحده ارائه نشده است، عربستان سعودی رهبری نظامی و فرماندهی ائتلاف خود را سازماندهی مجدد کرده است. پیام‌رسانی عمومی در پادشاهی به طور فزاینده‌ای منعکس‌کننده تأثیر جنگ بوده و در رسانه‌های دولتی، بیانیه‌های رسمی و خطبه‌های نماز جمعه ظاهر شده است."
+   ],
+   "title_ar": "السعودية تستعد لاستمرار الحرب مع الحوثيين حتى عام 2027",
+   "summary_ar": "تستعد السعودية لاستمرار صراعها مع الحوثيين في اليمن حتى عام 2027، بهدف تحقيق مكاسب عسكرية للقوات الحليفة قبل الدخول في أي مفاوضات.",
+   "body_ar": [
+    "وفقاً لمسؤولين غربيين، تهدف الرياض إلى تأمين مكاسب على الأرض من خلال حلفائها اليمنييين خلال الأشهر الستة المقبلة. وقد تصاعد الصراع في أعقاب تقدم الحوثيين على طول ساحل البحر الأحمر والهجمات على البنية التحتية السعودية، بما في ذلك مقر أرامكو في الرياض ومطار المدينة، مما أدى إلى تعطيل الفعاليات الكبرى والبطولات الرياضية.",
+    "وفي حين تم حجب الدعم الهجومي الأمريكي، أعادت السعودية تنظيم قيادتها العسكرية وقيادة التحالف. وقد انعكس الخطاب العام في المملكة بشكل متزايد على تأثير الحرب، حيث ظهر في وسائل الإعلام الرسمية، والبيانات الرسمية، وخُطب صلاة الجمعة."
+   ]
+  },
+  {
+   "id": "c8aacc1a9a46",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/ethiopia-eritrea-amass-forces-along-border-heightening-war-fears-sources/article71717229.ece",
+   "date": "2026-11-18T17:23:13Z",
+   "countries": [
+    "EGY"
+   ],
+   "score": 8,
+   "title": "Ethiopia, Eritrea amass forces along border, heightening war fears: Sources",
+   "title_en": "Ethiopia, Eritrea amass forces along border, heightening war fears: Sources",
+   "summary_en": "Conflict monitors and local sources report that Ethiopia and Eritrea have amassed military forces along their shared border, sparking fears of a renewed outright war between the two nations.",
+   "body_en": [
+    "The military build-up follows recent fighting between Ethiopia's federal government and rebels in the Tigray region, with monitors such as ACLED reporting artillery shelling and drone strikes near the border town of Badme. While Eritrea's Information Minister dismissed reports of a build-up as propaganda, diplomats and analysts warn that escalating clashes could draw Asmara deeper into the conflict and trigger a direct war with Ethiopia.",
+    "Relations between the two historical rivals have deteriorated since Tigray's civil war, despite a 2018 peace deal, exacerbated by Ethiopian Prime Minister Abiy Ahmed's calls for secure access to the sea."
+   ],
+   "title_fa": "منابع: اتیوپی و اریتره نیروهای خود را در امتداد مرز مستقر کردند که ترس از جنگ را افزایش داد",
+   "summary_fa": "ناظران درگیری و منابع محلی گزارش می‌دهند که اتیوپی و اریتره نیروهای نظامی خود را در امتداد مرز مشترک خود مستقر کرده‌اند که ترس از جنگ تمام‌عیار جدیدی را بین دو کشور برانگیخته است.",
+   "body_fa": [
+    "این استقرار نظامی به دنبال درگیری‌های اخیر میان دولت فدرال اتیوپی و شورشیان در منطقه تیگرای صورت می‌گیرد و ناظرانی مانند ACLED از گلوله‌باران توپخانه‌ای و حملات پهپادی در نزدیکی شهر مرزی بادمه خبر داده‌اند. در حالی که وزیر اطلاعات اریتره گزارش‌های مربوط به استقرار نیرو را پروپاگاندا رد کرد، دیپلمات‌ها و تحلیلگران هشدار می‌دهند که تشدید درگیری‌ها می‌تواند اسمره را بیشتر وارد مناقشه کند و جنگ مستقیمی با اتیوپی به راه بیندازد.",
+    "روابط میان این دو رقیب تاریخی از زمان جنگ داخلی تیگرای، با وجود توافق صلح سال ۲۰۱۸، تیره شده است و درخواست‌های ابی احمد، نخست‌وزیر اتیوپی، برای دسترسی امن به دریا بر شدت آن افزوده است."
+   ],
+   "title_ar": "مصادر: إثيوبيا وإريتريا تحشدان قواتهما على طول الحدود مما يرفع مخاوف الحرب",
+   "summary_ar": "تفيد مراصد الصراع والمصادر المحلية بأن إثيوبيا وإريتريا قد حشدتا قوات عسكرية على طول حدودهما المشتركة، مما أثار المخاوف من اندلاع حرب شاملة جديدة بين البلدين.",
+   "body_ar": [
+    "يأتي الحشد العسكري في أعقاب القتال الدائر بين الحكومة الفدرالية في إثيوبيا والمتمردين في إقليم تيغراي، حيث أفادت مراصد مثل ACLED بوقوع قصف مدفعي وغارات جوية بطائرات مسييرة بالقرب من مدينة بادمي الحدودية. وفي حين رفض وزير الإعلام الإريتري التقارير عن حشد قوات باعتبارها دعاية، يحذر الدبلوماسيون والمحللون من أن الاشتباكات المتصاعدة قد تجر أسمرة عميقاً إلى الصراع وتثير حرباً مباشرة مع إثيوبيا.",
+    "وقد تدهورت العلاقات بين الخصمين التاريخيين منذ الحرب الأهلية في تيغراي، على الرغم من اتفاق السلام لعام 2018، وتفاقمت بسبب دعوات رئيس الوزراء الإثيوبي آبي أحمد للحصول على وصول آمن إلى البحر."
+   ]
+  },
+  {
+   "id": "3ca5126a138f",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-canada-eye-defence-pact-during-modi-visit-in-december/article71716898.ece",
+   "date": "2026-11-18T17:16:14Z",
+   "countries": [
+    "IND"
+   ],
+   "score": 7,
+   "title": "India, Canada eye defence pact during Modi visit in December",
+   "title_en": "India, Canada eye defence pact during Modi visit in December",
+   "summary_en": "India and Canada may announce a defence agreement during Prime Minister Narendra Modi’s official visit in December, according to India’s High Commissioner to Ottawa, Dinesh K. Patnaik. Both nations are also nearing the finalization of a Comprehensive Economic Partnership Agreement.",
+   "body_en": [
+    "Speaking in the Canadian capital, Patnaik noted that the two countries have reached an unprecedented level of mutual trust after previous diplomatic strains. Relations had hit a low following the 2023 murder of Sikh activist Hardeep Singh Nijjar, after which both nations expelled each other's high commissioners.",
+    "Patnaik emphasized that core strategic concerns between India and Canada do not conflict and that they are now expanding cooperation into areas such as deep tech, space, nuclear energy, and trade. The turnaround in ties is set to culminate in Modi’s visit scheduled for December 11 and 12."
+   ],
+   "title_fa": "هند و کانادا به دنبال توافق دفاعی در جریان سفر مودی در ماه دسامبر هستند",
+   "summary_fa": "به گفته دینش ک. پاتنایک، کمیسر عالی هند در اتاوا، هند و کانادا ممکن است در جریان سفر رسمی نارندرا مودی، نخست‌وزیر هند، در ماه دسامبر یک توافقنامه دفاعی اعلام کنند. دو کشور همچنین در آستانه نهایی کردن توافقنامه مشارکت جامع اقتصادی هستند.",
+   "body_fa": [
+    "پاتنایک طی سخنرانی در پایتخت کانادا خاطرنشان کرد که دو کشور پس از تنش‌های دیپلماتیک پیشین، به سطح بی‌سابقه‌ای از اعتماد متقابل رسیده‌اند. روابط پس از قتل هاردیپ سینگ نیجار، فعال سیک در سال ۲۰۲۳، به پایین‌ترین سطح خود رسیده بود و پس از آن دو کشور کمیسران عالی یکدیگر را اخراج کردند.",
+    "پاتنایک تأکید کرد که نگرانی‌های راهبردی اصلی میان هند و کانادا تداخلی با یکدیگر ندارند و دو کشور اکنون در حال گسترش همکاری‌ها در زمینه‌هایی مانند فناوری پیشرفته، فضا، انرژی هسته‌ای و تجارت هستند. روند بهبود روابط قرار است با سفر مودی در روزهای ۱۱ و ۱۲ دسامبر به اوج خود برسد."
+   ],
+   "title_ar": "الهند وكندا تتطلعان لعقد اتفاقية دفاعية خلال زيارة مودي في ديسمبر",
+   "summary_ar": "قد تعلن الهند وكندا عن اتفاقية دفاعية خلال الزيارة الرسمية لرئيس الوزراء ناريندرا مودي في ديسمبر/كانون الأول، وفقاً لما صرح به مفوض الهند السامي لدى أوتاوا، دينيش ك. باتنايك. كما تقترب الدولتان من وضع اللمسات الأخيرة على اتفاقية شراكة اقتصادية شاملة.",
+   "body_ar": [
+    "وأشار باتنايك، خلال كلمة له في العاصمة الكندية، إلى أن البلدين قد وصلا إلى مستوى غير مسبوق من الثقة المتبادلة بعد التوترات الدبلوماسية السابقة. وكانت العلاقات قد شهدت تدهوراً إثر مقتل الناطش السيخي هارديب سينغ نيجار في عام 2023، وهو ما أدى إلى طرد البلدين لمفوضيهما الساميين.",
+    "وأكد باتنايك أن الاهتمامات الاستراتيجية الأساسية بين الهند وكندا لا تتعارض، وأنهما تعملان الآن على توسيع التعاون في مجالات تشمل التقنيات المتقدمة، والفضاء، والطاقة النووية، والتجارة. ومن المقرر أن يبلغ التحسن في العلاقات ذروته خلال زيارة مودي المقررة يومي 11 و12 ديسمبر/كانون الأول."
+   ]
+  },
+  {
+   "id": "2f4651c58b9c",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c60ev4rgy03ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-18T17:09:59Z",
+   "countries": [
+    "ARE"
+   ],
+   "score": 7,
+   "title": "الإمارات والصومال: ما وراء الخلاف؟",
+   "title_en": "UAE and Somalia: Behind the rift",
+   "summary_en": "Somali President Hassan Sheikh Mohamud launched sharp criticisms against the UAE, accusing it of undermining the federal government and violating national sovereignty. In response, a diplomatic adviser to the UAE president stated that the remarks reflect the Somali leader's shifting positions and personal political calculations.",
+   "body_en": [
+    "In a televised address, President Mohamud criticized agreements made by Abu Dhabi with regional administrations regarding Somali ports and accused the UAE of supporting parallel security structures. He also announced the cancellation of all security, defense, and economic agreements with the UAE and closed airspace to its military and cargo aircraft.",
+    "Anwar Gargash, the diplomatic adviser to the UAE president, responded on X that the remarks by the outgoing Somali president question his prioritization of national interests over internal power struggles. Meanwhile, analysts noted that the escalation comes amid domestic political tensions in Somalia following a disputed constitutional term extension."
+   ],
+   "title_fa": "امارات و سومالی: پشت پرده اختلاف",
+   "summary_fa": "حسن شیخ محمود، رئیس‌جمهور سومالی، انتقادات تندی را متوجه امارات کرد و این کشور را به تضعیف دولت فدرال و نقض حاکمیت ملی متهم ساخت. در مقابل، مشاور دیپلماتیک رئیس‌جمهور امارات اظهار داشت که این سخنان منعکس‌کننده مواضع متغیر و محاسبات سیاسی شخصی رهبر سومالی است.",
+   "body_fa": [
+    "رئیس‌جمهور شیخ محمود در یک سخنرانی تلویزیونی از توافقات ابوظبی با دولت‌های محلی در خصوص بندرهای سومالی انتقاد کرد و امارات را به حمایت از ساختارهای امنیتی موازی متهم ساخت. وی همچنین لغو تمام توافق‌های امنیتی، دفاعی و اقتصادی با امارات را اعلام کرد و حریم هوایی را به روی هواپیماهای نظامی و باربری آن بست.",
+    "انور قرقاش، مشاور دیپلماتیک رئیس‌جمهور امارات، در شبکه اجتماعی ایکس پاسخ داد که اظهارات رئیس‌جمهور منتهی‌الدوره سومالی اولویت‌بندی منافع ملی بر سر کشمکش‌های قدرت داخلی را زیر سوال می‌برد. در همین حال، تحلیلگران اشاره کردند که این تشدید تنش در سایه تنش‌های سیاسی داخلی در سومالی پس از تمدید جنجالی دوره ریاست‌جمهوری رخ داده است."
+   ],
+   "title_ar": "الإمارات والصومال: ما وراء الخلاف؟",
+   "summary_ar": "وجه الرئيس الصومالي حسن شيخ محمود انتقادات حادة للإمارات، متهم إياها بإضعاف الحكومة الفيدرالية وانتهاك السيادة الوطنية. وفي المقابل، ذكر مستشار دبلوماسي لرئيس الدولة الإماراتي أن التصريحات تعكس تقلبات مواقف القائد الصومالي وحساباته السياسية الشخصية.",
+   "body_ar": [
+    "في خطاب متلفز، انتقد الرئيس شيخ محمود الاتفاقيات التي أبرمتها أبوظبي مع الإدارات الإقليمية بشأن الموانئ الصومالية واتهم الإمارات بدعم هياكل أمنية موازية. كما أعلن عن إلغاء جميع الاتفاقيات الأمنية والدفاعية والاقتصادية مع الإمارات وإغلاق المجال الجوي أمام طائراتها العسكرية وشحنها.",
+    "رد أنور قرقاش، المستشار الدبلوماسي للرئيس الإماراتي، عبر منصة إكس بأن تصريحات الرئيس الصومالي المنتهية ولايته تثير تساؤلات حول تغليب مصالحه الشخصية على الوطنية. وفي الوقت نفسه، أشار محللون إلى أن التصعيد يأتي وسط توترات سياسية داخلية في الصومال عقب تمديد ولاية رئاسية مثير للجدل."
+   ]
+  },
+  {
+   "id": "b9c69386e284",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261118-yemen-why-the-houthis-may-besiege-aden-rather-than-storm-it",
+   "date": "2026-11-18T15:55:41Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Yemen: Why the Houthis may besiege Aden rather than storm it",
+   "title_en": "Yemen: Why the Houthis may besiege Aden rather than storm it",
+   "summary_en": "Following recent military advances, Houthi rebels have moved close to the southern port city of Aden, raising the possibility of a siege rather than a direct storming of the interim government's stronghold.",
+   "body_en": [
+    "Houthi forces advanced toward Aden, the interim capital of the internationally recognised Yemeni government, bolstered by recent successes. Territorial ambitions, regional rivalries, and internal divisions among government forces could influence how the group handles the stronghold.",
+    "The potential fall of Aden is seen as a development that could permanently alter the balance of power within Yemen."
+   ],
+   "title_fa": "یمن: چرا حوثی‌ها ممکن است به جای یورش به عدن، آن را محاصره کنند",
+   "summary_fa": "حوثی‌ها به دنبال پیشروی‌های نظامی اخیر به شهر بندری عدن در جنوب یمن نزدیک شده‌اند و این احتمال وجود دارد که به جای یورش مستقیم، این مقر دولت موقت را محاصره کنند.",
+   "body_fa": [
+    "نیروهای حوثی با پشتوانه موفقیت‌های اخیر به سمت عدن، پایتخت موقت دولت به رسمیت شناخته شده بین‌المللی یمن پیشروی کردند. جاه‌طلبی‌های سرزمینی، رقابت‌های منطقه‌ای و اختلافات داخلی در میان نیروهای دولتی می‌تواند بر نحوه برخورد این گروه با این پایگاه تأثیر بگذارد.",
+    "سقوط احتمالی عدن به عنوان تحولی دیده می‌شود که می‌تواند توازن قوا را در داخل یمن به طور دائم تغییر دهد."
+   ],
+   "title_ar": "اليمن: لماذا قد تحاصر الحوثيون عدن بدلاً من اقتحامها",
+   "summary_ar": "في أعقاب التقدم العسكري الأخير، اقترب الحوثيون من مدينة عدن الساحلية الجنوبية، مما يثيز احتمال فرض حصار عليها بدلاً من اقتحام معقل الحكومة المؤقتة مباشرة.",
+   "body_ar": [
+    "تقدمت قوات الحوثي نحو عدن، العاصمة المؤقتة للحكومة اليمنية المعترف بها دولياً، مدعومة بنجاحاتهم الأخيرة. قد تؤثر الطموحات الإقليمية والتنافسات والانقسامات الداخلية بين القوات الحكومية على كيفية تعامل الجماعة مع هذا المعقل.",
+    "يعتبر السقط المحتمل لعدن تطوراً من شأنه أن يغير ميزان القوى داخل البلاد بشكل دائم."
+   ]
+  },
+  {
+   "id": "bdaf966e025b",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/israeli-forces-demolish-homes-in-southern-lebanon?traffic_source=rss",
+   "date": "2026-11-18T14:52:31Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "score": 8,
+   "title": "Israeli forces demolish homes in southern Lebanon",
+   "title_en": "Israeli forces demolish homes in southern Lebanon",
+   "summary_en": "Israeli excavators demolished homes in the southern Lebanese village of Zawtar al-Sharqiye, a designated pilot zone for Lebanese army deployment under a June framework agreement.",
+   "body_en": [
+    "The demolition took place in Zawtar al-Sharqiye, where the Lebanese army had previously deployed following an agreement reached with Israel in June. According to reports, ongoing Israeli occupation actions have rendered large portions of the border region uninhabitable."
+   ],
+   "title_fa": "نیروهای اسرائیلی خانه‌ها را در جنوب لبنان تخریب کردند",
+   "summary_fa": "بیل‌های مکانیکی اسرائیل خانه‌های روستای زوطر الشرقیه در جنوب لبنان را تخریب کردند؛ منطقه‌ای که به عنوان یکی از مناطق آزمایشی برای استقرار ارتش لبنان بر اساس توافق ژوئن تعیین شده بود.",
+   "body_fa": [
+    "این تخریب در زوطر الشرقیه رخ داد، جایی که ارتش لبنان پیشتر به دنبال توافق حاصل شده با اسرائیل در ماه ژوئن در آنجا مستقر شده بود. بر اساس گزارش‌ها، اقدامات مداوم اشغالگران اسرائیلی بخش‌های بزرگی از منطقه مرزی را غیرقابل سکونت کرده است."
+   ],
+   "title_ar": "القوات الإسرائيلية تهدم منازل في جنوب لبنان",
+   "summary_ar": "هدمت جرافات إسرائيلية منازل في بلدة زوطر الشرقية بجنوب لبنان، وهي إحدى المناطق التجريبية الأولى لانتشار الجيش اللبناني بموجب اتفاق إطار عمل تم التوصل إليه في يونيو.",
+   "body_ar": [
+    "حدث الهدم في زوطر الشرقية، حيث كان الجيش اللبناني قد انتشر في السابق بموجب اتفاق إطار تم التوصل إليه مع إسرائيل في يونيو. وفقاً للتقارير، جعل الاحتلال الإسرائيلي المستمر أجزاء كبيرة من المنطقة الحدودية غير صالحة للسكن."
+   ]
+  },
+  {
+   "id": "48dc592f6430",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/18/palestinians-flee-refugee-camp-as-israel-begins-operation-in-central-gaza?traffic_source=rss",
+   "date": "2026-11-18T14:39:09Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 9,
+   "title": "Palestinians flee refugee camp as Israel begins operation in central Gaza",
+   "title_en": "Palestinians flee refugee camp as Israel begins operation in central Gaza",
+   "summary_en": "Israeli forces launched a new military operation in central Gaza, resulting in the deaths of three Palestinians and prompting families to flee the Nuseirat refugee camp.",
+   "body_en": [
+    "According to hospital officials, the operation involved Israeli tanks operating near Salah al-Din Street, accompanied by drone fire and shelling. An air strike on the town of al-Mughraqa killed one person, while separate attacks across the Gaza Strip added to the death toll.",
+    "Hamas condemned the operation as a flagrant violation of a ceasefire agreement and international humanitarian law. Meanwhile, the Israeli military stated that the operation aimed to eliminate immediate threats to its forces near the demarcated ceasefire line."
+   ],
+   "title_fa": "آوارگی فلسطینیان از اردوگاه آوارگان همزمان با آغاز عملیات اسرائیل در مرکز غزه",
+   "summary_fa": "نیروهای اسرائیلی عملیات نظامی جدیدی را در مرکز غزه آغاز کردند که به کشته شدن سه فلسطینی و فرار خانواده‌ها از اردوگاه آوارگان النصیرات منجر شد.",
+   "body_fa": [
+    "به گفته مقام‌های بیمارستانی، این عملیات شامل فعالیت تانک‌های اسرائیلی در نزدیکی جاده صلاح‌الدین همراه با آتش پهپاد و گلوله‌باران بود. یک حمله هوایی به شهر المغراقه یک نفر را به کشت و حملات دیگر در سراسر نوار غزه به افزایش تلفات انجامید.",
+    "حماس این عملیات را نقض آشکار توافق آتش‌بس و حقوق بین‌الملل بشردوستانه محکوم کرد. در همین حال، ارتش اسرائیل اعلام کرد که هدف این عملیات از بین بردن تهدیدات فوری علیه نیروهای خود در نزدیکی خط مشخص‌شده آتش‌بس بوده است."
+   ],
+   "title_ar": "فلسطينيون يفرون من مخيم للاجئين مع بدء إسرائيل عملية وسط غزه",
+   "summary_ar": "شنت القوات الإسرائيلية عملية عسكرية جديدة وسط غزة، مما أدى إلى مقتل ثلاثة فلسطينيين ودفع العائلات إلى الفرار من مخيم النصيرات للاجئين.",
+   "body_ar": [
+    "وفقاً لمسؤولين في المستشفيات، تضمنت العملية تحرك دبابات إسرائيلية بالقرب من شارع صلاح الدين وسط نيران المسيرات والقصف. وأسفر غارة جوية على بلدة المغراقة عن مقتل شخص واحد، بينما ساهمت هجمات متفرقة في قطاع غزة في ارتفاع عدد الضحايا.",
+    "دانت حماس العملية معتبرة إياها انتهاكاً صارخاً لاتفاق وقف اطلاق النار والقانون الدولي الإنساني. وفي الوقت نفسه، ذكر الجيش الإسرائيلي أن العملية تهدف إلى إزالة التهديدات الفورية لقواته بالقرب من خط وقف إطلاق النار المحدد."
+   ]
+  },
+  {
+   "id": "be3f81a89ea4",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/11/18/what-is-the-end-game-in-syria-as-israeli-rivals-look-for-new-government?traffic_source=rss",
+   "date": "2026-11-18T14:08:08Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "score": 8,
+   "title": "What is the ‘endgame’ in Syria, as Israeli rivals look for new government?",
+   "title_en": "What is the ‘endgame’ in Syria, as Israeli rivals look for new government?",
+   "summary_en": "Analysts say Israel's military incursions and occupation of southern Syria are likely to persist regardless of the outcome of Israel's ongoing government formation efforts.",
+   "body_en": [
+    "Incursions and raids by Israeli forces in Quneitra and Deraa have intensified while caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot attempt to form a new government. Since the fall of Bashar al-Assad's regime, Israel has occupied key strategic points in southern Syria, increasing pressure on the government led by President Ahmed al-Sharaa.",
+    "Experts note that Israel's strategic security demands in the region remain unchanged, aiming to establish permanent control and leverage ahead of any potential political settlement."
+   ],
+   "title_fa": "«پایان بازی» در سوریه چیست، در حالی که رقبای اسرائیلی به دنبال دولت جدید هستند؟",
+   "summary_fa": "تحلیلگران می‌گویند حملات نظامی و اشغال جنوب سوریه توسط اسرائیل احتمالاً صرف‌نظر از نتیجه تلاش‌های جاری برای تشکیل دولت در اسرائیل ادامه خواهد یافت.",
+   "body_fa": [
+    "تهاجم‌ها و یورش‌های نیروهای اسرائیلی در قنیطره و درعا در حالی شدت گرفته است که بنیامین نتانیاهو، نخست‌وزیر موقت و گادی آیزنکوت، رهبر اپوزیسیون برای تشکیل دولت جدید تلاش می‌کنند. از زمان سقوط حکومت بشار اسد، اسرائیل نقاط استراتژیک کلیدی در جنوب سوریه را اشغال کرده و فشار بر دولت به ریاست احمد الشرع را افزایش داده است.",
+    "کارشناسان خاطرنشان می‌کنند که خواسته‌های امنیتی استراتژیک اسرائیل در منطقه بدون تغییر باقی مانده و هدف آن ایجاد کنترل دائمی و اهرم فشار پیش از هرگونه توافق سیاسی احتمالی است."
+   ],
+   "title_ar": "ما هي «النهاية» في سوريا بينما يبحث المنافسون الإسرائيليون عن حكومة جديدة؟",
+   "summary_ar": "يقول محللون إن التوغل العسكري الإسرائيلي واحتلال جنوب سوريا مرشحان للاستمرار بغض النظر عن نتيجة جهود تشكيل الحكومة الجارية في إسرائيل.",
+   "body_ar": [
+    "تكتسح العمليات والتوغلات التي تنفذها القوات الإسرائيلية في القنيطرة ودرعا بينما يحاول رئيس الوزراء المستقيل بنيامين نتنياهو وزعيم المعارضة غادي آيزنكوت تشكيل حكومة جديدة. ومنذ سقوط نظام بشار أسد، احتلت إسرائيل نقاطاً استراتيجية رئيسية في جنوب سوريا، مما زاد الضغط على الحكومة التي يرأسها الرئيس أحمد الشرع.",
+    "يشير الخبراء إلى أن المطالب الأمنية الاستراتيجية لإسرائيل في المنطقة تظل دون تغيير، بهدف ترسيخ السيطرة الدائمة والقدرة على التفاوض قبل أي تسوية سياسية محتملة."
+   ]
+  },
+  {
+   "id": "db6b1b176967",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045429/un-nuclear-watchdog-says-us-saudi-nuclear-agreement-satisfactory",
+   "date": "2026-11-18T13:13:10Z",
+   "countries": [
+    "SAU"
+   ],
+   "score": 7,
+   "title": "UN nuclear watchdog says US-Saudi nuclear agreement 'satisfactory'",
+   "title_en": "UN nuclear watchdog says US-Saudi nuclear agreement 'satisfactory'",
+   "summary_en": "UN nuclear chief Rafael Grossi welcomed the agreement between the United States and Saudi Arabia regarding a civilian nuclear programme for the kingdom.",
+   "body_en": [
+    "Grossi stated that the outcome of the agreement is very satisfactory and aligns with the legal framework of the International Atomic Energy Agency.",
+    "He added that Saudi Arabia has agreed to additional verification measures on a voluntary basis once the development gets under way."
+   ],
+   "title_fa": "دیده‌بان هسته‌ای سازمان ملل توافق هسته‌ای آمریکا و عربستان را «رضایت‌بخش» خواند",
+   "summary_fa": "رافائيل گروسی، رئیس دیده‌بان هسته‌ای سازمان ملل، از توافق میان ایالات متحده و عربستان سعودی درباره برنامه هسته‌ای غیرنظامی این پادشاهی استقبال کرد.",
+   "body_fa": [
+    "گروسی اظهار داشت که نتیجه این توافق بسیار رضایت‌بخش بوده و با چارچوب حقوقی آژانس بین‌المللی انرژی اتمی کاملاً همخوانی دارد.",
+    "وی افزود که عربستان سعودی توافق کرده است پس از آغاز توسعه، اقدامات راستی‌آزمایی اضافی را به صورت داوطلبانه بپذیرد."
+   ],
+   "title_ar": "الوكالة الدولية للطاقة الذرية تصف الاتفاق النووي الأمريكي السعودي بأنه «مرض»",
+   "summary_ar": "رحب رئيس الوكالة الدولية للطاقة الذرية رافائيل غروسي بالاتفاق المبرم بين الولايات المتحدة والسعودية بشأن برنامج نووي مدني للمملكة.",
+   "body_ar": [
+    "وقال غروسي إن نتيجة الاتفاق مرضية للغاية وتتماشى مع الإطار القانوني للوكالة الدولية للطاقة الذرية.",
+    "وأضاف أن السعودية وافقت على تدابير تحقق إضافية على أساس طوعي بمجرد بدء تطوير البرنامج."
+   ]
+  },
+  {
+   "id": "b7c2bf3d8165",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045425/pakistan-conducts-successful-launch-of-fatah-3-supersonic-cruise-missile-ispr",
+   "date": "2026-11-18T13:06:17Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 8,
+   "title": "Pakistan conducts successful launch of Fatah-3 supersonic cruise missile: ISPR",
+   "title_en": "Pakistan conducts successful launch of Fatah-3 supersonic cruise missile: ISPR",
+   "summary_en": "The Pakistan Army successfully launched the Fatah-3 supersonic cruise missile, according to the military's media wing.",
+   "body_en": [
+    "According to the Inter-Services Public Relations (ISPR), the weapon system is equipped with advanced navigation and propulsion systems, enabling it to engage targets at long range with high precision at supersonic speeds.",
+    "The military stated that the missile will enhance the operational flexibility of the Army Rocket Force Command and strengthen the country's conventional deterrence."
+   ],
+   "title_fa": "پاکستان موشک کروز مافوق صوت فتح-۳ را با موفقیت آزمایش کرد: آی‌اس‌پی‌آر",
+   "summary_fa": "ارتش پاکستان بنا بر اعلام دفتر رسانه‌ای ارتش، موشک کروز مافوق صوت فتح-۳ را با موفقیت پرتاب کرد.",
+   "body_fa": [
+    "بنا بر اعلام روابط عمومی بین‌الملل ارتش پاکستان (ISPR)، این سامانه تسلیحاتی به سامانه‌های پیشرفته ناوبری و پیشران مجهز است و توانایی درگیری با اهداف در برد بلند با دقت بالا را دارد.",
+    "ارتش اظهار داشت که این موشک انعطاف‌پذیری عملیاتی فرماندهی موشکی ارتش را افزایش داده و بازدارندگی متعارف کشور را تقویت می‌کند."
+   ],
+   "title_ar": "باكستان تجري اختباراً ناجحاً لصواريخ «فتح-3» الباليستية فرط الصوتية: إي إس بي آر",
+   "summary_ar": "أجري الجيش الباكستاني اختباراً ناجحاً لإطلاق صاروخ كروز فرط صوتي من طراز «فتح-3»، وفقاً للجناح الإعلامي للجيش.",
+   "body_ar": [
+    "وفقاً لإدارة العلاقات العامة في الجيش الباكستاني، فإن منظومة الأسلحة مزودة بأنظمة ملاحة وتفجير متقدمة قادرة على إصابة الأهداف بعيدة المدى بدقة عالية.",
+    "وذكر الجيش أن الصاروخ سيعزز المرونة التشغيلية لقوات الصواريخ التابعة للجيش ويدعم القدرات الدفاعية للبلاد."
+   ]
+  },
+  {
+   "id": "70ddb4acd5c5",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/11/18/palestinians-find-refuge-in-ancient-caves-after-israel-demolish-homes?traffic_source=rss",
+   "date": "2026-11-18T12:04:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Palestinians find refuge in ancient caves after Israel demolishes homes",
+   "title_en": "Palestinians find refuge in ancient caves after Israel demolishes homes",
+   "summary_en": "Palestinian families in Masafer Yatta have been forced to live in ancient caves after the Israeli army demolished their homes and structures.",
+   "body_en": [
+    "Residents of the Masafer Yatta area south of Hebron report facing repeated demolitions, restrictions and settler attacks, forcing many to resort to damp and poorly ventilated caves for shelter.",
+    "Local officials and human rights monitors warn of worsening humanitarian conditions and ongoing displacement in the region."
+   ],
+   "title_fa": "فلسطینیان پس از تخریب خانه‌هایشان توسط اسرائیل به غارهای باستانی پناه بردند",
+   "summary_fa": "خانواده‌های فلسطینی در مسافر یطا پس از تخریب خانه‌ها و سازه‌هایشان توسط ارتش اسرائیل، مجبور به سکونت در غارهای باستانی شدند.",
+   "body_fa": [
+    "ساکنان منطقه مسافر یطا در جنوب الخلیل گزارش دادند که با تخریب‌های مکرر، محدودیت‌ها و حملات شهرک‌نشینان روبه‌رو هستند و بسیاری مجبور به پناه بردن به غارهای مرطوب شده‌اند.",
+    "مقامات محلی و ناظران حقوق بشر نسبت به وخامت شرایط انسانی و آوارگی مداوم در این منطقه هشدار داده‌اند."
+   ],
+   "title_ar": "فلسطينيون يلجؤون إلى كهوف تاريخية بعد هدم إسرائيل لمنازلهم",
+   "summary_ar": "اضطرت عائلات فلسطينية في مسافر يطا للعيش في كهوف تاريخية بعد أن هدم الجيش الإسرائيلي منازلهم ومنشآتهم.",
+   "body_ar": [
+    "وأفاد سكان منطقة مسافر يطا جنوب الخليل بمواجهتهم عمليات هدم متكررة وتقييدات واعتداءات للمستوطنين، مما اضطر الكثيرين للجوء إلى كهوف رطبة كمأوى.",
+    "وحذر مسؤولون محليون ومراقبون حقوقيون من تدهور الأوضاع الإنسانية واستمرار التهجير في المنطقة."
+   ]
+  },
+  {
+   "id": "c84a640608d2",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites?traffic_source=rss",
+   "date": "2026-11-18T11:57:09Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Saudi coalition hits 60 Houthi military sites; Taiz sees ‘fierce battles’",
+   "title_en": "Saudi coalition hits 60 Houthi military sites; Taiz sees ‘fierce battles’",
+   "summary_en": "Saudi-led coalition forces carried out a precision operation against 60 Houthi military targets in Yemen amidst escalating fighting.",
+   "body_en": [
+    "The coalition's spokesman stated that the strikes targeted sites in Sanaa, Hodeidah, Amran and Saada during a Houthi advance towards Aden.",
+    "Meanwhile, fierce battles were reported between government forces and the Houthis in Taiz and Lahij, with local authorities raising concerns over humanitarian conditions and blockades."
+   ],
+   "title_fa": "ائتلاف سعودی ۶۰ پایگاه نظامی حوثی‌ها را هدف قرار داد؛ تعز شاهد «نبردهای شدید» است",
+   "summary_fa": "نیروهای ائتلاف به رهبری عربستان سعودی در بحبوحه تشدید درگیری‌ها، عملیات دقیقی را علیه ۶۰ هدف نظامی حوثی‌ها در یمن انجام دادند.",
+   "body_fa": [
+    "سخنگوی ائتلاف اعلام کرد که این حملات در جریان پیشروی حوثی‌ها به سمت عدن، مناطقی را در صنعا، حدیده، عمران و صعده هدف قرار داد.",
+    "در همین حال، گزارش‌ها حاکی از نبردهای شدید میان نیروهای دولتی و حوثی‌ها در تعز و لحج بود و مقامات محلی نسبت به شرایط انسانی و محاصره ابراز نگرانی کردند."
+   ],
+   "title_ar": "التحالف السعودي يقصف 60 موقعاً عسكرياً للحوثيين وتعرّض تعز لمعارك ضارية",
+   "summary_ar": "نفذت قوات التحالف بقيادة السعودية عملية دقيقة ضد 60 هدفاً عسكرياً للحوثيين في اليمن وسط تصاعد القتال.",
+   "body_ar": [
+    "ذكر متحدث باسم التحالف أن الضربات استهدفت مواقع في صنعاء الحديدة عمران وصعدة وسط تقدم الحوثيين نحو عدن.",
+    "وفي السياق ذاته، اندلعت معارك ضارية بين القوات الحكومية والحوثيين في تعز ولحج، وسط تحذيرات محلية من تدهور الأوضاع الإنسانية والحصار المفروض."
+   ]
+  },
+  {
+   "id": "5e0ba5241b90",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045399/indian-air-forces-rafale-fleet-down-to-32-aviation-publication-says-backing-pakistans-claim-of-downing-four-jets",
+   "date": "2026-11-18T09:53:06Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "score": 7,
+   "title": "Indian Air Force’s Rafale fleet down to 32, aviation publication says, backing Pakistan’s claim of downing four jets",
+   "title_en": "Indian Air Force’s Rafale fleet down to 32, aviation publication says, backing Pakistan’s claim of downing four jets",
+   "summary_en": "According to the British aviation magazine Flight International, the Indian Air Force's operational fleet of Rafale fighter jets has fallen from 36 to 32 following its May 2025 conflict with Pakistan. The published inventory lends support to Islamabad's claim that it downed several Indian Rafales during the hostilities.",
+   "body_en": [
+    "India had originally acquired 36 Rafale aircraft from France's Dassault Aviation under a 2016 agreement. The four-day clashes in May 2025 involved air strikes, artillery, and drones before a ceasefire was mediated by the United States. Following the fighting, the Pakistan Air Force claimed it had shot down four Rafales among other aircraft, while New Delhi conceded only unspecified losses and disputed Pakistan's wider figures.",
+    "At the time, a senior French intelligence official told CNN that Pakistan had shot down at least one Indian Rafale, marking the first combat loss for the aircraft type, and noted inquiries into further losses. Donald Trump has also repeatedly stated that multiple aircraft were destroyed during the confrontation, eventually citing a total of ten."
+   ],
+   "title_fa": "نشریه هوانوردی می‌گوید ناوگان رافال نیروی هوایی هند به ۳۲ فروند کاهش یافته است و ادعای پاکستان مبنی بر سرنگونی چهار جنگنده را تأیید می‌کند",
+   "summary_fa": "بر اساس برآوردهای مجله هوانوردی بریتانیایی «فلایت اینترنشنال»، شمار جنگنده‌های فعال رافال در نیروی هوایی هند پس از درگیری مه ۲۰۲۵ با پاکستان، از ۳۶ فروند به ۳۲ فروند کاهش یافته است. این آمار ادعای اسلام‌آباد مبنی بر سرنگونی چند فروند جنگنده رافال هند در جریان این درگیری را تقویت می‌کند.",
+   "body_fa": [
+    "هند پیش‌تر بر اساس توافقی در سال ۲۰۱۶، تعداد ۳۶ فروند جنگنده رافال از شرکت فرانسوی داسو خریداری کرده بود. درگیری‌های چهار روزه مه ۲۰۲۵ که شامل حملات هوایی، توپخانه‌ای و پهپادی بود، در نهایت با میانجی‌گری آمریکا به آتش‌بس ختم شد. پس از این نبرد، نیروی هوایی پاکستان مدعی شد علاوه بر سایر جنگنده‌ها، چهار فروند رافال را سرنگون کرده است، در حالی که دهلی‌نو فقط به دادن «برخی تلفات» اذعان کرد و سرنگونی شش جنگنده را تکذیب نمود.",
+    "در همان دوران، یک مقام ارشد اطلاعاتی فرانسه به سی‌ان‌ان تأیید کرده بود که یک فروند رافال هند توسط پاکستان ساقط شده که نخستین مورد از دست رفتن این هواپیما در میدان نبرد بود، و مقامات فرانسوی پیگیر احتمال سرنگونی موارد بیشتر بودند. دونالد ترامپ نیز بارها اعلام کرد چندین هواپیما در طول این نبرد ساقط شدند و آخرین برآورد او رقم ده فروند را نشان داد."
+   ],
+   "title_ar": "مجلة طيران تفيد بانخفاض أسطول رافال التابع لسلاح الجو الهندي إلى 32، مما يدعم ادعاء باكستان بإسقاط أربع مقاتلات",
+   "summary_ar": "أفادت تقديرات نشرتها مجلة الطيران البريطانية \"فلايت إنترناشونال\" بأن أسطول مقاتلات رافال العاملة في سلاح الجو الهندي انخفض من 36 إلى 32 طائرة بعد نزاع مايو 2025 مع باكستان. وتعزز هذه الأرقام ما أعلنته إسلام آباد بشأن إسقاط عدة مقاتلات رافال هندية خلال تلك المواجهات.",
+   "body_ar": [
+    "وكانت الهند قد اشترت 36 مقاتلة رافال من شركة داسو الفرنسية بموجب اتفاقية أُبرمت عام 2016. وشهدت مواجهات مايو 2025، التي استمرت أربعة أيام، استخدام المقاتلات والصواريخ والمدفعية والطائرات المسيرة قبل التوصل لوقف إطلاق النار بوساطة أمريكية. وعقب النزاع، أعلن سلاح الجو الباكستاني إسقاط أربع مقاتلات رافال ضمن طائرات أخرى، في حين أقرت نيودلهي بوقوع \"بعض الخسائر\" نافيةً فقدان ست طائرات.",
+    "وفي ذلك الحين، أكد مسؤول استخباراتي فرنسي رفيع لشبكة \"سي إن إن\" إسقاط باكستان لمقاتلة رافال هندية واحدة، وهو ما شكل أول خسارة قتالية لهذه الطائرة، مشيراً إلى أن باريس تحقق في احتمال إسقاط المزيد. كما صرح دونالد ترامب مراراً بأن عدة طائرات أُسقطت خلال القتال، رافعاً حصيلته إلى عشر طائرات."
+   ]
+  },
+  {
+   "id": "22f987ecf421",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-army-says-it-targeted-us-military-base-in-kuwait/article71715048.ece",
+   "date": "2026-11-18T09:06:13Z",
+   "countries": [
+    "IRN",
+    "KWT"
+   ],
+   "score": 9,
+   "title": "Iran army says it targeted U.S. military base in Kuwait",
+   "title_en": "Iran army says it targeted U.S. military base in Kuwait",
+   "summary_en": "The Iranian military announced it launched drone attacks against the U.S. Ali Al Salem air base in Kuwait, triggering local air defence alerts. Kuwait's military reported intercepting drone strikes without reporting damage, while its Foreign Ministry condemned the attacks.",
+   "body_en": [
+    "According to a statement carried by Iranian state television, the army targeted air defence systems as well as drone and missile launch platforms at the U.S. installation. Kuwait's Foreign Ministry labelled the repeated actions as criminal strikes that threaten national security and stability, while U.S. Central Command did not immediately issue a comment.",
+    "Iran's recent operations against U.S. facilities across Gulf countries follow American and Israeli strikes carried out against it on February 28. Tehran had also recently claimed strikes directed at American military targets located in Bahrain."
+   ],
+   "title_fa": "ارتش ایران اعلام کرد پایگاه نظامی آمریکا در کویت را هدف قرار داده است",
+   "summary_fa": "ارتش ایران اعلام کرد پایگاه هوایی علی السالم آمریکا در کویت را هدف حملات پهپادی قرار داده که موجب فعال شدن هشدارهای پدافند هوایی در این کشور شد. ارتش کویت از رهگیری حملات پهپادی بدون گزارش خسارت خبر داد و وزارت امور خارجه این کشور این حملات را محکوم کرد.",
+   "body_fa": [
+    "بر اساس بیانیه‌ای که از تلویزیون دولتی ایران پخش شد، ارتش این کشور سامانه‌های پدافند هوایی و سکوهای پرتاب پهپاد و موشک را در این تأسیسات آمریکایی هدف قرار داده است. وزارت امور خارجه کویت این اقدام‌های مکرر را حملاتی مجرمانه خواند که امنیت و ثبات کشور را تهدید می‌کند، در حالی که فرماندهی مرکزی آمریکا بلافاصله واکنشی نشان نداد.",
+    "اقدامات اخیر ایران علیه پایگاه‌ها و منافع آمریکا در کشورهای حوزه خلیج فارس به دنبال حملات ۲۸ فوریه آمریکا و اسرائیل علیه این کشور صورت می‌گیرد. تهران همچنین اخیراً مدعی انجام حملاتی علیه اهداف نظامی آمریکا در بحرین شده بود."
+   ],
+   "title_ar": "الجيش الإيراني يعلن استهداف قاعدة عسكرية أمريكية في الكويت",
+   "summary_ar": "أعلن الجيش الإيراني استهداف قاعدة علي السالم الجوية الأمريكية في الكويت بطائرات مسيرة، مما أدى إلى إطلاق إنذارات الدفاع الجوي. وفي المقابل، أعلن الجيش الكويتي اعتراض هجمات بطائرات مسيرة دون الإبلاغ عن أضرار، بينما دانت وزارة الخارجية الكويتية الهجمات.",
+   "body_ar": [
+    "وفقاً لبيان بثه التلفزيون الرسمي الإيراني، استهدف الجيش منظومات دفاع جوي ومنصات لإطلاق الطائرات المسيرة والصواريخ في المنشأة الأمريكية. ووصفت وزارة الخارجية الكويتية تلك العمليات المتكررة بأنها هجمات إجرامية تهدد أمن البلاد واستقرارها، في حين لم تعلق القيادة المركزية الأمريكية على الفور.",
+    "وتأتي الهجمات الإيرانية الأخيرة ضد المصالح والمنشآت الأمريكية في دول الخليج المجاورة في أعقاب الضربات الأمريكية والإسرائيلية التي استهدفت إيران في 28 فبراير. كما أعلنت طهران مؤخراً استهداف مواقع عسكرية أمريكية في مملكة البحرين."
+   ]
+  },
+  {
+   "id": "7f602e2f6454",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/11/18/we-want-to-go-back-rohingya-refugees-pin-hopes-on-icj-genocide-verdict?traffic_source=rss",
+   "date": "2026-11-18T08:55:40Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 7,
+   "title": "‘We want to go back’: Rohingya refugees pin hopes on ICJ genocide verdict",
+   "title_en": "‘We want to go back’: Rohingya refugees pin hopes on ICJ genocide verdict",
+   "summary_en": "Rohingya refugees living in camps across Bangladesh are awaiting a landmark ruling from the International Court of Justice in a genocide lawsuit filed by The Gambia against Myanmar. Refugees and community leaders hope a verdict holding Myanmar accountable will formally recognise their suffering and facilitate their safe return home.",
+   "body_en": [
+    "The legal case, initiated in November 2019, accuses Myanmar's military and security personnel of violating the 1948 Genocide Convention during brutal clearance operations that escalated in 2017. More than 1.2 million Rohingya currently reside in camps in Cox's Bazar, where they face dwindling humanitarian aid and severe psychological strain following nearly nine years of displacement.",
+    "Community activists and representatives emphasized that real justice requires restoration of full citizenship rights, accountability for perpetrators, and guarantees of a secure return to their original villages. However, ongoing civil war in Myanmar and the continued rule of the military responsible for the crackdown mean prospects for immediate repatriation remain distant."
+   ],
+   "title_fa": "«می‌خواهیم برگردیم»؛ امید پناهجویان روهینگیا به حکم دادگاه لاهه درباره نسل‌کشی",
+   "summary_fa": "پناهجویان روهینگیا ساکن در اردوگاه‌های بنگلادش در انتظار صدور حکمی تاریخی از سوی دیوان بین‌المللی دادگستری در پرونده نسل‌کشی ارائه‌شده توسط گامبیا علیه میانمار هستند. پناهندگان و رهبران این جامعه امیدوارند که با مسئول شناخته شدن میانمار، رنج‌های آنان به رسمیت شناخته شود و زمینه بازگشت امنشان به کشور فراهم گردد.",
+   "body_fa": [
+    "این پرونده قضایی که در نوامبر ۲۰۱۹ ثبت شد، ارتش و نیروهای امنیتی میانمار را به نقض کنوانسیون نسل‌کشی ۱۹۴۸ در جریان عملیات‌های پاکسازی سال ۲۰۱۷ متهم می‌کند. در حال حاضر بیش از ۱.۲ میلیون پناهجوی روهینگیا پس از حدود ۹ سال آوارگی، در میان کاهش شدید کمک‌های بشردوستانه و فشارهای روانی سخت، در اردوگاه‌های کاکس بازار زندگی می‌کنند.",
+    "فعالان و نمایندگان روهینگیا تأکید دارند که عدالت واقعی مستلزم احیای حقوق شهروندی، مجازات عاملان جنایات و تضمین بازگشت امن به روستاهای اصلی‌شان است. با این حال، ادامه جنگ داخلی در میانمار و تداوم قدرت نظامیانی که این جنایات را مرتکب شدند، چشم‌انداز بازگشت سریع را دشوار کرده است."
+   ],
+   "title_ar": "\"نريد العودة\": لاجئو الروهينغيا يعلقون آمالهم على حكم محكمة العدل الدولية بشأن الإبادة الجماعية",
+   "summary_ar": "ينتظر لاجئو الروهينغيا المقيمون في مخيمات بنغلاديش صدور حكم تاريخي من محكمة العدل الدولية في دعوى الإبادة الجماعية التي رفعتها غامبيا ضد ميانمار. ويأمل اللاجئون وقادتهم في أن يسهم الحكم في الاعتراف بمعاناتهم ومحاسبة ميانمار، بما يمهد لعودتهم الآمنة إلى ديارهم.",
+   "body_ar": [
+    "وتتهم الدعوى المرفوعة في نوفمبر 2019 جيش ميانمار وقوات أمنها بانتهاك اتفاقية منع الإبادة الجماعية لعام 1948 خلال ما سُمي بعمليات التطهير عام 2017. ويعيش أكثر من 1.2 مليون لاجئ من الروهينغيا في مخيمات كوكس بازار وسط تراجع حاد في المساعدات الإنسانية ومعاناة نفسية مستمرة بعد نحو تسع سنوات من التهجير.",
+    "وأكد ناشطون وممثلو المجتمع أن العدالة الحقيقية تتطلب استعادة حقوق المواطنة ومحاسبة المسؤولين وضمان العودة الآمنة إلى قراهم الأصلية. ومع ذلك، فإن استمرار الحرب الأهلية في ميانمار وبقاء القيادة العسكرية التي ارتكبت الجرائم في السلطة يجعلان آفاق العودة الفورية أمراً بعيد المنال."
+   ]
+  },
+  {
+   "id": "f99c466abaf8",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045393/pakistan-turkiye-discuss-expanding-defence-cooperation-in-electronic-warfare-drone-and-aerospace-technologies",
+   "date": "2026-11-18T08:18:27Z",
+   "countries": [
+    "PAK",
+    "TUR"
+   ],
+   "score": 7,
+   "title": "Pakistan, Turkiye discuss expanding defence cooperation in electronic warfare, drone and aerospace technologies",
+   "title_en": "Pakistan, Turkiye discuss expanding defence cooperation in electronic warfare, drone and aerospace technologies",
+   "summary_en": "Pakistan Air Force Chief Air Chief Marshal Zaheer Ahmed Baber Sidhu met with Turkish Air Force Commander General Rafet Dalkıran to explore expanding bilateral defence cooperation in autonomous systems, electronic warfare, and aerospace development. The meeting also addressed operational synergy, training exchanges, and regional security dynamics.",
+   "body_en": [
+    "During the discussions at Air Headquarters, the commanders identified opportunities in indigenous research, multi-domain capabilities, and joint exercises to boost interoperability. General Dalkıran commended the operational proficiency and modernisation of the Pakistan Air Force, expressing an interest in building upon its combat legacy.",
+    "The Turkish commander also met with Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir to review regional security matters and historic ties between the two militaries. Both nations are participants in multilateral initiatives, including the Makkah Defence Pact with Saudi Arabia, the Badr pact with Qatar and Indonesia, and the Regional Four group."
+   ],
+   "title_fa": "پاکستان و ترکیه درباره گسترش همکاری‌های دفاعی در زمینه‌های جنگ الکترونیک، پهپاد و فناوری‌های هوافضا گفت‌وگو کردند",
+   "summary_fa": "ظهیر احمد بابر سدھو، فرمانده نیروی هوایی پاکستان، با ژنرال رافت دالکیران، فرمانده نیروی هوایی ترکیه، دیدار و درباره گسترش همکاری‌های دفاعی دوجانبه در سامانه‌های خودران، جنگ الکترونیک و توسعه فناوری‌های هوافضا گفت‌وگو کرد. این نشست همچنین به بررسی هم‌افزایی عملیاتی، تبادل برنامه‌های آموزشی و تحولات امنیتی منطقه پرداخت.",
+   "body_fa": [
+    "طی این مذاکرات در مقر فرماندهی نیروی هوایی، دو طرف فرصت‌های همکاری در زمینه‌های تحقیقات بومی، ارتقای قابلیت‌های چنددامنه‌ای و رزمایش‌های مشترک برای افزایش هماهنگی عملیاتی را بررسی کردند. ژنرال دالکیران نیز مهارت عملیاتی و مسیر نوسازی نیروی هوایی پاکستان را ستود و بر تمایل خود برای بهره‌گیری از تجارب رزمی آن تأکید کرد.",
+    "فرمانده نیروی هوایی ترکیه همچنین یک روز قبل با عاصم منیر، رئیس ستاد ارتش پاکستان، دیدار کرد تا مسائل امنیتی منطقه‌ای و مناسبات دو کشور را به بحث بگذارد. دو کشور در چندین سازوکار دفاعی مشترک از جمله پیمان دفاعی مکه با عربستان سعودی، پیمان بدر با قطر و اندونزی، و گروه چهارگانه منطقه‌ای حضور دارند."
+   ],
+   "title_ar": "باكستان وتركيا تبحثان توسيع التعاون الدفاعي في مجالات الحرب الإلكترونية والطائرات المسيرة وتكنولوجيا الفضاء الجوي",
+   "summary_ar": "بحث قائد القوات الجوية الباكستانية المارشال ظهير أحمد بابر سدھو مع قائد القوات الجوية التركية الفريق أول رأفت دالكيران سبل توسيع التعاون الدفاعي الثنائي في الأنظمة المسيرة، والحرب الإلكترونية، وتطوير تكنولوجيا الفضاء الجوي. كما تطرق اللقاء إلى تعزيز التكامل العملياتي وبرامج التدريب المشتركة ومستجدات الأمن الإقليمي.",
+   "body_ar": [
+    "وخلال المباحثات التي عُقدت في مقر القوات الجوية، حدد الجانبان مجالات للتعاون تشمل البحوث الذاتية، وتطوير القدرات المتعددة المجالات، والتدريبات المشتركة لتعزيز التوافق العملياتي. ومن جانبه، أشاد الفريق أول دالكيران بالكفاءة القتالية ومسار التحديث في سلاح الجو الباكستاني، معرباً عن حرصه على الاستفادة من خبراته العملياتية.",
+    "كما التقى القائد العسكري التركي مع رئيس أركان الجيش عاصم منير لبحث القضايا الأمنية الإقليمية والعلاقات التاريخية بين الجيشين. وترتبط باكستان وتركيا باتفاقيات دفاعية متعددة الأطراف، من بينها ميثاق مكة الدفاعي مع السعودية، وميثاق بدر مع قطر وإندونيسيا، فضلاً عن مشاركتهما في مجموعة الأربعة الإقليمية."
+   ]
+  },
+  {
+   "id": "33b17746c9b4",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-foreign-minister-vows-unforgettable-response-if-us-israeli-attacks",
+   "date": "2026-11-18T07:22:25Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Iran's foreign minister vows 'unforgettable response' if US-Israeli attacks target civilian infrastructure",
+   "title_en": "Iran's foreign minister vows 'unforgettable response' if US-Israeli attacks target civilian infrastructure",
+   "summary_en": "Iranian Foreign Ministry spokesperson Esmaeil Baqaei warned that Iran will deliver an \"unforgettable response\" to aggression, rejecting reports linking the country's dams to missile bases as fabricated pretexts to justify attacks on civilian infrastructure.",
+   "body_en": [
+    "Baqaei condemned a New York Times report and a CNN narrative concerning an alleged \"dirty bomb,\" stating that these claims are intended to lay the groundwork for attacks on critical facilities and normalize violations of international humanitarian law. He noted that international law, including Article 56 of Additional Protocol I to the Geneva Conventions, offers explicit protection to dams and similar installations.",
+    "According to the spokesperson, previous US and Israeli strikes hit water reservoirs and desalination facilities across several provinces, cutting off supplies to civilian populations. Baqaei argued that proximity to military sites does not make civilian infrastructure a legitimate target and urged the international community not to remain silent."
+   ],
+   "title_fa": "وعده پاسخ «فراموش‌نشدنی» وزارت خارجه ایران در صورت هدف قرار گرفتن زیرساخت‌های غیرنظامی توسط حملات آمریکا و اسرائیل",
+   "summary_fa": "اسماعیل بقایی، سخنگوی وزارت امور خارجه ایران، با رد گزارش‌های مربوط به ارتباط سدهای این کشور با پایگاه‌های موشکی، آنها را بهانه‌سازی برای مشروعیت‌بخشی به حمله به زیرساخت‌های حیاتی دانست و هشدار داد ایران پاسخی «فراموش‌نشدنی» به هرگونه تجاوز خواهد داد.",
+   "body_fa": [
+    "بقایی گزارش نیویورک تایمز و روایت سی‌ان‌ان درباره ادعای «بمب کثیف» را زمینه‌سازی رسانه‌ای برای حمله به تأسیسات حیاتی و عادی‌سازی نقض حقوق بین‌الملل بشردوستانه توصیف کرد. وی با تأکید بر ماده ۵۶ پروتکل اول الحاقی به کنوانسیون‌های ژنو، خاطرنشان ساخت که این مقررات صراحتاً از سدها و تأسیسات مشابه محافظت می‌کنند.",
+    "به گفته این دیپلمات ایرانی، در حملات پیشین آمریکا و اسرائیل، مخازن آب و تأسیسات آب‌شیرین‌کن در چند استان هدف قرار گرفتند که به قطعی آب مناطق غیرنظامی منجر شد. بقایی با بیان اینکه همجواری جغرافیایی توجیه‌کننده حمله به تأسیسات غیرنظامی نیست، نسبت به پیامدهای سکوت جامعه بین‌المللی هشدار داد."
+   ],
+   "title_ar": "الخارجية الإيرانية تتوعد بـ\"رد لا يُنسى\" إذا استهدفت الهجمات الأمريكية الإسرائيلية البنية التحتية المدنية",
+   "summary_ar": "حذر المتحدث باسم وزارة الخارجية الإيرانية إسماعيل بقائي من أن إيران سترد بـ\"رد لا يُنسى\" على أي عدوان، نافياً التقارير التي تربط بين السدود الإيرانية وقواعد الصواريخ ومعتبراً إياها ذرائع مفبركة لتبرير استهداف البنية التحتية المدنية.",
+   "body_ar": [
+    "وندد بقائي بتقرير لصحيفة \"نيويورك تايمز\" ورواية شبكة \"سي إن إن\" بشأن \"قنبلة قذرة\" مزعومة، معتبراً أن هذه الادعاءات تهدف إلى تمهيد الأرضية لاستهداف منشآت حيوية وتطبيع انتهاك القانون الإنساني الدولي. وأشار إلى أن المادة 56 من البروتوكول الإضافي الأول لاتفاقيات جنيف توفر حماية خاصة للسدود والمنشآت المماثلة.",
+    "وأفاد المتحدث بأن هجمات أمريكية وإسرائيلية سابقة استهدفت خزانات مياه ومحطات لتحلية المياه في عدة محافظات، مما أدى لقطع الإمدادات عن المدنيين. وشدد بقائي على أن القرب الجغرافي من المواقع العسكرية لا يجعل البنية التحتية هدفاً مشروعاً، داعياً المجتمع الدولي إلى عدم التزام الصمت."
+   ]
+  },
+  {
+   "id": "c1c3af6f9284",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-doing-very-well-iran",
+   "date": "2026-11-18T06:43:02Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Trump says US doing 'very well in Iran'",
+   "title_en": "Trump says US doing 'very well in Iran'",
+   "summary_en": "US President Donald Trump stated during a visit to the Philippines that the United States is \"doing very well in Iran, to put it mildly.\"",
+   "body_en": [
+    "Trump made the remark while meeting with Philippine President Ferdinand Marcos Jr., alongside an announcement expanding defence cooperation between Washington and Manila."
+   ],
+   "title_fa": "ترامپ می‌گوید آمریکا در ایران «بسیار خوب عمل می‌کند»",
+   "summary_fa": "دونالد ترامپ، رئیس‌جمهور آمریکا، در جریان سفر خود به فیلیپین اعلام کرد که ایالات متحده، «اگر نگوییم فراتر از آن، در ایران بسیار خوب عمل می‌کند».",
+   "body_fa": [
+    "این اظهارات در جریان دیدار ترامپ با فردیناند مارکوس جونیور، رئیس‌جمهور فیلیپین، مطرح شد؛ دیداری که در آن ترامپ از گسترش همکاری‌های دفاعی واشنگتن با مانیل نیز خبر داد."
+   ],
+   "title_ar": "ترامب يقول إن أمريكا تبلي \"بلاء حسناً للغاية في إيران\"",
+   "summary_ar": "صرح الرئيس الأمريكي دونالد ترامب خلال زيارته للفلبين بأن الولايات المتحدة تبلي \"بلاء حسناً للغاية في إيران، لأقولها بعبارة مخففة\".",
+   "body_ar": [
+    "وجاءت تصريحات ترامب خلال لقائه بالرئيس الفلبيني فرديناند ماركوس الابن، حيث أعلن أيضاً توسيع التعاون الدفاعي بين واشنطن ومانيلا."
+   ]
+  },
+  {
+   "id": "34812afac42f",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-no-imminent-threat-us-iran",
+   "date": "2026-11-18T03:57:43Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "Rubio says 'no imminent threat' to US from Iran",
+   "title_en": "Rubio says 'no imminent threat' to US from Iran",
+   "summary_en": "US Secretary of State Marco Rubio has dismissed reports of an imminent Iranian threat against Washington, stating that the majority of intelligence leads regarding potential attacks are not credible.",
+   "body_en": [
+    "Speaking to reporters during a trip to the Philippines, Rubio acknowledged that authorities continuously monitor potential risks and investigate daily threat streams, but emphasized he does not perceive an immediate danger to the country.",
+    "Rubio also questioned the credibility of sources referenced in media reports concerning an alleged plot targeting the US capital, sharply criticizing the individuals allegedly leaking such information."
+   ],
+   "title_fa": "روبیو: هیچ تهدید قریب‌الوقوعی از سوی ایران متوجه آمریکا نیست",
+   "summary_fa": "مارکو روبیو، وزیر امور خارجه آمریکا، گزارش‌ها درباره تهدید قریب‌الوقوع ایران علیه واشنگتن را رد کرد و گفت که بیشتر سرنخ‌های اطلاعاتی درباره حملات احتمالی اعتبار ندارند.",
+   "body_fa": [
+    "روبیو طی سفری به فیلیپین در جمع خبرنگاران اذعان کرد که مقامات به‌طور مداوم خطرات احتمالی را زیر نظر دارند و جریان‌های تهدید روزانه را بررسی می‌کنند، اما تأکید نمود که خطر فوری متوجه کشور نمی‌کند.",
+    "وی همچنین اعتبار منابع ذکر شده در گزارش‌های رسانه‌ای درباره یک توطئه ادعایی علیه پایتخت آمریکا را زیر سؤال برد و به شدت از افرادی که چنین اطلاعاتی را درز می‌دهند انتقاد کرد."
+   ],
+   "title_ar": "روبيو يقول إنه 'لا يوجد تهديد وشيك' ضد الولايات المتحدة من إيران",
+   "summary_ar": "استخف وزير الخارجية الأمريكي ماركو روبيو بالتقارير التي تتحدث عن تهديد إيراني وشيك ضد واشنگتن، مشيراً إلى أن غالبية خيوط الاستخبارات المتعلقة بهجمات محتملة ليست موثوقة.",
+   "body_ar": [
+    "وفي تصريحات للصحفيين خلال جولة له في الفلبين، أقر روبيو بأن السلطات تراقب باستمرار المخاطر المحتملة وتتحقق من تدفقات التهديدات اليومية، لكنه شدد على أنه لا يرى خطراً مباشراً يهدد البلاد.",
+    "كما شكك روبيو في مصداقية المصادر الواردة في تقارير إعلامية تحدثت عن مؤامرة مزعومة تستهدف العاصمة الأمريكية، منتقداً بشدة الأشخاص الذين يُزعم أنهم يقومون بتسريب مثل هذه المعلومات."
+   ]
+  },
+  {
+   "id": "72dbae53dedf",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-parliament-elects-new-knesset-speaker-backed-by-netanyahus-opponents/article71714379.ece",
+   "date": "2026-11-18T02:48:57Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Israeli Parliament elects new Knesset Speaker backed by Netanyahu's opponents",
+   "title_en": "Israeli Parliament elects new Knesset Speaker backed by Netanyahu's opponents",
+   "summary_en": "The Israeli Knesset has elected Matan Kahana as its new speaker with the backing of Jewish and Arab opposition parties. The move comes as Gadi Eisenkot works to build a coalition government following recent parliamentary elections in which Benjamin Netanyahu lost his majority.",
+   "body_en": [
+    "Kahana secured 66 votes in the 120-seat parliament, defeating Ofir Katz, the candidate backed by Netanyahu's bloc, who received 52 votes after seven hours of debate. He replaces Amir Ohana as speaker, a development that gives Eisenkot's bloc significant leverage to advance legislative priorities while coalition negotiations continue.",
+    "The opposition aims to use its parliamentary control to reverse judicial legislation, set prime ministerial term limits, and launch a state inquiry into the October 7, 2023 attacks. Eisenkot has up to five weeks to finalize a governing coalition, though observers note that lengthy legislative procedures could challenge efforts to pass bills before deadlines expire."
+   ],
+   "title_fa": "پارلمان اسرائیل رئیس جدید کنست را با حمایت مخالفان نتانیاهو انتخاب کرد",
+   "summary_fa": "کنست اسرائیل با حمایت احزاب اپوزیسیون یهودی و عرب، متان کاهانا را به عنوان رئیس جدید خود انتخاب کرد. این اقدام در حالی صورت می‌گیرد که گادی آیزنکوت پس از شکست بنیامین نتانیاهو در انتخابات اخیر، در تلاش برای تشکیل دولت ائتلافی است.",
+   "body_fa": [
+    "کاهانا پس از هفت ساعت مناظره، با کسب ۶۶ رأی در برابر ۵۲ رأی اوفیر کاتس، نامزد مورد حمایت جناح نتانیاهو، به ریاست پارلمان رسید. او جانشین امیر اوحانا شد و این تغییر، اهرم قانونی قدرتمندی در اختیار جناح آیزنکوت قرار می‌دهد تا هم‌زمان با ادامه مذاکرات ائتلاف، دستور کارهای قانونی خود را پیش ببرد.",
+    "اپوزیسیون قصد دارد از کنترل خود بر کنست برای لغو اصلاحات قضایی پیشین، تعیین محدودیت دوره نخست‌وزیری و آغاز تحقیقات دولتی درباره حملات ۷ اکتبر ۲۰۲۳ استفاده کند. آیزنکوت تا پنج هفته دیگر برای تشکیل ائتلاف حاکم فرصت دارد، اما ناظران هشدار می‌دهند فرآیندهای پیچیده پارلمانی ممکن است تصویب این لوایح را پیش از پایان مهلت دشوار کند."
+   ],
+   "title_ar": "البرلمان الإسرائيلي ينتخب رئيسًا جديدًا للكنيست بدعم من معارضي نتنياهو",
+   "summary_ar": "انتخب الكنيست الإسرائيلي ماتان كاهانا رئيسًا جديدًا له بدعم من أحزاب المعارضة اليهودية والعربية. وتأتي هذه الخطوة بينما يسعى غادي آيزنكوت لتشكيل حكومة ائتلافية في أعقاب الانتخابات البرلمانية الأخيرة التي فقد فيها بنيامين نتنياهو أغلبيته.",
+   "body_ar": [
+    "حصل كاهانا على 66 صوتًا في البرلمان المكون من 120 مقعدًا، متفوقًا على أوفير كاتس، مرشح كتلة نتنياهو الذي نال 52 صوتًا إثر نقاش دام سبع ساعات. ويخلف كاهانا أمير أوحانا في رئاسة الكنيست، وهو تحول يمنح كتلة آيزنكوت نفوذًا تشريعيًا كبيرًا لدفع أولوياتها بالتوازي مع استمرار مفاوضات الائتلاف.",
+    "تسعى المعارضة للاستفادة من أغلبيتها لإلغاء التعديلات القضائية المثيرة للجدل، وتحديد فترات ولاية رئيس الوزراء، وإنشاء لجنة تحقيق رسمية في هجمات 7 أكتوبر 2023. ويمتلك آيزنكوت مهلة تصل إلى خمسة أسابيع للتوصل إلى ائتلاف، في حين يشير مراقبون إلى أن الإجراءات البرلمانية المعقدة قد تعرقل تمرير مشاريع القوانين في الوقت المحدد."
+   ]
+  },
+  {
+   "id": "66665878a2b6",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045363/man-sentenced-to-over-27-years-in-us-for-plot-to-assassinate-trump",
+   "date": "2026-11-18T02:47:12Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 8,
+   "title": "Man sentenced to over 27 years in US for plot to assassinate Trump",
+   "title_en": "Man sentenced to over 27 years in US for plot to assassinate Trump",
+   "summary_en": "A US court has sentenced a Pakistani man to more than 27 years in prison for plotting to assassinate President Donald Trump and other prominent American politicians.",
+   "body_en": [
+    "Asif Merchant, 48, was sentenced to 330 months in prison after being convicted of attempting to commit an act of terrorism transcending national boundaries and murder for hire. Prosecutors stated that Merchant attempted to recruit individuals in the US to target Trump, then-President Joe Biden, and Nikki Haley in retaliation for the 2020 US assassination of Iranian military commander Qassem Soleimani.",
+    "During his trial, Merchant testified that he joined the plot involving Iran’s Islamic Revolutionary Guard Corps to protect his family in Tehran, though law enforcement thwarted the plan before any attacks occurred. Tehran has denied involvement in the plot."
+   ],
+   "title_fa": "محکومیت بیش از ۲۷ سال زندان در آمریکا برای مرد متهم به توطئه ترور ترامپ",
+   "summary_fa": "یک دادگاه در ایالات متحده یک مرد پاکستانی را به جرم توطئه برای ترور دونالد ترامپ و سایر سیاستمداران برجسته آمریکایی به بیش از ۲۷ سال زندان محکوم کرد.",
+   "body_fa": [
+    "آسیف مرچنت ۴۸ ساله، پس از محکومیت به تلاش برای انجام یک اقدام تروریستی فرامرزی و قتل دستمزدی، به ۳۳۰ ماه زندان محکوم شد. دادستان‌ها اعلام کردند که مرچنت تلاش کرده بود افرادی را در ایالات متحده برای هدف قرار دادن ترامپ، جو بایدن رئیس‌جمهور وقت، و نیکی هیلی در تلافی ترور قاسم سلیمانی، فرمانده نظامی ایران در سال ۲۰۲۰ توسط آمریکا، استخدام کند.",
+    "مرچنت در جریان محاکمه شهادت داد که برای محافظت از خانواده‌اش در تهران به توطئه‌ای مرتبط با سپاه پاسداران انقلاب اسلامی ایران پیوسته است، هرچند مجریان قانون این نقشه را قبل از وقوع هرگونه حمله خنثی کردند. تهران دست داشتن در این توطئه را رد کرده است."
+   ],
+   "title_ar": "الحکم بالسجن أکثر من 27 عاماً فی الولایات المتحدة على رجل أدين بالتخطيط لاغتيال ترامب",
+   "summary_ar": "حكمت محكمة أمريكية على رجل باكستاني بالسجن لأكثر من 27 عاماً بتهمة التخطيط لاغتيال الرئيس دونالد ترامب وغيره من السياسيين الأمريكيين البارزين.",
+   "body_ar": [
+    "حُكم على آسيف مرشانت (48 عاماً) بالسجن لمدة 330 شهراً بعد إدانته بمحاولة ارتكاب عمل إرهابي عابر للحدود الوطنية والقتل مقابل أجور. وذكر المدعون أن مرشانت حاول تجنيد أشخاص في الولایات المتحدة استهدافاً لترامب والرئيس آنذاك جو بايدن ونيكي הייلي رداً على اغتيال الولايات المتحدة للقائد العسكري الإيراني قاسم سليماني عام 2020.",
+    "أثناء محاكمته، شهد مرشانت أنه انضم إلى المؤامرة التي شملت الحرس الثوري الإيراني لحماية عائلته في طهران، رغم أن سلطات إنفاذ القانون أحبطت المخطط قبل وقوع أي هجمات. وقد نفت طهران تورطها في المؤامرة."
+   ]
+  },
+  {
+   "id": "223cef3fa943",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261118-middle-east-live-kuwait-bahrain-report-drone-and-missile-attacks",
+   "date": "2026-11-18T02:06:39Z",
+   "countries": [
+    "BHR",
+    "IRN",
+    "KWT"
+   ],
+   "score": 9,
+   "title": "Middle East live: Kuwait, Bahrain report drone and missile attacks",
+   "title_en": "Middle East live: Kuwait, Bahrain report drone and missile attacks",
+   "summary_en": "Kuwait reported countering hostile drone attacks and Bahrain intercepted Iranian strikes amid heightened regional tensions following a US attack on Iran's Qeshm Island.",
+   "body_en": [
+    "Kuwait stated on Wednesday that it was actively countering hostile drone operations. Simultaneously, Bahrain reported that it had intercepted Iranian strikes.",
+    "These security incidents occurred while US allies in the Gulf maintained a state of high alert following an American strike on Iran's Qeshm Island, amid an ongoing standoff concerning the Strait of Hormuz."
+   ],
+   "title_fa": "خاورمیانه زنده: کویت و بحرین از حملات پهپادی و موشکی خبر دادند",
+   "summary_fa": "کویت از مقابله با حملات پهپادی خصمانه خبر داد و بحرین در پی تنش‌های منطقه‌ای فزاینده پس از حمله آمریکا به جزیره قشم ایران، حملات ایران را رهگیری کرد.",
+   "body_fa": [
+    "کویت روز چهارشنبه اعلام کرد که در حال مقابله با عملیات‌های پهپادی خصمانه است. همزمان، بحرین گزارش داد که ضربات ایران را رهگیری کرده است.",
+    "این رویدادهای امنیتی در حالی رخ داد که متحدان ایالات متحده در خلیج فارس به دنبال حمله آمریکا به جزیره قشم ایران و در جریان بن‌بست جاری بر سر تنگه هرمز، در حالت آماده‌باش کامل باقی مانده بودند."
+   ],
+   "title_ar": "تغطية مباشرة للشرق الأوسط: الكويت والبحرين تبلغان عن هجمات بمسيرات وصواريخ",
+   "summary_ar": "أفادت الكويت بتصديها لهجمات مسيرة معادية، بينما اعترضت البحرين ضربات إيرانية وسط تصاعد التوتر الإقليمي إثر هجوم أمريكي على جزيرة قشم الإيرانية.",
+   "body_ar": [
+    "ذكرت الكويت يوم الأربعاء أنها تتصدى لعمليات مسيرة معادية. وفي الوقت نفسه، أفادت البحرين بأنها اعترضت ضربات إيرانية.",
+    "حدثت هذه الوقائع الأمنية بينما ظل حلفاء الولايات المتحدة في الخليج في حالة تأهب قصوى أعقاب هجوم أمريكي على جزيرة قشم الإيرانية، وسط مواجهة مستمرة بشأن مضيق هرمز."
+   ]
+  },
+  {
+   "id": "aeecd4d18816",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action?traffic_source=rss",
+   "date": "2026-11-18T01:07:01Z",
+   "countries": [
+    "PSE"
+   ],
+   "score": 9,
+   "title": "Board of Peace warns Gaza ceasefire faces imminent collapse without action",
+   "title_en": "Board of Peace warns Gaza ceasefire faces imminent collapse without action",
+   "summary_en": "The US-backed Board of Peace warned the UN Security Council that the Gaza ceasefire could collapse unless immediate steps are taken to implement the 2025 agreement.",
+   "body_en": [
+    "In a report submitted to the UN Security Council on Tuesday, the Board of Peace cautioned that the truce between Israel and Hamas is on the brink of failure due to a lack of adherence to the 2025 ceasefire deal. The board highlighted that ongoing Israeli restrictions on aid deliveries, funding shortages, and the blocking of an interim civil administration continue to impede reconstruction and humanitarian efforts.",
+    "The board called on the UN Security Council to pressure both sides into fulfilling their commitments, warning that the collapse of the truce would leave no roadmap for recovery or path toward Palestinian statehood."
+   ],
+   "title_fa": "هیئت صلح هشدار داد که آتش‌بس غزه بدون اقدام فوری در آستانه فروپاشی قریب‌الوقوع است",
+   "summary_fa": "هیئت صلح با حمایت ایالات متحده به شورای امنیت سازمان ملل هشدار داد که اگر گام‌های فوری برای اجرای توافق آتش‌بس ۲۰۲۵ برداشته نشود، آتش‌بس غزه ممکن است فروپاشد.",
+   "body_fa": [
+    "هیئت صلح در گزارشی که روز سه‌شنبه به شورای امنیت سازمان ملل ارائه کرد، هشدار داد که آتش‌بس بین اسرائیل و حماس به دلیل عدم پایبندی به توافق آتش‌بس ۲۰۲۵ در آستانه شکست است. این هیئت تأکید کرد که محدودیت‌های مداوم اسرائیل بر ارسال کمک‌ها، کمبود بودجه و مسدود کردن یک اداره مدنی موقت همچنان مانع از تلاش‌های بازسازی و بشردوستانه می‌شود.",
+    "این هیئت از شورای امنیت سازمان ملل خواست تا هر دو طرف را برای عمل به تعهداتشان تحت فشار قرار دهد و هشدار داد که فروپاشی آتش‌بس هیچ نقشه راهی برای بازسازی یا مسیری به سوی تشکیل کشور فلسطین باقی نخواهد گذاشت."
+   ],
+   "title_ar": "مجلس السلام يحذر من أن وقف إطلاق النار في غزة يواجه انهياراً وشيكاً بدون تحرك",
+   "summary_ar": "حذر مجلس السلام المدعوم من الولايات المتحدة مجلس الأمن الدولي من أن وقف إطلاق النار في غزة قد ينهار ما لم تُتخذ خطوات فورية لتنفيذ اتفاق عام 2025.",
+   "body_ar": [
+    "حذر مجلس السلام، في تقرير قُدم إلى مجلس الأمن الدولي يوم الثلاثاء، من أن الهدنة بين إسرائيل وحماس على حافة الانهيار بسبب عدم الالتزام باتفاق وقف إطلاق النار لعام 2025. وأشار المجلس إلى أن القيود الإسرائيلية المستمرة على إدخال المساعدات، ونقص التمويل، وعرقلة إنشاء إدارة مدنية مؤقتة، لا تزال تعيق جهود الإعمار والإغاثة.",
+    "دعا المجلس مجلس الأمن الدولي إلى الضغط على الجانبين للوفاء بالتزاماتهما، محذراً من أن انهيار الهدنة لن يترك أي خارطة طريق للتعافي أو مساراً نحو إقامة دولة فلسطينية."
+   ]
+  },
+  {
+   "id": "56c879c4007a",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2045341/taliban-supreme-leader-makes-rare-visit-to-afghan-capital",
+   "date": "2026-11-18T00:36:14Z",
+   "countries": [
+    "AFG"
+   ],
+   "score": 8,
+   "title": "Taliban supreme leader makes rare visit to Afghan capital",
+   "title_en": "Taliban supreme leader makes rare visit to Afghan capital",
+   "summary_en": "Taliban Supreme Leader Hibatullah Akhundzada made a rare visit to Kabul on Tuesday, urging attendees at Kabul University to encourage obedience and support for his rule.",
+   "body_en": [
+    "Speaking at a conference assessing the impact of his decrees, Akhundzada urged his audience to help the public understand the Taliban administration following the establishment of an Islamic system. The event took place under heavy security, including rooftop snipers, Humvees, street searches, and the prior closure of Kabul University.",
+    "Akhundzada, who took leadership of the movement a decade ago and governs from Kandahar, has visited Kabul only a handful of times in recent years. The gathering brought together thousands of senior officials and scholars, who were asked to renew their pledge of allegiance to the leader."
+   ],
+   "title_fa": "سفر کم‌سابقه رهبر عالی طالبان به پایتخت افغانستان",
+   "summary_fa": "هبت‌الله آخندزاده، رهبر عالی طالبان، روز سه‌شنبه در سفری کم‌سابقه به کابل رفت و در دانشگاه این شهر خواستار ترغیب مردم به پیروی و اطاعت از فرامین خود شد.",
+   "body_fa": [
+    "آخندزاده در همایشی پیرامون ارزیابی آثار فرامین خود سخنرانی کرد و خواستار آن شد که ماهیت حاکمیت طالبان پس از برپایی نظام اسلامی به مردم شناسانده شود. این مراسم تحت تدابیر شدید امنیتی، از جمله استقرار تک‌تیراندازها، گشت خودروهای هاموی، بازرسی منازل و تعطیلی چندروزه دانشگاه کابل برگزار شد.",
+    "رهبر طالبان که از قندهار حکومت می‌کند، طی سال‌های گذشته به‌ندرت به کابل سفر کرده است. به گفته وزارت تحصیلات عالی، در این نشست هزاران مقام ارشد و عالم دینی حضور داشتند و پیش از ورود او، دست یکدیگر را گرفته و با وی تجدید بیعت کردند."
+   ],
+   "title_ar": "الزعيم الأعلى لطالبان يجري زيارة نادرة للعاصمة الأفغانية",
+   "summary_ar": "أجرى الزعيم الأعلى لحركة طالبان، هبة الله أخوند زاده، زيارة نادرة إلى العاصمة كابول يوم الثلاثاء، داعياً الحاضرين في جامعة كابول إلى حث الناس على طاعة قراراته ودعمه.",
+   "body_ar": [
+    "وخلال مؤتمر لتقييم تأثير مراسيمه، أكد أخوند زاده على ضرورة مساعدة الناس في فهم طبيعة الإدارة بعد إرساء النظام الإسلامي. وعُقد الحدث وسط إجراءات أمنية مشددة شملت نشر قناصة وإغلاق جامعة كابول وتفتيش منازل محيطة.",
+    "ويتخذ أخوند زاده، الذي يقود الحركة منذ عقد، من قندهار مقراً لحكمه، ولم يزر كابول سوى مرات نادرة في السنوات الأخيرة. وشارك في التجمع آلاف المسؤولين والعلماء الذين طُلب منهم تجديد البيعة للزعيم قبل وصوله."
+   ]
+  },
+  {
+   "id": "1386585acd62",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-will-respond-same-level-us-nuclear-attack-lawmaker-says",
+   "date": "2026-11-17T22:15:28Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "Iran will respond ‘at the same level’ to US nuclear attack, lawmaker says",
+   "title_en": "Iran will respond ‘at the same level’ to US nuclear attack, lawmaker says",
+   "summary_en": "An Iranian lawmaker stated that Iran will respond at the same level if the United States launches a nuclear attack against the country.",
+   "body_en": [
+    "Mohammad Reza Mohseni Thani, a member of Iran’s National Security Commission, stated that Tehran would retaliatory measures at an equal level in the event of a US nuclear strike, according to Al Jazeera.",
+    "Mohseni Thani also noted that there were no positive expectations regarding the achievement of a diplomatic agreement to end the ongoing conflict."
+   ],
+   "title_fa": "یک قانونگذار: ایران به حمله هسته‌ای آمریکا «در همان سطح» پاسخ خواهد داد",
+   "summary_fa": "یک قانونگذار ایرانی اظهار داشت که اگر ایالات متحده دست به حمله هسته‌ای علیه این کشور بزند، ایران در همان سطح پاسخ خواهد داد.",
+   "body_fa": [
+    "به گزارش الجزیره، محمدرضا محسنی ثانی، از اعضای کمیسیون امنیت ملی ایران، اعلام کرد که تهران در صورت وقوع حمله هسته‌ای از سوی ایالات متحده، واکنشی هم‌سطح نشان خواهد داد.",
+    "محسنی ثانی همچنین خاطرنشان کرد که چشم‌انداز مثبتی برای دستیابی به یک توافق دیپلماتیک جهت پایان دادن به جنگ وجود ندارد."
+   ],
+   "title_ar": "برلماني: إيران ستترد \"على نفس المستوى\" على أي هجوم نووي أمريكي",
+   "summary_ar": "صرح برلماني إيراني بأن إيران سترد على نفس المستوى إذا شنت الولايات المتحدة هجوماً نووياً ضد البلاد.",
+   "body_ar": [
+    "ذكرت قناة الجزيرة أن محمد رضا محسني ثاني، عضو لجنة الأمن القومي الإيراني، قال إن طهران سترد بمستوى مماثل في حال شن الولايات المتحدة ضربة نووية.",
+    "وأشار محسني ثاني أيضاً إلى عدم وجود توقعات إيجابية بشأن التوصل إلى اتفاق دبلوماسي لإنهاء الصراع المستمر."
+   ]
+  },
   {
    "id": "d3de8fd97870",
    "lang": "en",
