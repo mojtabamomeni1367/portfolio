@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:26:34Z",
+ "updated": "2026-12-04T15:11:32Z",
  "items": [
   {
    "id": "f6da29eccc57",
@@ -1334,6 +1334,700 @@
    "desc": "دبلوماسي أمريكي سابق ربط انسحاب الإمارات برغبتها في دعم فرص فوز مرشحتها لمنصب الأمين العام للأمم المتحدة.",
    "score": 7,
    "dup_of": "b38e9e16f5c3"
+  },
+  {
+   "id": "dc40216c02e1",
+   "title": "Starlink says it has cleared security requirements for India launch",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T06:38:31Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Starlink says pricing and a launch date will follow final approvals and spectrum allocation.",
+   "score": 3
+  },
+  {
+   "id": "b30fa2d9c2a8",
+   "title": "US-backed peacekeeping force to enter Gaza: What are the risks?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+   "date": "2026-12-04T14:06:02Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
+   "score": 7,
+   "dup_of": "38d35c840fcc"
+  },
+  {
+   "id": "5fb6eb5d4794",
+   "title": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+   "date": "2026-12-04T13:05:17Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
+   "score": 6
+  },
+  {
+   "id": "0005dd278284",
+   "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+   "date": "2026-12-04T12:38:40Z",
+   "countries": [
+    "IRN",
+    "LBN"
+   ],
+   "desc": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+   "score": 7
+  },
+  {
+   "id": "4b6938b3f997",
+   "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
+   "date": "2026-12-04T12:27:00Z",
+   "countries": [
+    "SAU",
+    "SYR"
+   ],
+   "desc": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
+   "score": 6,
+   "dup_of": "86d0f11ddf9f"
+  },
+  {
+   "id": "d6a194ff758e",
+   "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+   "date": "2026-12-04T12:02:10Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+   "score": 7
+  },
+  {
+   "id": "170344e6252d",
+   "title": "Indian minister uses derogatory slur against Muslims in parliament",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
+   "date": "2026-12-04T11:38:36Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India’s Home Minister Amit Shah has caused outrage after using an Islamophobic slur during a speech in parliament.",
+   "score": 5
+  },
+  {
+   "id": "ceb136f07c1f",
+   "title": "Iraq’s prime minister has authority, but he is still searching for control",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+   "date": "2026-12-04T10:25:22Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "A fiscal crisis, judicial backing and US pressure offer al-Zaidi a rare opportunity to reassert state control.",
+   "score": 5
+  },
+  {
+   "id": "99efecc542af",
+   "title": "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/indian-minister-an-aide-to-modi-uses-islamophobic-slur-in-parliament?traffic_source=rss",
+   "date": "2026-12-04T10:11:57Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Home Minister Amit Shah faces heat for using an Islamophobic slur deemed derogatory towards Muslims.",
+   "score": 5,
+   "dup_of": "170344e6252d"
+  },
+  {
+   "id": "a2eda9cd8e8c",
+   "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+   "date": "2026-12-04T09:09:16Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+   "score": 7
+  },
+  {
+   "id": "8beb7017e4ee",
+   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+   "date": "2026-12-03T11:02:37Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary NAZA, Yuval Abraham and Rachel Szor’s award-winning documentary about the technological systems behind Israel’s mass killing of Palestinian civilians in Gaza, will be released for free to all global audiences via theguardian.com on Monday 7 December . The film, which features anonymous accounts by soldiers and military insiders, is named after an acronym euphemistically used",
+   "score": 2
+  },
+  {
+   "id": "18e796035b1f",
+   "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
+   "date": "2026-12-03T08:59:58Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other staff and civilians. The UN Relief and Works Agency’s acting commissioner general, Christian Saunders, said he had no choice but to dismiss the workers, not because there was evidence to support the Israeli claims but because there was strong reason to believe they would be targeted by Israel. Continue readin",
+   "score": 6
+  },
+  {
+   "id": "88620452d0dc",
+   "title": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israel-accused-giving-palestinian-prisoners-dog-shampoo-amid-scabies-outbreak",
+   "date": "2026-12-04T14:36:27Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel accused of giving Palestinian prisoners dog shampoo amid scabies outbreak Submitted by Fayha Shalash on Fri, 12/04/2026 - 14:07 Prisoners’ advocacy group says detainees were given unlabelled products suspected of being intended for dogs, as concerns mount over deteriorating prison conditions The Ofer military prison between Ramallah and Baytunia in the occupied West Bank on 25 November 2023 (AFP) Off Israeli prison authorities have distributed shampoo suspected of being intended for dogs to Palestinian prisoners amid a widespread scabies outbreak, according to a prisoners’ advocacy grou",
+   "score": 5
+  },
+  {
+   "id": "3be41a36ae8c",
+   "title": "Exclusive: Bahrain blocks UN report implicating UAE in Sudan war as Nusseibeh leads race for secretary-general",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/exclusive-bahrain-blocks-un-report-implicating-uae-sudan-war-nusseibeh",
+   "date": "2026-12-04T14:18:25Z",
+   "countries": [
+    "ARE",
+    "BHR"
+   ],
+   "desc": "Exclusive: Bahrain blocks UN report implicating UAE in Sudan war as Nusseibeh leads race for secretary-general Bahrain has once again blocked the publication of a United Nations Panel of Experts report on Sudan, which names the United Arab Emirates as a belligerent in the country’s war, multiple UN and diplomatic sources have told Middle East Eye. A staunch ally of the UAE, Bahrain is currently one of the 10 non-permanent members of the 15-country UN Security Council, meaning it can obstruct the report’s publication. The report, which details Emirati support for the Rapid Support Forces (RSF) ",
+   "score": 7,
+   "dup_of": "b38e9e16f5c3"
+  },
+  {
+   "id": "0a976b4d598c",
+   "title": "Israeli military helicopters attack southern Syria",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-attack-helicopters-stike-southern-syria",
+   "date": "2026-12-04T14:12:20Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Israeli military helicopters attack southern Syria Israel opened fire on what it described as \"armed suspects\" in southern Syria on Friday morning, a spokesperson from its military announced. The assault resulted in several deaths, according to the Israeli news site Ynet, and took place after the Syrians allegedly approached Israel's self-declared \"security zone\". Video circulated by the Israeli public broadcaster Kan appears to show an Israeli helicopter firing missiles at ground targets. Israel has occupied Syria's Golan Heights region since 1967 and has extended its military installations d",
+   "score": 7
+  },
+  {
+   "id": "a0c7d5b3ef33",
+   "title": "Crew injuries as ship catches fire off UAE's Fujairah",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/crew-injuries-ship-catches-fire-uaes-fujairah",
+   "date": "2026-12-04T13:19:36Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Crew injuries as ship catches fire off UAE's Fujairah A shipping tanker has caught fire nine nautical miles east of the port of Fujairah in the UAE, injuring several crew members, the United Kingdom Maritime Trade Operations said on Friday. The cause of the fire, reportedly affecting the engine room, is unconfirmed. Dozens of vessels have been hit in the Strait of Hormuz and nearby waters in recent weeks, with Iran attributing the damage to these vessels to its sea mine installations.",
+   "score": 7
+  },
+  {
+   "id": "12167bc25d8f",
+   "title": "Iranian press review: Oil facilities across Gulf named among potential targets",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-press-review-oil-facilities-across-gulf-named-among-potential",
+   "date": "2026-12-04T12:42:22Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranian press review: Oil facilities across Gulf named among potential targets A newspaper close to Iran's ruling establishment has named several major energy facilities across the Gulf as potential targets, as tensions grow over Tehran’s efforts to break the US maritime siege of its southern ports. On Wednesday, Kayhan, an ultra-conservative daily, described the siege as an extension of the war launched by the US and Israel on Iran in February. The newspaper, whose editor-in-chief is appointed by the supreme leader, argued that the siege should be met with a military response rather than dipl",
+   "score": 8
+  },
+  {
+   "id": "b08d45578828",
+   "title": "Hezbollah calls for 'Day of Rage' following clashes with Lebanese army",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/hezbollah-calls-day-rage-following-clashes-lebanese-army",
+   "date": "2026-12-04T12:31:52Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah calls for 'Day of Rage' following clashes with Lebanese army Submitted by MEE staff on Fri, 12/04/2026 - 10:24 Lebanese party reacts with fury over attempts to prosecute members linked to explosive shipment Lebanese security forces during a protest by Hezbollah supporters following the referral of a Hezbollah-linked weapons smuggling case to the Judicial Council, in Beirut, Lebanon, 3 December 2026 (Reuters/Zohra Bensemra) Off Beirut braced itself for further unrest on Friday as Hezbollah called for a \"Day of Rage\" in response to a legal case brought by the Lebanese state against the",
+   "score": 7
+  },
+  {
+   "id": "e4fc136eccbc",
+   "title": "Lebanese parliament speaker Berri threatened with US sanctions over Hezbollah disarmament: Reuters",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-parliament-speaker-berri-threatened-us-sanctions-over-hezbollah",
+   "date": "2026-12-04T12:21:03Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Lebanese parliament speaker Berri threatened with US sanctions over Hezbollah disarmament: Reuters Nabih Berri, Lebanon's speaker of parliament, was threatened with US sanctions this week in a bid to force him to distance himself from Hezbollah and spur the group's disarmament, Reuters is reporting. Berri, 88, is the longstanding head of the Amal Movement and a key ally of Hezbollah in Lebanon's parliament. Citing four sources familiar with the matter, Reuters reported that Riyadh and Washington had launched a fresh push to drive a wedge between Hezbollah and Amal amid widespread protests and ",
+   "score": 7
+  },
+  {
+   "id": "4bd200d5e088",
+   "title": "'Happy Hanukkah, revenge': Israeli settlers vandalise Palestinian homes in occupied West Bank",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/happy-hannukah-revenge-israeli-settlers-vandalise-palestinian-homes-occupied-west-bank",
+   "date": "2026-12-04T11:28:46Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "'Happy Hanukkah, revenge': Israeli settlers vandalise Palestinian homes in occupied West Bank Submitted by MEE staff on Fri, 12/04/2026 - 10:46 Men caught on CCTV attacking homes and setting vehicles on fire in the town of Huwwara Three attackers leave a car before proceeding to attack Palestinian homes in Huwwara overnight on 3 December 2026 (Screenshot/X) Off Israeli settlers attacked Palestinian homes and property in the occupied West Bank town of Huwwara overnight on Thursday. Images shared by Palestinian news outlets showed men driving up to buildings in the town before getting out of the",
+   "score": 6
+  },
+  {
+   "id": "81eccace5d7b",
+   "title": "Israeli-linked network of fake accounts 'whitewashing Sudan’s RSF'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-linked-network-fake-accounts-whitewashing-sudans-rsf",
+   "date": "2026-12-04T11:05:55Z",
+   "countries": [
+    "ISR",
+    "QAT"
+   ],
+   "desc": "Israeli-linked network of fake accounts 'whitewashing Sudan’s RSF' Fake social media profiles previously managed by an Israeli company to promote Qatar are now part of an online campaign to whitewash Sudan ’s paramilitary group, the Rapid Support Forces (RSF), according to Haaretz . In a report published on Wednesday, Haaretz found that hundreds of accounts on X, mostly posing as ordinary American citizens, are being operated as part of the campaign. The accounts portray the RSF, which has been accused of genocide , as a group that is “protecting civilians and supporting peace in Sudan”. At th",
+   "score": 5
+  },
+  {
+   "id": "90c99066cd57",
+   "title": "Air strike on Yemen's Taiz results in casualties: Houthi media",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/airstrike-taiz-takes-casualties-houthi-media",
+   "date": "2026-12-04T10:37:44Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Air strike on Yemen's Taiz results in casualties: Houthi media An air strike on Yemen's Taiz Governorate has killed an unspecified number of people, the Houthi-aligned Saba news agency is reporting. The agency attributed the attack to Saudi-backed, pro-government forces, which have been besieged in Taiz by the Houthis since 2015. Earlier today, Saudi Arabia said that its air defences had intercepted and destroyed a cruise missile launched towards Riyadh by the Houthis, officially called Ansar Allah.",
+   "score": 7
+  },
+  {
+   "id": "7bfe044eb8ba",
+   "title": "UK councils declaring 'Zionism is not racism' perpetuate Britain's colonial legacy",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/uk-councils-zionism-not-racism-colonial-legacy",
+   "date": "2026-12-04T10:14:49Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "UK councils declaring 'Zionism is not racism' perpetuate Britain's colonial legacy Submitted by Zahira Jaser on Wed, 12/02/2026 - 17:41 By ignoring a century of Palestinian testimony, Jewish scholarship and legal findings, Westminster and Leeds are reviving the politics of Churchill and Balfour Protesters carry a banner declaring that Zionism is racism past the Houses of Parliament in London during the National March for Palestine on 10 October 2026 (Vuk Valcic/Zuma Press Wire via Reuters Connect) Off The old British political habit of weighing in on the destiny of Palestinians by dehumanising",
+   "score": 3
+  },
+  {
+   "id": "0c4bc227401d",
+   "title": "Countries involved in naval blockade will be treated as 'single network', IRGC says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/countries-involved-naval-blockade-will-be-treated-single-network-irgc",
+   "date": "2026-12-04T08:30:24Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Countries involved in naval blockade will be treated as 'single network', IRGC says A senior official of Islamic Revolutionary Guard Corps Navy has warned that Iran will treat the countries involved in the ongoing US naval blockade as a single network, Fars news agency reported. “The countries that have played a role in the blockade will be treated as a network, and Iran’s possible response will be shaped by the same view and will be network-based,” Ali Mohammadi, the IRGC Navy’s political deputy, said. Iran's foreign ministry also described any naval blockade, port blockage, or prevention of ",
+   "score": 8
+  },
+  {
+   "id": "635390be99c6",
+   "title": "Morning update",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-update-688",
+   "date": "2026-12-04T07:55:09Z",
+   "countries": [
+    "LBN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Morning update Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Saudi Arabia’s air defences have intercepted and destroyed a cruise missile launched by Yemen’s Houthis towards Riyadh. *Three Lebanese soldiers suffered injuries after a hand grenade was thrown and shots were fired during protests on the road to Beirut’s airport. *A Yemeni woman has been killed by shrapnel from a mortar shell fired by the Houthis while she was herding her sheep west of the city of Taiz. *Israeli settlers have burned several vehicles an",
+   "score": 1
+  },
+  {
+   "id": "f39d632d30c9",
+   "title": "Three Lebanese soldiers wounded in grenade attack during Beirut protest",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-lebanese-soldiers-wounded-grenade-attack-during-beirut-protest",
+   "date": "2026-12-04T07:46:37Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Three Lebanese soldiers wounded in grenade attack during Beirut protest Three Lebanese soldiers suffered injuries after a hand grenade was thrown and shots were fired during protests on the road to Beirut’s airport, the Lebanese army says. Hezbollah has called for a “Day of anger” on Friday, with sit-ins and gatherings planned all across the country. The group has been protesting against the Lebanese government’s decision to refer a seized explosives case to the Judicial Council.",
+   "score": 7,
+   "dup_of": "0005dd278284"
+  },
+  {
+   "id": "d21fa4c93fd6",
+   "title": "Yemeni woman killed by mortar shrapnel as government forces hit Houthi positions",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-woman-killed-mortar-shrapnel-government-forces-hit-houthi",
+   "date": "2026-12-04T07:23:43Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Yemeni woman killed by mortar shrapnel as government forces hit Houthi positions A Yemeni woman has been killed by shrapnel from a mortar shell fired by the Houthis while she was herding her sheep west of the city of Taiz, Al Jazeera reported, citing Salah Ahmed Ghalib, director of the Taiz Office for Siege Affairs. Meanwhile, Yemeni government forces say they have captured new positions in al-Jawf governorate after clashes with the Houthis, while the pro-government Nation Shield forces said that their air forces conducted air strikes targeting Houthi fighters and military vehicles in the nort",
+   "score": 6
+  },
+  {
+   "id": "1df7614c741f",
+   "title": "Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-burn-vehicles-spray-paint-revenge-during-nablus-attack",
+   "date": "2026-12-04T07:02:57Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli settlers burn vehicles, spray-paint 'revenge' during Nablus attack Israeli settlers have burned several vehicles and spray-painted the words “Happy Hanukkah” and “revenge” on a wall during an attack on Bir Qouza area in the Palestinian town of Beita, south of Nablus in the occupied West Bank, Quds Network reported. عاجل | مستوطنون يحرقون عددًا من المركبات ويخطون شعارات عنصرية خلال هجومهم على منطقة \"بئر قوزا\" في بلدة بيتا جنوب نابلس. https://t.co/gOIf7q26Nb — شبكة قدس الإخبارية (@qudsn) December 3, 2026",
+   "score": 6,
+   "dup_of": "4bd200d5e088"
+  },
+  {
+   "id": "13801b9bc582",
+   "title": "Pakistan says troop deployment to Saudi will not affect ties with Iran",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-says-troop-deployment-saudi-will-not-affect-ties-iran",
+   "date": "2026-12-04T06:36:00Z",
+   "countries": [
+    "IRN",
+    "PAK",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "Pakistan says troop deployment to Saudi will not affect ties with Iran Pakistan’s Defence Minister Khawaja Asif has rejected fears that deploying Pakistani troops to Saudi Arabia will harm the country’s relations with Iran. Along with Saudi Arabia and Turkey, Pakistan is a member of the Mecca defence pact that treats an armed attack on one member as an attack on all three. Last Saturday, Pakistan held a send-off ceremony for troops being deployed to the kingdom. Asif told Pakistan's Express Tribute on Thursday that Iran is not part of the conflict in Yemen. “This is a war over power in Yemen t",
+   "score": 7
+  },
+  {
+   "id": "2d2c993a716d",
+   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+   "lang": "en",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+   "date": "2026-12-03T12:00:00Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being shot dead in front of his family by Israeli soldiers on Saturday.",
+   "score": 6
+  },
+  {
+   "id": "a7365bb018bd",
+   "title": "At ECO summit, PM Shehbaz offers to again host Iran-US talks in Islamabad",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048980/at-eco-summit-pm-shehbaz-offers-to-again-host-iran-us-talks-in-islamabad",
+   "date": "2026-12-04T14:38:50Z",
+   "countries": [
+    "IRN",
+    "PAK"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif on Friday once again invited Iran and the United States to Islamabad to hold talks for de-escalation. He extended the offer while addressing the 18th Economic Coo­pe­ra­tion Organisation (ECO) summit in Tehran — being held under the theme “Prosperous ECO Region through Stronger Solidarity and Integration” — where Iranian President Masoud Pezeshkian was also present. The premier began his address by saying it was a “profound” honour for him to be in the “beautiful city of Tehran, a city where the pursuit of knowledge and the urge for learning has been deeply cheris",
+   "score": 7
+  },
+  {
+   "id": "5af80861d40b",
+   "title": "Troop deployment in Saudi Arabia 'not expected' to compromise Pakistan's role as facilitator of regional dialogue: FO",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048998/troop-deployment-in-saudi-arabia-not-expected-to-compromise-pakistans-role-as-facilitator-of-regional-dialogue-fo",
+   "date": "2026-12-04T10:31:03Z",
+   "countries": [
+    "PAK",
+    "SAU"
+   ],
+   "desc": "Foreign Office spokesperson Sajjad Haider Khan clarified on Friday that the deployment of Pakistan’s troops in Saudi Arabia under the Makkah defence pact was “not expected” to compromise Islamabad’s role as a facilitator of regional dialogue aimed at peaceful resolution of disputes. Pakistan, Saudi Arabia and Turkiye signed the Makkah Joint Defence Agreement on Aug 7, the pact providing that an armed attack on any one member will be considered an attack on all. The alliance members met in Riyadh in October and agreed to deploy military forces and capabilities rapidly in Saudi Arabia. A send-of",
+   "score": 7,
+   "dup_of": "13801b9bc582"
+  },
+  {
+   "id": "ad7883578121",
+   "title": "4th polio case from Bannu takes Pakistan's 2026 tally to 12",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049000/4th-polio-case-from-bannu-takes-pakistans-2026-tally-to-12",
+   "date": "2026-12-04T11:52:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakistan reported its 12th polio case of the ongoing year on Friday, with a five-year-old boy from Khyber Pakhtunkhwa’s Bannu testing positive. The National Emergency Operations Centre for Polio Eradication (NEOC) said in a statement that this was the fourth polio case reported this year from the Bannu district, “where security-related access constraints have resulted in children missing the oral polio vaccine”. The statement added that while overall wild poliovirus transmission had been on the decline in the country since 2025, southern KP, particularly Bannu Division, had continue",
+   "score": 3
+  },
+  {
+   "id": "cb7673c224f9",
+   "title": "Bushra Bibi refused medical procedure for eye condition, report submitted in IHC reveals",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049009/bushra-bibi-refused-medical-procedure-for-eye-condition-report-submitted-in-ihc-reveals",
+   "date": "2026-12-04T14:03:48Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Adiala jail superintendent on Friday submitted a medical report to the Islamabad High Court (IHC), stating that Bushra Bibi, the wife of PTI founder and former prime minister Imran Khan, declined to undergo a recommended eye surgery and refused to provide blood samples required for her medical tests. In early November, Bushra Bibi approached the IHC seeking an immediate medical examination by an ophthalmologist and permission to receive treatment from doctors of her choice at her own expense, citing concerns over her deteriorating eyesight. Currently incarcerated in Adiala jail,",
+   "score": 4
+  },
+  {
+   "id": "f212f0856fc5",
+   "title": "PPP objects to Naveed Qamar's remarks being 'muted' in NA, proceedings succumb to lack of quorum",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049010/ppp-objects-to-naveed-qamars-remarks-being-muted-in-na-proceedings-succumb-to-lack-of-quorum",
+   "date": "2026-12-04T14:27:52Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Assembly (NA) was unable to run its normal business on Friday as the PPP — the main ally of the government — complained of NA Speaker Sardar Ayaz Sadiq’s indifference towards muting the mic of the party’s chief whip Naveed Qamar earlier this week. As the session began on Friday, PPP lawmakers lashed out at the speaker for “switching off” Qamar’s mic as he condemned the federal government’s actions against Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman while speaking on the floor of the House on Tuesday. The speaker argued that he would “switch off the mic",
+   "score": 3
+  },
+  {
+   "id": "42ef319b1437",
+   "title": "German foreign minister to visit Pakistan on Dec 5-6: FO",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049004/german-foreign-minister-to-visit-pakistan-on-dec-5-6-fo",
+   "date": "2026-12-04T12:19:57Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "German Foreign Minister Johann David Wadephul will arrive in Pakistan on Saturday for a two-day official visit at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar, the Foreign Office (FO) said on Friday. The visit coincides with the 75th anniversary of the establishment of diplomatic relations between Pakistan and Germany, according to a statement issued by the FO on X. The statement said the visit would provide an “important” opportunity to further strengthen the countries’ “longstanding multifaceted” bilateral ties and enhance cooperation at multilateral forums. “The vi",
+   "score": 4
+  },
+  {
+   "id": "992fe1440002",
+   "title": "Short-term inflation falls to 9.91pc year-on-year, PBS data shows",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048999/short-term-inflation-falls-to-991pc-year-on-year-pbs-data-shows",
+   "date": "2026-12-04T11:09:18Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Short-term inflation was recorded at 9.91 per cent year-on-year in the week ending on Dec 3, driven largely by higher prices of wheat flour, chicken and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collected from 50 markets in 17 cities, and is calculated weekly to track changes in the prices of essential commodities and services. The data showed that the prices of 12 commodities increased, while those of 14 items declined. Meanwhile, the prices of 25 items remained unchanged from",
+   "score": 4
+  },
+  {
+   "id": "ba2a7ebb9d7d",
+   "title": "Unesco adds 4 more sites from Sindh to world heritage tentative list",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049008/unesco-adds-4-more-sites-from-sindh-to-world-heritage-tentative-list",
+   "date": "2026-12-04T12:59:12Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The United Nations Educational, Scientific and Cultural Organisation (Unesco) has added four sites from Sindh to the World Heritage Tentative List, it emerged on Friday. The addition has taken the number of sites from Pakistan on the list to 41. The sites are Jamia Mosque in Dadu’s Khudabad, the Khudabad Monuments at Hala in Matiari, the tomb of Mian Ghulam Shah Kalhoro and the tombs of the Talpur Mirs. State-run APP reported that the World Heritage Centre’s decision to add four more sites to the list was the culmination of a process that lasted several months, involving coordinated efforts by",
+   "score": 2
+  },
+  {
+   "id": "568aeca907bd",
+   "title": "FCC suspends order for issuance of tax exemption certificate to Karachi DHA",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048989/fcc-suspends-order-for-issuance-of-tax-exemption-certificate-to-karachi-dha",
+   "date": "2026-12-04T10:11:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Federal Constitutional Court (FCC) on Friday suspended a Sindh High Court (SHC) order directing the issuance of a tax exemption certificate to the Defence Housing Authority (DHA) Karachi. On March 10, 2026, the SHC had directed the Federal Board of Revenue (FBR) to issue the exemption certificate to DHA Karachi, on the premise that it qualified as a tax-exempt organisation. Headed by Justice Ali Baqar Najafi, a three-judge FCC bench took up FBR’s appeal after the Revenue Division secretary challenged the SHC order. The bench also issued notice to DHA, the respondent, on Friday. ",
+   "score": 2
+  },
+  {
+   "id": "a059e9c5c921",
+   "title": "Rights on hold",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048934/rights-on-hold",
+   "date": "2026-12-04T13:48:21Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "HOW much longer must Pakistan’s religious minorities wait for an institution mandated by law to safeguard their rights? Minister of State for Minorities Affairs Kheeal Das Kohistani’s admission that the National Commission for Minorities has been delayed yet again, and his hope that it will begin functioning in 2027, are hardly reassuring. It was in June 2014 that the Supreme Court, in its judgement on minority rights following the 2013 Peshawar church bombing , ordered the formation of a national council to monitor the enforcement of constitutional safeguards for minorities. A commission set ",
+   "score": 3
+  },
+  {
+   "id": "42901f24b3e0",
+   "title": "Bangladesh players left out of IPL auction",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048991/bangladesh-players-left-out-of-ipl-auction",
+   "date": "2026-12-04T09:21:46Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "None of the 12 Bangladesh players who registered for this month’s Indian Premier League auction made it to the final list, in the latest sign of frayed ties between the neighbouring countries. The Bangladeshis were included in an initial list of 1,220 players for the December 16 auction in Goa but were omitted from the final pool of 282 players announced by the Board of Control for Cricket in India (BCCI) on Thursday. The shortlist comprises 208 Indian players and 74 overseas players, including two from the United States. The absence of Bangladeshi players comes against a backdrop of worsening",
+   "score": 2
+  },
+  {
+   "id": "0f97c3707c21",
+   "title": "PTI-backed MPAs seek LHC directions for party-based LG polls in Punjab",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048985/pti-backed-mpas-seek-lhc-directions-for-party-based-lg-polls-in-punjab",
+   "date": "2026-12-04T08:19:32Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Two PTI-backed Punjab Assembly members have approached the Lahore High Court (LHC), seeking directions for the Election Commission of Pakistan (ECP) to explain why its local government election schedule makes no provision for party-based polls and to ensure that the elections are held on a party basis. On Wednesday, ECP announced that polling for the first phase of local government elections in Punjab would be held on Feb 7, 2027, barring authorities from announcing development projects or using state resources to influence the contest. A civil miscellaneous application was filed on Fr",
+   "score": 4
+  },
+  {
+   "id": "2be146604b1f",
+   "title": "Riyadh to issue world's first purple gold coin to mark 300 years of Saudi state",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048979/riyadh-to-issue-worlds-first-purple-gold-coin-to-mark-300-years-of-saudi-state",
+   "date": "2026-12-04T06:34:53Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "Saudi Arabia has approved plans to issue the world’s first purple gold coin, alongside a commemorative yellow gold coin and a Saudi Riyal 300 polymer banknote, to mark the 300th anniversary of the founding of the first Saudi state, Arab News reported. King Salman approved a proposal by Crown Prince and Prime Minister Mohammed bin Salman for the Saudi Central Bank (SAMA) to issue a Saudi coin crafted from rare purple gold, the Saudi Press Agency (SPA) reported. Saudi state media further reported that the purple gold Saudi Arabian junaih would be minted in limited quantities because of its rarit",
+   "score": 2
+  },
+  {
+   "id": "236856c392d1",
+   "title": "KP sends draft legislation against child marriages to Centre",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048854/kp-sends-draft-legislation-against-child-marriages-to-centre",
+   "date": "2026-12-04T00:05:00Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PESHAWAR: The Khyber Pakhtunkhwa government has referred the long-awaited proposed legislation to prevent child marriages in the province to the federal government for promulgation. Chairing a meeting of the provincial task force on the implementation of the National Action Plan on Human Rights 2026 here, adviser to the governor on labour and inter-provincial coordination Amir Javed said that following approval by Governor Faisal Karim Kundi, the draft legislation had been “referred” to the federal government for promulgation. “The legislation will be promulgated soon,” he said. The meeting wa",
+   "score": 4
+  },
+  {
+   "id": "64a5b9dcd2df",
+   "title": "Another petition against construction on Karachi's Nehr-i-Khayyam lands in SHC",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048861/another-petition-against-construction-on-karachis-nehr-i-khayyam-lands-in-shc",
+   "date": "2026-12-04T03:59:22Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: The Sindh High Court on Thursday issued notices to the provincial and local authorities over a new petition filed against the construction and development activities on Nehr-i-Khayyam in Clifton. Citing the Sindh chief secretary, the project director, Karachi Development Authority, Sindh Environmental Protection Agency (Sepa) and others as respondents, Ahmad Shabbar, along with 11 other residents of the surrounding areas, has petitioned the SHC, seeking a declaration that the impugned construction or works carried out without an initial environmental examination or an environmental im",
+   "score": 2
+  },
+  {
+   "id": "4a94cc366a73",
+   "title": "Four security personnel killed in separatist-led ambush in Bangladesh hills",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/four-security-personnel-killed-in-separatist-led-ambush-in-bangladesh-hills/article71776329.ece",
+   "date": "2026-12-04T08:49:31Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "The incident occurred on December 3 near Hatichhara along the border area of Bandarban and Rangamati hill districts, close to the Bangladesh-India-Myanmar tri-junction. Army Corporal Firoz was killed in the gunfight",
+   "score": 6
+  },
+  {
+   "id": "41719f4804e0",
+   "title": "FBI arrests Indian gangster Major Singh in California",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/fbi-arrests-indian-gangster-major-singh-in-california/article71775886.ece",
+   "date": "2026-12-04T06:29:07Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "According to the FBI, the Jaggu Bhagwanpuria gang is an organised transnational criminal organisation that originated in Punjab and operated in the California district of the U.S. and elsewhere",
+   "score": 4
+  },
+  {
+   "id": "ca7e203b49c6",
+   "title": "نماز جمعه هواداران مقتدی صدر در حمایت از نخست‌وزیر عراق",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c98r7mnjnj2zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T13:48:22Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "در پی فراخوان مقتدی صدر، روحانی قدرتمند شیعه عراق، ده‌ها هزار تن در خیابان‌های بغداد گرد هم آمدند تا از تلاش‌های علی زیدی، نخست‌وزیر این کشور برای اعمال کنترل بیشتر دولت حمایت کنند.",
+   "score": 6,
+   "dup_of": "5fb6eb5d4794"
+  },
+  {
+   "id": "87799147de1f",
+   "title": "دیدار پزشکیان و رحمان در حاشیه اجلاس اکو؛ تأکید بر گسترش همکاری‌های اقتصادی و فرهنگی",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ckvg2p49y6j5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T12:47:55Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "امامعلی رحمان، رئیس‌جمهور تاجیکستان، امروز، چهارم دسامبر در حاشیه هجدهمین اجلاس سازمان همکاری اقتصادی (اکو) در تهران با مسعود پزشکیان، رئیس‌جمهور ایران، دیدار و درباره طیفی از مسائل از جمله روابط دوجانبه و تحولات منطقه‌ای گفت‌وگو کرد.",
+   "score": 5
+  },
+  {
+   "id": "68f912c8ece8",
+   "title": "اعتصامات لمؤيدي حزب الله في لبنان مع تصاعد المواجهة بين الحزب والحكومة",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw23jr55lgjro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T14:10:05Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "في كلمة أمام مئات المحتجين الذين رفعوا رايات حزب الله الصفراء في العاصمة اللبنانية بيروت، قال وفيق صفا، وهو مسؤول بارز في الحزب، إن الحزب دخل \"مرحلة جديدة من الاحتجاجات\" ضد الحكومة، مؤكداً أن الحكومة لن تكون قادرة على نزع سلاح الحزب.",
+   "score": 7,
+   "dup_of": "05a84a7b48e0"
+  },
+  {
+   "id": "800c2d9532c3",
+   "title": "إيران تؤكد أن مضيق هرمز مغلق حتى استيفاء 7 شروط",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/ckpqrypelpr9o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-04T11:13:25Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "البعثة الإيرانية لدى الأمم المتحدة تعلن أن إيران حمّلت الولايات المتحدة والدول التي تساعدها مسؤولية أي اضطراب في الملاحة في الخليج ومضيق هرمز.",
+   "score": 8
   }
  ]
 }
