@@ -1,7 +1,386 @@
 {
- "updated": "2026-12-06T07:35:44Z",
- "count": 320,
+ "updated": "2026-12-06T18:00:53Z",
+ "count": 335,
  "items": [
+  {
+   "id": "471b4b68b982",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
+   "date": "2026-12-06T17:27:11Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 9,
+   "title": "Houthis claim attack on Riyadh’s Faisaliah Tower",
+   "title_en": "Houthis claim attack on Riyadh’s Faisaliah Tower",
+   "summary_en": "Yemen's Houthis claimed responsibility for an attack that struck the Faisaliah Tower in the Saudi capital, Riyadh.",
+   "body_en": [
+    "Houthi spokesperson Yahya Saree stated that the strike scored a direct hit and caused significant damage to the tower. He added that the operation was carried out in response to Saudi aggression against the capital, Sanaa, the previous day."
+   ],
+   "title_fa": "حوثی‌ها مسئولیت حمله به برج الفیصلیه در ریاض را بر عهده گرفتند",
+   "summary_fa": "حوثی‌های یمن مسئولیت حمله به برج الفیصلیه در ریاض، پایتخت عربستان سعودی، را بر عهده گرفتند.",
+   "body_fa": [
+    "یحیی سریع، سخنگوی حوثی‌ها، در بیانیه‌ای اعلام کرد که این حمله مستقیم بوده و خسارت قابل‌توجهی به این برج وارد کرده است. وی افزود که این حمله در واکنش به تجاوز روز قبل دشمن سعودی علیه صنعا پایتخت یمن انجام شده است."
+   ],
+   "title_ar": "الحوثيون يعلنون مسؤوليتهم عن هجوم على برج الفيصلية في الرياض",
+   "summary_ar": "أعلن الحوثيون في اليمن مسؤوليتهم عن هجوم استهدف برج الفيصلية في العاصمة السعودية الرياض.",
+   "body_ar": [
+    "وقال المتحدث باسم الحوثيين يحيى سريع في بيان إن الضربة أصابت هدفها مباشرة وألحقت أضراراً بالغة بالبرج. وأضاف أن الهجوم جاء رداً على عدوان شنه العدو السعودي في اليوم السابق على العاصمة صنعاء."
+   ]
+  },
+  {
+   "id": "fdb58aa4ec25",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqde15ydew5ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T17:00:53Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "مصادر في حزب الله لبي بي سي: اتخذنا قراراً بعدم تنظيم أي تحركات على طريق المطار مؤقتاً",
+   "title_en": "Hezbollah sources to BBC: We decided not to organize any actions on airport road temporarily",
+   "summary_en": "Hezbollah sources told the BBC that the group has decided temporarily not to stage actions or block the airport road over the coming days. The sources attributed the move to the presence of infiltrators whose actions contradicted the group's objectives.",
+   "body_en": [
+    "The decision comes as Hezbollah supporters continued street demonstrations for a sixth consecutive day, blocking roads near the government headquarters in Beirut while clashes with security forces broke out in Baalbek and Hermel. Sheikh Abbas al-Haraka, a Hezbollah official in Burj al-Barajneh, announced the reopening of the airport road, where local municipal workers began clearing debris following days of closures.",
+    "In response to the unrest, Lebanon's interior minister banned the sale of fireworks after protesters directed them at the military and security personnel. Meanwhile, President Joseph Aoun called on all parties to act responsibly and avoid compromising state security, emphasizing that the right to protest must not be used to provoke institutions."
+   ],
+   "title_fa": "منابعی در حزب‌الله به بی‌بی‌سی: تصمیم گرفتیم موقتاً هیچ اقدامی در جاده فرودگاه سازماندهی نکنیم",
+   "summary_fa": "منابعی در حزب‌الله به بی‌بی‌سی گفتند که این گروه تصمیمی موقت برای خودداری از سازماندهی هرگونه اقدام یا مسدود کردن جاده فرودگاه در روزهای آینده اتخاذ کرده است. این منابع دلیل این اقدام را حضور افراد نفوذی عنوان کردند که رفتارهایشان مغایر با اهداف حزب‌الله بوده است.",
+   "body_fa": [
+    "این تصمیم در حالی اتخاذ شده است که هواداران حزب‌الله برای ششمین روز متوالی دست به تظاهرات خیابانی زده و جاده‌های نزدیک به مقر نخست‌وزیری در بیروت را مسدود کردند، و در بعلبک و هرمل نیز درگیری‌هایی با نیروهای امنیتی رخ داد. شیخ عباس الحرکه، از مسئولان حزب‌الله در برج البراجنه، از بازگشایی مسیر فرودگاه خبر داد و شهرداری محلی پس از روزها مسدود بودن این جاده، آواربرداری آن را آغاز کرد.",
+    "در واکنش به این ناآرامی‌ها، وزیر کشور لبنان فروش ترقه و مواد آتش‌بازی را به دلیل استفاده از آن‌ها علیه ارتش و نیروهای امنیتی ممنوع کرد. از سوی دیگر، ژوزف عون، رئیس‌جمهور لبنان، از همگان خواست مسئولیت‌پذیر باشند و از به خطر انداختن امنیت کشور پرهیز کنند، و تأکید کرد که حق اعتراض نباید به ابزاری برای تحریک نهادهای دولتی بدل شود."
+   ],
+   "title_ar": "مصادر في حزب الله لبي بي سي: اتخذنا قراراً بعدم تنظيم أي تحركات على طريق المطار مؤقتاً",
+   "summary_ar": "أفادت مصادر في حزب الله لـ بي بي سي بأن الحزب قرر الامتناع مؤقتاً عن تنظيم أي تحركات أو قطع لطريق المطار خلال الأيام المقبلة. وأرجعت المصادر الخطوة إلى مشاركة مندسين قاموا بتصرفات تخالف أهداف الحزب.",
+   "body_ar": [
+    "يأتي هذا القرار تزامناً مع استمرار تظاهرات أنصار الحزب لليوم السادس على التوالي، حيث قطعوا طرقاً قرب مقر مجلس الوزراء في بيروت وشهدت مناطق في بعلبك والهرمل مواجهات مع القوى الأمنية. وأعلن مسؤول قطاع برج البراجنة في الحزب، الشيخ عباس الحركة، فتح طريق المطار، حيث باشرت بلدية محلية إزالة الردم بعد إغلاقه لأيام.",
+    "وفي سياق متصل، حظر وزير الداخلية اللبناني بيع المفرقعات النارية عقب استخدامها ضد الجيش وقوى الأمن، بينما دعا الرئيس جوزاف عون إلى ضبط النفس وعدم المساس بأمن الدولة ومؤسساتها، مشدداً على أن التعبير عن الرأي لا يجب أن يتحول إلى استفزاز."
+   ]
+  },
+  {
+   "id": "46a680b41e65",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
+   "date": "2026-12-06T16:59:16Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "score": 7,
+   "title": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+   "title_en": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+   "summary_en": "Saudi Arabia stated that it seeks to help Iran become a partner for international peace and security, but emphasized this requires Tehran to demonstrate change through concrete action rather than words.",
+   "body_en": [
+    "Manal Radwan, an adviser and special envoy to the Saudi foreign minister, said Tehran must alter the perception that it poses a threat to the region through actions. She added that Riyadh is prepared to work closely with Iran, but cautioned that a partnership is not possible if Tehran continues denying facts and approving hostile measures against Saudi Arabia."
+   ],
+   "title_fa": "عربستان سعودی خواهان مشارکت با ایران است اما خواستار عمل و «نه فقط حرف» شد",
+   "summary_fa": "عربستان سعودی اعلام کرد خواهان کمک به ایران برای تبدیل شدن به شریکی برای صلح و امنیت بین‌المللی است، اما تأکید کرد که این امر مستلزم نشان دادن تغییر از سوی تهران از طریق اقدامات عملی و نه صرفاً گفتار است.",
+   "body_fa": [
+    "منال رضوان، مشاور و فرستاده ویژه وزیر امور خارجه عربستان سعودی، گفت تهران باید با عمل خود این ذهنیت را که منبع تهدیدی برای منطقه است تغییر دهد. او افزود که ریاض آماده همکاری نزدیک با ایران است، اما هشدار داد که در صورت تداوم انکار حقایق و تأیید اقدامات خصمانه علیه عربستان از سوی تهران، ایجاد این شراکت امکان‌پذیر نخواهد بود."
+   ],
+   "title_ar": "السعودية تسعى للشراكة مع إيران لكنها تطالب بأفعال و\"ليس مجرد أقوال\"",
+   "summary_ar": "أعلنت السعودية أنها تريد مساعدة إيران لتصبح شريكاً للأمن والسلام الدوليين، لكنها شددت على أن ذلك يتطلب من طهران إثبات التغيير عبر الأفعال الملموسة لا الأقوال فقط.",
+   "body_ar": [
+    "وقالت منال رضوان، المستشارة والمبعوثة الخاصة لوزير الخارجية السعودي، إنه يجب على طهران تغيير النظرة إليها كمصدر تهديد للمنطقة من خلال الأفعال. وأضافت أن الرياض ستعمل عن كثب مع إيران، لكنها حذرت من أن الشراكة لن تكون ممكنة إذا استمرت طهران في إنكار الحقائق وإجازة الأعمال العدائية ضد السعودية."
+   ]
+  },
+  {
+   "id": "b499888100a3",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-yemens-sanaa-injure-three-people-houthi-media",
+   "date": "2026-12-06T16:45:26Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Air strikes on Yemen's Sanaa injure three people, Houthi media report",
+   "title_en": "Air strikes on Yemen's Sanaa injure three people, Houthi media report",
+   "summary_en": "Houthi-affiliated media reported that air strikes injured three people in the al-Sabeen district of Yemen's capital, Sanaa.",
+   "body_en": [
+    "The Houthi-controlled capital was hit by multiple air raids throughout the day. These included four strikes in the district of Bani Hashish and three in the Bani al-Harith district."
+   ],
+   "title_fa": "رسانه‌های حوثی: حملات هوایی به صنعا در یمن سه زخمی بر جای گذاشت",
+   "summary_fa": "رسانه‌های وابسته به حوثی‌ها گزارش دادند که حملات هوایی در منطقه السبعین شهر صنعا، پایتخت یمن، سه زخمی بر جای گذاشته است.",
+   "body_fa": [
+    "پایتخت تحت کنترل حوثی‌ها در طول روز هدف چندین حمله هوایی قرار گرفت. این حملات شامل چهار حمله در منطقه بنی حشیش و سه حمله در منطقه بنی الحارث بوده است."
+   ],
+   "title_ar": "إعلام الحوثيين: غارات جوية على صنعاء في اليمن تسفر عن إصابة ثلاثة أشخاص",
+   "summary_ar": "أفادت وسائل إعلام تابعة للحوثيين بأن غارات جوية أسفرت عن إصابة ثلاثة أشخاص في مديرية السبعين بالعاصمة اليمنية صنعاء.",
+   "body_ar": [
+    "واستهدفت ضربات جوية متعددة العاصمة الخاضعة لسيطرة الحوثيين على مدار اليوم، شملت أربع غارات على مديرية بني حشيش وثلاث غارات أخرى على مديرية بني الحارث."
+   ]
+  },
+  {
+   "id": "c86fa6aa8c6d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+   "date": "2026-12-06T16:35:09Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "score": 8,
+   "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "title_en": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "summary_en": "Qatar's prime minister said that maintaining a partnership with the United States cannot serve as a justification for Iranian attacks.",
+   "body_en": [
+    "Speaking at the Doha Forum, Sheikh Mohammed bin Abdulrahman Al Thani, who serves as both prime minister and foreign minister of Qatar, stated that having a partnership with the US cannot justify attacks by Iran."
+   ],
+   "title_fa": "نخست‌وزیر قطر: داشتن شراکت با آمریکا نمی‌تواند حملات ایران را توجیه کند",
+   "summary_fa": "نخست‌وزیر قطر اعلام کرد که داشتن شراکت با ایالات متحده نمی‌تواند توجیه‌کننده حملات ایران باشد.",
+   "body_fa": [
+    "شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر، در جریان سخنرانی خود در مجمع دوحه تأکید کرد که شراکت با آمریکا مجوزی برای حملات ایران به شمار نمی‌رود."
+   ],
+   "title_ar": "رئيس وزراء قطر: الشراكة مع أمريكا لا تبرر الهجمات الإيرانية",
+   "summary_ar": "قال رئيس وزراء قطر إن وجود شراكة مع الولايات المتحدة لا يمكن أن يبرر الهجمات الإيرانية.",
+   "body_ar": [
+    "وأوضح الشيخ محمد بن عبد الرحمن آل ثاني، رئيس مجلس الوزراء وزير الخارجية القطري، خلال منتدى الدوحة، أن امتلاك شراكة مع الولايات المتحدة لا يمكن أن يتخذ مبرراً للهجمات التي تشنها إيران."
+   ]
+  },
+  {
+   "id": "4e65db4b1216",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+   "date": "2026-12-06T15:49:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "title_en": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "summary_en": "Iranian Foreign Minister Abbas Araghchi stated that the region cannot endure in a condition of neither war nor peace, calling for a new collective security framework.",
+   "body_en": [
+    "In remarks to Al Jazeera, Araghchi affirmed that negotiations are the only path forward, while noting an ongoing absence of trust between the sides. His comments come as direct missile and drone exchanges in the conflict between the United States, Israel, and Iran have decreased without any formal political agreement advancing toward peace."
+   ],
+   "title_fa": "وزیر امور خارجه ایران: محاصره و تحریم‌ها بهایی است که برای حاکمیت خود می‌پردازیم",
+   "summary_fa": "عباس عراقچی، وزیر امور خارجه ایران، اظهار داشت که منطقه نمی‌تواند در وضعیت نه جنگ و نه صلح باقی بماند و خواستار ایجاد چارچوب جدیدی برای امنیت جمعی شد.",
+   "body_fa": [
+    "عراقچی در گفتگو با الجزیره تأکید کرد که راهکار مذاکره تنها مسیر رو به جلو است، هرچند که همچنان فقدان اعتماد میان طرف‌ها وجود دارد. این اظهارات در شرایطی مطرح می‌شود که حملات مستقیم موشکی و پهپادی در درگیری میان ایالات متحده، اسرائیل و ایران کاهش یافته، اما هیچ توافق سیاسی برای هدایت رسمی طرف‌ها به سمت صلح وجود ندارد."
+   ],
+   "title_ar": "وزير خارجية إيران: الحصار والعقوبات ثمن ندفعه مقابل سيادتنا",
+   "summary_ar": "صرح وزير الخارجية الإيراني عباس عراقجي بأن المنطقة لا يمكن أن تستمر في حالة اللا حرب واللا سلم، داعياً إلى تبني ترتيبات جديدة للأمن الجماعي.",
+   "body_ar": [
+    "وأكد عراقجي في تصريحات للجزيرة أن الحل التفاوضي هو المسار الوحيد للمضي قدماً، مشيراً في الوقت ذاته إلى غياب الثقة بين الأطراف. وتأتي تصريحاته في ظل تراجع الهجمات المباشرة بالصواريخ والطائرات المسيرة في الصراع بين الولايات المتحدة وإسرائيل وإيران، وذلك دون التوصل إلى اتفاق سياسي يقود الأطراف رسمياً نحو السلام."
+   ]
+  },
+  {
+   "id": "98c10a8339ef",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+   "date": "2026-12-06T15:40:50Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "title_en": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "summary_en": "Gulf mediators have called on US Democrats to ensure their opposition to the Iran war does not signal to Tehran that political rifts in Washington are weakening pressure to reach a diplomatic settlement.",
+   "body_en": [
+    "The warning follows threats from congressional Democrats to cut funding for the conflict, including the naval blockade in the Strait of Hormuz that has halted Iranian oil shipments. While CIA Director John Ratcliffe projected the blockade would completely eliminate Iran's oil revenues by late 2026 and push leaders to yield to US demands, mediators caution that defunding efforts could remove Tehran's incentives to compromise and provoke further escalation.",
+    "Efforts to negotiate an interim agreement face considerable hurdles after previous proposals fell apart, with recent closed-door discussions in Doha yielding little headway. Regional tensions were also highlighted during the talks when Saudi Arabia's representative cautioned Iran that bilateral ties cannot advance if Tehran persists in justifying actions deemed illegitimate by the international community."
+   ],
+   "title_fa": "میانجی‌گران خلیج فارس از دموکرات‌های آمریکا خواستند نگذارند ایران احساس کند فشارها در حال کاهش است",
+   "summary_fa": "میانجی‌گران خلیج فارس از دموکرات‌های آمریکا خواسته‌اند مخالفت خود را با جنگ ایران به‌گونه‌ای ابراز نکنند که تهران تصور کند اختلافات سیاسی داخلی در واشنگتن فشارها برای دستیابی به یک توافق دیپلماتیک را کاهش می‌دهد.",
+   "body_fa": [
+    "این هشدار پس از آن مطرح می‌شود که دموکرات‌های کنگره تهدید کرده‌اند بودجه این جنگ، از جمله تأمین مالی محاصره دریایی در تنگه هرمز را که مانع از صادرات نفت ایران شده است، قطع خواهند کرد. در حالی که جان رتکلیف، رئیس سیا، پیش‌بینی کرده این محاصره تا پایان سال ۲۰۲۶ درآمدهای نفتی تهران را به صفر می‌رساند و آن را به پذیرش شروط واشنگتن سوق می‌دهد، میانجی‌گران نگران‌اند توقف کمک‌های مالی انگیزه ایران برای امتیازدهی را از میان ببرد و به تشدید درگیری‌ها بینجامد.",
+    "تلاش‌ها برای دستیابی به یک توافق موقت پس از کنار رفتن طرح‌های پیشین با موانع جدی روبه‌روست و مذاکرات پشت پرده اخیر در دوحه نیز پیشرفت اندکی داشته است. در جریان این نشست‌ها، منال رضوان، مقام وزارت خارجه عربستان سعودی، به معاون وزیر امور خارجه ایران هشدار داد در صورت تداوم توجیه اقداماتی که جامعه جهانی غیرقانونی می‌داند و تضعیف نهادهای دولتی در منطقه، ریاض نمی‌تواند به شراکت با تهران ادامه دهد."
+   ],
+   "title_ar": "وسطاء خليجيون يحثون الديمقراطيين الأمريكيين على عدم إعطاء إيران انطباعا بتراجع الضغوط",
+   "summary_ar": "دعا وسطاء خليجيون الديمقراطيين في الولايات المتحدة إلى تجنب معارضة حرب إيران بطريقة توحي لطهران بأن الخلافات السياسية في واشنطن تخفف الضغوط الرامية للتوصل إلى تسوية دبلوماسية.",
+   "body_ar": [
+    "جاء هذا التحذير عقب تهديدات وجهها ديمقراطيون في الكونغرس بوقف تمويل الحرب، بما في ذلك التمويل المخصص للحصار البحري في مضيق هرمز الذي يعطل صادرات النفط الإيرانية. ورغم توقع مدير وكالة المخابرات المركزية جون راتكليف أن يؤدي الحصار إلى تصفير عوائد إيران النفطية بنهاية عام 2026 ودفع قادتها للقبول بمطالب واشنطن، يرى الوسطاء أن قطع التمويل قد يقوض فرص تقديم طهران للتنازلات المطلوبة ويدفعها نحو التصعيد.",
+    "وتواجه مساعي إبرام اتفاق مرحلي صعوبات ملحوظة بعد تعثر المقترحات السابقة، حيث لم تسفر محادثات الدوحة المغلقة إلا عن تقدم طفيف. وبرزت التوترات الإقليمية خلال اللقاءات بعدما أبلغت ممثلة الخارجية السعودية نظيرها الإيراني بأن الرياض لا يمكنها مواصلة الشراكة مع طهران في حال استمرارها في تبرير ممارسات يراها المجتمع الدولي غير شرعية وزعزعة الاستقرار في المنطقة."
+   ]
+  },
+  {
+   "id": "b50ecba8efdc",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm3rg3ld1e2zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T15:34:29Z",
+   "countries": [
+    "AFG",
+    "QAT"
+   ],
+   "score": 7,
+   "title": "حقوق زنان، حکومت فراگیر و مبارزه با تروریسم؛ محورهای نشست دوحه درباره افغانستان",
+   "title_en": "Women's rights, inclusive government, and combating terrorism: the focus of the Doha meeting on Afghanistan",
+   "summary_en": "A two-day international conference on Afghanistan has commenced in Doha, chaired by UN Under-Secretary-General Rosemary DiCarlo and attended by special envoys from 30 nations and international bodies.",
+   "body_en": [
+    "The meeting represents the fourth session of the Doha process, focusing on inclusive governance, counter-terrorism, anti-narcotics efforts, and human rights, especially those of women and girls. A source informed the BBC that a delegation from the Afghan embassy was invited to represent the Taliban government, though official confirmation has not been provided.",
+    "During the proceedings, Pakistan's special envoy, Mohammad Sadiq, expressed support for the dialogue while faulting Afghan authorities for failing to meet their obligations. He pointed to heightened curbs on women, an absence of political inclusivity, and the presence of safe havens for multiple terrorist groups in Afghanistan."
+   ],
+   "title_fa": "حقوق زنان، حکومت فراگیر و مبارزه با تروریسم؛ محورهای نشست دوحه درباره افغانستان",
+   "summary_fa": "یک نشست بین‌المللی دو روزه درباره افغانستان با حضور نمایندگان ویژه ۳۰ کشور و سازمان بین‌المللی و به ریاست رزماری دی‌کارلو، معاون دبیرکل سازمان ملل متحد، در دوحه آغاز شده است.",
+   "body_fa": [
+    "این نشست چهارمین دور از مذاکرات «روند دوحه» به شمار می‌رود که محورهای اصلی آن را موضوعاتی چون حکومت فراگیر، مبارزه با تروریسم و مواد مخدر و رعایت حقوق بشر به ویژه حقوق زنان و دختران تشکیل می‌دهد. هرچند دعوت رسمی از حکومت طالبان به صورت علنی تأیید نشده، منبعی به بی‌بی‌سی گفته است که هیئتی از سفارت افغانستان در این گردهمایی حضور دارد.",
+    "محمد صادق، نماینده ویژه پاکستان برای افغانستان، ضمن حمایت از تعامل در چارچوب این روند، اعلام کرد که مقامات افغان به تعهدات خود عمل نکرده‌اند. او بر تشدید محدودیت‌ها علیه زنان و دختران، عدم پیشرفت در ایجاد حکومت فراگیر و ایجاد پناهگاه‌های امن برای سازمان‌های تروریستی در افغانستان تأکید کرد."
+   ],
+   "title_ar": "حقوق المرأة، الحكومة الشاملة ومكافحة الإرهاب: محاور اجتماع الدوحة بشأن أفغانستان",
+   "summary_ar": "انطلق في الدوحة اجتماع دولي يستمر يومين بشأن أفغانستان، برئاسة روزماري ديكارلو، وكيلة الأمين العام للأمم المتحدة، وبمشاركة مبعوثين خاصين من 30 دولة ومنظمة دولية.",
+   "body_ar": [
+    "يمثل هذا المؤتمر الجولة الرابعة من مسار الدوحة، ويركز على بحث تشكيل حكومة شاملة، ومكافحة الإرهاب والمخدرات، والالتزام بحقوق الإنسان ولا سيما حقوق النساء والفتيات. وعلى الرغم من عدم الإعلان رسمياً عن دعوة حكومة طالبان، أفاد مصدر لبي بي سي بمشاركة وفد من السفارة الأفغانية في المحادثات.",
+    "من جانبه، أعلن المبعوث الباكستاني الخاص، محمد صادق، تأييد بلاده للحوار عبر مسار الدوحة، لكنه انتقد عدم وفاء السلطات الأفغانية بتعهداتها. وأشار الدبلوماسي الباكستاني إلى تشديد القيود المفروضة على النساء، وغياب أي تقدم نحو تشكيل حكومة شاملة، وتحول البلاد إلى ملاذ آمن للعديد من التنظيمات الإرهابية."
+   ]
+  },
+  {
+   "id": "0d7d47d01c5e",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-set-approve-1bn-arms-exports-israel-2026-five-times-last-years",
+   "date": "2026-12-06T13:33:19Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
+   "title_en": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
+   "summary_en": "Official government statistics reveal that Germany is projected to approve one billion euros in arms exports to Israel by the end of the year, a fivefold rise compared with the previous year.",
+   "body_en": [
+    "The surge is largely driven by a major agreement for a nuclear-capable Dolphin-class submarine, alongside export licences for ammunition, explosive materials, surveillance systems, firearms, aircraft, and naval and ground vehicles. The details surfaced through a parliamentary question tabled by Germany's Die Linke party.",
+    "The approvals come as Germany, Israel's second-biggest weapons supplier after the United States, faces accusations of complicity in genocide at the International Court of Justice in a case brought by Nicaragua. Die Linke's international affairs spokesperson criticised the continuing weapons sales as a scandal given the human rights violations and ongoing war crimes in Gaza."
+   ],
+   "title_fa": "آلمان در آستانه تصویب یک میلیارد دلار صادرات تسلیحات به اسرائیل در سال ۲۰۲۶، پنج برابر رقم سال گذشته",
+   "summary_fa": "آمارهای رسمی دولت آلمان نشان می‌دهد که این کشور در آستانه تصویب یک میلیارد یورو صادرات تسلیحاتی به اسرائیل تا پایان سال است که رشدی پنج برابری را نسبت به سال پیش نشان می‌دهد.",
+   "body_fa": [
+    "این جهش عمدتاً ناشی از قراردادی بزرگ برای ساخت یک زیردریایی کلاس دلفین با قابلیت حمل کلاهک هسته‌ای است. افزون بر این، مجوزهایی برای صادرات سلاح، مهمات، مواد منفجره، سامانه‌های نظارتی، خودروها، شناورها و هواگردها صادر شده است؛ اطلاعاتی که در پی پرسش پارلمانی حزب چپ آلمان (دی لینکه) علنی شد.",
+    "تصویب این محموله‌ها در حالی صورت می‌گیرد که آلمان، دومین تأمین‌کننده تسلیحات اسرائیل پس از ایالات متحده، به دنبال شکایت نیکاراگوئه در دیوان بین‌المللی دادگستری با اتهام همدستی در نسل‌کشی در غزه روبه‌رو است. سخنگوی امور بین‌الملل حزب دی لینکه تداوم این صادرات را با توجه به نقض گسترده حقوق بشر و جنایات جنگی در غزه یک رسوایی خواند."
+   ],
+   "title_ar": "ألمانيا بصدد الموافقة على صادرات أسلحة لإسرائيل بقيمة مليار دولار في 2026، خمسة أضعاف إجمالي العام الماضي",
+   "summary_ar": "كشفت إحصاءات حكومية أن ألمانيا تتجه للموافقة على صادرات أسلحة إلى إسرائيل بقيمة مليار يورو بحلول نهاية العام، وهو ما يعادل خمسة أضعاف مبيعات العام السابق.",
+   "body_ar": [
+    "يأتي هذا الارتفاع مدفوعاً بصفقة كبرى تشمل غواصة من فئة «دولفين» قادرة على حمل رؤوس نووية، إلى جانب تراخيص لتصدير بنادق وذخائر ومعدات متفجرة وأجهزة مراقبة وطائرات ومركبات وسفن حربية. وقد كُشف عن هذه الأرقام عقب مساءلة برلمانية قدمها حزب «دي لينكه» (اليسار) الألماني.",
+    "وتتزامن هذه الموافقات مع مواجهة ألمانيا، ثاني أكبر مورد للأسلحة إلى إسرائيل بعد الولايات المتحدة، دعوى أمام محكمة العدل الدولية رفعتها نيكاراغوا وتتهمها فيها بالتواطؤ في الإبادة الجماعية بغزة. ووصفت المتحدثة باسم الشؤون الدولية في حزب اليسار استمرار التصدير بالفضيحة في ظل الانتهاكات الجسيمة وجرائم الحرب المتواصلة في القطاع."
+   ]
+  },
+  {
+   "id": "e53bdab828ac",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-uaes-khor-fakkan-ukmto",
+   "date": "2026-12-06T12:45:30Z",
+   "countries": [
+    "ARE"
+   ],
+   "score": 8,
+   "title": "Tanker struck off UAE's Khor Fakkan: UKMTO",
+   "title_en": "Tanker struck off UAE's Khor Fakkan: UKMTO",
+   "summary_en": "A tanker anchored off the coast of Khor Fakkan in the United Arab Emirates was struck by an unknown projectile, according to the United Kingdom Maritime Trade Operations (UKMTO).",
+   "body_en": [
+    "The UK-backed maritime monitor reported that the vessel was hit while anchored 13 nautical miles (24 kilometres) off Khor Fakkan. All members of the crew were accounted for and confirmed to be safe."
+   ],
+   "title_fa": "یو‌کی‌ام‌تی‌او: یک نفتکش در نزدیکی خورفکان امارات هدف قرار گرفت",
+   "summary_fa": "به گزارش عملیات تجارت دریایی بریتانیا (یو‌کی‌ام‌تی‌او)، یک نفتکش لنگرانداخته در سواحل خورفکان در امارات متحده عربی مورد اصابت یک پرتابه ناشناس قرار گرفته است.",
+   "body_fa": [
+    "این نهاد ناظر بر دریانوردی وابسته به بریتانیا گزارش داد که این کشتی در فاصله ۱۳ مایل دریایی (۲۴ کیلومتری) از خورفکان لنگر انداخته بود که هدف قرار گرفت. تمامی خدمه کشتی سالم هستند و وضعیت آن‌ها مشخص شده است."
+   ],
+   "title_ar": "استهداف ناقلة قبالة خورفكان الإماراتية وفقاً لهيئة التجارة البحرية البريطانية",
+   "summary_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية بأن مقذوفاً مجهولاً أصاب ناقلة كانت راسية قبالة سواحل خورفكان في دولة الإمارات.",
+   "body_ar": [
+    "وذكرت الهيئة المعنية برصد حركة الملاحة البحرية والمدعومة من الحكومة البريطانية أن السفينة استُهدفت بينما كانت راسية على بعد 13 ميلاً بحرياً (24 كيلومتراً) قبالة خورفكان، مؤكدة سلامة جميع أفراد الطاقم وتحديد مكانهم."
+   ]
+  },
+  {
+   "id": "1c7ff8ad5ce8",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049430/bangladesh-eager-for-india-talks-as-ganges-water-treaty-nears-expiry",
+   "date": "2026-12-06T12:32:11Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "score": 6,
+   "title": "Bangladesh 'eager' for India talks as Ganges water treaty nears expiry",
+   "title_en": "Bangladesh 'eager' for India talks as Ganges water treaty nears expiry",
+   "summary_en": "Bangladesh announced it is eagerly awaiting discussions with India regarding the renewal of a crucial 30-year Ganges water-sharing treaty before it expires on December 12.",
+   "body_en": [
+    "The 1996 agreement regulates dry-season water flow at India's Farakka Barrage before crossing into Bangladesh, where it supports irrigation and fisheries. Officials in Dhaka, including Prime Minister's adviser Rashed Al Mahmud Titumir and Junior Foreign Minister Humaiun Kobir, expressed hope for formal diplomatic talks, stating that previous diplomatic approaches have not yet produced formal discussions.",
+    "While India contends that water-sharing matters must be handled through the bilateral Joint Rivers Commission, Bangladesh views the commission as a consultative body rather than a forum for binding diplomatic treaties. Diplomatic ties between the neighbours have also grown strained since former Bangladeshi leader Sheikh Hasina fled to India following a 2024 uprising."
+   ],
+   "title_fa": "«اشتیاق» بنگلادش برای مذاکره با هند در آستانه انقضای معاهده آب گنگ",
+   "summary_fa": "بنگلادش اعلام کرد که در آستانه انقضای معاهده حیاتی ۳۰ ساله تقسیم آب رود گنگ در ۱۲ دسامبر، مشتاقانه در انتظار آغاز گفتگوها با هند در این باره است.",
+   "body_fa": [
+    "معاهده سال ۱۹۹۶ سهمیه آب فصل خشک را در سد فاراکا در هند پیش از ورود جریان آب به بنگلادش، جایی که برای کشاورزی و شیلات حیاتی است، تنظیم می‌کند. مقامات داکا، از جمله راشد المحمود تیتومیر، مشاور نخست‌وزیر، و همایون کبیر، معاون وزیر امور خارجه، ابراز امیدواری کردند که مذاکرات دیپلماتیک رسمی آغاز شود و گفتند که تلاش‌های دیپلماتیک پیشین هنوز به مذاکره رسمی منجر نشده است.",
+    "در حالی که هند تأکید دارد مسائل مربوط به تقسیم آب باید صرفاً از طریق کمیسیون مشترک رودخانه‌ها پیگیری شود، بنگلادش این کمیسیون را فاقد صلاحیت تصویب توافقنامه‌های الزام‌آور دیپلماتیک می‌داند. روابط دوجانبه همچنین از زمان فرار شیخ حسینه، نخست‌وزیر سابق بنگلادش، به هند پس از خیزش سال ۲۰۲۴ دچار تیرگی شده است."
+   ],
+   "title_ar": "بنغلاديش تترقب محادثات مع الهند مع اقتراب انتهاء معاهدة مياه الغانج",
+   "summary_ar": "أعلنت بنغلاديش أنها تنتظر بفارغ الصبر بدء محادثات مع الهند بشأن تجديد معاهدة حيوية مدتها 30 عاماً لتقاسم مياه نهر الغانج قبل انتهاء سريانها في 12 ديسمبر.",
+   "body_ar": [
+    "وتنظم اتفاقية عام 1996 تقاسم المياه خلال موسم الجفاف عند سد فاراكا في الهند قبل تدفقها إلى بنغلاديش، حيث تعتمد عليها الزراعة ومصايد الأسماك. وأعرب مسؤولون في دكا، بمن فيهم راشد المحمود تيتومير، مستشار رئيس الوزراء، ونائب وزير الخارجية همايون كبير، عن أملهم في إجراء محادثات دبلوماسية رسمية، مشيرين إلى أن المساعي الدبلوماسية السابقة لم تسفر بعد عن بدء مفاوضات رسمية.",
+    "وفي حين تؤكد الهند أن المحادثات يجب أن تتم حصراً عبر اللجنة المشتركة للأنهار، ترى بنغلاديش أن اللجنة لا تملك صلاحية إبرام اتفاقات ملزمة قانوناً. وتشهد العلاقات بين البلدين توتراً منذ فرار رئيسة وزراء بنغلاديش السابقة شيخ حسينة إلى الهند بعد انتفاضة عام 2024."
+   ]
+  },
+  {
+   "id": "757d2a3fed7d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+   "date": "2026-12-06T12:19:57Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "score": 6,
+   "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "title_en": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "summary_en": "A Reuters investigation reported that attackers targeting commercial tankers off Oman's Musandam Peninsula are using swarms of smugglers' speedboats as cover to fire projectiles and attach explosives to vessels near the Strait of Hormuz.",
+   "body_en": [
+    "Incidents in the waters off Musandam rose sharply from 16 in the war's first 224 days to 21 attacks over a 50-day period following an October 11 strike, according to maritime security tracking. The attacks have focused on the southern channel near the Omani port of Khasab, a route promoted by the US Navy after a ceasefire collapsed in July, where heavy cross-strait small-boat smuggling to Iran has operated for centuries.",
+    "Iran has denied carrying out direct attacks, with the Islamic Revolutionary Guard Corps claiming instead that multiple non-compliant tankers hit naval mines. However, military analysts and shipping experts cited by Reuters and Al Jazeera noted there is no evidence of mine damage, suggesting Iranian forces are concealing attack craft among local smuggling traffic to challenge US naval escorting and maintain pressure on shipping."
+   ],
+   "title_fa": "آیا ایران از قاچاقچیان خلیج‌های کوچک عمان به عنوان پوششی برای حمله به کشتی‌ها در هرمز استفاده می‌کند؟",
+   "summary_fa": "بر اساس تحقیق خبرگزاری رویترز، مهاجمانی که نفتکش‌های تجاری را در نزدیکی شبه‌جزیره مسندم عمان هدف قرار می‌دهند، از ازدحام قایق‌های تندروی قاچاقچیان به عنوان پوششی برای شلیک موشک و نصب مواد منفجره بر بدنه کشتی‌ها در نزدیکی تنگه هرمز استفاده می‌کنند.",
+   "body_fa": [
+    "طبق ارزیابی کارشناسان امنیت دریایی، حوادث در آب‌های اطراف مسندم پس از حمله ۱۱ اکتبر به شدت افزایش یافت و از ۱۶ حمله در ۲۲۴ روز نخست درگیری به ۲۱ مورد طی ۵۰ روز رسید. این حملات بر مسیر جنوبی نزدیک بندر خصب متمرکز بوده است؛ مسیری که پس از فروپاشی آتش‌بس در ماه ژوئیه از سوی نیروی دریایی آمریکا هدایت می‌شد و همواره شاهد رفت‌وآمد گسترده قایق‌های کوچک حامل کالاهای قاچاق به مقصد ایران بوده است.",
+    "ایران این حملات را بر عهده نگرفته و سپاه پاسداران ادعا کرده که چندین نفتکش متخلف با مین‌های دریایی برخورد کرده‌اند. با این حال، تحلیلگران نظامی به نقل از رویترز و الجزیره اظهار داشتند که هیچ مدرکی دال بر خسارت ناشی از مین وجود ندارد و نشانه‌ها حاکی از پنهان شدن شناورهای تهاجمی ایران میان قایق‌های قاچاقچیان برای به چالش کشیدن ناوبری تحت هدایت آمریکا است."
+   ],
+   "title_ar": "هل تستغل إيران مهربي الخلجان في عُمان كغطاء لشن هجمات على السفن في هرمز؟",
+   "summary_ar": "أفاد تحقيق لوكالة رويترز بأن مهاجمين يستهدفون ناقلات النفط قبالة شبه جزيرة مسندم العُمانية يتسترون وسط زوارق المهربين السريعة لإطلاق مقذوفات وتثبيت متفجرات على السفن قرب مضيق هرمز.",
+   "body_ar": [
+    "وارتفعت الهجمات قبالة سواحل مسندم من 16 حادثاً خلال أول 224 يوماً من الحرب إلى 21 هجوماً خلال 50 يوماً تلت هجوم 11 أكتوبر، وفقاً لبيانات أمن الملاحة البحرية. وركزت هذه العمليات على الممر الجنوبي القريب من ميناء خصب، وهو المسار الذي وجهت البحرية الأمريكية السفن إليه بعد انهيار وقف إطلاق النار في يوليو، وحيث تنشط حركة زوارق التهريب نحو إيران منذ عقود.",
+    "ونفت إيران مسؤوليتها المباشرة عن تلك الهجمات، إذ زعم الحرس الثوري الإيراني أن الناقلات المخالفة اصطدمت بألغام بحرية. غير أن خبراء عسكريين استشهدت بهم رويترز والجزيرة أكدوا عدم وجود أدلة على أضرار ناجمة عن ألغام، مشيرين إلى أن القوات الإيرانية تتخفى وسط زوارق التهريب لمواجهة المرافقة البحرية الأمريكية والضغط على مسارات الشحن."
+   ]
+  },
+  {
+   "id": "9e246c5d3788",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cjdx1wgz057zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T08:23:24Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "score": 8,
+   "title": "مجتبی خامنه‌ای و بازآرایی ساختار قدرت؛ مقابله با نفوذ اسرائیل یا مهار اعتراض‌ها؟",
+   "title_en": "Mojtaba Khamenei and the restructuring of power: Countering Israeli infiltration or containing protests?",
+   "summary_en": "Iranian authorities are overhauling the country's security and intelligence architecture following major security breaches, conflicts, domestic unrest, and the death of Ali Khamenei.",
+   "body_en": [
+    "A key element of this restructuring is a parliamentary bill to reform the Ministry of Intelligence, which establishes an independent internal protection organisation headed under the supreme leader's supervision and removes the requirement that the minister be a cleric. The broader reorganisation also encompasses the Supreme National Security Council, the Basij, and the previously established National Defence Council.",
+    "The moves follow Israeli intelligence breaches that led to the deaths of nuclear scientists, commanders, and senior figures during recent conflicts. While parallel structures between the Ministry of Intelligence and the IRGC Intelligence Organization are set to remain, the supreme leader's office will exert more direct coordination over intelligence agencies through an expanded intelligence coordination council."
+   ],
+   "title_fa": "مجتبی خامنه‌ای و بازآرایی ساختار قدرت؛ مقابله با نفوذ اسرائیل یا مهار اعتراض‌ها؟",
+   "summary_fa": "در پی رخنه‌های امنیتی، وقوع دو جنگ پیاپی، اعتراض‌های سراسری و درگذشت علی خامنه‌ای، رهبران جمهوری اسلامی در حال بازنگری در ساختار امنیتی و اطلاعاتی کشور هستند.",
+   "body_fa": [
+    "یکی از محورهای اصلی این بازنگری، طرح اصلاح قانون وزارت اطلاعات در مجلس است که معاونت حفاظت این نهاد را به سازمانی مستقل زیر نظر مستقیم رهبر ارتقا می‌دهد و شرط اجتهاد را برای تصدی وزارت حذف می‌کند. این تغییرات علاوه بر دستگاه‌های اطلاعاتی، بازآرایی ساختار شورای عالی امنیت ملی، بسیج و ادغام پیش‌بینی‌شده ستاد کل نیروهای مسلح و قرارگاه مرکزی خاتم‌الانبیا را نیز در بر می‌گیرد.",
+    "این اقدامات پس از کشته شدن فرماندهان و دانشمندان هسته‌ای در اثر نفوذ اطلاعاتی اسرائیل صورت می‌گیرد. به گفته کارشناسان، اگرچه ساختار جداگانه و رقابت سنتی میان وزارت اطلاعات و سازمان اطلاعات سپاه پابرجا خواهد ماند، نهاد رهبری از طریق شورای هماهنگی اطلاعات نقش مستقیم‌تری در هدایت و نظارت بر این دستگاه‌ها ایفا خواهد کرد."
+   ],
+   "title_ar": "مجتبى خامنئي وإعادة هيكلة السلطة؛ مواجهة الاختراق الإسرائيلي أم احتواء الاحتجاجات؟",
+   "summary_ar": "تعمل القيادة الإيرانية على إعادة هيكلة المنظومة الأمنية والاستخباراتية في البلاد عقب خروقات أمنية واسعة، وحربين متتاليتين، واحتجاجات داخلية، ومقتل علي خامنئي.",
+   "body_ar": [
+    "ويعد مشروع قانون تعديل هيكل وزارة الاستخبارات المعروض على البرلمان الإيراني من أبرز ملامح هذه التحولات؛ إذ يرقي إدارة الحماية إلى منظمة مستقلة تتبع إشراف المرشد، ويلغي شرط الاجتهاد الديني لمنصب الوزير. كما تشمل إعادة الهيكلة صلاحيات مجلس الأمن القومي الأعلى وقوات الباسيج وتفعيل مجلس الدفاع الوطني المعتمد سابقاً.",
+    "وتأتي هذه الترتيبات على خلفية اختراقات استخباراتية إسرائيلية أدت إلى مقتل قادة عسكريين وعلماء نوويين خلال المواجهات الأخيرة. ومع استمرار ازدواجية الأجهزة وتمايز الهيكل بين وزارة الاستخبارات وجهاز استخبارات الحرس الثوري، سيمارس مكتب المرشد دوراً أكثر مباشرة في التنسيق بينها عبر مجلس تنسيق الاستخبارات."
+   ]
+  },
   {
    "id": "859a57d09925",
    "lang": "en",
@@ -62,6 +441,65 @@
    "body_ar": [
     "شملت الاعتداءات الأخيرة هجوماً شنه مستوطنون يحملون هراوات على فريق صيانة كهرباء قرب قرية المغير، مما أسفر عن إصابة فني بكسور وجروح بالغة. وفي واقعة أخرى بمنطقة عين سامية، تعرض موظفو مصلحة المياه للضرب ورش غاز الفلفل، مصحوباً بتهديدات بالقتل إذا عادوا للموقع.",
     "وأفاد مسؤولو مرافق المياه بتعرض المعدات والمركبات لأضرار جسيمة، فضلاً عن سرقة خطوط المياه لصالح البؤر الاستيطانية. وقد تسببت هذه الاعتداءات، إلى جانب القيود المفروضة على إجراءات التنسيق مع السلطات الإسرائيلية، في انقطاع طويل للكهرباء والمياه عن تجمعات فلسطينية واسعة."
+   ]
+  },
+  {
+   "id": "7e3bda02f38b",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region",
+   "date": "2026-12-06T07:10:30Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Saudi-led coalition downs another Houthi drone targeting Riyadh region",
+   "title_en": "Saudi-led coalition downs another Houthi drone targeting Riyadh region",
+   "summary_en": "Saudi-led coalition air defences intercepted and destroyed a Houthi drone launched towards the Riyadh region, according to coalition spokesman Turki al-Maliki.",
+   "body_en": [
+    "This incident marks the second drone aimed at the Riyadh area to be intercepted since Sunday morning, the spokesman said."
+   ],
+   "title_fa": "سرنگونی یک پهپاد دیگر حوثی‌ها به مقصد منطقه ریاض توسط ائتلاف به رهبری عربستان",
+   "summary_fa": "به گفته ترکی المالکی، سخنگوی ائتلاف تحت رهبری عربستان، پدافند هوایی این ائتلاف یک پهپاد حوثی‌ها را که به سوی منطقه ریاض شلیک شده بود رهگیری و منهدم کرد.",
+   "body_fa": [
+    "به گفته این سخنگو، این دومین پهپاد هدف‌گیرنده این منطقه است که از صبح یکشنبه منهدم می‌شود."
+   ],
+   "title_ar": "التحالف بقيادة السعودية يسقط مسيرة حوثية أخرى استهدفت منطقة الرياض",
+   "summary_ar": "أعلنت الدفاعات الجوية للتحالف بقيادة السعودية اعتراض وتدمير طائرة مسيرة أطلقها الحوثيون باتجاه منطقة الرياض، بحسب المتحدث باسم التحالف تركي المالكي.",
+   "body_ar": [
+    "وأوضح المتحدث أن هذه هي الطائرة المسيرة الثانية التي تستهدف المنطقة ويتم تدميرها منذ صباح الأحد."
+   ]
+  },
+  {
+   "id": "525286723e92",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israeli-strike-gaza-apartment-rises-four",
+   "date": "2026-12-06T06:37:31Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Death toll from Israeli strike on Gaza apartment rises to four",
+   "title_en": "Death toll from Israeli strike on Gaza apartment rises to four",
+   "summary_en": "The death toll from an Israeli air strike on a residential apartment in Gaza City's al-Sahaba neighbourhood has reached four, a hospital medical source reported.",
+   "body_en": [
+    "Palestinian media reported that several other individuals, including a child who sustained serious injuries, were wounded in the morning strike in central Gaza City.",
+    "Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz stated that Nafez Sabih, the head of Hamas's military wing, was targeted in the operation, though it remains unconfirmed whether he was killed."
+   ],
+   "title_fa": "افزایش شمار کشته‌شدگان حمله اسرائیل به آپارتمانی در غزه به چهار نفر",
+   "summary_fa": "یک منبع پزشکی در بیمارستان الشفا گزارش داد که شمار کشته‌شدگان حمله هوایی اسرائیل به یک آپارتمان مسکونی در محله الصحابه شهر غزه به چهار نفر رسیده است.",
+   "body_fa": [
+    "رسانه‌های فلسطینی گزارش دادند که چندین نفر دیگر، از جمله یک کودک که به شدت مجروح شده، در این حمله صبحگاهی در مرکز شهر غزه زخمی شده‌اند.",
+    "بنیامین نتانیاهو، نخست‌وزیر اسرائیل، و یسرائيل کاتس، وزیر دفاع، گفتند که نافذ صبیح، از فرماندهان شاخه نظامی حماس، در این حمله هدف قرار گرفته است، اما کشته شدن او هنوز مشخص نیست."
+   ],
+   "title_ar": "ارتفاع حصيلة القصف الإسرائيلي على شقة في غزة إلى أربعة قتلى",
+   "summary_ar": "أفاد مصدر طبي في مستشفى الشفاء بارتفاع حصيلة ضحايا غارة جوية إسرائيلية استهدفت شقة سكنية في حي الصحابة بمدينة غزة إلى أربعة قتلى.",
+   "body_ar": [
+    "وأفادت وسائل إعلام فلسطينية بإصابة عدة أشخاص آخرين، بينهم طفل تعرض لجروح خطيرة، إثر الغارة الصباحية التي وقعت في وسط مدينة غزة.",
+    "من جهتهما، قال رئيس الوزراء الإسرائيلي بنيامين نتنياهو ووزير الدفاع يسرائيل كاتس إن الغارة استهدفت قائد الجناح العسكري لحركة حماس نافذ صبيح، إلا أنه لم يتضح بعد ما إذا كان قد قُتل."
    ]
   },
   {

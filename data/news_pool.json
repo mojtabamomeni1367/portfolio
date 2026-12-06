@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:35:44Z",
+ "updated": "2026-12-06T18:00:53Z",
  "items": [
   {
    "id": "e7a6797fd958",
@@ -1625,6 +1625,875 @@
    ],
    "desc": "بحران سامانه‌های پدافندی هوایی اس-۴۰۰ بین ترکیه و آمریکا پس از اعلام دونالد ترامپ، رئیس جمهور آمریکا که ترکیه جنگنده‌های اف-۳۵ را دریافت خواهد کرد، دوباره مطرح شده است.",
    "score": 6
+  },
+  {
+   "id": "a904081cd660",
+   "title": "Iran’s ski resort where you can hit the slopes before work",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+   "date": "2026-12-06T16:40:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+   "score": 2
+  },
+  {
+   "id": "c86fa6aa8c6d",
+   "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+   "date": "2026-12-06T16:35:09Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+   "score": 8
+  },
+  {
+   "id": "7c6cb43f32ab",
+   "title": "Jerusalem Daily: Eisenkot poised to announce government",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+   "date": "2026-12-06T16:06:46Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+   "score": 8,
+   "dup_of": "7f938679c86f"
+  },
+  {
+   "id": "4e65db4b1216",
+   "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+   "date": "2026-12-06T15:49:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+   "score": 7
+  },
+  {
+   "id": "c2160bf9797c",
+   "title": "Former envoy to Yemen says US should be more involved",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+   "date": "2026-12-06T14:03:59Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
+   "score": 4
+  },
+  {
+   "id": "2c81f48313f6",
+   "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+   "date": "2026-12-06T13:40:49Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+   "score": 7,
+   "dup_of": "d1b4e7cd22d9"
+  },
+  {
+   "id": "4b53d523bf2c",
+   "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "date": "2026-12-06T13:08:52Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+   "score": 8,
+   "dup_of": "b08d45578828"
+  },
+  {
+   "id": "881dc4629347",
+   "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+   "date": "2026-12-06T13:05:38Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+   "score": 8,
+   "dup_of": "82e88467218c"
+  },
+  {
+   "id": "757d2a3fed7d",
+   "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+   "date": "2026-12-06T12:19:57Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "desc": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
+   "score": 6
+  },
+  {
+   "id": "38a02577bb7f",
+   "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+   "date": "2026-12-06T11:33:05Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital.",
+   "score": 3
+  },
+  {
+   "id": "d4875186f12e",
+   "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+   "date": "2026-12-06T17:30:00Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed The shocking scale and scope of Israel’s spring pummelling of Lebanon rocked a nation already bitterly familiar with war. It displaced a fifth of the population, killed almost 3,800 people and wounded at least 11,700. Israel launched devastating airstrikes and a ground invasion in early March after Hezbollah fired rockets at northern Israel in retaliation for the US-Israeli strikes that killed Iran’s supreme leader, Ayatollah Ali Khamenei. Israel said it was targeting Hezbollah, but UN documents show ",
+   "score": 3
+  },
+  {
+   "id": "98c10a8339ef",
+   "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+   "date": "2026-12-06T15:40:50Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressure to reach a diplomatic settlement. The US Democrats have threatened to defund the war in the incoming Congress, including by refusing to provide finances to maintain the naval blockade of Iran’s oil exports in the strait of Hormuz. The blockade is making it impossible for Tehran to export its oil, putting intense pres",
+   "score": 7
+  },
+  {
+   "id": "04826975be9a",
+   "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+   "date": "2026-12-06T13:22:16Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition. Eisenkot, a former head of Israel’s military, is trying to broker a deal with ultra-Orthodox lawmakers because several members of his own Jewish opposition bloc refuse to join a government that relies on votes from Palestinian-led parties. Continue reading...",
+   "score": 8,
+   "dup_of": "7f938679c86f"
+  },
+  {
+   "id": "c204939ead12",
+   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+   "date": "2026-12-06T16:37:53Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
+   "score": 9,
+   "dup_of": "859a57d09925"
+  },
+  {
+   "id": "3f372b795af6",
+   "title": "Israel : Opposition parties devided over how to end Netanyahu's rule",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
+   "date": "2026-12-06T15:43:36Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Nitzan Horowitz, journalist, frmer Israeli Minister of Health and former leader of the Meretz party, is our guest.",
+   "score": 7,
+   "skip": true
+  },
+  {
+   "id": "f81485d09036",
+   "title": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
+   "date": "2026-12-06T14:29:20Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in Israel’s history.",
+   "score": 8,
+   "dup_of": "7f938679c86f"
+  },
+  {
+   "id": "6c8dfe77f72e",
+   "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-vows-to-protest-lebanon-govt-indefinitely-as-violence-flares",
+   "date": "2026-12-06T09:55:01Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Lebanese President Joseph Aoun on Sunday warned against escalation following clashes between pro-Hezbollah protesters and security forces.",
+   "score": 8,
+   "dup_of": "b08d45578828"
+  },
+  {
+   "id": "f650a5e6c319",
+   "title": "Iran says war with US remains volatile as leaders attend Doha Forum",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum",
+   "date": "2026-12-06T09:47:29Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Regional and international leaders voiced concern Saturday over the lack of a clear exit strategy for the U.S.- Iran war, while Iran's top diplomat warned that “it is a fact that at any moment things can go out of control.”",
+   "score": 8,
+   "dup_of": "fdb2ddcc094f"
+  },
+  {
+   "id": "e41b9b1ad457",
+   "title": "Israel's Eisenkot races to form government as Sunday deadline looms",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu",
+   "date": "2026-12-06T08:32:22Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot faces a midnight deadline on Sunday to form an Israeli government that would push Prime Minister Benjamin Netanyahu out of power, or else ask for a two-week extension. The former army chief said Friday he would put a government to a Knesset vote next week, even without a majority.",
+   "score": 8,
+   "dup_of": "7f938679c86f"
+  },
+  {
+   "id": "471b4b68b982",
+   "title": "Houthis claim attack on Riyadh’s Faisaliah Tower",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower",
+   "date": "2026-12-06T17:27:11Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Houthis claim attack on Riyadh’s Faisaliah Tower The Houthis claimed the attack on the Faisaliah Tower in the Saudi capital, Riyadh, which we earlier reported on. “By the grace of God, the strike was a direct hit, causing significant damage to the tower,” Houthi spokesman Yahya Saree said in a statement. The attack was a response to the “aggression” carried out yesterday by “the criminal Saudi enemy against the capital, Sana’a”, Saree said.",
+   "score": 9
+  },
+  {
+   "id": "46a680b41e65",
+   "title": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-seeks-partnership-iran-demands-action-and-not-just-words",
+   "date": "2026-12-06T16:59:16Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "Saudi Arabia seeks partnership with Iran but demands action and 'not just words' Saudi Arabia said on Sunday that it wants to help Iran become a “partner for international peace and security”, but that would not be possible if Tehran continued “denying the facts” and sanctioning hostile action against Riyadh. Manal Radwan, adviser and special envoy to the Saudi foreign minister, said that Iran must \"change the perception through action\" that it was \"a source of threat to the region\". \"Saudi Arabia will work very closely with Iran, again through action, not just words, for Iran to be a partner,",
+   "score": 7
+  },
+  {
+   "id": "b499888100a3",
+   "title": "Air strikes on Yemen's Sanaa injure three people, Houthi media report",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-yemens-sanaa-injure-three-people-houthi-media",
+   "date": "2026-12-06T16:45:26Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Air strikes on Yemen's Sanaa injure three people, Houthi media report Houthi-affiliated media say air strikes have injured three people in the al-Sabeen district of Sanaa. As we’ve been reporting, multiple air attacks have targeted Yemen’s Houthi-held capital throughout the day, including four in the Bani Hashish district and three in the Bani al-Harith district.",
+   "score": 7
+  },
+  {
+   "id": "9f32bb7fbe98",
+   "title": "Manchester City scandal: Probe implicates UAE’s Khaldoon but clears Sheikh Mansour",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/manchester-city-scandal-uaes-khaldoon-implicated-mansour-cleared-premier-league-commission",
+   "date": "2026-12-06T16:29:25Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Manchester City scandal: Probe implicates UAE’s Khaldoon but clears Sheikh Mansour Submitted by Daniel Tester on Sun, 12/06/2026 - 15:59 Premier League commission says Abu Dhabi executive \"sanctioned\" illicit funding, but found no direct evidence that club owner Sheikh Mansour was involved Manchester City striker Erling Haaland waits for the ball during their Premier League match against Leeds United at the Etihad Stadium in Manchester, 2 December 2026 (Oli Scarff/AFP) Off Scandal-hit Manchester City Football Club’s Emirati chairman Khaldoon al-Mubarak personally “sanctioned and approved” an i",
+   "score": 3
+  },
+  {
+   "id": "8a1553a431bd",
+   "title": "Riyadh’s Faisaliah tower struck by drone, report says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says",
+   "date": "2026-12-06T16:18:53Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Riyadh’s Faisaliah tower struck by drone, report says A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday, but there were no reports of injuries in the latest such strike on the Saudi capital. Yemen's Houthis said on Saturday they would target the 250-metre tower in response to a Saudi-led coalition attack on an oil installation in the Houthi-held Yemeni capital Sanaa. A Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure with a large glass orb.",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "5b41a41c2b40",
+   "title": "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/british-businessmen-jailed-dubai-18-years-return-uk-after-diplomatic-intervention",
+   "date": "2026-12-06T14:19:12Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention Submitted by MEE staff on Sun, 12/06/2026 - 13:16 Ryan Cornelius and Charles Ridley were detained in 2008 over a disputed $501m loan. Their release comes amid tensions over Britain's opposition to Emirati diplomat Lana Nusseibeh's UN bid Ryan Cornelius, centre, poses with relatives and Global Magnitsky Justice Campaign staff at Heathrow Airport after his release, 5 December 2026 (Global Magnitsky Justice Campaign) Off Two British businessmen who spent 18 years in prison in Dubai were released on Saturday and r",
+   "score": 3
+  },
+  {
+   "id": "da37a898dda8",
+   "title": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/we-survived-war-now-we-are-drowning-rain-gazas-displaced-face-winter-floods",
+   "date": "2026-12-06T13:45:51Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "'We survived the war, now we are drowning in rain': Gaza's displaced face winter floods Submitted by Hani Abu Rezeq on Sun, 12/06/2026 - 09:32 Heavy rain has flooded makeshift shelters for a third consecutive day, leaving hundreds of thousands of displaced Palestinians exposed to the elements A child shivers from the cold after rainwater floods his family's tent in Gaza, 5 December 2026 (Hani Abu Rezeq/MEE) Off Akram al-Hilou and his wife Basima were sleeping in their makeshift tent near Gaza port at around 1.30am when strong winds and heavy rain sent floodwater rushing into their shelter. The",
+   "score": 7,
+   "dup_of": "7954e923cc2c"
+  },
+  {
+   "id": "0d7d47d01c5e",
+   "title": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-set-approve-1bn-arms-exports-israel-2026-five-times-last-years",
+   "date": "2026-12-06T13:33:19Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Germany set to approve $1bn in arms exports to Israel in 2026, five times last year's total Germany is set to have approved 1 billion euros ($1.08bn) in arms exports to Israel by the end of the year, according to German government statistics. Sales are expected to be five times higher than the previous year, buoyed by a major submarine deal under which Israel will acquire a Dolphin-class vessel capable of carrying nuclear warheads. Other equipment licenced for export includes guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft, according to German go",
+   "score": 7
+  },
+  {
+   "id": "e53bdab828ac",
+   "title": "Tanker struck off UAE's Khor Fakkan: UKMTO",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-uaes-khor-fakkan-ukmto",
+   "date": "2026-12-06T12:45:30Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Tanker struck off UAE's Khor Fakkan: UKMTO UK Maritime Trade Operations (UKMTO), the UK government-backed shipping monitor, is reporting that a tanker anchored 13 nautical miles (24km) off Khor Fakkan in the UAE has been hit by an unknown projectile. All crew were safe and accounted for. We'll bring you more information when we receive it.",
+   "score": 8
+  },
+  {
+   "id": "8efa36d89b53",
+   "title": "How Israel smears and silences the journalists it can't control",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/how-israel-smears-and-silences-journalists-it-cant-control",
+   "date": "2026-12-06T12:04:27Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "How Israel smears and silences the journalists it can't control Submitted by Faisal Hanif on Tue, 12/01/2026 - 16:43 Diplomat's attack on Sky's Alex Crawford follows a playbook British broadcasters have helped write A Sky News logo is pictured in west London in March 2017 (Daniel Leal/AFP) Off Israel’s embassy in London last month went after one of Britain ’s most decorated war correspondents. Alex Gandler, the embassy’s spokesperson, posted on X that Sky News’s Alex Crawford had become a member of the “axis of resistance” propaganda arm. He accused her of lacking professionalism and ethics, a",
+   "score": 3
+  },
+  {
+   "id": "85018178fbd3",
+   "title": "Morning recap",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
+   "date": "2026-12-06T07:53:19Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *Israel on Sunday said the army had killed head of Hamas's Al-Qassam Brigades, Nafez Sabih, in an overnight strike in Gaza. *The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. *Two Houthi drones fired towards Saudi Arabia's Riyadh region were intercepted and destroyed by Saudi-led coalition's air defences. *The foreign ministers of Iran, Saudi Arabia, Turkey ",
+   "score": 1
+  },
+  {
+   "id": "7e3bda02f38b",
+   "title": "Saudi-led coalition downs another Houthi drone targeting Riyadh region",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region",
+   "date": "2026-12-06T07:10:30Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi-led coalition downs another Houthi drone targeting Riyadh region A Houthi drone fired towards Saudi Arabia's Riyadh region was intercepted and destroyed by Saudi-led coalition's air defences, according to Turki al-Maliki, spokesman for the coalition. This is the second drone targeting the region that was destroyed since Sunday morning.",
+   "score": 7
+  },
+  {
+   "id": "66a4bbbe789e",
+   "title": "Israel says Hamas military commander killed in Gaza airstrike",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-hamas-military-commander-killed-gaza-airstrike",
+   "date": "2026-12-06T06:53:46Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel says Hamas military commander killed in Gaza airstrike Israel on Sunday said the army had killed head of Hamas's Al-Qassam Brigades, Nafez Sabih, in an overnight strike in Gaza. AFP reported that Israeli prime minister's office said he was behind attacks against \"Israeli civilians and soldiers\". Sources close to Hamas confirmed to AFP that Sabih had been killed in an Israeli airstrike that targeted an apartment in the Al-Quds residential tower in Gaza. Earlier, Netanyahu and his defence minister said Sabih is the fifth Al-Qassam Brigades commander to be killed since the 7 October 2023 H",
+   "score": 9,
+   "dup_of": "859a57d09925"
+  },
+  {
+   "id": "525286723e92",
+   "title": "Death toll from Israeli strike on Gaza apartment rises to four",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/death-toll-israeli-strike-gaza-apartment-rises-four",
+   "date": "2026-12-06T06:37:31Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Death toll from Israeli strike on Gaza apartment rises to four The death toll from an Israeli air strike on an apartment in Gaza City has risen to four, a medical source at al-Shifa hospital has told Al Jazeera. Several others, including a child, were wounded in strike targeting a residential apartment in the al-Sahaba neighbourhood in central Gaza City, Palestinian media reported. Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafez Sabih, was targeted in the strike. But it is not clear whether he was killed in the strike.",
+   "score": 7
+  },
+  {
+   "id": "0aeccb02e52a",
+   "title": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-and-katz-say-hamas-armed-wing-head-nafiz-sabah-killed",
+   "date": "2026-12-06T06:06:52Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted Israeli Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said that the head of Hamas military wing, Nafiz Sabah, was targeted in an Israeli military strike on Sunday morning in Gaza. In a joint statement, they said Sabah is the fifth head of Hamas’s military wing since the assassination of Yahya Sinwar in 2024. Earlier, Israeli military and Shin Bet claimed they have struck a senior Hamas member in Gaza, while a source at al-Shifa Hospital told Al Jazeera that three Palestinians were killed in a strike on an ap",
+   "score": 9,
+   "dup_of": "82e88467218c"
+  },
+  {
+   "id": "1cffd7c0b6ee",
+   "title": "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/doha-forum-saudi-arabia-says-foreign-ministers-five-nations-urge",
+   "date": "2026-12-06T05:35:07Z",
+   "countries": [
+    "EGY",
+    "IRN",
+    "PAK",
+    "QAT",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue The foreign ministers of Iran, Saudi Arabia, Turkey and Pakistan, Egypt and the prime minister of Qatar, who met on the sidelines of Doha Forum, have emphasised the importance of strengthening dialogue to address regional tensions, Saudi Arabia's foreign ministry said in a statement. The statement said the ministers exchanged views on the latest regional developments and their implications, \"underscoring the importance of intensifying diplomatic efforts to address common challenges and de-escalate tensions, thereby p",
+   "score": 7,
+   "dup_of": "fbb5dae9352b"
+  },
+  {
+   "id": "a4d61d21eb73",
+   "title": "Three Palestinians killed in Israeli strike on Gaza apartment, report says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-strike-gaza-apartment-report-says",
+   "date": "2026-12-06T05:01:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Three Palestinians killed in Israeli strike on Gaza apartment, report says Three Palestinians were killed and several others wounded in an Israeli strike targeting an apartment in Gaza City, Al Jazeera reported, citing a source at Al-Shifa Hospital. The report came as the Israeli military claimed on X that it struck a senior Hamas member in Gaza in a joint operation with the Shin Bet.",
+   "score": 7,
+   "dup_of": "525286723e92"
+  },
+  {
+   "id": "0386962cf232",
+   "title": "Israeli military, Shin Bet claim senior Hamas member 'struck' in Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-shin-bet-claim-senior-hamas-member-struck-gaza",
+   "date": "2026-12-06T04:35:33Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli military, Shin Bet claim senior Hamas member 'struck' in Gaza Israeli military and Shin Bet have struck a senior Hamas member in Gaza, Israeli forces claimed on X, adding details will be shared later.",
+   "score": 8,
+   "dup_of": "859a57d09925"
+  },
+  {
+   "id": "d41e84117521",
+   "title": "'RAW was the mastermind': Naqvi says India behind attack on Reko Diq mining project camp",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049428/raw-was-the-mastermind-naqvi-says-india-behind-attack-on-reko-diq-mining-project-camp",
+   "date": "2026-12-06T17:41:03Z",
+   "countries": [
+    "AFG",
+    "IND"
+   ],
+   "desc": "Key details V-8 vehicle, 2,000 kg of military-grade explosives used in the attack 1 soldier martyred; 5 civilians and 3 foreigners also lost their lives Naqvi says “not one per cent” doubt that India is behind the attack Highlights the use of Afghan soil by terrorists, cautions world against “another 9/11” Says Pakistan to ask all UNSC members to proscribe BLA Briefs prime minister on operation by security forces Interior Minister Mohsin Naqvi said on Sunday that India was behind the attack on the Reko Diq mining project camp in Balochistan’s Chagai district, particularly highlighting Indian i",
+   "score": 8,
+   "dup_of": "e7a6797fd958"
+  },
+  {
+   "id": "02ea26827c6f",
+   "title": "CDF meets German FM, pledges to strengthen bilateral cooperation in defence, security",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049420/cdf-meets-german-fm-pledges-to-strengthen-bilateral-cooperation-in-defence-security",
+   "date": "2026-12-06T16:43:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Chief of Defence Forces (CDF) and Chief of the Army Staff Field Marshal Asim Munir on Sunday reiterated Pakistan’s commitment to strengthening bilateral cooperation with Germany, particularly in the areas of defence and security, according to the military’s media wing. The remarks were made in a meeting with visiting German Foreign Minister Johann Wadephul, who called on the CDF in Rawalpindi, the Inter-Services Public Relations (ISPR) said in a statement. During the meeting, the leaders discussed matters of mutual interest and regional security, as well as avenues for enhancing bilateral defe",
+   "score": 5
+  },
+  {
+   "id": "33aecc13a286",
+   "title": "Authorities begin reopening roads in Karachi as Sindh Culture Day rallies end",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049412/authorities-begin-reopening-roads-in-karachi-as-sindh-culture-day-rallies-end",
+   "date": "2026-12-06T17:24:26Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Authorities began reopening roads in Karachi after rallies for Sindhi Culture Day concluded on Sunday night after hours-long closure. Several routes, particularly in the city’s Red Zone, remained closed for hours, with authorities citing “security” as the reason. So far, Din Mohammad Wafai Road (both directions between Metropole and Fawara Chowk) and Sarwar Shaheed Road from Coast Guard Headquarters towards Zainab Market have been reopened. Meanwhile, the following roads remain closed: Sharea Faisal (both directions, between Avari Towers and FTC) Korangi Road (heading from CSD signal to FTC) M",
+   "score": 2
+  },
+  {
+   "id": "1c7ff8ad5ce8",
+   "title": "Bangladesh 'eager' for India talks as Ganges water treaty nears expiry",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049430/bangladesh-eager-for-india-talks-as-ganges-water-treaty-nears-expiry",
+   "date": "2026-12-06T12:32:11Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Bangladesh said on Sunday it was “eagerly awaiting” a dialogue with India on a water treaty vital for its irrigation and freshwater fisheries before the agreement expires next week. The 30-year treaty governing how the two countries share the waters of the Ganges expires on Dec 12, with no decision yet on its renewal. The 1996 treaty governs dry-season water sharing at India’s Farakka Barrage in West Bengal state before the water flows downstream into Bangladesh. Without the renewal of the treaty or a new deal, India will no longer be bound by the water-sharing formula guaranteeing downstream ",
+   "score": 6
+  },
+  {
+   "id": "531d330b4c2e",
+   "title": "India's SpiceJet auditors flag 'significant doubt' over airline's survival",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049422/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival",
+   "date": "2026-12-06T09:44:10Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Auditors of India’s SpiceJet said they ‌were unable to give an opinion on its financial statements or determine whether it was appropriate for the cash-strapped airline to prepare its accounts on the assumption that it could continue operating. Sunday’s ​disclaimer, accompanying news of a consolidated net loss of 18.10 billion Indian rupees ($195 ​million) for the year ended March 2026, deepens doubts over the future ⁠of SpiceJet. Once India’s second-largest domestic carrier, SpiceJet has seen its market share shrink to ​one per cent in October from nearly 15pc in 2019, and it suspended schedu",
+   "score": 2
+  },
+  {
+   "id": "0ab5924c4522",
+   "title": "Just govern us",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049383/just-govern-us",
+   "date": "2026-12-06T12:28:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "WHEN Bilawal Bhutto-Zardari warned that if Sindh were divided by force, “there will be blood on the streets of Karachi, not garbage,” the city did what it always does. It laughed and created memes. At least he’s noticed the garbage, one said. Others asked which streets he meant. Had he driven on them lately? I laughed too. Then I stopped. We laugh in Karachi because it is how we’ve survived. Humour is how we get through the water tanker that doesn’t come, the road that caves in after one rain, the mad dash we make to the kitchen before the gas goes. Humour is our shield. But a shield is someth",
+   "score": 2
+  },
+  {
+   "id": "a52786e73ed4",
+   "title": "U.S. military probes friendly fire in jet downed near Iran, media reports say",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-military-probes-friendly-fire-in-jet-downed-near-iran-media-reports-say/article71784692.ece",
+   "date": "2026-12-06T17:32:36Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "desc": "An F-16 pilot was rescued following ‌an emergency ejection near the ​coast of Oman and was \"in good condition,\" ⁠the U.S. military said on December 4",
+   "score": 7,
+   "dup_of": "2c81f48313f6"
+  },
+  {
+   "id": "98ef78d96573",
+   "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+   "date": "2026-12-06T16:47:55Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "December 6 attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "25ebe33b961d",
+   "title": "India rejects Pakistan’s accusation of its role in deadly mine attack",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece",
+   "date": "2026-12-06T16:38:22Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Pakistan Interior Minister Mohsin Naqvi said he had no doubt that India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation",
+   "score": 8,
+   "dup_of": "d41e84117521"
+  },
+  {
+   "id": "e71d65474d4a",
+   "title": "Sri Lankan freed from Saudi death sentence returns home",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/sri-lankan-freed-from-saudi-death-sentence-returns-home/article71784627.ece",
+   "date": "2026-12-06T16:22:46Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "The case had sparked concern in Sri Lanka, a major source of migrant labour for Saudi Arabia where hundreds of thousands of Sri Lankans work mainly in domestic and low-skilled jobs",
+   "score": 3
+  },
+  {
+   "id": "52a045a95da7",
+   "title": "Iran says women can have motorbike licences, must wear hijabs",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
+   "date": "2026-12-06T14:48:04Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranian law had not explicitly prohibited women from riding motorbikes and scooters, but until now, licences have only been available to men",
+   "score": 5
+  },
+  {
+   "id": "0e1734a30367",
+   "title": "Pakistan gold mine was attacked using massive car bomb, official says",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-gold-mine-was-attacked-using-massive-car-bomb-official-says/article71784068.ece",
+   "date": "2026-12-06T14:22:54Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The separatist Baloch Liberation Front has ​claimed responsibility for the attack, which comes as a setback to Islamabad's efforts to seek international ⁠investment in the volatile region's mining and mineral sectors",
+   "score": 7,
+   "dup_of": "e7a6797fd958"
+  },
+  {
+   "id": "4e29fa213867",
+   "title": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+   "date": "2026-12-06T13:05:30Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "The four-week window granted by the President expires at midnight, though Mr. Eisenkot can ask for a two-week extension.",
+   "score": 8,
+   "dup_of": "7f938679c86f"
+  },
+  {
+   "id": "e8958b1916d2",
+   "title": "U.K. MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/uk-mi6-spy-chief-warns-of-ai-peril-says-conflict-with-russia-not-inexorable/article71783299.ece",
+   "date": "2026-12-06T07:44:51Z",
+   "countries": [
+    "QAT"
+   ],
+   "desc": "Blaise Metreweli, told a conference in Doha the peril from AI was real and, set against a backdrop of global tensions, might confront the world with “unprecedented danger”",
+   "score": 5
+  },
+  {
+   "id": "065c46cf5699",
+   "title": "صدور گواهینامه موتور برای زنان در ایران با وضع محدودیت‌ها شروع شد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c9ly42y21zj7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T13:48:57Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "سرانجام پس از سال‌ها، روند صدور گواهینامه موتورسیکلت برای زنان روز یکشنبه ۱۵ آذر شروع شد، در مراسمی که فرماندهان ارشد نیروی انتظامی در آن حضور داشتند. با وجود اینکه در قوانین ایران منع صریحی برای موتورسواری زنان وجود ندارد و در مقررات گواهینامه خودرو هیچ قید جنسیتی تصریح نشده است، زنان مجبور شدند سال‌ها برای برخورداری از این حق قانونی تلاش کنند.",
+   "score": 5,
+   "dup_of": "52a045a95da7"
+  },
+  {
+   "id": "9e246c5d3788",
+   "title": "مجتبی خامنه‌ای و بازآرایی ساختار قدرت؛ مقابله با نفوذ اسرائیل یا مهار اعتراض‌ها؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cjdx1wgz057zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T08:23:24Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "نگرانی از نفوذ خارجی و اعتراض‌های داخلی، جمهوری اسلامی را به بازآرایی ساختار امنیتی واداشته است؛ تحولاتی که می‌تواند اختیارات رهبری و نفوذ نهادهای امنیتی در جامعه را گسترش دهد.",
+   "score": 8
+  },
+  {
+   "id": "b50ecba8efdc",
+   "title": "حقوق زنان، حکومت فراگیر و مبارزه با تروریسم؛ محورهای نشست دوحه درباره افغانستان",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm3rg3ld1e2zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T15:34:29Z",
+   "countries": [
+    "AFG",
+    "QAT"
+   ],
+   "desc": "دوحه، پایتخت قطر، امروز و فردا میزبان یک نشست مهم دو روزه در مورد افغانستان با حضور نمایندگان ویژه ۳۰ کشور و سازمان‌‌ های بین المللی است. رزماری دی‌کارلو، معاون دبیر کل سازمان ملل ریاست این نشست را به عهده دارد. حقوق زنان، حکومت فراگیر و مبارزه با تروریسم از محورهای این نشست است.",
+   "score": 7
+  },
+  {
+   "id": "bef384fab9fd",
+   "title": "دیدار وزیران خارجه ایران، عربستان و چهار کشور منطقه با در دوحه محوریت کاهش تنش‌ها",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cjy5x754zypvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T12:37:27Z",
+   "countries": [
+    "IRN",
+    "QAT",
+    "SAU"
+   ],
+   "desc": "وزارت امور خارجه عربستان سعودی اعلام کرد وزیران امور خارجه عربستان، پاکستان، مصر، ترکیه، قطر و ایران در حاشیه بیست‌وچهارمین دوره «مجمع دوحه» با یکدیگر دیدار و درباره راهکارهای دیپلماتیک برای کاهش تنش‌های منطقه‌ای گفت‌وگو کردند.",
+   "score": 8,
+   "dup_of": "fbb5dae9352b"
+  },
+  {
+   "id": "611b0eac8533",
+   "title": "۱۶ زن ایرانی با جرایم مرتبط با مواد مخدر در گرجستان زندانی هستند",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm8e0ge6kjgyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T13:04:28Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "سفیر ایران در گرجستان اعلام کرد ۱۶ زن ایرانی با جرایم مرتبط به قاچاق مواد مخدر در این کشور زندانی هستند. علی موجانی با انتشار یک ویدیو جزئیات بیشتری را درباره این زنان شرح داده است. این شانزده زن ایرانی در زندان شماره ۵ روستاوی در نزدیکی تفلیس که زندان مخصوص زنان است دوران حبس خود را می‌گذرانند. آقای موجانی در این ویدیو می‌گوید این زنان عموما به جرم مواد مخدر در حبس هستند. آنها گفته‌اند شبکه‌های مافیایی که در زمینه حمل و نقل و توزیع و فروش مواد مخدر فعالیت دارند، از آنها سواستفاده کرده‌اند و شرایط روحی و روانی مناسبی ندارند.",
+   "score": 3
+  },
+  {
+   "id": "5f4d9afeab26",
+   "title": "ارتش اسرائیل می‌گوید فرمانده شاخه نظامی حماس را در حمله شبانه به غزه کشته است",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cwe852l42ek3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T10:03:03Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "ارتش اسرائیل اعلام کرد که در حمله شب گذشته به شهر غزه، رهبر شاخه نظامی حماس را کشته است.",
+   "score": 9,
+   "dup_of": "859a57d09925"
+  },
+  {
+   "id": "3945d0f1c5c1",
+   "title": "الحوثيون يتبنون قصف برج الفيصلية في الرياض",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6grelynejelo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T17:31:34Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "نقلت وكالة رويترز للأنباء عن شاهد عيان قوله إن طائرة مسيّرة استهدفت برج الفيصلية، أحد أبرز المعالم المعمارية للمدينة.",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "fdb58aa4ec25",
+   "title": "مصادر في حزب الله لبي بي سي: اتخذنا قراراً بعدم تنظيم أي تحركات على طريق المطار مؤقتاً",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqde15ydew5ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T17:00:53Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "أشارت المصادر إلى أن هذا القرار جاء في ظل مشاركة من وُصِفوا بـ \"بعض المندسّين في التحركات\"، وقيامهم بـ\"ممارسات لا تتوافق مع أهداف حزب الله من تلك التحركات\".",
+   "score": 7
+  },
+  {
+   "id": "ff5265695e18",
+   "title": "اغتيال قائد الجناح العسكري لحركة حماس نافذ صبيح في غارة إسرائيلية",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6y80197z58mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T16:01:17Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "أعلن الجيش الإسرائيلي، ولاحقاً حركة حماس، مقتل قائد الجناح العسكري للحركة الفلسطينية في مدينة غزة، وذلك في غارة شُنّت خلال الليل.",
+   "score": 9,
+   "dup_of": "82e88467218c"
+  },
+  {
+   "id": "b2a96990f6d0",
+   "title": "الأمطار تغرق خيام النازحين في غزة، وأزمة المأوى تتفاقم",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmy86lz8zyypo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T12:11:10Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "أكثر من 100 ألف خيمة متضررة في غزة منذ بدء المنخفضات الجوية، والأمم المتحدة تحذر من تفاقم المعاناة ...",
+   "score": 7,
+   "dup_of": "a2eda9cd8e8c"
+  },
+  {
+   "id": "63be13e668e3",
+   "title": "لبنان: إلى أين يمضي التصعيد بين حزب الله والحكومة اللبنانية؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwg5r470jr7zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-06T17:46:58Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "دعا الرئيس اللبناني، جوزاف عون، الأحد 6 ديسمبر/كانون الأول 2026، إلى وقف أي ممارسات من شأنها تصعيد التوتر في البلاد، مشددا على ضرورة معالجة الخلافات بالحوار وفي إطار القانون، ومحذرا من تداعيات محاولات النيل من هيبة الدولة على أمن لبنان واستقراره.",
+   "score": 6,
+   "dup_of": "a6727c9b97e2"
   }
  ]
 }
