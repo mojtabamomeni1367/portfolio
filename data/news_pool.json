@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:10:26Z",
+ "updated": "2026-12-08T11:05:37Z",
  "items": [
   {
    "id": "6e911fe85585",
@@ -153,7 +153,8 @@
     "ISR"
    ],
    "desc": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-   "score": 5
+   "score": 5,
+   "skip": true
   },
   {
    "id": "4e856943017f",
@@ -1559,6 +1560,396 @@
    "desc": "تعد قيادة الدراجات النارية دون رخصة مخالفة للقانون في إيران، إلا أن غموض القانون بشأن ما يُسمح للنساء أدى إلى تفاوت في تطبيقه وحملات تضييق تخضع لتقديرات السلطات",
    "score": 5,
    "dup_of": "1a2e61ec1207"
+  },
+  {
+   "id": "7776b9a27a7f",
+   "title": "Two years after Assad, optimism gives way to realism in Syria",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T05:53:15Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "score": 6
+  },
+  {
+   "id": "337a431dbc8c",
+   "title": "Israel is on the verge of a new government. What next?",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-07T19:41:02Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+   "score": 8,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "cc14b281113f",
+   "title": "Foreign investors return to India but its economy faces fresh challenges",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T00:20:08Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+   "score": 4
+  },
+  {
+   "id": "781e78a3cc43",
+   "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
+   "date": "2026-12-08T10:35:51Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel’s ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government.",
+   "score": 7,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "9cffe4db4dc2",
+   "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss",
+   "date": "2026-12-08T09:43:52Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "The 30-year pact lapses this week, even as the neighbours have failed to talk about the future amid rising tensions.",
+   "score": 7,
+   "dup_of": "1c7ff8ad5ce8"
+  },
+  {
+   "id": "7aafea098f04",
+   "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+   "date": "2026-12-08T08:00:47Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+   "score": 8
+  },
+  {
+   "id": "eabd702523f5",
+   "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+   "date": "2026-12-08T07:28:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+   "score": 7,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "f8b50abff512",
+   "title": "Failed UN leadership is failing UN staff",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+   "date": "2026-12-08T06:35:48Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "The dismissal of 70 UNRWA staff is not meant to protect their colleagues. It is meant to appease the US and Israel.",
+   "score": 3
+  },
+  {
+   "id": "83fe4bdf04b8",
+   "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+   "date": "2026-12-08T04:43:57Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Four other soldiers were wounded in the attack, an Afghan government official tells Al Jazeera.",
+   "score": 8,
+   "dup_of": "7aafea098f04"
+  },
+  {
+   "id": "211a2d8f1d03",
+   "title": "India’s Modi mocked over staged ‘act of devotion’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+   "date": "2026-12-08T02:51:36Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
+   "score": 3
+  },
+  {
+   "id": "36a57506c03d",
+   "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+   "date": "2026-12-08T05:00:51Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way. It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for ",
+   "score": 6
+  },
+  {
+   "id": "ddba008011f6",
+   "title": "Israel’s anti-Netanyahu government takes shape – podcast",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast",
+   "date": "2026-12-08T03:00:47Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gadi Eisenkot has finally managed to cobble together a coalition to form a government. What does it mean for Israel – and Palestinians? Julian Borger reports. For weeks Israel has been in a state of political suspension. The bitterly fought election of October returned no clear winner. Since then, political newcomer Gadi Eisenkot has been desperately trying to pull together an alliance from across the political spectrum to force Benjamin Netanyahu from power. He had until Sunday night to make a deal. Continue reading...",
+   "score": 4,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "044fa5a338b6",
+   "title": "'Eisenkot must be on his guard at all times: Master politician Netanyahu will fight to topple govt'",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt",
+   "date": "2026-12-08T08:10:52Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "As Gadi Eisenkot seeks to consolidate a governing coalition and bring Benjamin Netanyahu's premiership to an end, Itamar Rabinovich, former Israeli ambassador to the United States, joins France 24's François Picard to assess the prospects for political renewal in a deeply divided country. Will Netanyahu, the ultimate political survivor, once again defy the odds? “Not this time, I think.” says Rabinovich.",
+   "score": 4,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "154db2c2c897",
+   "title": "Two years after Assad’s fall, Syrians face rebuilding challenges",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
+   "date": "2026-12-08T07:28:42Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "Exactly two years after the fall of Bashar al-Assad, Syria's reconstruction has been hampered by a shortage of public funds. President Ahmed Shaara’s government has been forced to rely on private investment and the initiative of residents returning after the devastating civil war. In the suburbs of Damascus, many residents find it an uphill challenge.",
+   "score": 6,
+   "dup_of": "7776b9a27a7f"
+  },
+  {
+   "id": "697da7f56a9d",
+   "title": "Amnesty honours ‘extraordinary conscience’ of Israel's Gaza war critics",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261208-amnesty-hands-rights-prize-to-critics-of-israel-s-gaza-war",
+   "date": "2026-12-08T03:55:23Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The 2026 Amnesty International Ambassador of Conscience Award was awarded to Spanish actor Javier Bardem, UN Palestinian territories rapporteur Francesca Albanese and Palestinian rights group Al-Haq at a ceremony in Paris on Monday. They were honoured for \"tirelessly\" defending human rights and denouncing Israel's Gaza war, said the rights group.",
+   "score": 4
+  },
+  {
+   "id": "178164e04080",
+   "title": "Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece",
+   "date": "2026-12-08T10:28:48Z",
+   "countries": [
+    "PAK",
+    "QAT",
+    "TUR",
+    "YEM"
+   ],
+   "desc": "The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production",
+   "score": 7
+  },
+  {
+   "id": "74c4e3537237",
+   "title": "Bangladesh garment workers fired or suspended after wage protests",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-garment-workers-fired-or-suspended-after-wage-protests/article71790356.ece",
+   "date": "2026-12-08T08:03:01Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Workers said they were notified of their suspension ‌or dismissal through mobile phone messages, followed by show-cause notices, soon after factories resumed normal operations",
+   "score": 4
+  },
+  {
+   "id": "7c5d96f7a003",
+   "title": "Khamenei’s fatwa no longer exists, but nuclear deal still possible: Iran’s Abbas Araghchi",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/khameneis-fatwa-no-longer-exists-but-nuclear-deal-still-possible-irans-abbas-araghchi/article71790272.ece",
+   "date": "2026-12-08T07:50:30Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Foreign Minister says Iran prefers diplomacy but is prepared for war; he calls for new Gulf security structure for the peace and prosperity of all Persian Gulf countries",
+   "score": 8,
+   "dup_of": "97e775bbf9b5"
+  },
+  {
+   "id": "5cd2f9f25571",
+   "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+   "date": "2026-12-08T03:07:44Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "",
+   "score": 9,
+   "dup_of": "4699b2694958"
+  },
+  {
+   "id": "75e251699f5f",
+   "title": "UNHRC adopts call for Myanmar to comply with ICJ genocide ruling",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/unhrc-adopts-call-for-myanmar-to-comply-with-icj-genocide-ruling/article71789829.ece",
+   "date": "2026-12-08T01:50:52Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Myanmar, which is facing ongoing credentials issues at the UNGA in New York, was not represented. Its government has dismissed as “unfair” the International Court of Justice finding of genocide against the Rohingya in a brutal 2017 military operation",
+   "score": 6
+  },
+  {
+   "id": "98ef78d96573",
+   "title": "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/skyscraper-in-saudi-arabias-capital-hit-by-yemens-houthi-rebels/article71784649.ece",
+   "date": "2026-12-07T03:18:34Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "December 6 attack on Faisaliah Tower in Riyadh came a day after the Houthis threatened to hit the building as well as the headquarters of state-owned oil giant Aramco.",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "25ebe33b961d",
+   "title": "India rejects Pakistan’s accusation of its role in deadly mine attack",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack/article71784517.ece",
+   "date": "2026-12-07T01:29:18Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Pakistan Interior Minister Mohsin Naqvi said he had no doubt that India’s intelligence agency, known as RAW, was behind the attack and that Pakistan had evidence to support the accusation",
+   "score": 7,
+   "dup_of": "4e856943017f"
+  },
+  {
+   "id": "1db1784fa93c",
+   "title": "عراقچی: امکان ادامه مذاکرات با تیم ونس وجود دارد؛ ترامپ: نیازی به تعامل با ایران نداریم",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c60qj9xdnlzwt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T10:56:08Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "ساعاتی پس از آن که وزیر خارجه ایران در مصاحبه با تاکر کارلسون، مجری سرشناس آمریکایی گفت که ایران ضمن آمادگی برای جنگ، برای مذاکره با آمریکا هم آماده است و امکان ادامه مذاکرات با تیم جی‌دی ونس، معاون ترامپ، وجود دارد، رئیس‌جمهور آمریکا در گفتگو با خبرنگاران گفت ایران «به آخر خط رسیده» و واشنگتن دیگر نیازی به تعامل با تهران ندارد.",
+   "score": 8
+  },
+  {
+   "id": "e36942ead900",
+   "title": "پرسش تازه در واشنگتن: «پیروزی» یعنی چه؟ جنگ ایران در آینه رسانه‌های آمریکا",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cmz74849022yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T08:21:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "با گذشت بیش از نه ماه از آغاز جنگ با ایران، گزارش‌ها درباره تلاش دریادار برد کوپر، فرمانده نیروهای آمریکایی در جنگ، برای یافتن تعریفی از «پیروزی» که مورد قبول کاخ سفید باشد، در واشنگتن سر و صدای زیادی به پا کرده است. به گزارش شبکه سی‌ان‌ان، دریادار کوپر هفته گذشته به کارکنانش ماموریت داده است سناریوهای مختلف پیروزی را از نگاه کاخ سفید بررسی کنند و سپس مشخص کنند برای تحقق هر یک از این سناریوها چه اقداماتی لازم است.",
+   "score": 4
+  },
+  {
+   "id": "2a89fae22df1",
+   "title": "بایدن در کتاب تازه‌اش چگونه پوتین، زلنسکی، ترامپ و نتانیاهو را توصیف می‌کند؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm4gn8dz1458o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T05:23:58Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "خاطرات جو بایدن، چهل‌وششمین رئیس‌جمهور آمریکا، با عنوان «به من قول بده، آمریکا» منتشر شد. او در این کتاب از چهار سال حضورش در کاخ سفید، متحدان و مخالفانش، دیدارهایش با ولادیمیر پوتین، روابط پیچیده‌اش با ولودیمیر زلنسکی و اختلاف‌هایش با بنیامین نتانیاهو روایت می‌کند.",
+   "score": 3
+  },
+  {
+   "id": "e0693c4f9119",
+   "title": "قمار بزرگ گادی آیزنکوت؛ آیا او نخست‌وزیر بعدی اسرائیل می‌شود؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cq772me1g57lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T00:26:03Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "پارلمان چندپاره اسرائیل باید ظرف هفت روز آینده در یک رای اعتماد حساس و شکننده، درباره تایید دولت جدید گادی آیزنکوت تصمیم بگیرد.",
+   "score": 4,
+   "dup_of": "02c545c01386"
+  },
+  {
+   "id": "ecda8bb2010f",
+   "title": "سوريا تحيي الذكرى الثانية لسقوط الأسد... والشرع يتعهد بإعادة بناء البلاد",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cvx2x1knjx0lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T09:45:39Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "تحيي سوريا الذكرى الثانية لسقوط حكم بشار الأسد وسط احتفالات شعبية وفعاليات رسمية، في حين يتعهد الرئيس أحمد الشرع بإعادة بناء البلاد التي لا تزال تواجه تحديات أمنية واقتصادية وإنسانية.",
+   "score": 6,
+   "dup_of": "7776b9a27a7f"
+  },
+  {
+   "id": "2fad3287c7e8",
+   "title": "تحليل: تغير دور المرجعية الدينية والمؤهلات العلمية لرجال الدين في إيران",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqevrk73k8mwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-08T06:47:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "يسعى البرلمان الإيراني إلى إلغاء شرط \"الاجتهاد\" من ضمن المؤهلات المطلوبة لشغل منصب وزير الاستخبارات، ما يعيد إحياء النقاش حول مكانة المؤهلات الدينية ضمن نظام الحكم في الجمهورية الإسلامية",
+   "score": 5
   }
  ]
 }
