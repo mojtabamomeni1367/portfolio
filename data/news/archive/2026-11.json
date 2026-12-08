@@ -1,7 +1,848 @@
 {
  "month": "2026-11",
- "count": 672,
+ "count": 701,
  "items": [
+  {
+   "id": "7d02bc310935",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/unlawful-de-facto-exemption-us-sitting-12-year-backlog-alleged-israeli-rights-violations",
+   "date": "2026-11-24T21:46:23Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "'Unlawful de facto exemption': US sitting on 12-year backlog of alleged Israeli rights violations",
+   "title_en": "'Unlawful de facto exemption': US sitting on 12-year backlog of alleged Israeli rights violations",
+   "summary_en": "A report by the US State Department’s Office of the Inspector General revealed a 12-year backlog of unexamined allegations concerning human rights abuses by Israeli security forces under the Leahy Law.",
+   "body_en": [
+    "Former State Department official Charles Blaha highlighted the findings, stating that the federal government effectively created an unlawful exemption for Israel by failing to trace military aid recipients. The Leahy Law mandates the withholding of assistance from foreign military units facing credible allegations of severe rights abuses.",
+    "The report noted that officials failed to establish proper evaluation guidelines or issue determinations of ineligibility for Israeli units. Critics and rights organizations argue that high-level administrative exceptions and procedural hurdles have systematically shielded military assistance to Israel from statutory oversight."
+   ],
+   "title_fa": "«معافیت غیرقانونی دوفاکتو»: انباشت ۱۲ ساله پرونده‌های نقض حقوق بشر توسط اسرائیل در آمریکا",
+   "summary_fa": "گزارش دفتر بازرس کل وزارت امور خارجه آمریکا از انباشت ۱۲ ساله پرونده‌های بررسی‌نشده مربوط به ادعاهای نقض حقوق بشر توسط نیروهای امنیتی اسرائیل تحت قانون لیهی خبر داد.",
+   "body_fa": [
+    "چارلز بلاها، از مقامات سابق وزارت امور خارجه، با اشاره به این یافته‌ها گفت که دولت آمریکا با عدم ردیابی دریافت‌کنندگان کمک‌های نظامی، عملاً یک معافیت غیرقانونی برای اسرائیل ایجاد کرده است. طبق قانون لیهی، ارائه کمک به واحدهای نظامی خارجی که متهم به نقض شدید حقوق بشر هستند باید متوقف شود.",
+    "این گزارش نشان می‌دهد که مقامات نتوانسته‌اند دستورالعمل‌های ارزیابی مناسبی ایجاد کنند یا عدم صلاحیت واحدهای اسرائیلی را صادر نمایند. منتقدان و سازمان‌های حقوق بشری استدلال می‌کنند که استثنائات اداری و موانع رویه‌ای به‌طور سیستماتیک مانع از نظارت قانونی بر کمک‌های نظامی به اسرائیل شده است."
+   ],
+   "title_ar": "«استثناء غير قانوني بحكم الأمر الواقع»: تراكم القضايا ضد إسرائيل في الولايات المتحدة منذ 12 عاماً",
+   "summary_ar": "كشف تقرير صادر عن مكتب المفتش العام بوزارة الخارجية الأمريكية عن تراكم القضايا المتعلقة بانتهاكات حقوق الإنسان من قبل القوات الإسرائيلية لمدة 12 عاماً دون البت فيها بموجب قانون ليهي.",
+   "body_ar": [
+    "وسلط المسؤول السابق في وزارة الخارجية تشارلز بلاها الضوء على النتائج، موضحاً أن الحكومة الأمريكية أوجدت عملياً استثناءً غير قانوني لإسرائيل من خلال الفشل في تتبع متلقي المساعدات العسكرية. وينص قانون ليهي على حظر المساعدات عن الوحدات العسكرية الأجنبية المتهمة بانتهاكات جسيمة.",
+    "وأشار التقرير إلى أن المسؤولين لم يضعوا توجيهات تقييم مناسبة أو يصدروا قرارات بعدم أهلية الوحدات الإسرائيلية. ويدعي ناقدون ومنظمات حقوقية أن الاستثناءات الإدارية والعقبات الإجرائية حمت المساعدات العسكرية لإسرائيل من الرقابة القانونية."
+   ]
+  },
+  {
+   "id": "5185038f3f68",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-prime-minister-condemns-houthi-attack-riyadh",
+   "date": "2026-11-24T20:38:27Z",
+   "countries": [
+    "LBN",
+    "SAU",
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Lebanese prime minister condemns Houthi attack on Riyadh",
+   "title_en": "Lebanese prime minister condemns Houthi attack on Riyadh",
+   "summary_en": "Lebanese Prime Minister Nawaf Salam has strongly condemned a Houthi attack on Riyadh, describing it as an act of terrorism.",
+   "body_en": [
+    "In a statement published on X, Salam stated that the attack on a tower in Riyadh's financial centre was a flagrant assault on Saudi Arabia's sovereignty and security. He added that the action poses a serious threat to the stability and security of the broader region."
+   ],
+   "title_fa": "محکومیت حمله حوثی‌ها به ریاض توسط نخست‌وزیر لبنان",
+   "summary_fa": "نواف سلام، نخست‌وزیر لبنان، حمله حوثی‌ها به ریاض را به‌شدت محکوم کرد و آن را اقدامی تروریستی خواند.",
+   "body_fa": [
+    "سلام در پیامی در شبکه اجتماعی ایکس، حمله به یکی از برج‌های مرکز مالی ریاض را تجاوزی آشکار به حاکمیت و امنیت عربستان سعودی دانست. وی تأکید کرد که این اقدام تهدیدی جدی برای امنیت و ثبات منطقه به شمار می‌رود."
+   ],
+   "title_ar": "رئيس الوزراء اللبناني يدين هجوم الحوثيين على الرياض",
+   "summary_ar": "أدان رئيس الوزراء اللبناني نواف سلام بشدة الهجوم الذي شنته جماعة الحوثي على الرياض، واصفاً إياه بالعمل الإرهابي.",
+   "body_ar": [
+    "وذكر سلام في منشور عبر منصة إكس أن الهجوم الذي استهدف أحد أبراج المركز المالي في الرياض يشكل اعتداءً سافراً على سيادة المملكة العربية السعودية وأمنها. وأضاف أن هذا العمل يمثل تهديداً خطيراً لأمن المنطقة واستقرارها."
+   ]
+  },
+  {
+   "id": "45e5917092cd",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/libyas-haftar-visits-turkiye-days-after-ukraine-hits-russian-warship?traffic_source=rss",
+   "date": "2026-11-24T20:35:03Z",
+   "countries": [
+    "TUR"
+   ],
+   "score": 6,
+   "title": "Libya’s Haftar visits Turkiye days after Ukraine hits Russian warship",
+   "title_en": "Libya’s Haftar visits Turkiye days after Ukraine hits Russian warship",
+   "summary_en": "Eastern Libyan military commander Khalifa Haftar arrived in Ankara for his first known visit to Turkiye, accompanied by his sons Khaled and Belqasim. The visit comes shortly after a Ukrainian long-range attack struck a Russian warship docked in Benghazi.",
+   "body_en": [
+    "Haftar was greeted at the airport by Turkish Chief of General Staff General Selcuk Bayraktaroglu, with reports indicating he is set to meet Turkish President Recep Tayyip Erdogan. The trip follows a Ukrainian strike on a Russian warship in Benghazi that killed at least 10 Libyan and Russian personnel.",
+    "The visit coincides with efforts by the US to broker a power-sharing arrangement in Libya, as well as the recent approval by Libya's eastern parliament of a 2019 maritime agreement with Turkiye. Turkish President Recep Tayyip Erdogan is also preparing for a visit to Libya in December."
+   ],
+   "title_fa": "بازدید حفتر از ترکیه چند روز پس از حمله اوکراین به ناو جنگی روسیه",
+   "summary_fa": "خلیفه حفتر، فرمانده نظامی شرق لیبی، در نخستین سفر شناخته‌شده خود به ترکیه به همراه پسرانش خالد و بلقاسم وارد آنکارا شد. این بازدید چند روز پس از حمله از راه دور اوکراین به یک ناو جنگی روسیه در بنغازی انجام می‌شود.",
+   "body_fa": [
+    "حفتر در فرودگاه مورد استقبال ژنرال سلچوق بایراکتاراوغلو، رئیس ستاد کل ارتش ترکیه قرار گرفت و گزارش‌ها نشان می‌دهد وی قرار است با رجب طیب اردوغان، رئیس‌جمهور ترکیه دیدار کند. این سفر پس از حمله اوکراین به ناو جنگی روسیه در بنغازی صورت می‌گیرد که به کشته شدن دست‌کم ۱۰ تن از پرسنل لیبیایی و روسی انجامید.",
+    "این بازدید هم‌زمان با تلاش‌های آمریکا برای میانجی‌گری جهت اشتراک قدرت در لیبی و همچنین تصویب اخیر توافق‌نامه دریایی ۲۰۱۹ با ترکیه توسط پارلمان شرق لیبی انجام می‌شود. رجب طیب اردوغان، رئیس‌جمهور ترکیه نیز برای سفر به لیبی در ماه دسامبر آماده می‌شود."
+   ],
+   "title_ar": "حفتر يزور تركيا بعد أيام من ضرب اوكرانيا لسفينة حربية روسية",
+   "summary_ar": "وصل القائد العسكري لشرق ليبيا خليفة حفتر إلى أنقرة في أول زيارة معروفة له إلى تركيا، برفقة نجليه خالد وبلقاسم. وتأتي الزيارة بعد أيام قليلة من هجوم أوكراني طويل المدى استهدف سفينة حربية روسية في بنغازي.",
+   "body_ar": [
+    "وكان في استقبال حفتر بالمطار رئيس أركان حرب القوات المسلحة التركية الفريق أول سلجوق بيرقدار أوغلو، وأشارت تقارير إلى أنه من المقرر أن يلتقي بالرئيس التركي رجب طيب أردوغان. وتأتي الزيارة عقب ضربة أوكرانية لسفينة حربية روسية في بنغازي أسفرت عن مقتل 10 على الأقل من الطاقم الليبي والروسي.",
+    "وتتزامن الزيارة مع جهود أمريكية للتوسط في مقترح لمشاركة السلطة في ليبيا، بالإضافة إلى مصادقة مجلس النواب في شرق ليبيا مؤخراً على اتفاقية الحدود البحرية لعام 2019 مع تركيا. كما يستعد الرئيس التركي رجب طيب أردوغان لزيارة ليبيا في شهر ديسمبر."
+   ]
+  },
+  {
+   "id": "b120ffb859ab",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-targeting-civilian-areas-sanaa",
+   "date": "2026-11-24T20:12:44Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Houthis accuse Saudi Arabia of targeting civilian areas in Sanaa",
+   "title_en": "Houthis accuse Saudi Arabia of targeting civilian areas in Sanaa",
+   "summary_en": "Houthi spokesperson Yahya Saree has accused Saudi Arabia of conducting dozens of air strikes across Yemen, including targeting civilian areas in Sanaa.",
+   "body_en": [
+    "According to a statement on Telegram by Saree, Saudi Arabia carried out 72 air strikes within a 24-hour period. The strikes reportedly targeted the governorates of al-Jawf, Taiz, Saada, Al-Hodeidah, Ibb, and Lahij, alongside targets in the capital."
+   ],
+   "title_fa": "اتهام حوثی‌ها به عربستان سعودی در مورد هدف قرار دادن مناطق غیرنظامی در صنعا",
+   "summary_fa": "یحیی سریع، سخنگوی حوثی‌ها، عربستان سعودی را به انجام ده‌ها حمله جوی در سراسر یمن و هدف قرار دادن مناطق غیرنظامی در صنعا متهم کرد.",
+   "body_fa": [
+    "طبق بیانیه‌ای که سریع در تلگرام منتشر کرد، عربستان سعودی طی ۲۴ ساعت ۷۲ حمله جوی انجام داده است. به گفته وی، این حملات استان‌های الجوف، تعز، صعده، الحدیده، اب و لحج و همچنین اهدافی در پایتخت را هدف قرار داده‌اند."
+   ],
+   "title_ar": "الحوثيون يتهمون السعودية باستهداف مناطق مدنية في صنعاء",
+   "summary_ar": "اتهم المتحدث باسم الحوثيين يحيى سريع السعودية بشن عشرات الغارات الجوية في اليمن، واستهداف مناطق مدنية في صنعاء.",
+   "body_ar": [
+    "ووفقاً لبيان نشر عبر تلغرام، قال سريع إن السعودية نفذت 72 غارة جوية خلال 24 ساعة. وأوضح أن الغارات استهدفت محافظات الجوف وتعز وصعدة والحديدات وإب ولحج، بالإضافة إلى استهداف مناطق مدنية في العاصمة صنعاء."
+   ]
+  },
+  {
+   "id": "73a1466aac5e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/israels-ben-gvir-accused-of-seeking-religious-war-over-mosque-raids?traffic_source=rss",
+   "date": "2026-11-24T19:02:49Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 6,
+   "title": "Israel’s Ben-Gvir accused of seeking ‘religious war’ over mosque raids",
+   "title_en": "Israel’s Ben-Gvir accused of seeking ‘religious war’ over mosque raids",
+   "summary_en": "Lawmaker Ahmad Tibi has accused Israeli National Security Minister Itamar Ben-Gvir of trying to provoke a religious war after police removed loudspeakers used for the call to prayer from mosques in southern Israel.",
+   "body_en": [
+    "Police recently seized audio equipment from mosques in the Bedouin towns of Hura and Tel al-Saba, stating they had received multiple noise complaints. Ben-Gvir defended the raids by claiming volume levels were too high, while local activists and residents reported that officers damaged property and confiscated security camera footage during the operations.",
+    "Tibi also criticised caretaker Prime Minister Benjamin Netanyahu for inciting against Palestinian citizens of Israel. The raids coincide with ongoing legislative efforts in the Knesset by Ben-Gvir's party to restrict the use of loudspeakers by mosques."
+   ],
+   "title_fa": "ایتمار بن‌گویر به تلاش برای راه انداختن «جنگ مذهبی» از طریق یورش به مساجد متهم شد",
+   "summary_fa": "احمد الطیبی، نماینده پارلمان، پس از اقدام پلیس اسرائیل در ضبط بلندگوهای اذان از مساجد جنوب اسرائیل، ایتمار بن‌گویر، وزیر امنیت ملی را به تلاش برای شعله‌ور کردن یک جنگ مذهبی متهم کرد.",
+   "body_fa": [
+    "پلیس اسرائیل اخیراً تجهیزات صوتی مساجد را در شهرهای بدوین‌نشین حوره و تل السبع ضبط کرده و مدعی شده که شکایت‌های متعددی درباره آلودگی صوتی دریافت کرده است. بن‌گویر با ادعای بالا بودن صدای اذان از این اقدامات دفاع کرد، در حالی که فعالان و ساکنان محلی اعلام کردند مأموران در جریان این یورش‌ها به اموال آسیب زده و تصاویر دوربین‌های امنیتی را ضبط کرده‌اند.",
+    "الطیبی همچنین از بنیامین نتانیاهو، نخست‌وزیر پیشبرد امور، به دلیل تحریک علیه شهروندان فلسطینی اسرائیل انتقاد کرد. این یورش‌ها هم‌زمان با تلاش‌های قانون‌گذاری حزب بن‌گویر در کنست برای محدود کردن استفاده مساجد از بلندگو صورت می‌گیرد."
+   ],
+   "title_ar": "اتهام لإيتمار بن غفير بالسعي لشن «حرب دينية» بسبب اقتحام المساجد",
+   "summary_ar": "اتهم النائب أحمد الطيبي وزير الأمن القومي الإسرائيلي إيتمار بن غفير بمحاولة إشعال حرب دينية بعد أن أزالت الشرطة مكبرات الصوت المستخدمة للأذان من مساجد في جنوب إسرائيل.",
+   "body_ar": [
+    "مصادرة الشرطة الإسرائيلية لمعدات الصوت من مساجد في بلدة حورة وتل السبع البدوية جاءت بعد ادعاء بتلقي شكاوى متكررة بشأن الضوضاء. ودافع بن غفير عن هذه الإجراءات بزعم أن مستوى الصوت كان مرتفعاً للغاية، بينما أفاد ناشطون وسكان محليون بأن عناصر الشرطة ألحقوا أضراراً بالممتلكات ومصادروا تسجيلات كاميرات المراقبة.",
+    "كما انتقد الطيبي رئيس الوزراء تسيير الأعمال بنيامين نتنياهو بالتحريض ضد المواطنين الفلسطينيين في إسرائيل. وتأتي هذه الاقتحامات بالتزامن مع جهود تشريعية مستمرة في الكنيست من قبل حزب بن غفير للحد من استخدام المساجد لمكبرات الصوت."
+   ]
+  },
+  {
+   "id": "40ecae7c143d",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-it-attacked-container-ship-hormuz",
+   "date": "2026-11-24T18:58:17Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "IRGC says it attacked container ship in Strait of Hormuz",
+   "title_en": "IRGC says it attacked container ship in Strait of Hormuz",
+   "summary_en": "The Islamic Revolutionary Guard Corps (IRGC) announced that its naval forces targeted a container ship in the Strait of Hormuz. The IRGC claimed the vessel had turned off its tracking systems and was illegally navigating through a restricted area north of Oman's Khasab.",
+   "body_en": [
+    "In its statement, the IRGC urged commercial shipowners and captains to observe maritime safety rules, follow approved routes, and comply with official warnings to ensure safe navigation in the Strait of Hormuz."
+   ],
+   "title_fa": "سپاه پاسداران می‌گوید یک کشتی کانتینری را در تنگه هرمز هدف قرار داده است",
+   "summary_fa": "سپاه پاسداران انقلاب اسلامی اعلام کرد که نیروی دریایی آن یک کشتی کانتینری را در تنگه هرمز هدف قرار داده است. سپاه مدعی شد که این کشتی سیستم‌های مسیریابی خود را خاموش کرده و به صورت غیرقانونی در یک منطقه ممنوعه در شمال خصب عمان در حال حرکت بوده است.",
+   "body_fa": [
+    "سپاه پاسداران در بیانیه خود از مالکان و کاپیتان‌های شناورهای تجاری خواست تا برای حفظ امنیت دریانوردی در تنگه هرمز، قوانین ایمنی را رعایت کرده، از مسیرهای مجاز تردد کنند و به هشدارهای مقامات مربوطه توجه نمایند."
+   ],
+   "title_ar": "الحرس الثوري يقول إنه هاجم سفينة حاويات في مضيق هرمز",
+   "summary_ar": "أعلن الحرس الثوري الإيراني أن قواته البحرية استهدفت سفينة حاويات في مضيق هرمز. وذكر الحرس الثوري أن السفينة أوقفت أجهزة التتبع والإبحار وكانت تعبر \"بشكل غير قانوني\" في منطقة حظر شمال خصب في سلطنة عمان.",
+   "body_ar": [
+    "وشدد الحرس الثوري في بيانه على ضرورة التزام أصحاب السفن التجارية وقادتها بقواعد السلامة البحرية، واستخدام الممرات المعتمدة، والاستجابة للتحذيرات الصادرة عن السلطات لضمان أمن الملاحة في المضيق."
+   ]
+  },
+  {
+   "id": "60036e99a990",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gcc-condemns-houthi-attack-targeting-riyadh-skyscraper",
+   "date": "2026-11-24T18:00:07Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "score": 7,
+   "title": "GCC condemns Houthi attack targeting Riyadh skyscraper",
+   "title_en": "GCC condemns Houthi attack targeting Riyadh skyscraper",
+   "summary_en": "The Gulf Cooperation Council (GCC) has condemned a Houthi attack targeting a financial tower in Riyadh, which left 11 people injured.",
+   "body_en": [
+    "GCC Secretary-General Jasem Mohamed Albudaiwi denounced the attack on the financial centre tower in the Saudi capital, which wounded two Saudi citizens and nine foreign nationals. He described the strike as a heinous crime that demonstrates the militia's threat to innocent lives.",
+    "Albudaiwi urged the international community to take a decisive stance to hold the Iran-aligned group accountable for its actions."
+   ],
+   "title_fa": "محکومیت حمله حوثی‌ها به آسمان‌خراش ریاض از سوی شورای همکاری خلیج فارس",
+   "summary_fa": "شورای همکاری خلیج فارس حمله حوثی‌ها به یک برج مالی در ریاض را که منجر به مجروح شدن ۱۱ نفر شد، محکوم کرد.",
+   "body_fa": [
+    "جاسم محمد البدیوی، دبیرکل شورای همکاری خلیج فارس، حمله به برجی در مرکز مالی پایتخت عربستان سعودی را که منجر به زخمی شدن دو شهروند سعودی و نه تبعه خارجی شد، محکوم کرد. وی این اقدام را جنایتی شنیع خواند که نشان‌دهنده بی‌توجهی این گروه به جان بی‌گناهان است.",
+    "البدیوی خواهان اتخاذ موضعی قاطع از سوی جامعه بین‌المللی برای پاسخگو کردن این گروه وابسته به ایران شد."
+   ],
+   "title_ar": "مجلس التعاون الخليجي يدين هجوم الحوثيين الذي استهدف ناطحة سحاب في الرياض",
+   "summary_ar": "أدان مجلس التعاون لدول الخليج العربية هجوماً شنته جماعة الحوثي استهدف برجا ماليًا في الرياض وأسفر عن إصابة 11 شخصاً.",
+   "body_ar": [
+    "واستنكر الأمين العام لمجلس التعاون جاسم محمد البديوي الهجوم الذي استهدف برجاً في المركز المالي بالعاصمة السعودية، وأدى إلى إصابة مواطنين سعوديين اثنين وتسعة مقيمين أجانب. ووصف البديوي الاعتداء بأنه جريمة نكراء تظهر خطر هذه المليشيا واستهتارها بأرواح المدنيين.",
+    "ودعا البديوي إلى موقف دولي حازم لمحاسبة الجماعة المدعومة من إيران."
+   ]
+  },
+  {
+   "id": "4615c8c5c51d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/us-sanctions-on-lebanons-hezbollah-affiliates-may-have-limited-impact?traffic_source=rss",
+   "date": "2026-11-24T17:25:57Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 6,
+   "title": "US sanctions on Lebanon’s Hezbollah-affiliates may have limited impact",
+   "title_en": "US sanctions on Lebanon’s Hezbollah-affiliates may have limited impact",
+   "summary_en": "Analysts say newly announced US sanctions against a Hezbollah-linked charity in Lebanon will have a limited practical effect beyond sending a political message.",
+   "body_en": [
+    "The US Treasury targeted the Wa Ta’awanu Association on November 18, accusing it of acting as a front group to fund Hezbollah under the guise of humanitarian aid. Experts noted that such measures are unlikely to alter domestic realities in Lebanon, where Hezbollah remains a dominant political and military force.",
+    "While reports indicate Washington could expand sanctions to include Lebanese bankers, business figures, and real estate developers, experts argue that direct affiliates of the group operate largely outside traditional financial networks, rendering the economic leverage minimal."
+   ],
+   "title_fa": "تحریم‌های جدید آمریکا علیه وابستگان حزب‌الله لبنان ممکن است تأثیر محدودی داشته باشد",
+   "summary_fa": "تحلیلگران می‌گویند تحریم‌های جدید آمریکا علیه یک مؤسسه خیریه مرتبط با حزب‌الله در لبنان، افزون بر ارسال یک پیام سیاسی، تأثیر عملی محدودی خواهد داشت.",
+   "body_fa": [
+    "وزارت خزانه‌داری آمریکا در ۱۸ نوامبر جمعیة «وتعاونوا» را هدف قرار داد و آن را به پوششی برای تأمین مالی حزب‌الله تحت پوشش کمک‌های بشردوستانه متهم کرد. با این حال، کارشناسان تأکید می‌کنند این گونه اقدامات تغییر چندانی در واقعیت‌های داخلی لبنان، که حزب‌الله در آن یک قدرت اصلی سیاسی و نظامی است، ایجاد نخواهد کرد.",
+    "اگرچه گزارش‌ها نشان می‌دهند واشنگتن ممکن است تحریم‌ها را به بانکداران، فعالان اقتصادی و سازندگان املاک در لبنان گسترش دهد، اما تحلیلگران معتقدند وابستگان مستقیم حزب‌الله عمدتاً خارج از سیستم‌های مالی سنتی فعالیت می‌کنند و این تحریم‌ها کارایی محدودی دارند."
+   ],
+   "title_ar": "العقوبات الأمريكية الجديدة على مرتبطين بحزب الله اللبناني قد يكون لها تأثير محدود",
+   "summary_ar": "قال محللون إن العقوبات الأمريكية الجديدة التي فرضت على جمعية خيرية مرتبطة بحزب الله في لبنان سيكون لها تأثير عملي محدود بعيداً عن الرسالة السياسية.",
+   "body_ar": [
+    "فرصت وزارة الخزانة الأمريكية عقوبات في 18 نوفمبر على جمعية «وتعاونوا»، متهمة إياها بالعمل كواجهة لتمويل حزب الله تحت غطاء تقديم الخدمات الإنسانية. وأشار خبراء إلى أن هذه الإجراءات لن تغير من الواقع الداخلي في لبنان، حيث يظل حزب الله قوة سياسية وعسكرية رئيسية.",
+    "ورغم تقارير ترجح توسيع واشنگتن للعقوبات لتشمل مصرفيين ورجال أعمال ومستثمرين عقاريين، يرى المحللون أن المؤسسات المباشرة التابعة لحزب الله تعمل غالباً خارج الشبكات المالية التقليدية، مما يجعل التأثير الاقتصادي لهذه العقوبات ضئيلاً."
+   ]
+  },
+  {
+   "id": "f1a50a10e857",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-landmark-pif-tower-struck-aerial-attack-second-time-five-days",
+   "date": "2026-11-24T17:22:48Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Riyadh's landmark 'PIF Tower' struck in aerial attack for second time in five days",
+   "title_en": "Riyadh's landmark 'PIF Tower' struck in aerial attack for second time in five days",
+   "summary_en": "The landmark tower housing the Saudi Public Investment Fund (PIF) headquarters in Riyadh was hit by a suspected Houthi drone attack on Tuesday, marking the second strike on the building in less than a week.",
+   "body_en": [
+    "Saudi Arabia's Civil Defence confirmed that 11 people were injured in the strike. Officials in Riyadh described the incident as a \"cowardly terrorist attack\" and published images of the damaged tower."
+   ],
+   "title_fa": "برج «صندوق سرمایه‌گذاری عمومی» در ریاض برای دومین بار طی پنج روز هدف حمله قرار گرفت",
+   "summary_fa": "برج صندوق سرمایه‌گذاری عمومی عربستان سعودی در ریاض روز سه‌شنبه هدف یک حمله پهپادی منسوب به حوثی‌ها قرار گرفت. این دومین بار در کمتر از یک هفته است که این ساختمان هدف حمله قرار می‌گیرد.",
+   "body_fa": [
+    "سازمان دفاع شهری عربستان سعودی تایید کرد که در این حمله ۱۱ نفر زخمی شده‌اند. مقامات ریاض این حادثه را یک «حمله تروریستی بزدلانه» خوانده و تصویری از این برج آسیب‌دیده منتشر کردند."
+   ],
+   "title_ar": "استهداف برج «صندوق الاستثمارات العامة» في الرياض بهجوم جوي للمرة الثانية خلال خمسة أيام",
+   "summary_ar": "تعرض البرج الذي يضم مقر صندوق الاستثمارات العامة السعودي في الرياض لهجوم منسوب للحوثيين يوم الثلاثاء، في ثاني ضربة تطال المبنى خلال أقل من أسبوع.",
+   "body_ar": [
+    "وأكد الدفاع المدني السعودي إصابة 11 شخصاً جراء الهجوم. ووصفت السلطات في الرياض الحادث بأنه \"هجوم إرهابي جبان\"، ونشرت صوراً للبرج البارز الذي يضم مقر الصندوق."
+   ]
+  },
+  {
+   "id": "1a2c32547eda",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cqe9kv9vnynxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24T17:13:39Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "انتشار ویدئوی لحظه انتخاب مجتبی خامنه‌ای در مجلس خبرگان؛ روایت‌های مختلف از نحوه انتخاب",
+   "title_en": "Video Released Showing Selection of Mojtaba Khamenei by Assembly of Experts; Differing Accounts of the Process",
+   "summary_en": "Iranian media have released a video showing the moment Mojtaba Khamenei was chosen as the next Supreme Leader of the Islamic Republic during an extraordinary session of the Assembly of Experts. The footage indicates he was elected by a two-thirds majority of present members during a meeting held in Qom.",
+   "body_en": [
+    "The video, part of an upcoming documentary, was filmed at the conference center of the Sacred Defense Garden Museum in Qom, where members assembled secretly after the main Assembly of Experts building was attacked. Out of 88 total members, 59 attended the session; 49 voted for Mojtaba Khamenei, eight voted for Alireza Arafi, and one ballot was invalidated.",
+    "Several Assembly members provided details regarding the selection process. Mostafa Hasanati stated that Ali Khamenei had previously dropped his objections to his son being considered, with his silence interpreted as consent. Members also noted that prior to the in-person meeting held under strict security measures, an initial vote had been conducted remotely using sealed envelopes."
+   ],
+   "title_fa": "انتشار ویدئوی لحظه انتخاب مجتبی خامنه‌ای در مجلس خبرگان؛ روایت‌های مختلف از نحوه انتخاب",
+   "summary_fa": "رسانه‌های ایران ویدئویی از لحظه انتخاب مجتبی خامنه‌ای به عنوان رهبر جدید جمهوری اسلامی در جلسه فوق‌العاده مجلس خبرگان منتشر کرده‌اند. این فیلم نشان می‌دهد که وی با اکثریت بیش از دو سوم آرای حاضران در این جلسه که در قم برگزار شد، انتخاب شده است.",
+   "body_fa": [
+    "این ویدئو، که بخشی از یک مستند است، در مرکز همایش‌های باغ‌موزه دفاع مقدس قم ضبط شده است؛ جایی که اعضای مجلس خبرگان پس از حمله به ساختمان اصلی این مجلس به‌طور محرمانه به آن منتقل شدند. در زمان رای‌گیری، ۵۹ نفر از ۸۸ عضو مجلس خبرگان حضور داشتند که ۴۹ نفر به مجتبی خامنه‌ای و ۸ نفر به علیرضا اعرافی رای دادند و یک رای نیز باطله اعلام شد.",
+    "برخی از نمایندگان مجلس خبرگان روایت‌های متفاوتی از روند انتخاب مطرح کرده‌اند. مصطفی حسناتی اظهار داشت که علی خامنه‌ای پیشتر مخالفت خود را با بررسی فرزندش کنار گذاشته بود و سکوت او به معنای رضایت تلقی شد. همچنین گزارش شده است که پیش از برگزاری جلسه حضوری تحت تدابیر شدید امنیتی، یک رای‌گیری غیابی و از طریق نامه‌های مهروموم‌شده انجام شده بود."
+   ],
+   "title_ar": "عرض فيديو للحظة اختيار مجتبى خامنئي في مجلس الخبراء؛ وروايات مختلفة حول طريقة الاختيار",
+   "summary_ar": "نشرت وسائل إعلام إيرانية مقطع فيديو يوثق لحظة اختيار مجتبى خامنئي قائداً جديداً للجمهورية الإسلامية خلال اجتماع استثنائي لمجلس الخبراء. ويظهر الفيديو أنه تم اختياره بأغلبية أكثر من ثلثي أصوات الحاضرين في الجلسة التي عقدت في قم.",
+   "body_ar": [
+    "تُمثل اللقطات جزءاً من وثائقي، وتم تصويرها في مركز المؤتمرات بحديقة متحف الدفاع المقدس في قم، حيث نُقل أعضاء مجلس الخبراء سرياً عقب استهداف مبناهم الرئيسي. وحضر الجلسة 59 عضواً من أصل 88، وصوت 49 لصالح مجتبى خامنئي، في حين حصل عليرضا أعرافي على ثمانية أصوات، وأُبطل صوت واحد.",
+    "وقدم أعضاء في المجلس روايات حول كواليس الاختيار؛ إذ ذكر مصطفى حسناتي أن علي خامنئي لم يعد يمانع النظر في ترشيح نجله كما في السابق، واعتُبر صمته موافقة. كما أشار أعضاء إلى أن تصويتاً غيابياً عبر رسائل مختومة قد جرى قبل عقد الجلسة الحضورية وسط إجراءات أمنية مشددة."
+   ]
+  },
+  {
+   "id": "1aaad900a2f4",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/yemen-officials-say-strike-on-buses-trucks-kills-26/article71739839.ece",
+   "date": "2026-11-24T17:08:30Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Yemen officials say strike on buses, trucks kills 26",
+   "title_en": "Yemen officials say strike on buses, trucks kills 26",
+   "summary_en": "An airstrike on vehicles in southwestern Yemen killed 26 people, including 14 civilians and 12 Houthi fighters, according to local officials. Government forces and the Houthis exchanged blame for the attack in Lahj province.",
+   "body_en": [
+    "Local officials reported that coalition aircraft hit two Houthi vehicles on Monday near a front line in Lahj province just as a bus and a truck were passing. While a Houthi military spokesman blamed the Saudi air force for the strike, a government military spokesman stated that the Houthis targeted civilian vehicles on a vital road.",
+    "In a separate incident on the same day, the Houthi telecommunications ministry reported that airstrikes in the coastal province of Hodeida killed 17 people and destroyed several buildings."
+   ],
+   "title_fa": "مقامات یمن می‌گویند حمله به اتوبوس‌ها و کامیون‌ها ۲۶ کشته برجای گذاشته است",
+   "summary_fa": "به گفته مقامات محلی، یک حمله هوایی به وسایل نقلیه در جنوب غربی یمن منجر به کشته شدن ۲۶ نفر، شامل ۱۴ غیرنظامی و ۱۲ جنگجوی حوثی شد. نیروهای دولتی و حوثی‌ها یکدیگر را مسوول این حمله در استان لحج دانستند.",
+   "body_fa": [
+    "مقامات محلی گزارش دادند که هواپیماهای ائتلاف روز دوشنبه دو خودروی حوثی‌ها را در نزدیکی خط مقدم استان لحج و هم‌زمان با عبور یک اتوبوس و یک کامیون هدف قرار دادند. در حالی که سخنگوی نظامی حوثی‌ها نیروی هوایی عربستان را مقصر دانست، سخنگوی نیروهای دولتی گفت حوثی‌ها وسایل نقلیه غیرنظامی را هدف قرار داده‌اند.",
+    "در حادثه‌ای جداگانه در همان روز، وزارت ارتباطات حوثی‌ها اعلام کرد که حملات هوایی در استان ساحلی حدیده موجب کشته شدن ۱۷ نفر و تخریب چندین ساختمان شده است."
+   ],
+   "title_ar": "مسؤولون يمنيون: مقتل 26 شخصاً في ضربة استهدفت حافلات وشاحنات",
+   "summary_ar": "أسفرت ضربة جوية استهدفت مركبات في جنوب غرب اليمن عن مقتل 26 شخصاً، بينهم 14 مدنياً و12 مقاتلاً حوثياً، بحسب مسؤولين محليين. وتبادلت القوات الحكومية والحوثيون الاتهامات حول المسؤولية عن الهجوم في محافظة لحج.",
+   "body_ar": [
+    "وذكر مسؤولون محليون أن طائرات التحالف استهدفت يوم الاثنين مركبتين للحوثيين بالقرب من خط المواجهة في محافظة لحج أثناء مرور حافلة وشاحنة. وبينما اتهم متحدث عسكري حوثي سلاح الجو السعودي بالتسبب في الضربة، قال متحدث باسم القوات الحكومية إن الحوثيين هم من استهدفوا المركبات المدنية.",
+    "وفي حادث منفصل في اليوم نفسه، أفادت وزارة الاتصالات التابعة للحوثيين بأن ضربات جوية في محافظة الحديدة الساحلية أدت إلى مقتل 17 شخصاً وتدمير عدة مبانٍ."
+   ]
+  },
+  {
+   "id": "d2a3b5ebe24c",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261124-yemen-army-houthi-attack-aden",
+   "date": "2026-11-24T16:51:30Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Yemen’s army says Houthi fighters closing in on government stronghold of Aden",
+   "title_en": "Yemen’s army says Houthi fighters closing in on government stronghold of Aden",
+   "summary_en": "Yemen's military reported that Houthi forces are advancing toward Aden and are positioned about 60 kilometers from the government-controlled city, prompting defensive preparations.",
+   "body_en": [
+    "A military spokesperson stated on Tuesday that defense lines have been set up following recent Houthi advances and government tactical withdrawals near the Red Sea. Officials pledged to resist any potential assault on Aden, which serves as a key stronghold for the internationally recognized government."
+   ],
+   "title_fa": "ارتش یمن می‌گوید نیروهای حوثی به دژ دولتی عدن نزدیک می‌شوند",
+   "summary_fa": "ارتش یمن گزارش داد که نیروهای حوثی در حال پیشروی به سمت عدن هستند و در فاصله حدود ۶۰ کیلومتری این شهر تحت کنترل دولت قرار گرفته‌اند، امر که باعث تدارکات دفاعی شده است.",
+   "body_fa": [
+    "یک سخنگوی نظامی روز سه‌شنبه اعلام کرد که در پی پیشروی‌های اخیر حوثی‌ها و عقب‌نشینی‌های نیروهای دولتی در نزدیکی دریای سرخ، خطوط دفاعی آماده شده است. مقامات متعهد شدند که در برابر هرگونه حمله احتمالی به عدن، که دژ اصلی دولت به رسمیت شناخته‌شده بین‌المللی محسوب می‌شود، مقاومت کنند."
+   ],
+   "title_ar": "الجيش اليمني يقول إن مقاتلي الحوثيين يقتربون من عدن معقل الحكومة",
+   "summary_ar": "أفاد الجيش اليمني بأن قوات الحوثيين تتقدم نحو عدن وتتمركّز على بعد نحو 60 كيلومتراً من المدينة الخاضعة لسيطرة الحكومة، مما دفع إلى اتخاذ استعدادات دفاعية.",
+   "body_ar": [
+    "وقال متحدث عسكري يوم الثلاثاء إن خطوط الدفاع أُعدّت في أعقاب التقدم الأخير للحوثيين وانسحابات القوات الحكومية بالقرب من البحر الأحمر. وتعهّد المسئولون بالتصدي لأي هجوم محتمل على عدن، التي تُعدّ معقلاً رئيسياً للحكومة المعترف بها دولياً."
+   ]
+  },
+  {
+   "id": "58ad240ac689",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hormuz-iran-noncompliance-list",
+   "date": "2026-11-24T16:31:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Iran adds 26 tugboats to Hormuz ‘non-compliance list’",
+   "title_en": "Iran adds 26 tugboats to Hormuz ‘non-compliance list’",
+   "summary_en": "Iran’s Persian Gulf Strait Authority has placed 26 foreign-registered tugboats on its non-compliance list for allegedly assisting offending vessels south of the Strait of Hormuz.",
+   "body_en": [
+    "The Iranian authority stated on X that the listed tugboats are registered in countries including the UAE, Singapore, and India. It warned that any vessels or companies facilitating services to non-compliant ships will also face placement on the restriction list."
+   ],
+   "title_fa": "ایران ۲۶ یدک‌کش را به «فهرست عدم انطباق» تنگه هرمز اضافه کرد",
+   "summary_fa": "سازمان تنگه خلیج فارس ایران ۲۶ یدک‌کش با پرچم‌های خارجی را به دلیل ارائه خدمات به شناورهای متخلف در جنوب تنگه هرمز در فهرست عدم انطباق قرار داد.",
+   "body_fa": [
+    "این نهاد ایرانی در پستی در شبکه ایکس اعلام کرد که یدک‌کش‌های یادشده در کشورهایی از جمله امارات متحده عربی، سنگاپور و هند ثبت شده‌اند. این سازمان هشدار داد که شناورها و شرکت‌های همکار در ارائه خدمات به متخلفان نیز در فهرست عدم انطباق قرار خواهند گرفت."
+   ],
+   "title_ar": "إيران تضيف 26 قاطرة إلى \"قائمة عدم الالتزام\" في مضيق هرمز",
+   "summary_ar": "أدرجت هيئة مضيق الخليج العربي الإيرانية 26 قاطرة سحب مسجلة في عدة دول على \"قائمة عدم الالتزام\" لتقديمها خدمات لستفن مخالفة جنوب مضيق هرمز.",
+   "body_ar": [
+    "وأوضحت الهيئة الإيرانية عبر منصة إكس أن القاطرات المدرجة مسجلة في دول من بينها الإمارات وسنغافورة والهند. وأكدت أن السفن والشركات التي تتعاون في تقديم الخدمات للسفن المخالفة ستُدرج هي الأخرى في قائمة عدم الالتزام."
+   ]
+  },
+  {
+   "id": "29de8521ba6f",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261124-we-are-ready-to-facilitate-the-removal-of-netanyahu-from-power-head-of-israel-s-joint-list",
+   "date": "2026-11-24T16:29:15Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "'We are ready to facilitate removal of Netanyahu': Head of Israel's Arab-majority Joint List",
+   "title_en": "'We are ready to facilitate removal of Netanyahu': Head of Israel's Arab-majority Joint List",
+   "summary_en": "Yousef Jabareen, the head of Israel's Arab-majority Joint List political alliance, stated that his group is prepared to play a key role in ousting Prime Minister Benjamin Netanyahu following recent elections.",
+   "body_en": [
+    "In an interview with France 24, Jabareen signaled a readiness to pursue political cooperation across traditional divides in Israeli politics to ensure Netanyahu is removed from office."
+   ],
+   "title_fa": "«آماده تسهیل برکناری نتانیاهو هستیم»: رئیس فهرست مشترک اکثریت عرب اسرائیل",
+   "summary_fa": "یوسف جبارین، رئیس ائتلاف سیاسی فهرست مشترک که اکثریت آن را اعراب اسرائیل تشکیل می‌دهند، اعلام کرد این گروه آماده است در پی انتخابات اخیر نقشی تعیین‌کننده در برکناری بنیامین نتانیاهو، نخست‌وزیر اسرائیل، ایفا کند.",
+   "body_fa": [
+    "جبارین در گفتگو با فرانس ۲۴ از آمادگی برای بررسی همکاری‌های سیاسی فراسوی مرزبندی‌های سنتی در سیاست اسرائیل جهت برکناری نتانیاهو از قدرت خبر داد."
+   ],
+   "title_ar": "\"مستعدون لتسهيل الإطاحة ببنيمين نتنياهو\": رئيس القائمة المشتركة ذات الأغلبية العربية في إسرائيل",
+   "summary_ar": "صرح يوسف جبارين، رئيس تحالف القائمة المشتركة ذات الأغلبية العربية في إسرائيل، بأن كتلته مستعدة للعب دور حاسم في الإطاحة بحكومة رئيس الوزراء بنيامين نتنياهو بعد الانتخابات الأخيرة.",
+   "body_ar": [
+    "وفي مقابلة مع فرانس 24، أبدى جبارين استعداداً لبحث التحالفات السياسية عابرة للانقسامات التقليدية في السياسة الإسرائيلية لضمان إزاحة نتنياهو عن السلطة."
+   ]
+  },
+  {
+   "id": "328251d866cc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2046787/punjab-assembly-adopts-resolution-seeking-tougher-punishment-for-blasphemy",
+   "date": "2026-11-24T15:25:59Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 6,
+   "title": "Punjab Assembly adopts resolution seeking tougher punishment for blasphemy",
+   "title_en": "Punjab Assembly adopts resolution seeking tougher punishment for blasphemy",
+   "summary_en": "The Punjab Assembly unanimously passed a resolution urging Pakistan's federal government to enact legislation that increases punishments under Section 298-A of the Pakistan Penal Code.",
+   "body_en": [
+    "The resolution, presented by opposition lawmaker Rana Aurangzaib, argued that the current penalty of up to three years imprisonment or a fine is insufficient for offences involving derogatory remarks against holy personages, including the Holy Prophet's family, wives, and companions.",
+    "The Assembly requested that the federal government prioritise amending the law to protect religious sanctities and maintain social peace. A similar bill passed by Parliament in 2023 to increase the prison sentence to at least 10 years was previously returned by then-president Arif Alvi."
+   ],
+   "title_fa": "مجلس پنجاب قطعنامه‌ای را برای تشدید مجازات توهین به مقدسات تصویب کرد",
+   "summary_fa": "مجلس پنجاب به اتفاق آرا قطعنامه‌ای را تصویب کرد که از دولت فدرال پاکستان می‌خواهد قوانین سخت‌گیرانه‌تری را برای افزایش مجازات تحت ماده ۲۹۸-الف قانون مجازات پاکستان وضع کند.",
+   "body_fa": [
+    "این قطعنامه که توسط رانا اورنگ‌زیب، نماینده اپوزیسیون ارائه شد، تأکید دارد که مجازات فعلی شامل تا سه سال حبس یا جریمه نقدی برای توهین به شخصیت‌های مقدس، از جمله اهل بیت، همسران و صحابه پیامبر اسلام کافی نیست.",
+    "مجلس پنجاب از دولت فدرال خواست تا برای حفظ حرمت مقدسات و حفظ آرامش اجتماعی، متمم این قانون را در اولویت قرار دهد. پیش از این در اوت ۲۰۲۳، پارلمان لایحه‌ای برای افزایش مجازات به حداقل ۱۰ سال حبس تصویب کرده بود که توسط عارف علوی، رئیس‌جمهور وقت، بازگردانده شد."
+   ],
+   "title_ar": "مجلس بنجاب يقر مقترحاً يطالب بتشديد عقوبة توهين المقدسات",
+   "summary_ar": "أقر مجلس بنجاب بالإجماع مقترحاً يطالب الحكومة الاتحادية في پاکستان بسن تشريعات لتشديد العقوبات بموجب المادة 298-أ من قانون العقوبات الباكستاني.",
+   "body_ar": [
+    "وأكد المقترح الذي قدمه عضو المجلس المعارض رانا أورنغزيب أن العقوبة الحالية التي تنص على السجن لمدة تصل إلى ثلاث سنوات أو الغرامة غير كافية لردع الإساءة إلى الشخصيات المقدسة، بما في ذلك أهل البيت وأزواج النبي والصحابة.",
+    "ودعا المجلس الحكومة الاتحادية إلى منح الأولوية لتعديل القانون لضمان احترام المقدسات الدينية والحفاظ على السلم الاجتماعي. وكان البرلمان قد أقر في أغسطس 2023 مشروع قانون لزيادة عقوبة السجن إلى 10 سنوات على الأقل، لكن رئيس الجمهورية آنذاك عارف علوي أعاده إلى البرلمان."
+   ]
+  },
+  {
+   "id": "1d9e85a585e1",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24T15:17:28Z",
+   "countries": [
+    "SYR"
+   ],
+   "score": 6,
+   "title": "Land mine casualties soar in Syria, two years after war",
+   "title_en": "Land mine casualties soar in Syria, two years after war",
+   "summary_en": "Casualties from landmines and explosive remnants of war have surged in Syria following the fall of Bashar al-Assad, with nearly 1,000 children among the dead or injured, according to UN and monitoring reports.",
+   "body_en": [
+    "The Landmine Monitor reported 1,602 casualties in 2025 alone, representing a more than 50 percent increase over the prior year. Experts attribute the rise to the large-scale return of refugees and internally displaced persons to former front lines and agricultural fields that remain heavily contaminated.",
+    "Since December 2024, the UN Mine Action Service has recorded over 1,500 explosive ordnance incidents resulting in 935 deaths and 1,766 injuries. Clearing operations are hindered by scattered contamination, leaving many returning families vulnerable to unexploded munitions."
+   ],
+   "title_fa": "افزایش شدید تلفات مین‌های زمینی در سوریه دو سال پس از پایان جنگ",
+   "summary_fa": "طبق گزارش‌های سازمان ملل و نهادهای نظارتی، تلفات ناشی از مین‌های زمینی و مهمات منفجرنشده پس از سقوط بشار اسد در سوریه به شدت افزایش یافته و نزدیک به ۱۰۰۰ کودک در میان کشته‌شدگان یا مجروحان هستند.",
+   "body_fa": [
+    "گزارش نهاد نظارت بر مین‌های زمینی نشان می‌دهد که تنها در سال ۲۰۲۵ بالغ بر ۱۶۰۲ نفر کشته یا مجروح شده‌اند که افزایشی بیش از ۵۰ درصد نسبت به سال قبل را نشان می‌دهد. کارشناسان این افزایش را به بازگشت گسترده آوارگان به مناطق جنگی سابق و زمین‌های کشاورزی آلوده مرتبط می‌دانند.",
+    "از دسامبر ۲۰۲۴، بخش اقدام علیه مین سازمان ملل بیش از ۱۵۰۰ حادثه مربوط به مواد منفجره را ثبت کرده که منجر به ۹۳۵ کشته و ۱۷۶۶ مجروح شده است. عملیات مین‌زدایی به دلیل پراکندگی مهمات با چالش مواجه شده و خانواده‌های بازگشته را در معرض خطر قرار داده است."
+   ],
+   "title_ar": "ارتفاع كبير في ضحايا الألغام الأرضية في سوريا بعد عامين من الحرب",
+   "summary_ar": "شهدت ضحايا الألغام الأرضية ومخلفات الحرب الإنفجارية ارتفاعاً كبيراً في سوريا عقب سقوط بشار الأسد، حيث بلغ عدد الأطفال بين قتيل وجريح زهاء 1000 طفل وفقاً لتقارير أممية وميدانية.",
+   "body_ar": [
+    "وسجل مرصد الألغام الأرضية 1602 ضحية في عام 2025 وحده، بزيادة تجاوزت 50 بالمئة مقارنة بالعام السابق. ويعزو الخبراء هذا الارتفاع إلى العودة الواسعة للنازحين واللاجئين إلى خطوط المواجهة السابقة والأراضي الزراعية الملوثة.",
+    "ومنذ ديسمبر 2024، وثقت خدمة الأمم المتحدة للأعمال المتعلقة بالألغام أكثر من 1500 حادثة انفجار أسفرت عن مقتل 935 شخصاً وإصابة 1766 آخرين. وتواجه جهود التطهير صعوبات كبيرة بسبب الانتشار العشوائي للمخلفات، مما يضع السكان العائدين في مواجهة مستمرة مع الخطر."
+   ]
+  },
+  {
+   "id": "acd0387f770f",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2046785/balochistan-govt-announces-rewards-of-up-to-rs250m-for-information-on-wanted-terrorists",
+   "date": "2026-11-24T14:14:34Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 6,
+   "title": "Balochistan govt announces rewards of up to Rs250m for information on wanted terrorists",
+   "title_en": "Balochistan govt announces rewards of up to Rs250m for information on wanted terrorists",
+   "summary_en": "The Balochistan government has announced financial rewards ranging from Rs500,000 to Rs250 million for authentic information leading to the arrest of most-wanted terrorists in the province.",
+   "body_en": [
+    "According to an official advertisement, a top reward of Rs250 million has been set for information on Bashir Zeb of the banned Balochistan Liberation Army and Abdul Rehman, also known as Rehman Gul. The provincial government stated that the initiative aims to maintain law and order and eliminate terrorism.",
+    "Babar Yousafzai, the Balochistan Home Affairs Adviser, urged the public to cooperate and share information with relevant authorities, assuring that informants' identities would remain anonymous. This announcement comes amid a broader surge in militant violence across Pakistan, particularly in Khyber Pakhtunkhwa and Balochistan."
+   ],
+   "title_fa": "دولت بلوچستان برای اطلاعات درباره تروریست‌های تحت تعقیب پاداش‌های کلان تعیین کرد",
+   "summary_fa": "دولت ایالتی بلوچستان پاداش‌هایی از ۵۰۰ هزار تا ۲۵۰ میلیون روپیه برای ارائه اطلاعات معتبر درباره تروریست‌های تحت تعقیب در این استان تعیین کرده است.",
+   "body_fa": [
+    "بر اساس یک آگهی رسمی، بالاترین پاداش به مبلغ ۲۵۰ میلیون روپیه برای اطلاعات درباره بشیر زیب، از اعضای گروه ممنوعه ارتش آزادی‌بخش بلوچستان، و عبدالرحمن (معروف به رحمان گل) تعیین شده است. دولت ایالتی اعلام کرد که این اقدام با هدف حفظ نظم عمومی و نابودی تروریسم انجام گرفته است.",
+    "بابور یوسف‌زی، مشاور امور داخلی بلوچستان، از عموم مردم خواست با نهادهای مربوطه همکاری کرده و اطلاعات خود را به اشتراک بگذارند و اطمینان داد که هویت خبرچینان مخفی خواهد ماند. این اعلامیه در پی افزایش خشونت‌های شبه‌نظامیان در سراسر پاکستان، به‌ویژه در خیبر پختونخوا و بلوچستان، منتشر شده است."
+   ],
+   "title_ar": "حكومة بلوشستان تعلن عن مكافآت تصل إلى 250 مليون روبية مقابل معلومات عن إرهابيين مطلوبين",
+   "summary_ar": "أعلنت حكومة إقليم بلوشستان عن مكافآت مالية تتراوح بين 500 ألف و250 مليون روبية نظير تقديم معلومات دقيقة حول أبرز الإرهابيين المطلوبين في الإقليم.",
+   "body_ar": [
+    "وفقاً لإعلان رسمي، تم رصد مكافأة كبرى قدرها 250 مليون روبية مقابل معلومات عن بشير زيب من «جيش تحرير بلوشستان» المحظور وعبد الرحمن المعروف باسم رحمان گل. وذكرت الحكومة الإقليمية أن هذه الخطوة تهدف إلى الحفاظ على القانون والأمن والقضاء على الإرهاب.",
+    "وحث بابر يوسف زي، مستشار الشؤون الداخلية في بلوشستان، الجمهور على التعاون مع السلطات المعنية وتقديم معلومات موثوقة، مؤكداً أن هوية المخبرين ستظل سرية. يأتي هذا الإعلان وسط تصاعد أعمال العنف المسلح في جميع أنحاء باكستان، ولا سيما في إقليمي خيبر بختونخوا وبلوشستان."
+   ]
+  },
+  {
+   "id": "b699081c766e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/uk-sanctions-yemens-houthi-group-four-senior-officials?traffic_source=rss",
+   "date": "2026-11-24T12:55:55Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 7,
+   "title": "UK sanctions Yemen’s Houthi group, four senior officials",
+   "title_en": "UK sanctions Yemen’s Houthi group, four senior officials",
+   "summary_en": "The United Kingdom has announced sanctions against the Houthis in Yemen and four senior officials, accusing the group of destabilizing the Middle East and committing human rights abuses.",
+   "body_en": [
+    "The measures include asset freezes and travel bans targeting Houthi Interior Minister Abdulkarim Amir al-Din Hussein al-Houthi, security chief Abdul Hakim Hashem Ali al-Khaiwani, judge Mohammed Moufleh, and prosecutor Sarim al-Din Muffadal. UK authorities alleged the officials were involved in severe abuses against detainees, including torture and sexual violence.",
+    "British Foreign Secretary Ed Miliband stated the sanctions respond to renewed Houthi aggression against regional partners, civilians, and Red Sea shipping, emphasizing that the group must be held accountable."
+   ],
+   "title_fa": "بریتانیا گروه حوثی‌ها و چهار مقام ارشد آن را تحریم کرد",
+   "summary_fa": "بریتانیا تحریم‌هایی را علیه حوثی‌ها در یمن و چهار مقام ارشد این گروه اعمال کرد و آنها را به تلاش برای تضعیف ثبات در خاورمیانه و نقض حقوق بشر متهم نمود.",
+   "body_fa": [
+    "این اقدامات شامل مسدودی دارایی‌ها و ممنوعیت سفر برای عبدالکریم امیرالدین حسین الحوثی وزیر کشور، عبدالحکیم هاشم علی الخیوانی رئیس امنیت و اطلاعات، محمد مفلح قاضی و صارم الدین مفضل دادستان حوثی‌ها می‌شود. مقامات بریتانیایی این افراد را به دست داشتن در شکنجه و خشونت جنسی علیه بازداشت‌شدگان متهم کرده‌اند.",
+    "اد میلیبند، وزیر امور خارجه بریتانیا، اعلام کرد این تحریم‌ها در پاسخ به حملات حوثی‌ها به غیرنظامیان، زیرساخت‌ها و کشتیرانی در باب‌المندب صورت گرفته و تاکید کرد که این گروه باید پاسخگو شود."
+   ],
+   "title_ar": "بريطانيا تفرض عقوبات على جماعة الحوثيين في اليمن وأربعة مسؤولين كبار",
+   "summary_ar": "فرضت المملكة المتحدة عقوبات على الحوثيين في اليمن وأربعة من كبار مسؤولي الجماعة، متهمة إياها بمحاولة تقويض الاستقرار في الشرق الأوسط وارتكاب انتهاكات لحقوق الإنسان.",
+   "body_ar": [
+    "وتشمل الإجراءات تجميد الأصول وحظر السفر بحق وزير داخلية الحوثيين عبد الكريم أمير الدين حسين الحوثي، ورئيس جهاز الأمن والاستخبارات عبد الحكيم هاشم علي الخيواني، والقاضي محمد مفلح، والمدعي العام صارم الدين مفضل. وذكرت السلطات البريطانية أن المسؤولين تورطوا في انتهاكات جسيمة ضد المعتقلين شملت التعذيب والعنف الجنسي.",
+    "وقال وزیر الخارجية البريطاني إد ميليباند إن العقوبات تأتي رداً على تصاعد هجمات الحوثيين ضد الشركاء الإقليميين والمدنيين وحركة الملاحة البحرية في باب المندب، مؤكداً ضرورة محاسبة الجماعة."
+   ]
+  },
+  {
+   "id": "09df1e659c85",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/china-walks-thin-line-in-push-to-prevent-another-horn-of-africa-war?traffic_source=rss",
+   "date": "2026-11-24T12:18:44Z",
+   "countries": [
+    "EGY"
+   ],
+   "score": 6,
+   "title": "China walks ‘thin line’ in push to prevent another Horn of Africa war",
+   "title_en": "China walks ‘thin line’ in push to prevent another Horn of Africa war",
+   "summary_en": "China has stepped up diplomatic efforts by sending senior envoys to the Horn of Africa to ease mounting regional tensions and prevent potential conflicts between Ethiopia, Eritrea, and Egypt.",
+   "body_en": [
+    "Beijing's special representatives recently met with leaders and senior officials in Ethiopia, Djibouti, Egypt, and Eritrea. The diplomatic push follows a sharp deterioration in relations between Ethiopia and Eritrea, compounded by long-standing disputes over Ethiopia's push for Red Sea access and its Grand Renaissance Dam project with Egypt.",
+    "Analysts note that while Beijing has substantial economic and strategic investments in the region, including infrastructure projects and a military base in Djibouti, its strict principle of noninterference and the complex nature of these sovereignty disputes present significant challenges to brokering lasting agreements."
+   ],
+   "title_fa": "چین در تلاش برای جلوگیری از جنگی دیگر در شاخ آفریقا گام برمی‌دارد",
+   "summary_fa": "چین با اعزام فرستاده‌های ارشد به شاخ آفریقا، تلاش‌های دیپلماتیک خود را برای کاهش تنش‌های رو به رشد منطقه‌ای و جلوگیری از درگیری‌های احتمالی میان اتیوپی، اریتره و مصر افزایش داده است.",
+   "body_fa": [
+    "نمایندگان ویژه پکن اخیراً با رهبران و مقامات ارشد در اتیوپی، جیبوتی، مصر و اریتره دیدار کردند. این تحرک دیپلماتیک به دنبال وخامت شدید روابط اتیوپی و اریتره و همچنین اختلافات دیرینه بر سر تلاش اتیوپی برای دسترسی به دریای سرخ و پروژه سد النهضه با مصر صورت گرفته است.",
+    "تحلیلگران خاطرنشان می‌کنند که با وجود سرمایه‌گذاری‌های کلان اقتصادی و راهبردی پکن در منطقه، از جمله پروژه‌های زیرساختی و یک پایگاه نظامی در جیبوتی، اصل عدم دخالت چین و ماهیت پیچیده این اختلافات حاکمیتی، چالش‌های بزرگی را در مسیر دستیابی به توافقات پایدار ایجاد کرده است."
+   ],
+   "title_ar": "الصين تسير على \"حبل رفيع\" في مساعيها لمنع حرب أخرى في القرن الأفريقي",
+   "summary_ar": "كثفت الصين جهودها الدبلوماسية عبر إرسال مبعوثين رفيعي المستوى إلى القرن الأفريقي لتخفيف التهديدات المتصاعدة ومنع نزاعات محتملة بين إثيوبيا وإريتريا ومصر.",
+   "body_ar": [
+    "التقت وفود صينية خاصة مؤخراً بقادة ومسؤولين كبار في إثيوبيا وجيبوتي ومصر وإريتريا. وتأتي هذه التحركات في أعقاب تدهور حاد في العلاقات بين إثيوبيا وإريتريا، إلى جانب الخلافات القديمة حول مساعي إثيوبيا للحصول على منفذ على البحر الأحمر وأزمتها مع مصر بشأن سد النهضة.",
+    "ويشير المحللون إلى أنه على الرغم من استثمارات بيجين الكبيرة اقتصادياً واسترراتيجياً في المنطقة، بما في ذلك مشاريع البنية التحتية وقاعدة عسكرية في جيبوتي، فإن مبدأ عدم التدخل الصارم وتعقيدات قضايا السيادة والحدود تفرض تحديات جسيمة أمام التوصل إلى تسويات مستدامة."
+   ]
+  },
+  {
+   "id": "828037c2e0af",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrg7ggq190o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24T12:12:48Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 8,
+   "title": "Israeli air strike kills Hamas internal security chief in Gaza",
+   "title_en": "Israeli air strike kills Hamas internal security chief in Gaza",
+   "summary_en": "An Israeli air strike in Gaza City has killed Naeem Abu Nahel, the head of Hamas's internal security service, alongside several other casualties reported across the Gaza Strip.",
+   "body_en": [
+    "Naeem Abu Nahel was targeted by an Israeli drone in western Gaza City while walking near a camp for displaced people. Prime Minister Benjamin Netanyahu and defense officials confirmed his death, describing him as a key figure possessing institutional knowledge of the security apparatus.",
+    "Six other Palestinians were killed in separate strikes, including three people at a police station near Khan Younis and three others in the Wadi Gaza area. Gaza's interior ministry accused Israel of intentionally targeting its police forces to create instability."
+   ],
+   "title_fa": "حمله هوایی اسرائیل به کشته شدن رئیس امنیت داخلی حماس در غزه انجامید",
+   "summary_fa": "حمله هوایی اسرائیل در شهر غزه به کشته شدن نعیم ابو نحل، رئیس سرویس امنیت داخلی حماس، انجامید؛ هم‌زمان تلفات دیگری نیز در سراسر نوار غزه گزارش شده است.",
+   "body_fa": [
+    "نعیم ابو نحل هنگام راه رفتن در نزدیکی یک اردوگاه آوارگان در غرب شهر غزه هدف پهپاد اسرائیلی قرار گرفت. بنیامین نتانیاهو، نخست‌وزیر اسرائیل، و مقامات دفاعی کشته شدن او را تأیید کرده و وی را شخصیتی کلیدی دارای اطلاعات نهادی از دستگاه امنیتی توصیف کردند.",
+    "شش فلسطینی دیگر نیز در حملات جداگانه کشته شدند، از جمله سه نفر در یک مرکز پلیس در نزدیکی خان یونس و سه نفر دیگر در منطقه وادی غزه. وزارت کشور غزه، اسرائیل را به هدف قرار دادن عمدی نیروهای پلیس جهت ایجاد بی‌ثباتی متهم کرد."
+   ],
+   "title_ar": "ضربة جوية إسرائيلية تقتل مسؤول الأمن الداخلي في حماس بغزة",
+   "summary_ar": "أسفرت ضربة جوية إسرائيلية في مدينة غزة عن مقتل نعيم أبو نحل، رئيس جهاز الأمن الداخلي التابع لحركة حماس، إلى جانب سقوط قتلى آخرين في مناطق متفرقة من القطاع.",
+   "body_ar": [
+    "استهدفت طائرة مسيرة إسرائيلية نعيم أبو نحل في غرب مدينة غزة أثناء سيره بالقرب من مخيم للنازحين. وأكد رئيس الوزراء بنيامين نتنياهو ومسؤولون دفاعيون مقتله، موضحين أنه كان يمتلك معرفة مؤسسية واسعة بالجهاز الأمني.",
+    "كما قُتل ستة فلسطينيين آخرين في ضربات منفصلة، من بينهم ثلاثة أشخاص في مركز للشرطة بالقرب من خان يونس وثلاثة آخرون في منطقة وادي غزة. واتهمت وزارة الداخلية في غزة إسرائيل بالاستهداف التعمدي لقوات الشرطة بهدف إحداث الفوضى."
+   ]
+  },
+  {
+   "id": "d1bd34df3864",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/iraq-orders-takeover-of-oilfields-in-areas-under-kurdish-control?traffic_source=rss",
+   "date": "2026-11-24T11:19:04Z",
+   "countries": [
+    "IRQ"
+   ],
+   "score": 7,
+   "title": "Iraq orders takeover of oilfields in areas under Kurdish control",
+   "title_en": "Iraq orders takeover of oilfields in areas under Kurdish control",
+   "summary_en": "Iraqi Prime Minister Ali al-Zaidi has instructed the federal Ministry of Oil to take over management of oilfields in areas under Kurdish security control, escalating political friction with the Kurdistan Regional Government.",
+   "body_en": [
+    "The directive applies to oilfields in Diyala, Kirkuk, Salahuddin, and Nineveh provinces. The federal government also ordered the border authority to control all crossings in the Kurdish region, mandate that all crude exports go through the Ministry of Oil, and close unofficial border routes.",
+    "Masoud Barzani, president of the Kurdistan Democratic Party, described the decision as a troubling attempt to undermine Iraqi federalism and the constitution. While Barzani expressed readiness to cooperate against illegal smuggling through constitutional channels, he rejected the unilateral measures from Baghdad."
+   ],
+   "title_fa": "عراق دستور تصدی میدان‌های نفتی در مناطق تحت کنترل کرده‌ها را صادر کرد",
+   "summary_fa": "علی الزیدی، نخست‌وزیر عراق، به وزارت نفت فدرال دستور داد مدیریت میدان‌های نفتی در مناطق تحت کنترل امنیتی کرده‌ها را بر عهده بگیرد که این اقدام به تنش‌ها میان بغداد و اقلیم کردستان دامن زده است.",
+   "body_fa": [
+    "این دستور شامل میدان‌های نفتی در استان‌های دیالی، کرکوک، صلاح‌الدین و نینوا می‌شود. حکومت فدرال همچنین به اداره گذرگاه‌های مرزی دستور داد کنترل تمامی مرزها در اقلیم کردستان را به دست گیرد، صادرات نفت را منحصر به وزارت نفت فدرال کند و مسیرهای غیررسمی را ببندد.",
+    "مسعود بارزانی، رئیس حزب دمکرات کردستان، این تصمیم را اقدامی نگران‌کننده برای تضعیف اصل فدرالیسم و قانون اساسی عراق خواند. وی ضمن اعلام آمادگی برای همکاری در مبارزه با قاچاق از طریق مجاری قانونی، اتهامات علیه اقلیم را بی‌اساس دانست."
+   ],
+   "title_ar": "العراق يأمر بإدارة الحقول النفطية في المناطق الخاضعة لسيطرة الكرد",
+   "summary_ar": "أمر رئيس الوزراء العراقي علي الزيدي وزارة النفط الاتحادية بإدارة الحقول النفطية في المناطق الخاضعة للسلطة الأمنية للإقليم الكردي، ما يهدد بتعميق الخلافات بين بغداد وحكومة الإقليم.",
+   "body_ar": [
+    "ويشمل الأمر الحقول النفطية في محافظات دیالى وكركوك وصلاح الدين ونينوى. كما وجهت الحكومة الاتحادية هيئة المنافذ الحدودية باستلام جميع المعابر في الإقليم الكردي واشتراط تصدير النفط عبر وزارة النفط الاتحادية حصراً وإغلاق المعابر غير الرسمية.",
+    "من جانبه، وصف مسعود بارزاني، رئيس الحزب الديمقراطي الكردستاني، القرار بأنه محاولة مقلقة لتقويض الفيدرالية والدستور العراقي. وأكد بارزاني استعداده للتعاون في منع عمليات التهريب ولكن عبر الأطر القانونية والدستورية."
+   ]
+  },
+  {
+   "id": "9fb6f0086883",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/how-herat-defied-the-taliban-regime-chanting-women-work-and-freedom/article71109347.ece",
+   "date": "2026-11-24T09:40:57Z",
+   "countries": [
+    "AFG"
+   ],
+   "score": 6,
+   "title": "How Herat defied the Taliban regime, chanting ‘women, work and freedom’",
+   "title_en": "How Herat defied the Taliban regime, chanting ‘women, work and freedom’",
+   "summary_en": "In mid-June, residents of Herat staged a rare protest against the Taliban, marching through the streets and chanting \"Women, Work and Freedom\" in defiance of severe restrictions.",
+   "body_en": [
+    "The demonstration, which included both women and men, drew inspiration from Iran's 2022 \"Woman, Life and Freedom\" movement. Reports indicated that the protest prompted an immediate backlash, with the Taliban governor meeting morality enforcers ahead of a new wave of arrests targeting women who failed to comply with strict dress codes."
+   ],
+   "title_fa": "چگونه هرات با سر دادن شعار «زن، کار، آزادی» رژیم طالبان را به چالش کشید",
+   "summary_fa": "در اواسط ژوئن، ساکنان هرات با راه‌پیمایی در خیابان‌ها و سر دادن شعار «زن، کار و آزادی» در اعتراض به محدودیت‌های شدید، دست به اعتراضی نادر علیه طالبان زدند.",
+   "body_fa": [
+    "این تظاهرات که شامل زنان و مردان می‌شد، از جنبش «زن، زندگی، آزادی» سال ۱۴۰۱ در ایران الهام گرفته بود. گزارش‌ها حاکی از آن است که این اعتراض واکنش فوری مقامات طالبان را به دنبال داشت؛ به‌طوری که فرماندار هرات پیش از آغاز موج جدیدی از بازداشت‌ها علیه زنانی که از قوانین سخت‌گیرانه پوشش سرپیچی کرده بودند، با مأموران امر به معروف دیدار کرد."
+   ],
+   "title_ar": "كيف تحدت ههرات نظام طالبان بهتافات \"امرأة، عمل، حرية\"",
+   "summary_ar": "في منتصف شهر يونيو، نظم سكان هرات احتجاجاً نادراً ضد طالبان، حيث جاب المتظاهرون الشوارع مرددين شعار \"امرأة، عمل، حرية\" تحدياً القيود المفروضة.",
+   "body_ar": [
+    "استلهمت التظاهرة، التي شارك فيها نساء ورجال، شعاراتها من حركة \"امرأة، حياة، أحرار\" التي ظهرت في إيران عام 2022. وأشارت التقارير إلى أن الاحتجاج أثار رد فعل فوري، حيث عقد حاكم هرات اجتماعا مع مسئولي الأمر بالمعروف تمهيداً لحملة اعتقالات جديدة استهدفت النساء اللاتي لم يلتزمن بقواعد اللباس الصارمة."
+   ]
+  },
+  {
+   "id": "9acc3c2f179c",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-canada-very-close-to-concluding-trade-pact-negotiations-official/article71737579.ece",
+   "date": "2026-11-24T08:42:32Z",
+   "countries": [
+    "IND"
+   ],
+   "score": 6,
+   "title": "India, Canada ‘very close’ to concluding trade pact negotiations: Official",
+   "title_en": "India, Canada ‘very close’ to concluding trade pact negotiations: Official",
+   "summary_en": "Negotiators from India and Canada are holding daily discussions on a Comprehensive Economic Partnership Agreement and are nearing the finalization of the pact.",
+   "body_en": [
+    "Both nations recently concluded their sixth round of negotiations covering key areas such as goods and services trade, intellectual property, and investment promotion. The talks mark a resumption of dialogue following a pause by Canada in 2023, as the two sides aim to boost bilateral trade toward a target of $50 billion by 2030."
+   ],
+   "title_fa": "مقام رسمی: هند و کانادا به نهایی کردن مذاکرات توافق تجاری «بسیار نزدیک» هستند",
+   "summary_fa": "مذاکره‌کنندگان هند و کانادا گفتگوهای روزانه‌ای را درباره توافق‌نامه جامع شراکت اقتصادی انجام می‌دهند و به نهایی کردن این پیمان نزدیک شده‌اند.",
+   "body_fa": [
+    "دو کشور اخیراً ششمین دور مذاکرات خود را در زمینه‌های کلیدی مانند تجارت کالا و خدمات، مالکیت فکری و ارتقای سرمایه‌گذاری به پایان رساندند. این گفتگوها پس از وقفه ایجاد شده توسط کانادا در سال ۲۰۲۳ از سر گرفته شده است و دو طرف قصد دارند تجارت دوجانبه را تا سال ۲۰۳۰ به هدف ۵۰ میلیارد دلار برسانند."
+   ],
+   "title_ar": "مسؤول: الهند وكندا \"قريبتان جداً\" من إتمام مفاوضات اتفاقية التجارة",
+   "summary_ar": "يجري مفاوضون من الهند وكندا مباحثات يومية بشأن اتفاقية الشراكة الاقتصادية الشاملة، وهما يقتربان من وضع اللمسات الأخيرة على الاتفاق.",
+   "body_ar": [
+    "أنهى البلدان مؤخراً الجولة السادسة من المفاوضات التي غطت قطاعات رئيسية مثل تجارة السلع والخدمات وحماية الملكية الفكرية وتشجيع الاستثمار. وتمثل هذه المحادثات استئنافاً للحوار بعد توقف سابق من جانب كندا في عام 2023، في ظل سعي الجانبين لرفع حجم التجارة الثنائية نحو هدف 50 مليار دولار بحلول عام 2030."
+   ]
+  },
+  {
+   "id": "86a39034e80d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/malaysia-set-to-return-thousands-of-rohingya-refugees-to-myanmar-2?traffic_source=rss",
+   "date": "2026-11-24T08:21:41Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 7,
+   "title": "Malaysia set to return thousands of Rohingya refugees to Myanmar",
+   "title_en": "Malaysia set to return thousands of Rohingya refugees to Myanmar",
+   "summary_en": "Prime Minister Anwar Ibrahim announced that Malaysia plans to repatriate more than 6,500 Rohingya refugees to Myanmar, citing the financial burden and security risks of hosting them.",
+   "body_en": [
+    "Under the plan detailed to parliament, 1,500 Myanmar nationals will be transported via naval vessels in early December, while another 5,303 will be returned by air at Myanmar's expense.",
+    "The repatriation announcement comes shortly after the International Court of Justice ruled that Myanmar committed genocide against the Rohingya. Anwar acknowledged the refugees were victims of atrocities but stated Malaysia can no longer afford to maintain them."
+   ],
+   "title_fa": "مالزی در صدد بازگرداندن هزاران پناهجوی روهینگیا به میانمار است",
+   "summary_fa": "انور ابراهیم، نخست‌وزیر مالزی، اعلام کرد این کشور قصد دارد بیش از ۶۵۰۰ پناهجوی روهینگیا را به میانمار بازگرداند و بار مالی و مخاطرات امنیتی را دلیل این تصمیم عنوان کرد.",
+   "body_fa": [
+    "بر اساس طرح ارائه شده به پارلمان، ۱۵۰۰ اتباع میانمار در اوایل دسامبر با سه شناور نیروی دریایی و ۵۳۰۳ نفر دیگر با هزینه حکومت میانمار از طریق پروازهای هوایی بازگردانده خواهند شد.",
+    "این تصمیم پس از حکم دیوان بین‌المللی دادگستری مبنی بر ارتكاب ژنوساید توسط نیروهای میانمار علیه روهینگیا اتخاذ شده است. انور ابراهیم اذعان کرد که این پناهجویان قربانی جنایات رژیم میانمار بوده‌اند اما مالزی توانایی ادامه میزبانی از آنان را ندارد."
+   ],
+   "title_ar": "ماليزيا تستعد لإعادة آلاف اللاجئين الروهينغا إلى ميانمار",
+   "summary_ar": "أعلن رئيس الوزراء الماليزي أنور إبراهيم أن بلاده تعتزم إعادة أكثر من 6500 لاجئ من الروهينغا إلى ميانمار، مشيراً إلى أن استضافتهم أصبحت عبئاً مالياً وخطراً أمنياً.",
+   "body_ar": [
+    "وفقاً للتقریر المعروض على البرلمان، سيتم نقل 1500 مواطن من ميانمار عبر سفن حربية في أوائل ديسمبر، بينما تُعيد ميانمار 5303 آخرين جواً على نفقتها الخاصة.",
+    "ويأتي هذا الإجراء عقب قرار محكمة العدل الدولية الذي أدان ارتكاب ميانمار إبادة جماعية بحق الروهينغا. وأقر أنور إبراهيم بأن اللاجئين ضحايا لانتهاكات، لكنه أكد عدم قدرة ماليزيا على تحمل استضافتهم."
+   ]
+  },
+  {
+   "id": "80b91b29fb8c",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/24/why-has-yemens-offensive-against-the-houthis-in-al-bayda-stalled?traffic_source=rss",
+   "date": "2026-11-24T07:36:07Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 6,
+   "title": "Why has Yemen’s offensive against the Houthis in al-Bayda stalled?",
+   "title_en": "Why has Yemen’s offensive against the Houthis in al-Bayda stalled?",
+   "summary_en": "A Yemeni government counteroffensive launched in September against the Houthis in al-Bayda province has stalled due to difficult terrain, Houthi fortifications, and broader military pressures.",
+   "body_en": [
+    "When the internationally recognised government initiated the operation in central Yemen, it sought to disrupt Houthi supply lines and open potential routes toward the capital, Sanaa. However, government forces have failed to achieve a significant breakthrough despite numerous air raids, facing hurdles such as minefields, winding roads, and simultaneous fighting elsewhere.",
+    "Internal divisions among anti-Houthi factions, particularly between the government and southern separatists, have further complicated military efforts. Analysts note that inconsistent support and political rivalries have hindered local resistance groups from establishing reliable supply routes and securing long-term territorial gains."
+   ],
+   "title_fa": "چرا تهاجم یمن علیه حوثی‌ها در البیضا متوقف شده است؟",
+   "summary_fa": "تهاجم متقابل دولت یمن که در ماه سپتامبر علیه حوثی‌ها در استان البیضا آغاز شد، به دلیل عوارض دشوار زمین، استحکامات حوثی‌ها و فشارهای نظامی گسترده‌تر متوقف شده است.",
+   "body_fa": [
+    "هنگامی که دولت به رسمیت شناخته شده بین‌المللی این عملیات را در مرکز یمن آغاز کرد، به دنبال مختل کردن خطوط تدارکاتی حوثی‌ها و گشودن مسیرهای احتمالی به سمت پایتخت، صنعا، بود. با این حال، نیروهای دولتی علی‌رغم حملات هوایی متعدد و با وجود مواردی چون میادین مین، جاده‌های پرپچ‌وخم و درگیری‌های همزمان در نقاط دیگر، نتوانسته‌اند به پیشروی چشمگیری دست یابند.",
+    "اختلافات داخلی میان جناح‌های مخالف حوثی، به‌ویژه میان دولت و جدایی‌طلبان جنوب، تلاش‌های نظامی را بیش از پیش پیچیده کرده است. تحلیلگران خاطرنشان می‌کنند که حمایت‌های ناپایدار و رقابت‌های سیاسی مانع از آن شده است که گروه‌های مقاومت محلی بتوانند خطوط تدارکاتی مطمئنی ایجاد کرده و دستاوردهای سرزمینی بلندمدتی را تثبیت کنند."
+   ],
+   "title_ar": "لماذا تعثر هجوم اليمن ضد الحوثيين في البيضاء؟",
+   "summary_ar": "تعثر هجوم مضاد شنه الحكومة اليمنية في سبتمبر/أيلول ضد الحوثيين في محافظة البيضاء بسبب التضاريس الوعرة وتحصينات الحوثيين والضغوط العسكرية الأوسع.",
+   "body_ar": [
+    "عندما بدأت الحكومة المعترف بها دولياً العملية في وسط اليمن، سعت إلى تعطيل خطوط إمداد الحوثيين وفتح طرق محتملة نحو العاصمة صنعاء. ومع ذلك، لم تحقق القوات الحكومية اختراقاً كبيراً على الرغم من الغارات الجوية المتعددة، واجهت عقبات مثل حقول الألغام والطرق المتعرجة والقتال المتزامن في أماكن أخرى.",
+    "أدت الانقسامات الداخلية بين الفصائل المناهضة للحوثيين، لا سيما بين الحكومة والانفصاليين الجنوبيين، إلى تعقيد الجهود العسكرية بشكل أكبر. ويشير محللون إلى أن الدعم غير المتسق والخصومات السياسية أعاقت مجموعات المقاومة المحلية عن إنشاء خطوط إمداد موثوقة وتأمين مكاسب إقليمية طويلة الأجل."
+   ]
+  },
+  {
+   "id": "0ab89de9a98f",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6m253drjynpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24T07:06:19Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "آغاز اجرای پروژه «مسیر ترامپ» در ارمنستان؛ ایران: صرفا به اطمینان‌های ایروان تکیه نمی‌کنیم",
+   "title_en": "Implementation of 'Trump Route' project begins in Armenia; Iran says it will not rely solely on Yerevan's assurances",
+   "summary_en": "Armenia announced the start of practical implementation for the U.S.-backed 'Trump Route for Peace and Prosperity' transit project in Syunik province, while Iran reiterated concerns that it will not rely solely on Yerevan's assurances.",
+   "body_en": [
+    "Armenian Prime Minister Nikol Pashinyan stated on November 23 that preparations for construction in the Syunik region have commenced to unblock regional infrastructure and connect Azerbaijan to Nakhchivan. Pashinyan characterized the project as a historic economic opportunity that would boost Armenia's security, trade, and regional integration while respecting national sovereignty. Broadcasts also included a congratulatory video message from U.S. President Donald Trump.",
+    "In response, Iranian Foreign Ministry spokesperson Esmaeil Baghaei stated that Iran opposes any alterations to recognized international borders or foreign military presence near its frontier. He noted that Tehran has expressed its concerns directly to Armenian officials, emphasizing that the issue involves state sovereignty and that relevant Iranian institutions are monitoring the situation to take necessary measures if required."
+   ],
+   "title_fa": "آغاز اجرای پروژه «مسیر ترامپ» در ارمنستان؛ ایران: صرفا به اطمینان‌های ایروان تکیه نمی‌کنیم",
+   "summary_fa": "ارمنستان از آغاز مرحله عملی اجرای پروژه ترانزیتی «مسیر ترامپ برای صلح و شکوفایی» با حمایت آمریکا در استان سیونیک خبر داد، هم‌زمان ایران مجدداً تأکید کرد که صرفاً به اطمینان‌بخشی‌های ایروان اتکا نخواهد کرد.",
+   "body_fa": [
+    "نیکول پاشینیان، نخست‌وزیر ارمنستان، در ۲۳ نوامبر اعلام کرد که عملیات مقدماتی ساخت‌وساز در استان سیونیک برای رفع انسداد زیرساخت‌های منطقه‌ای و اتصال جمهوری آذربایجان به نخجوان آغاز شده است. پاشینیان این طرح را بزرگ‌ترین برنامه اقتصادی کشورش خواند که ضمن حفظ حاکمیت ملی، به تقویت امنیت، تجارت و پیوندهای منطقه‌ای ارمنستان کمک می‌کند. تلویزیون دولتی ارمنستان همچنین پیام ویدئویی دونالد ترامپ، رئیس‌جمهور آمریکا را پخش کرد.",
+    "در پاسخ، اسماعیل بقایی، سخنگوی وزارت امور خارجه ایران، اظهار داشت که ایران با هرگونه تغییر در مرزهای بین‌المللی و حضور نیروهای خارجی در نزدیکی مرزهای خود مخالف است. وی با اشاره به انتقال مستقیم این نگرانی‌ها به مقامات ارمنستان، تأکید کرد این موضوع حاکمیتی است و نهادهای ذی‌ربط در ایران اوضاع را زیر نظر دارند تا در صورت لزوم اقدامات لازم را انجام دهند."
+   ],
+   "title_ar": "بدء تنفيذ مشروع \"طريق ترامب\" في أرمينيا؛ وإيران تؤكد عدم اكتفائها بضمانات يريفان",
+   "summary_ar": "أعلنت أرمينيا بدء المرحلة العملية لتنفيذ مشروع \"طريق ترامب للسلام والازدهار\" الترانزيتي المدعوم من الولايات المتحدة في محافظة سيونيك، بينما جددت إيران قلقها مؤكدة أنها لن تكتفي بضمانات يريفان.",
+   "body_ar": [
+    "أعلن رئيس الوزراء الأرميني نيكول باشينيان في 23 تشرين الثاني/نوفمبر بدء الأعمال التحضيرية للبناء في محافظة سيونيك لفتح البنية التحتية الإقليمية وربط أذربيجان بنخجوان. ووصف باشينيان المشروع بأنه أكبر برنامج اقتصادي لبلاده، مؤكدًا أنه سيعزز الأمن والتجارة والتكامل الإقليمي مع الحفاظ على السيادة الوطنية. كما بث التلفزيون الرسمي رسالة فيديو تهنئة من الرئيس الأمريكي دونالد ترامب.",
+    "ورداً على ذلك، صرح المتحدث باسم وزارة الخارجية الإيرانية إسماعيل بقائي بأن إيران ترفض أي تغيير في الحدود الدولية أو وجود قوات أجنبية بالقرب من حدودها. وأوضح أن تهران نقلت مخاوفها مباشرة إلى المسؤولين الأرمن، مشدداً على أن القضية تتعلق بالسيادة الوطنية وأن المؤسسات الإيرانية المعنية تتابع الوضع لاتخاذ الإجراءات اللازمة عند الضرورة."
+   ]
+  },
+  {
+   "id": "d446c5f80742",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c60rk1yj07xeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-11-24T06:23:01Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 7,
+   "title": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
+   "title_en": "Bangladesh's ex-PM Sheikh Hasina says she plans to return on 16 December",
+   "summary_en": "Former Bangladeshi Prime Minister Sheikh Hasina has announced plans to return to Dhaka on 16 December from exile in Delhi, where she fled following a 2024 mass uprising. However, Bangladesh's interim administration stated she will be arrested upon arrival.",
+   "body_en": [
+    "Hasina's spokesperson said she requested the Bangladeshi government to arrange her transport back to the country, describing the planned return on Victory Day as deeply symbolic. Hasina fled to India in August 2024 after mass student-led protests ended her 15-year rule, and she was later sentenced to death in absentia for crimes against humanity.",
+    "Bangladesh's state minister for foreign affairs dismissed the prospect of her returning independently, stating she would be brought back in handcuffs. Hasina's party, the Awami League, remains banned from political activities under the interim government."
+   ],
+   "title_fa": "نخست‌وزیر سابق بنگلادش، شیخ حسینه، می‌گوید قصد دارد ۱۶ دسامبر بازگردد",
+   "summary_fa": "شیخ حسینه، نخست‌وزیر سابق بنگلادش، اعلام کرده است که قصد دارد ۱۶ دسامبر از دهلی به دکا بازگردد. با این حال، دولت موقت بنگلادش تاکید کرده است که او در صورت بازگشت بازداشت خواهد شد.",
+   "body_fa": [
+    "سخنگوی حسینه گفت که او از دولت بنگلادش خواسته است امکان بازگشت او را فراهم کند و تاریخ ۱۶ دسامبر، روز پیروزی بنگلادش، را برای این بازگشت دارای اهمیت نمادین دانست. حسینه در اوت ۲۰۲۴ و در پی اعتراضات سراسری از کشور گریخت و بعداً به صورت غیابی به اعدام محکوم شد.",
+    "وزیر مشاور در امور خارجه بنگلادش بازگشت عادی او را رد کرد و گفت حسینه با دستبند به کشور بازگردانده خواهد شد. فعالیت‌های حزب جنبش عوامیلیک حسینه در حال حاضر توسط دولت موقت ممنوع شده است."
+   ],
+   "title_ar": "رئيسة وزراء بنغلاديش السابقة شيخة حسينة تعلن تخطيطها للعودة في 16 ديسمبر",
+   "summary_ar": "أعلنت رئيسة وزراء بنغلاديش السابقة شيخة حسينة عن خطتها للعودة إلى دكا في 16 ديسمبر من منفاه في دلهي. وفي المقابل، أكدت الحكومة المؤقتة في بنغلاديش أنه سيتم القبض عليها فور وصولها.",
+   "body_ar": [
+    "صرح متحدث باسم حسينة أنها طلبت من حكومة بنغلاديش ترتيب نقلها إلى البلاد، مشيراً إلى أن اختيار يوم النصر للعودة يحمل دلالة رمزية كبيرة. وكانت حسينة قد فرت إلى الهند في أغسطس 2024 بعد احتجاجات عارمة، وحُكم عليها لاحقاً بالإعدام غيابياً.",
+    "ورفض وزير الدولة للشؤون الخارجية في بنغلاديش عودتها كمقيمة عادية، مؤكداً أنها ستُعاد مكبلة اليدين. ولا يزال حزب رابطة عوامي الذي تتزعمه حسينة محظوراً من ممارسة النشاط السياسي."
+   ]
+  },
+  {
+   "id": "6ee5d9f2ed1e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/24/qatar-pm-looks-to-revive-us-iran-talks-after-meeting-rubio?traffic_source=rss",
+   "date": "2026-11-24T01:32:12Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "score": 8,
+   "title": "Qatar PM looks to revive US-Iran talks after meeting Rubio",
+   "title_en": "Qatar PM looks to revive US-Iran talks after meeting Rubio",
+   "summary_en": "Qatar's prime minister announced he is working to reduce tensions between the United States and Iran following discussions with US Secretary of State Marco Rubio.",
+   "body_en": [
+    "Sheikh Mohammed bin Abdulrahman Al Thani, who serves as Qatar's prime minister and foreign minister, said he is pursuing efforts toward de-escalation between Iran and the US. He made the remarks in Washington, DC, after meeting with Marco Rubio."
+   ],
+   "title_fa": "نخست‌وزیر قطر پس از دیدار با روبیو به دنبال احیای گفتگوهای آمریکا و ایران است",
+   "summary_fa": "نخست‌وزیر قطر پس از گفتگو با مارکو روبیو، وزیر امور خارجه آمریکا، اعلام کرد که برای کاهش تنش‌ها میان واشنگتن و تهران تلاش می‌کند.",
+   "body_fa": [
+    "شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر، گفت که در حال پیگیری تلاش‌ها برای تنش‌زدایی میان ایران و ایالات متحده است. او این سخنان را در واشنگتن دی‌سی و پس از دیدار با مارکو روبیو بیان کرد."
+   ],
+   "title_ar": "رئيس وزراء قطر يتطلع إلى إحياء المحادثات الأمريكية الإيرانية بعد لقائه روبيو",
+   "summary_ar": "أعلن رئيس وزراء قطر أنه يعمل على خفض حدة التوتر بين الولايات المتحدة وإيران عقب محادثات أجراها مع وزير الخارجية الأمريكي ماركو روبيو.",
+   "body_ar": [
+    "صرح الشيخ محمد بن عبد الرحمن آل ثاني، الذي يشغل منصب رئيس الوزراء ووزير الخارجية في قطر، بأنه يواصل العمل على احتواء التوتر بين إيران والولايات المتحدة. وجاءت تصريحاته في واشنطن بعد اجتماعه مع ماركو روبيو."
+   ]
+  },
+  {
+   "id": "b2ffaabeb673",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/24/iran-war-live-iran-says-three-ships-catch-fire-after-hitting-hormuz-mines?traffic_source=rss",
+   "date": "2026-11-24T00:00:00Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "Iran war live: Iran says three ships catch fire after hitting Hormuz mines",
+   "title_en": "Iran war live: Iran says three ships catch fire after hitting Hormuz mines",
+   "summary_en": "Iran's Revolutionary Guards reported that three oil tankers caught fire after striking naval mines in the Strait of Hormuz.",
+   "body_en": [],
+   "title_fa": "پوشش زنده جنگ ایران: ایران می‌گوید سه کشتی پس از برخورد با مین در تنگه هرمز آتش گرفتند",
+   "summary_fa": "سپاه پاسداران انقلاب اسلامی اعلام کرد که سه نفتکش پس از برخورد با مین‌های دریایی در تنگه هرمز دچار آتش‌سوزی شده‌اند.",
+   "body_fa": [],
+   "title_ar": "مباشر حرب إيران: إيران تعلن اشتعال النيران في ثلاث سفن بعد اصطدامها بألغام في مضيق هرمز",
+   "summary_ar": "أعلن الحرس الثوري الإيراني اشتعال النيران في ثلاث ناقلات نفط إثر اصطدامها بألغام بحرية في مضيق هرمز.",
+   "body_ar": []
+  },
   {
    "id": "4e527fd4a33b",
    "lang": "en",
