@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:40:15Z",
+ "updated": "2026-12-09T11:38:48Z",
  "items": [
   {
    "id": "b5fdd8ebbb2f",
@@ -1324,6 +1324,931 @@
    "desc": "السوريون يحيون الذكرى الثانية للثورة وسقوط نظام بشار الأسد في ديسمبر 2024 في وقت يسعى البعض فيه لتقييم ما أنجز وما تعثر بعد مرور عامين على تلك الثورة",
    "score": 6,
    "dup_of": "7776b9a27a7f"
+  },
+  {
+   "id": "304fa6f3a74b",
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T07:55:55Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "score": 7
+  },
+  {
+   "id": "4de71e58e8cf",
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T10:33:42Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+   "score": 9,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "6c3a419faab7",
+   "title": "RSF warns 20-year low in journalist deaths hides growing global risks",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+   "date": "2026-12-09T10:49:38Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Press freedom NGO says decline highlights 'staggering' number of journalists killed in Gaza in previous years.",
+   "score": 4
+  },
+  {
+   "id": "b18baa756673",
+   "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+   "date": "2026-12-09T10:46:41Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Washington has identified a shipping network it says smuggled Iranian oil past its blockade.",
+   "score": 7
+  },
+  {
+   "id": "aaf35dac8665",
+   "title": "Dengue outbreak strains hospitals in Bangladesh amid unusual weather",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-sv-bangladesh-dengue-outbreak-hospitals-climate-weather?traffic_source=rss",
+   "date": "2026-12-09T10:38:43Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Bangladesh has recorded nearly 200,000 dengue cases and at least 538 deaths this year.",
+   "score": 4
+  },
+  {
+   "id": "5ce362631e00",
+   "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss",
+   "date": "2026-12-09T10:33:41Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Riyadh’s landmark Kingdom Tower has been damaged in an overnight missile attack by Yemen’s Houthis.",
+   "score": 9,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "aabf539e8e58",
+   "title": "Why Pakistan is battling a wheat crisis despite being a major producer",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/why-pakistan-is-battling-a-wheat-crisis-despite-being-a-major-producer?traffic_source=rss",
+   "date": "2026-12-09T10:03:46Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Despite a bigger harvest, Pakistan faces rising flour prices, depleted reserves and a growing reliance on imports.",
+   "score": 5
+  },
+  {
+   "id": "f98c5c36c9a3",
+   "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+   "date": "2026-12-09T09:51:31Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+   "score": 8
+  },
+  {
+   "id": "9648f3af9a7d",
+   "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss",
+   "date": "2026-12-09T09:23:10Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah has shut down the capital in its latest show of force against the political leadership.",
+   "score": 6
+  },
+  {
+   "id": "b7e109f39b0a",
+   "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss",
+   "date": "2026-12-09T09:15:54Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "Araghchi in Baghdad seeks to push back against US pressure on Iraq over border trade and armed groups.",
+   "score": 7,
+   "dup_of": "57fe9512a61a"
+  },
+  {
+   "id": "eaaaf5936a65",
+   "title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+   "date": "2026-12-09T09:06:06Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "TUR"
+   ],
+   "desc": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+   "score": 7
+  },
+  {
+   "id": "e963458094c1",
+   "title": "India quarantines over 400 people after Nipah outbreak deaths",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss",
+   "date": "2026-12-09T08:35:14Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Health officials in southern India have stepped up testing and sanitation drives after the virus killed four people.",
+   "score": 4,
+   "dup_of": "00588daaecfc"
+  },
+  {
+   "id": "5ad7abeb7fd1",
+   "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+   "date": "2026-12-09T08:26:31Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "From the rise of the far right to the genocide inflicted on Gaza, Netanyahu leaves behind a country profoundly changed",
+   "score": 4
+  },
+  {
+   "id": "99485b2510d9",
+   "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+   "date": "2026-12-09T08:09:37Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "British Palestinian filmmaker Said Zagha dedicated the Best British Short Film award for Coyotes at the BIFA.",
+   "score": 2
+  },
+  {
+   "id": "ba752d28db39",
+   "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+   "date": "2026-12-09T07:37:51Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Roads in Beirut paralysed as the group protests against judicial scrutiny, prompting fears of wider unrest in Lebanon.",
+   "score": 7,
+   "dup_of": "d10f00c4ad17"
+  },
+  {
+   "id": "a5c48f946aa6",
+   "title": "Deaf Pakistani squash player aiming to be world number one",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/deaf-pakistani-squash-player-sana-bahadar-aiming-to-be-world-no-1?traffic_source=rss",
+   "date": "2026-12-09T07:30:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Sana Bahadar, who has been entirely deaf and speech-impaired since birth, reached a career-high world ranking of 151.",
+   "score": 1
+  },
+  {
+   "id": "ce4e372dc790",
+   "title": "Eisenkot vows to establish October 7 inquiry commission",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/eisenkot-vows-to-establish-october-7-inquiry-commission?traffic_source=rss",
+   "date": "2026-12-09T07:24:14Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot, Israel’s likely next prime minister, says he will establish an inquiry into the October 7 attacks next we",
+   "score": 7,
+   "dup_of": "178ef80a157c"
+  },
+  {
+   "id": "72d9253e6541",
+   "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
+   "date": "2026-12-09T07:21:34Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "People celebrated two years since former President Bashar al-Assad fled Syria, but major hurdles remain.",
+   "score": 5,
+   "dup_of": "7776b9a27a7f"
+  },
+  {
+   "id": "26a3a74ad902",
+   "title": "Hezbollah calls for nationwide strike as Lebanon protests escalate",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-calls-for-nationwide-strike-as-lebanon-protests-escalate-3?traffic_source=rss",
+   "date": "2026-12-09T07:15:33Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah is calling for a general shutdown and mass demonstrations starting at 07:00 GMT on December 9.",
+   "score": 7,
+   "dup_of": "5a9da4e50d42"
+  },
+  {
+   "id": "7b9833ba1f28",
+   "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+   "date": "2026-12-09T10:56:29Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses, in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday, and is likely to be the first of many emergency measures this winter as energy consumption rises. Continue reading...",
+   "score": 7,
+   "dup_of": "304fa6f3a74b"
+  },
+  {
+   "id": "ee0e9112cd6d",
+   "title": "People in Iran: how are soaring costs affecting your daily lives?",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs",
+   "date": "2026-12-09T10:35:53Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The IMF puts inflation at nearly 80%. We would like to hear from Iranians in the country or abroad about the impact on you or your friends and family Iran shut government offices and public facilities on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by the war with the US and Israel. Prices are soaring in the country, with the International Monetary Fund (IMF) putting the annual inflation rate at 78.6% . Continue reading...",
+   "score": 4
+  },
+  {
+   "id": "c0a72cfb0da4",
+   "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "date": "2026-12-09T03:08:29Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Thirteen people were injured in the attack, which is the third strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was damaged in a Houthi attack in yet another strike by the Iran-aligned ⁠group on a Saudi landmark. Thirteen people ⁠were injured when a ​projectile launched by Yemen’s Houthis struck the tower in Riyadh, Saudi Arabia’s civil defence authority said in the early hours of Wednesday. Continue reading...",
+   "score": 9,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "ea99541975ff",
+   "title": "Will a UAE diplomat who denied war crimes become the next UN chief? – podcast",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/09/will-a-uae-diplomat-who-denied-war-crimes-become-the-next-un-chief-podcast",
+   "date": "2026-12-09T03:00:01Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Emirati diplomat Lana Nusseibeh is the front runner to become secretary general – but a group of British MPs are firmly opposed to her. Nesrine Malik reports It has not been a vintage few years for the rules-based world order. And Donald Trump has certainly played his part – criticising Nato, the international criminal court, even the World Health Organization. Now, there are fears he is about to undermine the United Nations even further. For almost a year, the UN has been searching for a new secretary general, as António Guterres is due to retire on New Year’s Eve. It is a big job: the world’",
+   "score": 3
+  },
+  {
+   "id": "8dfe47631e6f",
+   "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+   "date": "2026-12-09T00:07:34Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb. An effort to take up a joint resolution blocking the 30-year agreement failed to win a simple majority in the 100-member chamber. Republican senators Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky joined Democrats in supporting the motion, kn",
+   "score": 8
+  },
+  {
+   "id": "7d4038d40e2e",
+   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "date": "2026-12-08T02:59:17Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating tensions in the latest front in the Iran war. Houthi official media said Saudi Arabia responded with a wave of attacks on Monday, killing two restaurant workers in a dawn air raid on a market in Yemen’s capital Sanaa, while attacks in Taiz, Dhaleh and Ibb provinces left another seven people dead. Saudi Ar",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "ca550d3e1fa2",
+   "title": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
+   "date": "2026-12-09T11:14:25Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "An aerial attack struck one of Riyadh’s most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building’s owner. Saudi Arabia officials blamed the strike on Yemen’s Iran-backed Houthi rebels, who have repeatedly managed to hit targets in the oil-rich kingdom.",
+   "score": 9,
+   "dup_of": "471b4b68b982"
+  },
+  {
+   "id": "46b1cb54e42d",
+   "title": "Israeli parliament to vote on Eisenkot government as Netanyahu calls for protest",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261209-israeli-parliament-to-vote-on-eisenkot-government-as-netanyahu-calls-for-protest",
+   "date": "2026-12-09T09:50:57Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot's bloc will present a government to the Israeli parliament on Thursday that would remove veteran leader Benjamin Netanyahu from power. Netanyahu made clear he would not leave without a fight, saying that he would personally attend a demonstration outside parliament Wednesday evening.",
+   "score": 8,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "8fe8d8c5537c",
+   "title": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+   "date": "2026-12-09T00:33:27Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Afghanistan said Wednesday it had carried out airstrikes on Pakistani military and intelligence sites in Balochistan, escalating a cross-border conflict that Islamabad has called an \"open war\". Kabul said the operation was retaliation for a Pakistani attack, as efforts by regional powers to broker peace continue.",
+   "score": 9,
+   "dup_of": "ee743a35c47d"
+  },
+  {
+   "id": "16ea648552d1",
+   "title": "Live: Lebanese army reopens roads in Beirut region as Hezbollah protests end",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+   "date": "2026-12-08T23:41:50Z",
+   "countries": [
+    "IRN",
+    "LBN"
+   ],
+   "desc": "The Lebanese army reopened roads in and around Beirut on Wednesday after protests by Hezbollah supporters overnight. The Iran-backed group's supporters have been protesting against a judicial investigation into a seizure of explosives. President Joseph Aoun vowed to press ahead with the case, saying the state would not tolerate the movement's weapons. Follow our liveblog for the latest updates.",
+   "score": 6,
+   "dup_of": "fdb58aa4ec25"
+  },
+  {
+   "id": "ce66b7827dda",
+   "title": "Naqvi urges political parties to reach consensus on system reset, work towards ‘win-win situation’",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050088/naqvi-urges-political-parties-to-reach-consensus-on-system-reset-work-towards-win-win-situation",
+   "date": "2026-12-09T11:05:48Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Interior Minister Mohsin Naqvi on Wednesday doubled down on his proposal to create new administrative units, calling on political parties to reach consensus on the matter and pave the way toward a “win-win situation”. He was addressing a ceremony organised by the Islamabad High Court Bar Association in the capital. Over the past few months, Naqvi has whipped up a political storm since he called for the formation of new administrative units in the country, saying the current “system” of governance had “collapsed” and needed a “reset”. Last month, Naqvi also floated the idea of holding a referen",
+   "score": 4
+  },
+  {
+   "id": "6900af1dc7fa",
+   "title": "Asian Development Bank keeps Pakistan’s growth forecast unchanged at 3.7pc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050072/asian-development-bank-keeps-pakistans-growth-forecast-unchanged-at-37pc",
+   "date": "2026-12-09T07:25:19Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Asian Development Bank (ADB) on Wednesday maintained its growth forecast for Pakistan at 3.7pc, unchanged from September . The forecast is part of ADB’s Asian Development Outlook December 2026, which estimates that growth in developing Asia and the Pacific will hold steady through 2027, although risks remain tilted to the downside. ADB President Masato Kanda said a sharp slowdown in artificial intelligence (AI) investment and increased financial market volatility linked to AI were key risks, while high energy and food prices meant inflation was likely to ease more slowly than pr",
+   "score": 4
+  },
+  {
+   "id": "8a32e1cefe8a",
+   "title": "Nepra notifies Rs2.86 per unit additional fuel cost for December-February bills",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050084/nepra-notifies-rs286-per-unit-additional-fuel-cost-for-december-february-bills",
+   "date": "2026-12-09T09:46:56Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Wednesday notified an additional flat fuel cost of Rs2.86 per unit for the December-to-February billing months, allowing power companies to recover around Rs102 billion. The flat rate would be applicable to all distribution companies, including K-Electric. The advance fuel cost recovery , allowed for the first time in Nepra’s 30-year history, has been approved under the Forward Looking Fuel Cost Adjustment (FFCA) mechanism on the instructions of the federal government. Interestingly, Nepra separately worked out a fuel cost ",
+   "score": 3
+  },
+  {
+   "id": "508110e8db70",
+   "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh landmark",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050062/saudi-kingdom-tower-damaged-13-injured-in-latest-houthi-attack-on-riyadh-landmark",
+   "date": "2026-12-09T05:45:36Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi Arabia’s Kingdom Tower, a skyscraper famous for its bottle-opener-shaped inverted arch, was ​damaged in a Houthi attack in the early hours of Wednesday in yet another strike by the group ‌on a Saudi landmark. Thirteen people were injured when a projectile launched by Yemen’s Houthi movement struck a tower in Riyadh, Saudi Arabia’s Civil Defence authority said on Wednesday, without naming the Kingdom Tower. The injured included seven Saudi citizens and six residents, the Civil Defence spokesperson said in a statement. The type of projectile was still being ​determined by the relevant auth",
+   "score": 9,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "3c5972befb71",
+   "title": "Balochistan CTD registers terrorism case over Reko Diq camp attack",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050065/balochistan-ctd-registers-terrorism-case-over-reko-diq-camp-attack",
+   "date": "2026-12-09T09:46:56Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "QUETTA: The Balochistan Counter-Terrorism Department (CTD) on Wednesday registered a case over the attack on the Reko Diq mining project camp in Chagai, CTD officials said on Wednesday. The case was registered under the anti-terrorism act and sections pertaining to murder, attempted murder and explosives, among others, CTD officials said, adding that it named unidentified armed men. The CTD, along with other agencies, was investigating the incident; however, no arrests had been made so far, they added. Armed men belonging to a banned organisation attacked the Reko Diq camp in Chagai on the nig",
+   "score": 6
+  },
+  {
+   "id": "cb1e0c7e1316",
+   "title": "At UN conference, Pakistan calls India 'serial violator' of international law over IWT conduct",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050081/at-un-conference-pakistan-calls-india-serial-violator-of-international-law-over-iwt-conduct",
+   "date": "2026-12-09T10:50:52Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Pakistan on Tuesday reiterated its criticism of India’s unilateral abeyance of the Indus Waters Treaty (IWT), describing New Delhi’s conduct as that of a “serial violator” of international law. “No provision of the treaty permits unilateral suspension, modification or so-called abeyance. Yet, India seeks to assume the unilateral right to decide when a treaty applies, when it does not and what new conditions should be read into it. “That is not the conduct of a responsible state; it is the conduct of a serial violator of international law,” said Director (UN) at the Ministry of Foreign Affairs ",
+   "score": 6
+  },
+  {
+   "id": "f14a979d4c1d",
+   "title": "West Indies women beat Pakistan by six wickets in opening T20I",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050067/west-indies-women-beat-pakistan-by-six-wickets-in-opening-t20i",
+   "date": "2026-12-09T06:24:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "West Indies women took a 1-0 lead in the three-match T20I series against Pakistan with a six-wicket victory in the opening match at Windsor Park in Roseau on Tuesday night (local time), chasing down a 136-run target with 17 balls to spare. In the absence of regular captain Hayley Matthews, the hosts were powered by a match-winning third-wicket partnership between Jahzara Claxton and Shemaine Campbelle, who added 92 runs to put West Indies firmly in control of the chase. Player of the Match Claxton top-scored with 64 off 50 balls, hitting nine fours and a six, while wicketkeeper-batter Campbell",
+   "score": 1
+  },
+  {
+   "id": "c273ed060c67",
+   "title": "Interpol Pakistan issues record 546 red notices in 2026: FIA",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050074/interpol-pakistan-issues-record-546-red-notices-in-2026-fia",
+   "date": "2026-12-09T09:04:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Interpol’s National Central Bureau (NCB) in Pakistan issued a record 546 red notices this year for the arrest of proclaimed offenders wanted in serious crimes, while 5 blue notices and 2 yellow notices were issued, the Federal Investigation Agency (FIA) said on Wednesday. A red notice is a request to law enforcement agencies by Interpol to locate and provisionally arrest a person pending extradition, surrender or similar legal action. A blue notice , meanwhile, is mainly issued by Interpol to collect additional information about someone connected with a criminal investigation and to",
+   "score": 3
+  },
+  {
+   "id": "63c6774899ac",
+   "title": "Wake-up call at Reko Diq",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050038/wake-up-call-at-reko-diq",
+   "date": "2026-12-09T10:41:40Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAST week’s terrorist attack on the high-security Reko Diq copper-gold mining project in Balochistan’s Chagai district is another grim reminder of the serious national security challenge confronting Pakistan. The audacious assault on a project developing one of the world’s largest mineral deposits has severe implications for the country’s foreign investment climate and for regional security. It was the first terrorist attack to target a Western investment in this highly volatile and strategically located region. The assault was claimed by the Balochistan Liberation Front, a separatist group th",
+   "score": 4,
+   "dup_of": "ecae778e2971"
+  },
+  {
+   "id": "86b0f2b4474b",
+   "title": "Authorities race to contain spread of Nipah virus in southern India",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050079/authorities-race-to-contain-spread-of-nipah-virus-in-southern-india",
+   "date": "2026-12-09T08:33:06Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Authorities have quarantined over 400 people in southern India to contain the spread of the Nipah virus, launching sanitation drives and stepping up testing after an outbreak in one district resulted in at least four deaths from the deadly infection. Four people had died, all of whom tested positive for Nipah, Musharraf Ali Faruqui, Telangana’s commissioner of health and family welfare, said, adding that two more Nipah patients were undergoing treatment. “It does appear that it all started from a gathering last month in Jagtial district. People consumed palm toddy, which we believe was contami",
+   "score": 4,
+   "dup_of": "00588daaecfc"
+  },
+  {
+   "id": "3cbcdb552309",
+   "title": "Hibatullah ‘unable or unwilling’ to confront TTP",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050019/hibatullah-unable-or-unwilling-to-confront-ttp",
+   "date": "2026-12-09T07:05:32Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: A United Nations Security Council monitoring report has once again documented the Afghan Taliban’s continued active support for the outlawed Tehreek-i-Taliban Pakistan (TTP), while their supreme leader shows little inclination to rein in the group. The 17th annual report of the Analytical Support and Sanctions Monitoring Team covers developments over the past year, and was submitted to the 1988 Taliban Sanctions Committee at a time when relations between Islamabad and Kabul have deteriorated sharply over cross-border terrorism. The monitoring team noted that the Afghan Taliban decli",
+   "score": 7
+  },
+  {
+   "id": "c75734138e96",
+   "title": "PTI grills Achakzai during heated opposition moot",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050010/pti-grills-achakzai-during-heated-opposition-moot",
+   "date": "2026-12-09T03:14:00Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Charged huddle exposes differences over possible deal with establishment • Opposition leader vows to stand with Imran, even if PTI abandons him ISLAMABAD: Leader of the Oppo­sition in the National Assembly Mahmood Khan Achakzai on Tuesday came under fire from PTI leaders over what they described as his “insensitivity” towards efforts to secure the release of Imran Khan and party workers in jail. They alleged that Mr Achakzai had approached a PML-N leader when his and Allama Raja Nasir Abbas’s sons were arrested, but had declined to negotiate for Mr Khan’s release or seek the release of jaile",
+   "score": 4
+  },
+  {
+   "id": "cf791c34c2bb",
+   "title": "Drap to phase out commercial syringes by December 31",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049925/drap-to-phase-out-commercial-syringes-by-december-31",
+   "date": "2026-12-09T02:01:34Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Drug Regulatory Authority of Pakistan (Drap) has set December 31, 2026, as the deadline for phasing out commercial syringes. After that date, only auto-lock or auto-destructible syringes will be brought into the country. The move is meant to stop syringes from being reused and to lower the risk of HIV spread. The development was shared at a meeting of the Senate Standing Committee on Health, which was chaired by Senator Amir Waliuddin Chishti. The discussion covered hospital safety, infection control, drug rules and medical teaching policies. Drap members told the committee that",
+   "score": 2
+  },
+  {
+   "id": "63fc72d8af9d",
+   "title": "Centre, Punjab to jointly address sugar sector crisis",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050031/centre-punjab-to-jointly-address-sugar-sector-crisis",
+   "date": "2026-12-09T02:21:04Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• CM Maryam sets 72-hour deadline to resolve the issue • PPP demands Punjab match Sindh’s rate of Rs500 per maund LAHORE: Punjab and the federal government will make a “comprehensive and multi-pronged strategy” in a joint meeting to avert a crisis affecting sugarcane growers and the sugar industry, Chief Minister Maryam Nawaz has said. Responding to an appeal by sugarcane growers and representatives of the sugar industry, Ms Nawaz on Tuesday vowed to resolve the crisis within 72 hours. She expressed solidarity with growers and assured them of all possible cooperation. In a statement, the chief",
+   "score": 3
+  },
+  {
+   "id": "00b524b3e0c1",
+   "title": "Investigating officer gets 10 days to submit final charge sheet in Mir Raza murder case",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049976/investigating-officer-gets-10-days-to-submit-final-charge-sheet-in-mir-raza-murder-case",
+   "date": "2026-12-09T04:50:05Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Police on Tuesday once again obtai­ned a 10-day extension from a judicial magistrate to complete their investigation, despite having failed to identify the actual culprit behind Mir Raza’s alleged murder or establish the circumstances surrounding the discovery of his body on July 28. The case first became controversial after a dispute over the initial medico-legal report of the body. Since then, three different investigating officers have been appointed and three high-level investigation teams have been constituted. However, to date, the IO has failed to find any substantial evidence ",
+   "score": 2
+  },
+  {
+   "id": "e28219e2bcc9",
+   "title": "KP govt asked to submit reply in child marriage law case",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049928/kp-govt-asked-to-submit-reply-in-child-marriage-law-case",
+   "date": "2026-12-09T05:14:00Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PESHAWAR: Peshawar High Court on Tuesday put on notice the attorney general for Pakistan and Khyber Pakhtunkhwa advocate general, seeking their response to a petition filed to make the child marriages restraint law in the province in conformity with the rest of the country by enhancing the permissible marriageable age of a girl to 18 from the existing 16. A bench consisting of Justice Syed Arshad Ali and Justice Farah Jamshed issued the order after preliminary hearing of the petition jointly filed by two teenage child rights activists Maham Nafees and Leena Qamar. The petitioners have challeng",
+   "score": 2
+  },
+  {
+   "id": "9f2c27d73b5a",
+   "title": "What India stands to gain and lose from the Ganges treaty’s expiry, and how Bangladesh can respond",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050078/what-india-stands-to-gain-and-lose-from-the-ganges-treatys-expiry-and-how-bangladesh-can-respond",
+   "date": "2026-12-09T08:24:57Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "On December 12, the Ganges Water Sharing Treaty ends its 30-year term, and a lapse now looks much more likely than a renewal. Dhaka has written to Delhi several times asking for formal negotiations. Delhi pointed to the Joint Rivers Commission as the established mechanism for water-related issues. In July, India’s own Parliamentary Standing Committee on External Affairs warned that the government had given no substantive update on renewal and that time was running out. With less than a week left, no formal talks have begun. Debate in Bangladesh has rightly focused on what the country stands to",
+   "score": 5
+  },
+  {
+   "id": "0d6121042881",
+   "title": "Amnesty honours Gaza war critics with conscience award",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050012/amnesty-honours-gaza-war-critics-with-conscience-award",
+   "date": "2026-12-09T02:25:31Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "PARIS: Amnesty Intern­ational handed its Ambassador of Conscience Award for 2026 to critics of Israel who accuse the country of carrying out a genocide in Gaza. Spanish actor Javier Bardem, UN Palestinian territories rapporteur Francesca Albanese and Palestinian rights group Al-Haq were all honoured alongside the mother of Hind Rajab, a five-year-old girl whose killing in Gaza by Israeli forces became a cause celebre. The Israeli military said it has ordered a criminal investigation into the girl’s killing, and the government flatly rejects accusations of genocide. With tensions high over Isra",
+   "score": 3
+  },
+  {
+   "id": "94852c4d0562",
+   "title": "What’s at stake for India PM Modi’s visit to Canada",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050069/whats-at-stake-for-india-pm-modis-visit-to-canada",
+   "date": "2026-12-09T06:42:04Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Indian Prime Minister Narendra Modi visits Canada on Friday for talks with his counterpart Mark Carney, aiming to improve economic ties after a 2023 diplomatic crisis sparked by an assassination. Relations between the countries nosedived after Canada alleged Indian agents were linked to the 2023 murder of Hardeep Singh Nijjar , a Canadian citizen and advocate of the Khalistan separatist movement. India rejected the accusation. But faced with disruptions caused by the Middle East war and the fallout from US President Donald Trump’s tariff policies, Ottawa and New Delhi have moved in recent mont",
+   "score": 4
+  },
+  {
+   "id": "fb66b656d83a",
+   "title": "AJK Election Commission to consult parties before scheduling polls in Poonch",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050008/ajk-election-commission-to-consult-parties-before-scheduling-polls-in-poonch",
+   "date": "2026-12-09T03:02:40Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "MUZAFFARABAD: The Azad Jammu and Kashmir (AJK) Election Commission has initiated fresh preparations for holding elections in seven constituencies of the Legislative Assembly in Poonch and Sudhnoti districts following the end of prolonged protest sit-ins that had disrupted normal life and prevented polling in the region. The commission will consult political parties and their candidates before finalising the election schedule, besides reviewing polling arrangements and the security situation, according to an official statement issued on Tuesday. The development comes two days after the proscri­",
+   "score": 3
+  },
+  {
+   "id": "3d998f05cad1",
+   "title": "Reko Diq survivors recall night of terror",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050011/reko-diq-survivors-recall-night-of-terror",
+   "date": "2026-12-09T02:53:46Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Workers describe being trapped under fire for hours during assault on camp • Family recounts South African hostage’s final messages before terrorists seized his phone ISLAMABAD / JOH­AN­­NES­BURG: Crane operator Moham­mad Ramzan had nearly finished his shift at the Reko Diq copper-gold mine in Baloch­is­tan when he heard a blast and several terrorists ar­­med with guns, rockets and grenades stormed the camp. Mr Ramzan tried to leave his vehicle and find a hiding place but was stopped by one of the attackers, who opened fire on him at the mine. “Five bullets hit my left leg,” Mr Ramzan told R",
+   "score": 4
+  },
+  {
+   "id": "c67d037920dc",
+   "title": "Heat, rain drive surge in dengue in Bangladesh",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050063/heat-rain-drive-surge-in-dengue-in-bangladesh",
+   "date": "2026-12-09T05:45:19Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Patients fill the corridors of a Bangladesh hospital, some sprawled on the floor, as mosquito-borne dengue infections surge after record-beating heat and rain. Experts say the unusual weather is helping the Aedes mosquito that transmits the virus to breed well into what is considered the winter season. The resulting rise in the number of patients suffering from dengue is straining hospital services in Bangladesh. The dengue virus is spread by the bites of infected mosquitoes, causing fevers, headaches, nausea, vomiting, muscle pain and, in the most serious cases, death. Schoolteacher Safia Kha",
+   "score": 4,
+   "dup_of": "aaf35dac8665"
+  },
+  {
+   "id": "78ceb3d5c597",
+   "title": "Pakistan, UK elevate trade dialogue",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2049979/pakistan-uk-elevate-trade-dialogue",
+   "date": "2026-12-09T02:00:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Pakistan and the United Kingdom, at the second Ministerial Trade Dialogue held on Tuesday, reaffirmed their ambition to grow bilateral trade, address business barriers, and expand commercial opportunities in both countries. UK Minister of State for Trade Policy Lord Anas Sarwar hosted Pakistan’s Commerce Minister Jam Kamal Khan at the Old Admiralty Building in London. According to a statement by the United Kingdom’s Department for Business, Innovation, Science and Trade, the ministers welcomed continued growth in bilateral trade. Total trade in goods and services between the UK and Pa",
+   "score": 4
+  },
+  {
+   "id": "be3ae9f07006",
+   "title": "U.K. says Iranian State actors likely carried out July cyberattack that disrupted a British company",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-a-british-company/article71795156.ece",
+   "date": "2026-12-09T10:44:07Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "There has been a series of mysterious cyberattacks around the world in recent months, including incidents that hit supermarket fridges in several European countries",
+   "score": 6
+  },
+  {
+   "id": "3f6c31f31d96",
+   "title": "Israeli Parliament to vote on December 10 on Eisenkot govt to end Netanyahu reign",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-parliament-to-vote-on-december-10-on-eisenkot-govt-to-end-netanyahu-reign/article71795073.ece",
+   "date": "2026-12-09T10:40:01Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Benjamin Netanyahu, Israel's longest-serving Prime Minister, made clear he would not leave without a fight",
+   "score": 8,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "a06b89b8d087",
+   "title": "U.S. mega defence bill includes provisions to improve intelligence ties with India, Vietnam",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-mega-defence-bill-includes-provisions-to-improve-intelligence-ties-with-india-vietnam/article71794832.ece",
+   "date": "2026-12-09T10:35:41Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "U.S. National Defence Authorisation Act for 2027 boosts intelligence ties with India and Vietnam, expands regional cooperation, drones, and defence modernisation",
+   "score": 6
+  },
+  {
+   "id": "4d541a031075",
+   "title": "Bangladesh proposes new Ganges water pact, seeks guarantee clause to prevent 'deprivation'",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece",
+   "date": "2026-12-09T10:27:26Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "The Ganges water pact, which expires on December 12 contains no automatic renewal clause, meaning its binding dry-season rules and 10-day sharing schedule will lapse unless an interim deal is reached",
+   "score": 6
+  },
+  {
+   "id": "fa088321c2af",
+   "title": "World’s largest stadium to open in Vietnam in July 2027",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sport/worlds-largest-stadium-to-open-in-vietnam-in-july-2027/article71794308.ece",
+   "date": "2026-12-09T10:07:38Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "When completed, the stadium, located in southern Hanoi’s riverside commune of Thuong Phuc, will have a seating capacity of 1,35,000, about 3,000 more than the Narendra Modi Stadium",
+   "score": 1
+  },
+  {
+   "id": "2c63d6736e3c",
+   "title": "Indian among 13 injured in Houthi attack in Saudi Arabia’s Riyadh",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-struck-a-tower-in-riyadh/article71794095.ece",
+   "date": "2026-12-09T08:51:37Z",
+   "countries": [
+    "EGY",
+    "IND",
+    "PSE",
+    "SAU",
+    "SYR",
+    "YEM"
+   ],
+   "desc": "Those injured comprised seven Saudi citizens and six foreigners from Syria, Egypt, India, Yemen, Tunisia and Palestine, Saudi Civil Defence said in a statement",
+   "score": 8,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "821c3bc9f3da",
+   "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/houthi-drone-hits-saudi-gas-facility-as-group-threatens-famous-riyadh-tower/article71793959.ece",
+   "date": "2026-12-09T03:10:36Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The gas facility attack injured four people, started a fire and caused a ‌temporary halt to operations, according to the Saudi state news agency, citing an Energy Ministry official",
+   "score": 9,
+   "dup_of": "e608ded7c69e"
+  },
+  {
+   "id": "7bf921b9acd9",
+   "title": "The untapped potential of India-Nepal economic ties",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/the-untapped-potential-of-india-nepal-economic-ties/article71793015.ece",
+   "date": "2026-12-08T18:02:58Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "PM Balendra Shah’s Delhi visit placed economic delivery at the centre of bilateral ties; India has committed ₹15,000 crore to Nepal, with the task ahead being to improve cross-border power transmission, build climate-resilient infrastructure and capitalise on the demographic dividend",
+   "score": 4
+  },
+  {
+   "id": "d519be0b56db",
+   "title": "تعطیلی سراسری در ایران برای صرفه‌جویی در مصرف انرژی",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c63rg247w87pt?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T11:23:19Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "ده‌ها میلیون نفر در ایران امروز در پی اعلام ناگهانی تعطیلی سراسری ادارات دولتی و مدارس با هدف صرفه‌جویی در مصرف انرژی، در خانه مانده‌اند. ایران با کمبود شدید گاز طبیعی روبه‌روست که بخشی از آن ناشی از جنگ با آمریکا و اسرائیل است. این کشور به‌رغم برخورداری از ذخایر عظیم گاز طبیعی، به دلیل تحریم‌ها و کمبود سرمایه‌گذاری قادر به تامین نیاز داخلی خود در فصل زمستان نیست."
+  },
+  {
+   "id": "309277b53fe3",
+   "title": "اتهام جاسوسی از کارکنان وزارت خارجه بریتانیا برای ایران؛ سفیر تهران در لندن احضار شد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cwlylp8mj351o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T09:01:07Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "یک شهروند دو ملیتی بریتانیایی-ایرانی به جاسوسی برای ایران متهم شده است. در پی اعلام این خبر اد میلیبند، وزیر امور خارجه بریتانیا، اعلام کرد که سفیر ایران را احضار کرده است."
+  },
+  {
+   "id": "d86965ffa0b1",
+   "title": "مهندسان چینی در کارخانه نظامی ایران چه می‌کردند؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c8qlqpg6w69no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T08:30:53Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "در حالی که آمریکا فشارهای نظامی و اقتصادی بر ایران را افزایش داده است، خبرگزاری رویترز از نقش متخصصان چینی در بازسازی ظرفیت تولید یک کارخانه وابسته به صنایع نظامی ایران پرده برداشته است. به گفته منابع این خبرگزاری، همکاری نظامی تهران و پکن با وجود فشارهای واشنگتن ادامه دارد."
+  },
+  {
+   "id": "e7dc19a47724",
+   "title": "روز دانشجو؛ خون‌خواهی خامنه‌ای در سالن‌ها، دادخواهی کشته‌های دی در محوطه دانشگاه",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c5j9mpe4gpp7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T05:26:21Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "مراسم روز دانشجو در ایران زیر سایه جنگ و اعتراض‌های دی‌ماه برگزار شد؛ حامیان جمهوری اسلامی دولت را به سازش متهم کردند و دانشجویان معترض برای دادخواهی کشته‌شدگان دی‌ماه شعار دادند."
+  },
+  {
+   "id": "f53353e631b3",
+   "title": "إعادة فتح طرق في بيروت بعد شلل واسع إثر تحركات أنصار حزب الله تحت شعار \"الإقفال العام\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cv8e085pr3zno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T08:53:27Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "دخلت احتجاجات أنصار حزب الله في لبنان يومها التاسع، وسط تصعيد ميداني غير مسبوق منذ انطلاقها، فيما يتمسك الرئيس اللبناني جوزاف عون بقرار إحالة ملف متفجرات ضهر البيدر إلى المجلس العدلي، مؤكداً أن \"لا تراجع\" عنه."
+  },
+  {
+   "id": "f9ccd10a2a78",
+   "title": "استهداف برج المملكة في الرياض، وتسجيل 13 إصابة",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmewvpnzyw28o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T09:38:48Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "أصيب البرج المؤلف من 99 طابقاً والواقع في وسط الرياض ليل الثلاثاء الأربعاء، بمقذوف، بينما سُمع دوي انفجارين ضخمين في أرجاء العاصمة السعودية"
+  },
+  {
+   "id": "04a4aa8129d8",
+   "title": "يهدوت هتوراه: تحالف ديني صغير قد يساعد آيزنكوت على إزاحة نتنياهو من رئاسة الحكومة الإسرائيلية",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c9p83py8dyz6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T09:19:50Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "من شأن المقاعد السبعة التي يشغلها حزب يهدوت هتوراه، توسيع قاعدة الدعم لآيزنكوت، لكن الحصول عليها قد يتطلب تقديم تنازلات بشأن الخدمة العسكرية، وهو أمر يعارضه الكثير من حلفائه."
+  },
+  {
+   "id": "4444fc31c584",
+   "title": "إيران تعلن إغلاقاً عامّاً بسبب تفشي الإنفلونزا ونقص الوقود",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c60qj24l24pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-09T09:10:13Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "تأتي هذه المحاولات الإيرانية قبيل شتاء تقول طهران إنه سيكون أسوأ بسبب الهجمات الأمريكية على بنيتها التحتية للغاز."
   }
  ]
 }
