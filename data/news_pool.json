@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:08:15Z",
+ "updated": "2026-12-10T18:28:18Z",
  "items": [
   {
    "id": "6de5660458fa",
@@ -948,7 +948,8 @@
     "IRN"
    ],
    "desc": "ده‌ها میلیون نفر در ایران امروز در پی اعلام ناگهانی تعطیلی سراسری ادارات دولتی و مدارس با هدف صرفه‌جویی در مصرف انرژی، در خانه مانده‌اند. ایران با کمبود شدید گاز طبیعی روبه‌روست که بخشی از آن ناشی از جنگ با آمریکا و اسرائیل است. این کشور به‌رغم برخورداری از ذخایر عظیم گاز طبیعی، به دلیل تحریم‌ها و کمبود سرمایه‌گذاری قادر به تامین نیاز داخلی خود در فصل زمستان نیست.",
-   "score": 6
+   "score": 6,
+   "skip": true
   },
   {
    "id": "309277b53fe3",
@@ -1927,6 +1928,1105 @@
    ],
    "desc": "قطع مناصرون لحزب الله طرقاً رئيسية في بيروت ومناطق أخرى احتجاجاً على إحالة قضية متفجرات ضهر البيدر إلى المجلس العدلي. في خمسة أسئلة، نشرح ما الذي سيتغيّر في مسار القضية، ولماذا يعارض الحزب الإحالة، وكيف يتصل الخلاف بمساعي الحكومة لحصر السلاح بيد الدولة.",
    "score": 6
+  },
+  {
+   "id": "49cc5ba855a8",
+   "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T05:49:20Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "1d4c21ba8503",
+   "title": "As Canada welcomes Indian PM Modi, Sikh activists say they feel abandoned",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cry8623g8208o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T12:21:28Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Protests are planned during his first official visit since a row over the murder of a Sikh separatist.",
+   "score": 6
+  },
+  {
+   "id": "660c47b21418",
+   "title": "Elephants join search for Indian tiger on the loose for six days",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T09:53:36Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+   "score": 1
+  },
+  {
+   "id": "e4b33935a4f3",
+   "title": "Indian state races to fight spread of deadly Nipah virus",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T07:08:53Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+   "score": 3
+  },
+  {
+   "id": "63f13379efde",
+   "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+   "date": "2026-12-10T17:09:07Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "d3b33d02af41",
+   "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+   "date": "2026-12-10T16:52:20Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
+   "score": 7
+  },
+  {
+   "id": "a2bfb68caebb",
+   "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+   "date": "2026-12-10T16:34:04Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
+   "score": 8,
+   "dup_of": "304fa6f3a74b"
+  },
+  {
+   "id": "5c8cf42133dc",
+   "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+   "date": "2026-12-10T15:43:29Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
+   "score": 8,
+   "dup_of": "ec47763fd5fe"
+  },
+  {
+   "id": "2881615b015b",
+   "title": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+   "date": "2026-12-10T15:36:52Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Qatar expects a $5.4bn budget deficit in 2027 due to conflicts in the Middle East and the Strait of Hormuz blockade.",
+   "score": 7
+  },
+  {
+   "id": "976eb0248cd7",
+   "title": "Swedish academic deported by France, rejected by the UK: ‘It’s ridiculous’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/swedish-academic-deported-by-france-rejected-by-the-uk-its-ridiculous?traffic_source=rss",
+   "date": "2026-12-10T14:46:46Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Andreas Malm, who supports Palestine, calls France's move an infringement of academic freedom.",
+   "score": 2
+  },
+  {
+   "id": "fb27e2b3ebd9",
+   "title": "Why has Egypt raised petrol prices by 10 percent again?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again?traffic_source=rss",
+   "date": "2026-12-10T14:22:42Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "With gas output falling and import bills soaring, analysts say Egypt is caught in a double squeeze.",
+   "score": 5
+  },
+  {
+   "id": "e5c043b58c8e",
+   "title": "Lebanon protests live: Hezbollah supporters take to the streets of Beirut",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut?traffic_source=rss",
+   "date": "2026-12-10T14:04:49Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities.",
+   "score": 8,
+   "dup_of": "5a9da4e50d42"
+  },
+  {
+   "id": "83fcad35c3e7",
+   "title": "Qatar targets expanded budget deficit in 2027 as Iran war hits revenue",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/qatar-targets-expanded-budget-deficit-in-2027-as-iran-war-hits-revenue?traffic_source=rss",
+   "date": "2026-12-10T13:43:41Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Minister of finance says the past year has been the hardest period for public finances in decades.",
+   "score": 7,
+   "dup_of": "2881615b015b"
+  },
+  {
+   "id": "9e95a83d1abb",
+   "title": "At least four killed in building collapses after rain in Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/at-least-four-killed-in-building-collapses-after-rain-in-gaza?traffic_source=rss",
+   "date": "2026-12-10T13:17:00Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "At least four killed in building collapses after rain in Gaza",
+   "score": 6
+  },
+  {
+   "id": "51c0c4bc806b",
+   "title": "Eisenkot pledges to ‘heal the wounds’ in Israel amid vote on new government that could oust Netanyahu – live",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+   "date": "2026-12-10T18:08:09Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Netanyahu, who faces being replaced as PM, says a government run by Eisenkot will collapse ‘sooner than you think’ About an hour after Netanyahu’s arrival at the Knesset , Gadi Eisenkot has been pictured walking into the Israeli parliament. He is on course to pull off a narrow victory in a confidence vote for a new minority government. in Jerusalem Continue reading...",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "f82d11ed344a",
+   "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+   "date": "2026-12-10T06:00:20Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitore",
+   "score": 7,
+   "dup_of": "5ef227d4ae1e"
+  },
+  {
+   "id": "f6f04259d4fb",
+   "title": "What we learn about violence by listening to the soldiers of NAZA | Jacqueline Rose",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/10/violence-soldiers-naza-film-israel-war-gaza",
+   "date": "2026-12-10T06:00:20Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "This extraordinary film digs beneath the surface of Israel’s war in Gaza to expose what lies buried underneath Jacqueline Rose is co-director of the Birkbeck Institute for the Humanities. She was the 2026 recipient of the PEN Pinter Prize What on earth, you might think watching the film NAZA , would make 24 elite young Israeli intelligence officers and soldiers describe, one after the other, their willing participation in acts that, by any standards, are heinous crimes? State violence can always find its own justification, but what happens when its perpetrators start to lose faith in themselve",
+   "score": 3
+  },
+  {
+   "id": "5f31036886c8",
+   "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
+   "date": "2026-12-10T05:00:18Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence. Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and Malmö, Sweden on behalf of a pro-Iranian “terrorist organisation”. Continue reading...",
+   "score": 8
+  },
+  {
+   "id": "cb44b860addb",
+   "title": "Israel: 'Secular, religious, Jews, Arabs, ultra-Orthodox, left & right-wingers all sitting together'",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/secular-religious-jews-arabs-ultra-orthodox-left-and-right-wingers-all-sitting-together",
+   "date": "2026-12-10T16:04:21Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "As Gadi Eisenkot prepares to present his government to the Knesset, how did a relative political novice succeed in breaking Benjamin Netanyahu’s political bloc and assembling such an ideologically diverse coalition? For in-depth analysis, FRANCE 24's Carys Garland welcomes Ilana Shpaizman, Senior Lecturer, Bar-Ilan University - Faculty of Social Sciences, Department of Political Studies. “It’s really a unity government,” Shpaizman explains, with secular and religious Jews, Arabs, ultra-Orthodox parties, left-wingers and right-wingers. Beyond their opposition to Netanyahu, she identifies a cons",
+   "score": 7,
+   "dup_of": "43403afe58b1"
+  },
+  {
+   "id": "4876b4c9021e",
+   "title": "Israel: 'Strange coalition of different ideologies and political outlooks across political spectrum'",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum",
+   "date": "2026-12-10T15:55:03Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Can the desire to oust Benjamin Netanyahu provide a sufficient basis for governing Israel? As Gadi Eisenkot prepares to lead a minority government, FRANCE 24's Charles Pellegrin welcomes Simon Mabon, Professor of International Politics and Middle East Studies at Lancaster University, to examine the political compromises that have brought together parties with very different outlooks. “They are united on one thing, in a desire to see the end of Benjamin Netanyahu,” explains Mabon. Once Eisenkot is sworn in, however, he expects “the real challenges” and “the cracks between the different politica",
+   "score": 7,
+   "dup_of": "43403afe58b1"
+  },
+  {
+   "id": "78a14e059968",
+   "title": "Israel: Who's who in Gadi Eisenkot's proposed government",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261210-israel-who-s-who-in-gadi-eisenkot-s-proposed-government",
+   "date": "2026-12-10T13:30:43Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Gadi Eisenkot is expected to narrowly win a Knesset confidence vote on Thursday that would end Benjamin Netanyahu's time in office and install a fragile minority government. From hawkish defence pick Avigdor Lieberman to left-winger Yair Golan, here are the key figures set to take charge.",
+   "score": 8,
+   "dup_of": "f3072161b2b3"
+  },
+  {
+   "id": "936223a0e9fd",
+   "title": "Washington sending 'wrong message' over Iraq centralisation, Iraqi Kurdistan president says",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261210-washington-sending-wrong-message-over-iraq-centralisation-iraqi-kurdistan-president-says",
+   "date": "2026-12-10T12:12:11Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "In an interview with FRANCE 24, Nechirvan Barzani, the president of Iraq's autonomous Kurdistan region, said Washington was sending \"a wrong message\" by leaving it to Iraq to decide his region's status. Amid a crisis with Baghdad, he argued that the constitution \"has not been fully implemented\" and that no current \"threat\" justifies sending troops to Kurdish borders.",
+   "score": 7,
+   "dup_of": "eaaaf5936a65"
+  },
+  {
+   "id": "970bbf47f84e",
+   "title": "Live: Israel’s Knesset debates ahead of confidence vote on new Eisenkot govt",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+   "date": "2026-12-10T11:45:30Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Former army chief Gadi Eisenkot on Thursday addressed the Knesset, Israel's parliament, laying out his plans for premiership ahead of a vote he is expected to win by a small margin. A victory would end Benjamin Netanyahu's long tenure as leader of the most far-right government in Israel's history. Follow our liveblog for the latest updates.",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "d32664e78708",
+   "title": "Navi Pillay condemns 'disgraceful' US and Russian attacks on ICC during Nobel Peace Prize ceremony",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261210-navi-pillay-to-receive-nobel-peace-prize-at-ceremony-snubbed-by-israel",
+   "date": "2026-12-10T01:47:27Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Veteran jurist and international law advocate Navi Pillay received her Nobel Peace Prize in Oslo on Thursday at a ceremony snubbed by Israel. Pillay, who chaired a UN commission that found Israel had committed genocide in Gaza, said on the eve of the ceremony that the post-World War II international legal order would survive the serious challenges it faces today.",
+   "score": 5,
+   "dup_of": "549f2e4baafd"
+  },
+  {
+   "id": "b81ba74f699d",
+   "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+   "date": "2026-12-10T01:31:28Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel will get a new prime minister on Thursday if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier. Eisenkot, a former army chief, is expected to narrowly win a confidence vote in the Knesset to install a new minority government.",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "b9a5373d33e9",
+   "title": "Gaza officials say Israeli fire kills two people, including three-year-old",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-officials-say-israeli-fire-kills-two-people-including-3-year-old",
+   "date": "2026-12-10T18:05:07Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gaza officials say Israeli fire kills two people, including three-year-old Israeli fire killed a three-year-old child and an anti-drug officer in separate incidents in Gaza on Thursday, first responders, a hospital and a government ministry told AFP. Mahmoud Bassal, spokesman for Gaza's civil defence agency, told the agency that the child was killed by Israeli gunfire in the north Gaza city of Beit Lahia. Nearby Shifa hospital in Gaza City confirmed the death in a statement, adding the child was aged three.",
+   "score": 7,
+   "dup_of": "018575cd09d4"
+  },
+  {
+   "id": "53567ec7b236",
+   "title": "Exclusive: Albania’s Rama purchased Israeli weapons to stifle protests threatening his rule",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/albanias-rama-purchased-israeli-weapons-stifle-protests-threaten-rule",
+   "date": "2026-12-10T17:31:03Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Exclusive: Albania’s Rama purchased Israeli weapons to stifle protests threatening his rule Submitted by Elis Gjevori on Thu, 12/10/2026 - 09:52 A senior security source reveals how Albania acquired Israeli military equipment to crack down on protesters Protesters in Albania demonstrate against corruption under Prime Minister Edi Rama’s government, on 31 October 2026 (Elis Gjevori/MEE) Off Albania has in recent months bought drones used by the Israeli military in a bid to suppress widespread protests that threaten to topple Prime Minister Edi Rama, Middle East Eye has learned. On 28 November, ",
+   "score": 4
+  },
+  {
+   "id": "56e69374beb9",
+   "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
+   "date": "2026-12-10T17:20:47Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Houthi media say Saudis hit Yemen after Riyadh tower attack The Saudi-led coalition launched widespread strikes on Yemen, including the capital Sanaa on Thursday, Houthi media reported, a day after the Iran-aligned group hit a landmark skyscraper in the heart of Riyadh. The Saba news agency also reported Saudi strikes on the key port city of Hodeidah, as well as Taiz, Hajja and Dhamar governorates. \"In a near-final tally, the number of injuries has risen to 12 from the Faculty of Veterinary Medicine at Sanaa University, including critical cases,\" Houthi health ministry spokesman Anees Alasbahi",
+   "score": 8,
+   "dup_of": "0254be93bb96"
+  },
+  {
+   "id": "bbe022aa3b71",
+   "title": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/profile/who-navi-pillay-south-african-judge-awarded-nobel-peace-prize",
+   "date": "2026-12-10T16:57:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize? Submitted by Sondos Asem on Thu, 12/10/2026 - 15:13 From apartheid to the UN inquiry that found Israel guilty of genocide in Gaza, the 85-year-old jurist has spent six decades pursuing accountability for the gravest crimes Judge Navi Pillay at the 2026 Nobel Peace Prize ceremony in Oslo, Norway, on 10 December 2026. (Reuters/Leonhard Foeger) Off When Navi Pillay wanted to study law in apartheid South Africa, her family could not afford it. So her schoolteachers went door to door through Clairwood, a poor suburb of Durba",
+   "score": 4,
+   "dup_of": "d32664e78708"
+  },
+  {
+   "id": "a2aa8ce181b6",
+   "title": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/new-israeli-government-destroying-hamas-expanding-settlements-securing-jewish-majority",
+   "date": "2026-12-10T16:56:04Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "New Israeli government: Destroying Hamas, expanding settlements, securing Jewish majority Submitted by Heba Nasser on Thu, 12/10/2026 - 16:04 Eisenkot's coalition maintains Israel's 'total military supremacy and freedom of action' over Palestinians Gadi Eisenkot (C) is greeted by lawmakers after his speech at the Israeli parliament (Knesset) in Jerusalem 10 December 2026 (AFP) Off Israel ’s incoming government, led by former army chief Gadi Eisenkot, has outlined a political and security agenda in a coalition agreement that offers little fundamental change for Palestinians . The agreement, pub",
+   "score": 8,
+   "dup_of": "178ef80a157c"
+  },
+  {
+   "id": "549f2e4baafd",
+   "title": "Navi Pillay stands by Gaza genocide finding as she receives Nobel Peace Prize",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/navi-pillay-stands-gaza-genocide-finding-she-receives-nobel-peace-prize",
+   "date": "2026-12-10T16:53:58Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Navi Pillay stands by Gaza genocide finding as she receives Nobel Peace Prize South African jurist Navi Pillay said on Thursday that she stood by the work of the UN commission of inquiry that found Israel had committed genocide in Gaza , as she received the 2026 Nobel Peace Prize at a ceremony in Oslo that Israel boycotted. \"I was not deterred by the attacks levelled against me in efforts to undermine our findings, and I stand by the work I did with the Commission,\" Pillay, 85, said in her Nobel lecture at Oslo City Hall. Pillay chaired the UN's International Commission of Inquiry on Palestine",
+   "score": 6
+  },
+  {
+   "id": "119ea92c26ef",
+   "title": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/egyptian-women-dissidents-facing-gendered-harassment-exile",
+   "date": "2026-12-10T16:37:41Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "'We’ll flog you': Egyptian women dissidents facing constant harassment in exile Submitted by Alex MacDonald on Thu, 12/10/2026 - 10:42 One Egyptian dissident, who fled to the UK, tells MEE about the violence inflicted on her family at home Egyptian women protesting the killing of Shaima al-Sabbagh in January 2015 (AFP) Off Egyptian women dissidents living abroad are being subjected to \"gendered\" harassment by the authorities while their relatives are targeted at home, according to a new report. The Berlin-based Law and Democracy Support Foundation (LDSF) has documented at least 100 incidents t",
+   "score": 5
+  },
+  {
+   "id": "0cfcf2a499ce",
+   "title": "Eisenkot vows to stop Iran from acquiring nuclear capabilities",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-vows-stop-iran-acquiring-nuclear-capabilities",
+   "date": "2026-12-10T16:21:56Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Eisenkot vows to stop Iran from acquiring nuclear capabilities Gadi Eisenkot, who is on course to soon become Israel's next prime minister, pledged on Thursday to stop Iran from acquiring nuclear capabilities, and to disarm Hamas in Gaza. \"Within five months, the government will approve a security strategy... We will prevent the Iranian regime from acquiring nuclear capability\" and disarm Hamas, Eisenkot told parliament before a vote of confidence on the government he has proposed.",
+   "score": 8,
+   "dup_of": "e88beaca0959"
+  },
+  {
+   "id": "50c962daf173",
+   "title": "Burnham defends undisclosed Manchester City meetings with Emirati executives",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-defends-undisclosed-manchester-city-meetings-emirati-executives",
+   "date": "2026-12-10T14:47:57Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Burnham defends undisclosed Manchester City meetings with Emirati executives British Prime Minister Andy Burnham has defended holding undisclosed meetings with Manchester City executives including the Emirati Khaldoon al-Mubarak. Four meetings between Burnham, then mayor of Greater Manchester, and City's chairman al-Mubarak have so far been acknowledged. But it has reported that Burnham may have held up to 14 more. The prime minister is now going to release this information, as he faces increased scrutiny over his ties to the club, which is owned by the UAE's vice president Sheikh Mansour bin ",
+   "score": 2
+  },
+  {
+   "id": "a1900bf67090",
+   "title": "Israel has turned aid into a 'system of control' in Gaza, says new report",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-has-turned-aid-system-control-gaza-says-new-report",
+   "date": "2026-12-10T14:27:19Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel has turned aid into a 'system of control' in Gaza, says new report Israel is \"transforming humanitarian aid into a system of control in Gaza\", according to a report released on Thursday by the Association of International Development Agencies (Aida). The Palestine-based grouping of organisations has examined what it calls the \"systematic erosion of independent humanitarian action in Gaza and the dangerous precedent it sets for humanitarian responses in conflicts worldwide\" in its report. “For three years, Israel has made Palestinians’ access to the most basic necessities of life in Gaza",
+   "score": 7
+  },
+  {
+   "id": "8d64602e1fb8",
+   "title": "Israel bombing Zawar al-Sharqiyah in southern Lebanon",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-bombing-zawar-al-sharqiyah-southern-lebanon",
+   "date": "2026-12-10T14:10:51Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israel bombing Zawar al-Sharqiyah in southern Lebanon Israel is bombing Zawar al-Sharqiyah, an area overlooking the Litani river in southern Lebanon. Massive explosions were reported in the area by eyewitnesses early on Thursday and throughout the day. The area has been a site of fighting between Israel and Hezbollah.",
+   "score": 8
+  },
+  {
+   "id": "baa417063cac",
+   "title": "Lebanese cabinet meeting postponed after Hezbollah supporters block roads",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-cabinet-meeting-postponed-after-hezbollah-supporters-block",
+   "date": "2026-12-10T14:05:33Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Lebanese cabinet meeting postponed after Hezbollah supporters block roads Lebanon’s prime minister Nawaf Salam has postponed a cabinet meeting planned for Thursday after Hezbollah supporters blocked roads leading to the country's Grand Serail government headquarters in Beirut. Hezbollah is protesting a decision to refer some of its members to the judiciary. The 1 December decision to refer 13 people to a top court over the suspected smuggling of explosives for Hezbollah has triggered daily protests by the group's supporters and heightened political tensions between the armed Shia movement and ",
+   "score": 8,
+   "dup_of": "5a9da4e50d42"
+  },
+  {
+   "id": "815f85c14e41",
+   "title": "US-backed Hezbollah crackdown makes a showdown inevitable",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/us-backed-crackdown-hezbollah-lebanon-showdown",
+   "date": "2026-12-10T13:24:22Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "US-backed Hezbollah crackdown makes a showdown inevitable Submitted by Elijah J Magnier on Thu, 12/10/2026 - 08:31 Under pressure from Washington, President Joseph Aoun has escalated a confrontation that threatens the very authority he seeks to restore A Hezbollah supporter holds a card that reads in Arabic \"In Defense of Existence\" during protests in Beirut on 9 December 2026 (AFP) Off This week Lebanese President Joseph Aoun signed the decree sending the case of a Hezbollah explosives shipment seized at Dahr al-Baidar to the Judicial Council, Lebanon's highest criminal court. Washington had ",
+   "score": 8,
+   "dup_of": "47b5a8160f85"
+  },
+  {
+   "id": "cd6b3e06eb14",
+   "title": "West Bank: Israeli settler kills Palestinian man while he was in army custody",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/palestinian-man-killed-by-settler-while-in-israeli-custody",
+   "date": "2026-12-10T11:13:15Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "West Bank: Israeli settler kills Palestinian man while he was in army custody Submitted by Sari Jaradat on Thu, 12/10/2026 - 09:13 Settler shoots dead 33-year-old Rani Yousef Ibrahim Shtat as he is transported in an Israeli military vehicle near Hebron Rani Yousef Ibrahim Shtat was shot dead by Israeli settlers near the Efrat settlement (X/screenshot) Off An Israeli settler killed a Palestinian man while he was in Israeli army custody in the occupied West Bank on Wednesday. Rani Yousef Ibrahim Shtat, 33, was shot while being transported in an Israeli military vehicle, following his arrest in h",
+   "score": 7,
+   "dup_of": "f639defdc74f"
+  },
+  {
+   "id": "1b5c0d9e4daa",
+   "title": "Two children among four killed as storms batter Gaza buildings hit by Israel",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/palestinian-child-elderly-woman-killed-collapsing-structures-gaza-city",
+   "date": "2026-12-10T10:09:27Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Two children among four killed as storms batter Gaza buildings hit by Israel Submitted by Mera Aladam on Thu, 12/10/2026 - 08:15 Heavy rain and strong winds collapse already weakened shelters, as displaced Palestinians face worsening conditions Palestinians search for missing people in the rubble in Gaza City, 10 December 2026 (Mahmoud Issa/Reuters) Off Two Palestinian children were among four people killed on Thursday when structures collapsed on displaced families across the Gaza Strip amid heavy rainfall and strong winds, according to rescuers. A wall collapsed onto a tent sheltering displa",
+   "score": 6,
+   "dup_of": "9e95a83d1abb"
+  },
+  {
+   "id": "3c80df8120a8",
+   "title": "Miliband must stand firm against the UAE's attempted UN power grab",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/nusseibeh-miliband-stand-firm-uae-attempted-coup-un",
+   "date": "2026-12-10T09:40:06Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Miliband must stand firm against the UAE's attempted UN power grab Submitted by Peter Oborne on Wed, 12/09/2026 - 14:22 Lana Nusseibeh appointment would be a tragedy for the United Nations and an appalling insult to the victims of genocide not just in Sudan but across the globe British Prime Minister Andy Burnham and Foreign Secretary Ed Miliband attend EU-UK Summit in Brussels on 20 November, 2026 (Photo by Hannah McKay/AFP) Off Less than six months into the job, it is fair to report that Ed Miliband is emerging as potentially the most principled British foreign secretary for a generation. To",
+   "score": 5,
+   "dup_of": "f82d11ed344a"
+  },
+  {
+   "id": "8b62632d4737",
+   "title": "Israel’s new government: Five key ministers and their records on Palestine",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israel-new-government-ministers-record-Palestine",
+   "date": "2026-12-10T07:59:07Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel’s new government: Five key ministers and their records on Palestine Submitted by Mera Aladam on Tue, 12/08/2026 - 10:07 Led by former army chief Gadi Eisenkot, Israel’s new coalition brings together political rivals united by their opposition to Benjamin Netanyahu - and their hawkish positions on Palestinians Gadi Eisenkot, leader of the Yashar party, participates in a session at the MUNI EXPO municipal conference, in Tel Aviv, Israel, 24 June 2026 (Nir Elias/Reuters) Off Israel is set to have a new government led by former army chief Gadi Eisenkot. The general-turned-politician succeed",
+   "score": 7,
+   "dup_of": "f3072161b2b3"
+  },
+  {
+   "id": "648da9243542",
+   "title": "Govt, opposition express willingness for talks but continue to trade blame in Senate",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050347/govt-opposition-express-willingness-for-talks-but-continue-to-trade-blame-in-senate",
+   "date": "2026-12-10T15:25:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Both the government and the opposition on Thursday expressed the willingness to hold talks to steer the country out of crises, but also traded accusations over who was obstructing dialogue, undermining democracy and shrinking political space. During a session of the upper House of Parliament, the opposition declared that its opposition to terrorism was unconditional and there was nothing wrong with sitting together and talking for the country’s sake. It also stated that it was ready to engage with the ruling coalition — the PPP and the PML-N. The government, while showing its willin",
+   "score": 6
+  },
+  {
+   "id": "84039b887d46",
+   "title": "Govt reduces diesel price by Rs3 per litre as petrol rate remains unchanged",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050343/govt-reduces-diesel-price-by-rs3-per-litre-as-petrol-rate-remains-unchanged",
+   "date": "2026-12-10T16:53:11Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 3
+  },
+  {
+   "id": "a553bceaf95b",
+   "title": "Pakistan, UK hold inaugural round of political dialogue, agree to institutionalise it as an annual mechanism",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050353/pakistan-uk-hold-inaugural-round-of-political-dialogue-agree-to-institutionalise-it-as-an-annual-mechanism",
+   "date": "2026-12-10T16:43:55Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan and the United Kingdom on Thursday held the inaugural round of a bilateral political dialogue and agreed to institutionalise it as an annual mechanism, the Foreign Office (FO) said. The two countries held the dialogue in Islamabad on Thursday, with both sides welcoming it as an “important milestone” in Pakistan-UK relations. The two sides reviewed the entire spectrum of bilateral relations, including trade, investment, fintech, climate resilience and people-to-people ties, the FO said, adding that the British-Pakistani community was recognised as a “living bridge” between the two coun",
+   "score": 6
+  },
+  {
+   "id": "72f2597a67a4",
+   "title": "Pakistan committed to fulfilling international human rights obligations, says PM Shehbaz",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050320/pakistan-committed-to-fulfilling-international-human-rights-obligations-says-pm-shehbaz",
+   "date": "2026-12-10T13:56:58Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif on Thursday asserted that Pakistan remained committed to fulfilling its obligations under the international human rights framework. He made the remarks while addressing a ceremony held in Islamabad to mark International Human Rights Day, saying that Pakistan would continue to engage constructively with the United Nations’ human rights mechanisms and its partners represented by ambassadors of “friendly countries” around the world. He said Pakistan’s commitment to international human rights obligations was not just because “these are international obligations, but b",
+   "score": 5
+  },
+  {
+   "id": "983a773cfe7f",
+   "title": "DPM Dar calls for sustained engagement to strengthen Pakistan-US partnership: FO",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050330/dpm-dar-calls-for-sustained-engagement-to-strengthen-pakistan-us-partnership-fo",
+   "date": "2026-12-10T13:06:19Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Deputy Prime Minister and Foreign Minister Ishaq Dar underscored the importance of sustained high-level engagement to further strengthen Pakistan’s partnership with the United States, in a meeting with US Under Secretary of State for Political Affairs Allison Hooker on Thursday. According to the Foreign Office (FO), the under secretary called on the deputy premier at the Ministry of Foreign Affairs today following the Bilateral Political Consultations (BPCs) between the two countries. The two sides reviewed Pakistan–US relations, focusing on economic cooperation, the statement said. They discu",
+   "score": 6
+  },
+  {
+   "id": "499045e03336",
+   "title": "NCCIA says 10 arrested in raid on 'illegal' call centre in Karachi allegedly defrauding US citizens",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050348/nccia-says-10-arrested-in-raid-on-illegal-call-centre-in-karachi-allegedly-defrauding-us-citizens",
+   "date": "2026-12-10T16:09:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: The National Cyber Crime Investigation Agency (NCCIA) on Thursday claimed to have arrested 10 suspects for fraud in a raid on an allegedly illegal call centre located on Sharea Faisal. The agency also recovered substantial amounts of personal and financial data of US citizens from the call centre, according to its spokesperson. As per a statement issued by the NCCIA, the Karachi Zone branch of the agency conducted a raid at a suspected illegal call centre operating under the name “UA Solutions” on Sharea Faisal, in a “major operation against international financial fraud networks”. Th",
+   "score": 3
+  },
+  {
+   "id": "d8b7d1de170d",
+   "title": "PTI says PPP has invited opposition for talks scheduled for next week",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050325/pti-says-ppp-has-invited-opposition-for-talks-scheduled-for-next-week",
+   "date": "2026-12-10T14:51:49Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The PPP has extended an olive branch to the PTI-led opposition, inviting the latter for talks next week, the PTI’s chief whip in the National Assembly said on Thursday. The development comes after PPP Chairman Bilawal Bhutto-Zardari, in a speech delivered in a joint sitting of the Parliament, had extended an invitation to the PTI for talks. “Whether it is governor’s rule or whatever the issue may be, my doors are open for you,” he said in his speech, while also assailing the party for the conduct of the PTI-led provincial government in Khyber Pakhtunkhwa, particularly on terrorism a",
+   "score": 6
+  },
+  {
+   "id": "d317c0ab90f5",
+   "title": "Nepra notifies additional cost of Rs1.195 per unit to nationwide electricity consumers",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+   "date": "2026-12-10T12:06:55Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) has notified an additional cost of Rs1.195 per unit to nationwide electricity consumers under the quarterly tariff adjustment (QTA) mechanism, allowing power companies to bill another Rs21bn in the December to February period. This is in addition to Rs2.86 per unit flat additional fuel cost notified a day earlier over the same billing period, i.e., December 2026 to February 2027, under the newly introduced forward-looking fuel cost adjustment (FFCA). Consumers will be bearing a total additional cost of about Rs4.06 for three m",
+   "score": 3
+  },
+  {
+   "id": "71fcfc05020b",
+   "title": "Mir Raza murder case: In letter to DIG, family seeks removal of IO, casts doubt over JIT proceedings",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050323/mir-raza-murder-case-in-letter-to-dig-family-seeks-removal-of-io-casts-doubt-over-jit-proceedings",
+   "date": "2026-12-10T18:08:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Mir Raza Ali’s family has sought the replacement of the investigating officer (IO) in the slain businessman’s murder case and raised “grave concerns” over the ongoing probe. They conveyed this to West Deputy Inspector General of Police Irfan Ali Baloch in a letter sent to the official via their lawyer, Jibran Nasir. In the letter, dated Dec 10 and seen by Dawn , Ali’s family expressed concerns regarding the proceedings of the joint investigation team probing the case, the probe being conducted by Deputy Superintendent of Police (DSP) Fareed Ahmed Khan and the “continued leaking” of in",
+   "score": 3
+  },
+  {
+   "id": "13808ebb376b",
+   "title": "Rizwan alleges police official seized his phone at London hotel after Lord’s Test: report",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050315/rizwan-alleges-police-official-seized-his-phone-at-london-hotel-after-lords-test-report",
+   "date": "2026-12-10T09:53:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Discarded Pakistan wicket-keeper Mohammad Rizwan has alleged that a senior Pakistani police official took possession of his mobile phone against his wishes at the national team’s hotel in London following the third Test against England at Lord’s in August , according to a BBC Sport report . BBC Sport reported that it had reviewed messages Rizwan sent to the International Cricket Council (ICC) in September and November, in which he detailed the alleged incident and sought the governing body’s assistance. According to the messages cited by BBC Sport , Rizwan was called to the hotel lobby at arou",
+   "score": 1
+  },
+  {
+   "id": "c2127c5ec8e1",
+   "title": "Britain secures over $700m in India deals as minister visits Delhi",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050334/britain-secures-over-700m-in-india-deals-as-minister-visits-delhi",
+   "date": "2026-12-10T12:29:29Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Britain has secured more than $700 million in investments from India in sectors including artificial intelligence and clean energy, the Treasury announced on Thursday, a move expected to create more than 2,600 jobs. The investment commitments were unveiled after British finance minister John Healey met his Indian counterpart, Nirmala Sitharaman, during his first official visit to New Delhi. The two countries have been seeking to deepen economic ties following the signing of a free trade pact last year after prolonged negotiations. “British businesses and communities across the country are set ",
+   "score": 5
+  },
+  {
+   "id": "07fa262fc118",
+   "title": "Remittances increase 15.6pc YoY in Nov 2026: SBP",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp",
+   "date": "2026-12-10T10:39:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Workers’ remittances increased by 15.6 per cent year-on-year in November, taking cumulative growth to 14.9pc during the first five months of FY27 compared with the corresponding period of FY26. According to the data released by the State Bank of Pakistan (SBP) on Thursday, the country received $3.7 billion from overseas Pakistanis in November, up 15.6pc from a year ago. However, November’s remittances are 5.3pc lower than the number recorded in October . Cumulatively, inflows rose to $18.5bn during July-November of FY27, compared with $16.1bn in the corresponding period last year. SBP Governor",
+   "score": 4
+  },
+  {
+   "id": "a0e6607a3a96",
+   "title": "FIA joins Interpol’s Operation RapidStrike 2.0, sets up AI-based cybercrime section",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050327/fia-joins-interpols-operation-rapidstrike-20-sets-up-ai-based-cybercrime-section",
+   "date": "2026-12-10T12:02:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Federal Investigation Agency’s (FIA) National Central Bureau (NCB) will participate in Interpol’s Operation RapidStrike 2.0, which targets phishing and online fraud networks, the agency said in a statement on Thursday. It added that it had also set up a special AI-based cybercrime section to tackle cyber threats. The decision was taken on the directions of FIA Director General Dr Usman Anwar, a week after the conclusion of the Interpol General Assembly in Hong Kong, where delegates from 160 countries, including Pakistan, adopted a series of resolutions to strengthen internationa",
+   "score": 4
+  },
+  {
+   "id": "e19c3b134e1e",
+   "title": "SC denounces nepotism and favouritism in appointments to state departments",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050332/sc-denounces-nepotism-and-favouritism-in-appointments-to-state-departments",
+   "date": "2026-12-10T12:48:50Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: In a loud and clear pronouncement, the Supreme Court on Thursday ruled that nepotism and favouritism in appointments to state departments were at odds with the very purpose for which public institutions were established and public resources were allocated. “It is, therefore, incumbent upon every public servant entrusted with the power of appointment to ensure that appointments are made strictly on merit, through a fair, transparent and objective process, free from nepotism, favouritism and extraneous considerations,” Justice Ayesha Malik observed in a judgement authored by her. The ",
+   "score": 4
+  },
+  {
+   "id": "a2b176a4509b",
+   "title": "Israeli parliament to vote on new government today, pushing Netanyahu from office",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050312/israeli-parliament-to-vote-on-new-government-today-pushing-netanyahu-from-office",
+   "date": "2026-12-10T10:02:52Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel’s Benjamin Netanyahu faced being ousted as prime minister on Thursday, with his rival Gadi Eisenkot widely expected to narrowly win a confidence vote in parliament to install a new minority government. Eisenkot and his fragile new coalition of right-wing, centrist and left parties would take office upon winning the vote and then be sworn in later on Thursday, leaving the 77-year-old Netanyahu in opposition. The change in government could mark a shift in an Israeli political scene that Netanyahu has dominated for decades and that is beset by disputes over foreign conflicts, settler viole",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "34034712818f",
+   "title": "‘Minus-Imran’ in place, other leaders offered relief: PTI",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050236/minus-imran-in-place-other-leaders-offered-relief-pti",
+   "date": "2026-12-10T04:14:08Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The PTI maintained on Wednesday that the “powers that be” had decided that only a “minus-Imran Khan” formula would prevail, adding that other party leaders could be rewarded with certain relaxations, including authorities going slow on their cases and granting them bail. “They cannot let him out because if Imran Khan comes out and starts politics, the [existing] system will collapse. They know that people are only with Imran Khan,” PTI Secretary General Salman Akram Raja told Dawn . He added that the “powers that be” had reached the conclusion that the PTI founder could not be contr",
+   "score": 6
+  },
+  {
+   "id": "c584a61511da",
+   "title": "Ahead of Modi's visit, Sikh leader urges Canada to ensure safety of over 100 activists 'facing threats'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050300/ahead-of-modis-visit-sikh-leader-urges-canada-to-ensure-safety-of-over-100-activists-facing-threats",
+   "date": "2026-12-10T07:11:02Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "WASHINGTON: Sikh nationalist leader Gurpatwant Singh Pannun released a list of more than 100 Sikh activists in Canada on Thursday who he claims are at risk of being targeted by Indian government agencies. At an online news conference in New York, he also urged the Canadian government to ensure the activists’ safety during Prime Minister Narendra Modi’s upcoming visit this week. Pannun, the leader of the US-based organisation Sikhs for Justice (SFJ), strongly criticised Modi’s visit and called on Canadian authorities to hold the Indian prime minister accountable for what he described as threats",
+   "score": 6,
+   "dup_of": "1d4c21ba8503"
+  },
+  {
+   "id": "82081d21b4c2",
+   "title": "KP police become ‘highest-paid force’ in country",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050170/kp-police-become-highest-paid-force-in-country",
+   "date": "2026-12-10T04:06:01Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PESHAWAR: The Khyber Pakhtunkhwa police have become the ‘highest-paid force’ in the country as Governor Faisal Karim Kundi approved a ‘security challenge allowance’, with a 75pc raise for personnel deployed in designated and some settled districts and a 40pc raise for those serving in areas with a relatively better law and order situation. The new salaries will take effect on Jan 1, 2027, according to an official statement issued by the governor’s office. Mr Kundi said the police officials were fighting terrorism on the frontline, so the signing of the summary for increasing their salaries mar",
+   "score": 4
+  },
+  {
+   "id": "bcee6f6b3eac",
+   "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050299/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance",
+   "date": "2026-12-10T05:39:05Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "One more person died of a Nipah virus infection in southern India late on Wednesday, taking the toll to five, prompting two neighbouring states to step up surveillance and warn residents against the spread of the deadly virus. Five people have died in two districts of Telangana state, in an outbreak that is thought to have started last month. At least 398 people were in home quarantine and another 294 people were in isolation in hospital, according to a state health bulletin. Of the 64 people tested in Telangana, six tested positive, of whom five had died and one remained under treatment, the ",
+   "score": 3
+  },
+  {
+   "id": "bfc8c7681120",
+   "title": "PM Modi four-nation tour LIVE updates: PM Modi arrives in Czech Republic on the first leg of his four-nation tour",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pm-modi-four-nation-tour-departure-czech-republic-prague-us-canada-belgium-live-updates-december-10-2026/article71798257.ece",
+   "date": "2026-12-10T17:54:29Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "During the eight-day tour, the Prime Minister will attend the G20 Summit in the U.S., hold bilateral meetings with his counterparts in the Czech Republic and Canada, and meet the European Union leadership in Belgium",
+   "score": 3
+  },
+  {
+   "id": "3cd6f5132e23",
+   "title": "Five Palestinians, including one baby, die in rainstorms in Gaza",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/five-palestinians-including-one-baby-die-in-rainstorms-in-gaza/article71801150.ece",
+   "date": "2026-12-10T17:19:40Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "About 1.4 million of Gaza's 2.1 million residents are still living in displacement in makeshift shelters and tents, according to the UN, making them vulnerable to cold winter weather",
+   "score": 7,
+   "dup_of": "61c330b7f441"
+  },
+  {
+   "id": "6ab28fae90e1",
+   "title": "Iranian province closes schools, universities to save energy",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iranian-province-closes-schools-universities-to-save-energy/article71800974.ece",
+   "date": "2026-12-10T17:01:34Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The conflict and Washington's economic pressure campaign against Iran have exacerbated the pressures already felt from decades of economic sanctions",
+   "score": 6,
+   "dup_of": "8b59a33dffa0"
+  },
+  {
+   "id": "1a2a964d9e3d",
+   "title": "India trusted partner, says Canada’s vision document; Carney to skip Modi rally in Toronto amid protests",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/canada-calls-india-trusted-partner-ahead-of-modis-visit-in-first-foreign-policy-framework-in-over-two-decades/article71799134.ece",
+   "date": "2026-12-10T16:15:09Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India and Canada are negotiating a Comprehensive Economic Partnership Agreement (CEPA) that could expand bilateral trade from U.S. $9 billion in 2024-25 to U.S. $50 billion by 2030",
+   "score": 5
+  },
+  {
+   "id": "f5d718c8eb80",
+   "title": "Eisenkot on course to become Israel PM, ousting Netanyahu",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-on-course-to-become-israel-pm-ousting-netanyahu/article71799726.ece",
+   "date": "2026-12-10T12:56:44Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "After inconclusive elections on October 27, Eisenkot cobbled together a diverse coalition that ranges from left to right, includes secular and ultra-Orthodox Jews and enjoys outside support from Arab-Israelis",
+   "score": 9,
+   "dup_of": "f98c5c36c9a3"
+  },
+  {
+   "id": "7bf921b9acd9",
+   "title": "The untapped potential of India-Nepal economic ties",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/the-untapped-potential-of-india-nepal-economic-ties/article71793015.ece",
+   "date": "2026-12-10T12:53:30Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "PM Balendra Shah’s Delhi visit placed economic delivery at the centre of bilateral ties; India has committed ₹15,000 crore to Nepal, with the task ahead being to improve cross-border power transmission, build climate-resilient infrastructure and capitalise on the demographic dividend",
+   "score": 5
+  },
+  {
+   "id": "4354c61fc51c",
+   "title": "Why is a U.S. government shutdown looming on December 12?",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-government-shutdown-december-12-2026-reason-behind-it-past-impasses/article71798967.ece",
+   "date": "2026-12-10T10:05:00Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Democrats and Republicans remain divided over spending linked to President Donald Trump’s war with Iran raising the possibility of an eminent U.S. government shutdown",
+   "score": 2
+  },
+  {
+   "id": "7ad7e0a2e68d",
+   "title": "Nobel Prize 2026: Full list of this year’s winners",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/nobel-prize-2026-date-timings-ist-how-to-watch/article71546193.ece",
+   "date": "2026-12-10T06:59:03Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Navanethem “Navi” Pillay, a South African judge of Indian origin, won the Nobel Peace Prize",
+   "score": 2
+  },
+  {
+   "id": "4ac882cc2d5d",
+   "title": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece",
+   "date": "2026-12-10T06:09:23Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Dhaka had sent three letters seeking talks without receiving a reply, Bangladesh's Water Resources Minister recently said",
+   "score": 7,
+   "dup_of": "4d541a031075"
+  },
+  {
+   "id": "fb099744b0a8",
+   "title": "India-Bangladesh Joint River Commission | Explained",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-bangladesh-joint-river-commission-explained/article71664680.ece",
+   "date": "2026-12-10T06:03:19Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Following the war of 1971, India and Bangladesh agreed to establish a Joint River Commission to deal with all river-water-related issues between the two sides",
+   "score": 5,
+   "dup_of": "4d541a031075"
+  },
+  {
+   "id": "ae1ad6df180e",
+   "title": "Ganga Water Treaty is ‘flawed’, needs to be updated: Bangladesh river expert",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/ganga-water-treaty-is-flawed-needs-to-be-updated-bangladesh-river-expert/article71552590.ece",
+   "date": "2026-12-10T06:01:36Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "“The Ganga Water Treaty is three decades old and flawed as it does not include a guarantee clause. It also does not have ecological flow and environmental flow considerations,” Manjur A. Chowdhury, chairman of Bangladesh River Conservation Commission told The Hindu",
+   "score": 6,
+   "dup_of": "4d541a031075"
+  },
+  {
+   "id": "b65614c26fbf",
+   "title": "Pavan Kapoor: Who is India’s next Foreign Secretary?",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/pavan-kapoor-vikram-misri-who-is-new-foreign-secretary-of-india/article71798181.ece",
+   "date": "2026-12-10T03:11:35Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Pavan Kapoor, a career diplomat from the 1990 IFS batch, will accompany PM Modi on a four-nation tour beginning December 10",
+   "score": 4
+  },
+  {
+   "id": "21ecffdfc5e6",
+   "title": "Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/hasina-key-factor-in-tensions-over-ganges-water-treaty-with-india-bangladesh/article71791848.ece",
+   "date": "2026-12-09T13:52:39Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "The 30-year pact, signed in December 1996 during Sheikh Hasina's first tenure as Prime Minister, provides a framework for sharing the river's waters between India and Bangladesh",
+   "score": 7,
+   "dup_of": "4d541a031075"
+  },
+  {
+   "id": "7c5d96f7a003",
+   "title": "Khamenei’s fatwa no longer exists, but nuclear deal still possible: Iran’s Abbas Araghchi",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/khameneis-fatwa-no-longer-exists-but-nuclear-deal-still-possible-irans-abbas-araghchi/article71790272.ece",
+   "date": "2026-12-09T06:32:22Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Foreign Minister says Iran prefers diplomacy but is prepared for war; he calls for new Gulf security structure for the peace and prosperity of all Persian Gulf countries",
+   "score": 8,
+   "dup_of": "1db1784fa93c"
+  },
+  {
+   "id": "02e8b781f04c",
+   "title": "ناوی پیلای جایزه نوبل صلح را دریافت کرد، اسرائیل حاضر به شرکت در مراسم نشد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ck8dv2192v27o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:05:39Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "ناوی پیلای، قاضی اهل آفریقای جنوبی،‌ هنگام دریافت جایزه نوبل صلح اقدامات آمریکا و روسیه علیه دیوان کیفری بین‌المللی را « شرم‌آور» خواند و آن را محکوم کرد. مراسم اهدای جایزه نوبل صلح روز پنجشنبه دهم دسامبر در شهر اسلو نروژ برگزار شد. اسرائیل دعوت برای شرکت در این مراسم را نپذیرفت.",
+   "score": 4
+  },
+  {
+   "id": "1851daa0df58",
+   "title": "جست‌وجو برای یافتن ببر فراری در هند؛ دو فیل به عملیات پیوستند",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm4gny7w5e12o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T12:47:44Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "در ایالت تامیل نادو در جنوب هند، دو فیل برای کمک به عملیات جست‌وجوی یک ببر بنگال که شش روز پیش از مرکز نجات حیات وحش گریخت، به محل اعزام شده‌اند.",
+   "score": 1
+  },
+  {
+   "id": "4b296bcfaf20",
+   "title": "لبنان يؤجّل جلسة الحكومة بعد قطع طرق في بيروت خلال احتجاجات لمناصري حزب الله",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqp86r52dw38o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T17:12:43Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "أرجأ رئيس الحكومة اللبنانية نواف سلام جلسة مجلس الوزراء بعدما حال قطع طرق في بيروت دون وصول عدد من الوزراء إلى السراي الحكومي.",
+   "score": 7,
+   "dup_of": "5a9da4e50d42"
+  },
+  {
+   "id": "cc9d42006e27",
+   "title": "من اليمين القومي إلى اليسار والحريديم: من يحكم إسرائيل مع آيزنكوت؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/crd61e26x1g6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T14:35:24Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "من المقرر أن يصوت الكنيست مساء الخميس على منح الثقة لحكومة أيزنكوت الـ38 في تاريخ إسرائيل، والتي ستُنهي، في حال إقرارها، ولاية بنيامين نتنياهو.",
+   "score": 7,
+   "dup_of": "43403afe58b1"
+  },
+  {
+   "id": "06173786795b",
+   "title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cm9q827yq25go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-10T06:35:27Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "أفادت وكالة الأنباء \"سبأ\" التابعة للحوثيين بشنّ السعودية غارات على العاصمة اليمنية صنعاء التي يسيطر عليها الحوثيون ومدينة الحديدة الساحلية، بالإضافة إلى محافظتَي تعز وذمار",
+   "score": 9
   }
  ]
 }
