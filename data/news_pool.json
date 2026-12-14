@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:59:10Z",
+ "updated": "2026-12-14T19:23:05Z",
  "items": [
   {
    "id": "9ee3bac18334",
@@ -1260,6 +1260,894 @@
    "desc": "قطعت السلطات الإيرانية إمدادات الغاز عن أكبر مركز تجاري في البلاد بسبب الإفراط في الاستهلاك، وسط أزمة طاقة فاقمتها الحرب مع الولايات المتحدة وإسرائيل، ودفعت الحكومة إلى إغلاق مؤسسات عامة ومدارس وجامعات.",
    "score": 6,
    "dup_of": "1018698e7b5d"
+  },
+  {
+   "id": "22a6fce6075a",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T16:03:02Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+   "score": 8,
+   "dup_of": "c5f84b45f88e"
+  },
+  {
+   "id": "cb82f0e65c04",
+   "title": "Trump to host new Israeli PM in Florida next week",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T05:17:58Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+   "score": 8,
+   "dup_of": "252707e76a05"
+  },
+  {
+   "id": "a88112d681bf",
+   "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T18:45:13Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+   "score": 7,
+   "dup_of": "710f282d2d5a"
+  },
+  {
+   "id": "0ac710b9d4be",
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+   "date": "2026-12-14T18:51:56Z",
+   "countries": [
+    "IRN",
+    "YEM"
+   ],
+   "desc": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
+   "score": 6
+  },
+  {
+   "id": "2b89322e003f",
+   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+   "date": "2026-12-14T18:44:48Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
+   "score": 7
+  },
+  {
+   "id": "15e855ac93e7",
+   "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+   "date": "2026-12-14T17:15:12Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+   "score": 8,
+   "skip": true
+  },
+  {
+   "id": "c4e328a6c0c6",
+   "title": "India says sailors missing after attack on UAE boat near Oman",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+   "date": "2026-12-14T16:42:25Z",
+   "countries": [
+    "ARE",
+    "IND",
+    "OMN"
+   ],
+   "desc": "India’s foreign ministry says it believes a UAE-flagged vessel came under attack off Oman's coast.",
+   "score": 7
+  },
+  {
+   "id": "44c20f8a7a99",
+   "title": "Israel’s new prime minister announces October 7 investigation",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+   "date": "2026-12-14T16:02:31Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "9e4d7aa3576e",
+   "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+   "date": "2026-12-14T14:11:49Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "0440a9b9cd5f",
+   "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss",
+   "date": "2026-12-14T13:59:25Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Relatives gather near the coal mine as anger and anxiety grow with no contact 24 hours after the explosion.",
+   "score": 3
+  },
+  {
+   "id": "2c1cb9add30f",
+   "title": "Hezbollah supporters block access to Lebanon’s central bank",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss",
+   "date": "2026-12-14T13:56:38Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah supporters blocked off the entrances to Lebanon’s central bank in Beirut.",
+   "score": 7,
+   "dup_of": "be4206e19a5c"
+  },
+  {
+   "id": "3826b8bf88c4",
+   "title": "Iran’s supreme leader rejects top clerical rank amid power consolidation",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/irans-supreme-leader-rejects-top-clerical-rank-amid-power-consolidation?traffic_source=rss",
+   "date": "2026-12-14T13:44:44Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran's supreme leader lacks the highest title in Shia Islam, as did his father.",
+   "score": 8,
+   "dup_of": "6ffa25c12649"
+  },
+  {
+   "id": "6fae484ea933",
+   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+   "date": "2026-12-14T11:58:35Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Judge Tarek Bitar has issued summonses for ex-prime minister Hassan Diab and others.",
+   "score": 7
+  },
+  {
+   "id": "2f8f3c78c450",
+   "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+   "date": "2026-12-14T11:48:32Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+   "score": 8
+  },
+  {
+   "id": "d52fc95d9c69",
+   "title": "Israeli activist takes a stand against occupation by refusing army service",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
+   "date": "2026-12-14T11:43:37Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli activist Bar Zvirin said he refused to join the Israeli military due to the ongoing occupation in Palestine.",
+   "score": 4
+  },
+  {
+   "id": "a40ce60a15f3",
+   "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+   "date": "2026-12-14T16:13:50Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Midlands Arts Centre agrees to new date for documentary, The Phoenix of Gaza, to be shown alongside Q&A with its director, Yousef Alhelou A UK arts charity has apologised for cancelling the screening of a documentary about life in Gaza earlier this year. The Midlands Arts Centre (Mac) was due to screen The Phoenix of Gaza, a documentary by the Palestinian film-maker Yousef Alhelou, in April 2026. Continue reading...",
+   "score": 3
+  },
+  {
+   "id": "11ade33775f5",
+   "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+   "date": "2026-12-14T14:07:45Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a state commission of inquiry into the Hamas-led attacks of 7 October 2023, meeting a longstanding demand of survivors and the bereaved that Benjamin Netanyahu fiercely resisted. Launching an independent inquiry into the deadliest day in Israel’s history was a key campaign promise of the prime minister, Gadi Eisenkot, and many of his allies. Continue reading...",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "2461f350cad0",
+   "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+   "date": "2026-12-14T14:00:53Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Andy Burnham under pressure over issue as leaders try to reach deal on a candidate during G20 summit in Miami The UK will oppose the appointment of Lana Nusseibeh as UN secretary general, Andy Burnham has said, with a battle looming at the G20 summit over the United Arab Emirates-backed candidate. The leaders of the five permanent members of the security council will try to thrash out a deal on a candidate during the summit in Miami or agree to appoint a caretaker for an indefinite period. Continue reading...",
+   "score": 5
+  },
+  {
+   "id": "cc3ed3a3b3bd",
+   "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+   "date": "2026-12-14T12:26:24Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Berlin says ‘abrupt’ change in how countries can be found in breach of duty to prevent genocide exposes it to legal claims over Gaza Germany, one of Israel’s main arms suppliers, has rounded on the international court of justice, arguing that its ruling that Myanmar was responsible for committing genocide has unfairly exposed Berlin to legal claims that it failed to act to prevent a genocide in Gaza. The court ruled last month that countries can be found to be in breach of their obligation to prevent a genocide even when a genocide is not ultimately found to have taken place. The ruling was pa",
+   "score": 5
+  },
+  {
+   "id": "9bd4d593adec",
+   "title": "‘Bigger than one man’: Democrats on what Israel’s new government means for Gaza",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+   "date": "2026-12-14T12:00:52Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gadi Eisenkot ousting Netanyahu is welcomed as a positive step – but US lawmakers want accountability from Israel Democrats preparing to take control of Congress in January greeted Benjamin Netanyahu ’s fall with open relief last week. But few think the new prime minister will change course on Gaza , the occupied West Bank and a Palestinian state on his own, so it will fall on the new Congress to apply pressure. Gadi Eisenkot, a retired general who led the Israeli military from 2015 to 2019, was sworn in as prime minister on Thursday, ending the tenure of Israel’s longest-serving leader. Conti",
+   "score": 6
+  },
+  {
+   "id": "2bdd0f173422",
+   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "date": "2026-12-14T09:57:54Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier. After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya. Continue reading...",
+   "score": 3
+  },
+  {
+   "id": "39640beb6981",
+   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
+   "date": "2026-12-14T05:00:25Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on a detention centre in Yemen that killed at least 57 people, analysis of its remnants has revealed. The attack, one of the deadliest since fighting resumed in Yemen this summer, hit the Houthi-run detention centre in Saada, about 100 miles north of the capital, Sana’a, on Friday. Continue reading...",
+   "score": 7,
+   "dup_of": "433d904d9fcc"
+  },
+  {
+   "id": "dc82d2dd1089",
+   "title": "Israel’s new government approves inquiry into Oct. 7 attacks security failures",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages",
+   "date": "2026-12-14T07:04:34Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli Prime Minister Gadi Eisenkot’s new cabinet on Monday approved a state commission of inquiry into the security failures that preceded the Hamas-led October 7, 2023, attacks in Israel. Some 1,200 people were killed in the attacks, and more than 250 taken hostage.",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "75ad00e4fb6a",
+   "title": "Houthi drone intercepted near Riyadh civilian site, Saudi-led coalition says",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say",
+   "date": "2026-12-14T06:10:48Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "PSE",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The ⁠Saudi-led ​coalition ​fighting Yemen's Iran-backed Houthis said it ​had \"thwarted\" ‌an ⁠attempted ‌drone attack ⁠on a civilian landmark in Riyadh on Monday, though authorities did not disclose the site. The attack came after Israeli Prime Minister Gadi Eisenkot vowed to have the Hamas militant group “destroyed or disarmed” within an 18-month period. Read our liveblog to see how the day's events unfolded.",
+   "score": 8,
+   "dup_of": "3141036f96a5"
+  },
+  {
+   "id": "2f4f6f853eb6",
+   "title": "Govt cuts petrol rate by Rs2 per litre, diesel price by Rs5 per litre",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre",
+   "date": "2026-12-14T16:51:54Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 4
+  },
+  {
+   "id": "5e2734148312",
+   "title": "NA adopts resolution against anti-state slogans after MQM-P's call-attention notice dropped from agenda",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051201/na-adopts-resolution-against-anti-state-slogans-after-mqm-ps-call-attention-notice-dropped-from-agenda",
+   "date": "2026-12-14T16:00:09Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: In an apparent move to placate the Muttahida Qaumi Movement-Pakistan (MQM-P), the National Assembly on Monday passed a resolution condemning anti-state slogans despite the party’s call-attention notice for the same being removed from the day’s agenda. The matter centres on a case registered in Karachi against a banned group on charges of raising slogans against Pakistan during a public rally. The MQM-P has blamed the PPP, which is in power in Sindh, for allowing such actions and not resorting to an appropriate legal remedy. It first planned to raise a call-attention notice on the ma",
+   "score": 5
+  },
+  {
+   "id": "08b52fd3989e",
+   "title": "Hyderabad Kingsmen sign Mitchell Marsh for record $8.4m PSL deal",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051220/hyderabad-kingsmen-sign-mitchell-marsh-for-record-84m-psl-deal",
+   "date": "2026-12-14T17:39:03Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Australia’s T20I captain Mitchell Marsh has signed a three-year contract with Pakistan Super League (PSL) franchise Hyderabad Kingsmen in a deal reportedly worth $8.4 million, according to sources close to the franchise. The agreement, worth approximately $2.8m per season, is among the most lucrative in franchise cricket and would make the 35-year-old the highest-paid player in PSL history. The deal was finalised after several days of negotiations and followed Marsh’s decision to retire from the Indian Premier League (IPL). Marsh, who was retained by Lucknow Super Giants for approximately $367",
+   "score": 1
+  },
+  {
+   "id": "d8c1380f4887",
+   "title": "Govt comes under fire in Senate over rising poverty, inflation",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051203/govt-comes-under-fire-in-senate-over-rising-poverty-inflation",
+   "date": "2026-12-14T15:31:31Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The government came under fire in the Senate on Monday over rising poverty, soaring inflation and the erosion of the purchasing power of lower-income households. Opening the debate on his motion on the growing incidence of poverty, PTI Senator Mohsin Aziz claimed that 1.8 million people — including doctors and educated professionals — had left the country and that poverty was now fuelling “a brain drain”. “Our per capita income is not increasing,” Aziz said, claiming that poverty was pushing the country’s skilled workforce abroad. He observed that the economic policies of the govern",
+   "score": 5
+  },
+  {
+   "id": "795f702aeb73",
+   "title": "NCCIA clears PML-N MPA Saqib Chadhar, his wife of harassment allegations against actor Momina Iqbal",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051216/nccia-clears-pml-n-mpa-saqib-chadhar-his-wife-of-harassment-allegations-against-actor-momina-iqbal",
+   "date": "2026-12-14T17:04:43Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Monday cleared PML-N MPA Saqib Chadhar and his wife of allegations of cyber harassment, intimidation, blackmail and defamation levelled by television actress Momina Iqbal, citing “a lack of evidence”. Iqbal publicly accused Chadhar of online harassment, cyberbullying and threats earlier this year. Her allegations, initially made through social media, triggered widespread attention, and the NCCIA registered a case against Chadhar under several provisions of the Prevention of Electronic Crimes Act (Peca) and the Pakistan Penal Code",
+   "score": 2
+  },
+  {
+   "id": "21193ae30f3d",
+   "title": "India opens first commercial-scale rare earth magnet plant",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051205/india-opens-first-commercial-scale-rare-earth-magnet-plant",
+   "date": "2026-12-14T14:45:35Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India’s first commercial-scale rare earth magnet plant was inaugurated on Monday, company and government officials said, as New Delhi looks to secure its own supplies of the critical industrial component. Rare earth permanent magnets ( REPM ) are some of the strongest types of permanent magnets made from alloys of rare earth elements and used in many sectors, including electric vehicles, aerospace and renewable energy. India sits on vast deposits of rare earth minerals but mines and processes very little of them. That makes it dependent on imports for most of its requirements, with the governm",
+   "score": 5
+  },
+  {
+   "id": "c46cc1976e6f",
+   "title": "State Bank of Pakistan keeps policy rate unchanged at 12pc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
+   "date": "2026-12-14T12:16:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The State Bank of Pakistan (SBP) on Monday kept the policy rate unchanged at 12 per cent. In its last monetary policy announcement, the central bank raised the policy rate by 50 basis points to 12pc. In its statement, the committee noted that global oil prices had declined since its previous meeting but remained elevated and volatile amid the unresolved conflict in the Middle East. It said headline inflation stood at 9.7pc year-on-year in November and was expected to remain volatile in the near term, mainly due to uncertainty surrounding energy and wheat prices. However, the second-round impac",
+   "score": 5
+  },
+  {
+   "id": "fa255446cf37",
+   "title": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar",
+   "date": "2026-12-14T12:51:37Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif on Monday said “great improvement” had been reported in the security situation in Khyber Pakhtunkhwa, where governor’s rule has been in place since Oct 11. He made the remarks while addressing a meeting of the federal apex committee in Peshawar. The meeting was held less than two months after PM Shehbaz chaired a meeting of the federal apex committee in Peshawar on Oct 22. The first meeting was held 11 days after the imposition of governor’s rule and emergency in KP, citing the provincial government’s “deliberate disengagement” from the fight against terrorism. Th",
+   "score": 6
+  },
+  {
+   "id": "7eb44db3b347",
+   "title": "K-2 nuclear power plant sets record with longest continuous operating cycle in Pakistan",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051198/k-2-nuclear-power-plant-sets-record-with-longest-continuous-operating-cycle-in-pakistan",
+   "date": "2026-12-14T14:17:32Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Pakistan Atomic Energy Commission (PAEC) announced on Monday that its Karachi Nuclear Power Plant Unit-2 (K-2) had set a new record for the longest continuous operating cycle achieved by a nuclear power plant in the commission’s history. The K-2 plant operated safely and without interruption for 505 days during Cycle 4, it said, adding that the record was accompanied by strong international performance indicators. Previously, the Chashma Nuclear Power Plant Unit-1 (C-1) held the record , operating safely and without interruption for 427 days in September. In a statement, the PAE",
+   "score": 5
+  },
+  {
+   "id": "a898baa61127",
+   "title": "Police shoot dead 2 attackers in KP’s Bajaur after assault on polio vaccination team",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
+   "date": "2026-12-14T16:21:16Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "BAJAUR: Two assailants were shot dead by police on Monday after they attacked a vaccination team in Khyber Pakhtunkhwa’s Bajaur district, officials said. Two polio workers were killed in the assault on the vaccination team. It marked the second attack on the ongoing anti-polio drive in Bajaur. A four-day anti-polio campaign — this year’s last — was launched in KP on Dec 12 as part of a week-long nationwide drive . Khar subdivision’s Assistant Commissioner Amirullah Khan Wazir confirmed Monday’s incident, specifying that the attack took place in Khar tehsil’s Lara Banda area. He elaborated that",
+   "score": 7
+  },
+  {
+   "id": "e3a34a475c2f",
+   "title": "NCCIA says individual briefly taken into custody for allegedly planning to murder his grandmother using guidance from online platforms",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051182/nccia-says-individual-briefly-taken-into-custody-for-allegedly-planning-to-murder-his-grandmother-using-guidance-from-online-platforms",
+   "date": "2026-12-14T12:37:25Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The National Cyber Crime Investigation Agency (NCCIA) Karachi Zone said on Monday that it had briefly taken into “safe custody” an individual who was allegedly planning to kill his grandmother and using online platforms. In a statement, the NCCIA said it had received a “source report and an urgent tip-line” alert indicating imminent danger to a human life. Subsequently, the NCCIA Karachi Zone traced the digital footprint and carried out a “swift intelligence-led action” and “timely intervention” 600 kilometres away from Karachi “before the heinous offence could be carried out”. Preliminary fin",
+   "score": 2
+  },
+  {
+   "id": "fd098175c58c",
+   "title": "Israel's new government launches inquiry into Oct 7 security lapses",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051192/israels-new-government-launches-inquiry-into-oct-7-security-lapses",
+   "date": "2026-12-14T13:06:15Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel’s new government voted on Monday to launch an independent state investigation into Hamas’s Oct 7, 2023 attack, a step resisted by Benjamin Netanyahu’s cabinet in power at the time. The investigation into the security failures that preceded the attack by Palestinian group Hamas, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years. The commission will scrutinise the policies and decisions of Israel’s political leadership and its military regarding Hamas and the Palestinian Authority. Its remit will cover the period from the end of the previous 2014 Isr",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "bdf03e001f47",
+   "title": "LHC accepts Afghan students’ pleas against deportation, sets aside PMDC orders",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051173/lhc-accepts-afghan-students-pleas-against-deportation-sets-aside-pmdc-orders",
+   "date": "2026-12-14T10:50:53Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "LAHORE: The Lahore High Court (LHC) on Monday allowed a set of writ petitions filed by over 30 Afghan medical students against the Pakistan Medical and Dental Council’s (PMDC) orders to expel and send them back to their country. The directives came as the LHC resumed hearing pleas filed by Afghan students enrolled in various universities, challenging the PMDC’s Sept 1 notification that had directed enrolled students “to return to Afghanistan”. The notification had also barred medical and dental colleges from granting admission or placement to Afghan students for the current academic session. O",
+   "score": 6
+  },
+  {
+   "id": "b64a47f40a9f",
+   "title": "SHC grants interim bail to 4 suspects in Gul Plaza fire case",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051183/shc-grants-interim-bail-to-4-suspects-in-gul-plaza-fire-case",
+   "date": "2026-12-14T12:33:10Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: The Sindh High Court (SHC) on Monday granted interim bail to four suspects, including the building union president, in a case pertaining to the Gul Plaza fire incident . The deadly inferno , which erupted on the night of Jan 17 at the mall and took nearly two days to be fully extinguished , had claimed at least 73 lives and left over 1,100 shops in ruins. On Dec 11, an additional district and sessions judge (South) had dismissed the interim bail applications of the four suspects, following which they had escaped from the premises of the City Courts as police failed to arrest them. How",
+   "score": 2
+  },
+  {
+   "id": "69cebf836ec2",
+   "title": "PPP to challenge non-party-based Punjab LG elections in court, rules out alliance with PML-N, PTI",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051164/ppp-to-challenge-non-party-based-punjab-lg-elections-in-court-rules-out-alliance-with-pml-n-pti",
+   "date": "2026-12-14T10:28:57Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE/ISLAMABAD: The PPP has decided to challenge in court the holding of upcoming local government elections in Punjab on a non-party basis, while ruling out electoral alliances with both the PML-N and PTI, party leaders announced after a high-level meeting. The Election Commission of Pakistan (ECP) announced earlier this month that polling for the first phase of local government elections in Punjab would be held on Feb 7, 2027, barring authorities from announcing development projects or using state resources to influence the contest. In a Dec 2 notification, the ECP announced the election p",
+   "score": 5
+  },
+  {
+   "id": "4a1063a825c0",
+   "title": "Incorrect national flags displayed on Murree Road draw citizens’ ire",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051070/incorrect-national-flags-displayed-on-murree-road-draw-citizens-ire",
+   "date": "2026-12-14T05:26:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Citizens have raised concerns over the incorrect design of Pakistani national flags displayed on both sides of the flyover at Rawal Dam Chowk on Murree Road. They have written to the interior minister and Capital Development Authority (CDA) chairman, pointing out that the crescent and star on the flags face the wrong direction. The flags continue to be displayed at a prominent location in the capital. A concerned citizen told Dawn that the issue became more noticeable recently when the flags of Pakistan, Turkiye and Saudi Arabia were displayed on the flyover during an international ",
+   "score": 2
+  },
+  {
+   "id": "1e1e60db0df8",
+   "title": "The right structure",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051074/the-right-structure",
+   "date": "2026-12-14T13:35:09Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "IN August 2024, Arshad Nadeem won Pakistan’s first individual Olympic gold. Six months later, FIFA suspended the Pakistan Football Federation for the third time in eight years. One was a triumph and the other an embarrassment, but they share a cause: Arshad succeeded in spite of the system, and football failed because of it. Pakistan’s sporting crises are rarely about talent; they come from the lack of an institutional structure to support it. That is why the draft National Sports Policy 2026 deserves a proper welcome, and a proper reading. It is short but ambitious; grassroots sport, faciliti",
+   "score": 2
+  },
+  {
+   "id": "1bfc7ce9d566",
+   "title": "Two dead, one injured in godown fire in Karachi's Korangi",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051152/two-dead-one-injured-in-godown-fire-in-karachis-korangi",
+   "date": "2026-12-14T08:21:53Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Two people were killed and one injured after a godown in Karachi’s Korangi area caught fire on Monday, a Rescue 1122 spokesperson said. The spokesperson said Rescue 1122 dispatched a fire and rescue team, an ambulance and a fire brigade vehicle to the scene. The injured individual, a 25-year-old man, was taken to the hospital, Rescue 1122 said. Previously, the spokesperson said that that two individuals were trapped inside the warehouse, while rescue operations were underway. Later, an updated statement said that the two individuals had been located, but they were found dead. The bodies were r",
+   "score": 3
+  },
+  {
+   "id": "b5d11f1bb72d",
+   "title": "IPL contracts to be reviewed after Mitchell Marsh and Marco Jansen pull out",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051167/ipl-contracts-to-be-reviewed-after-mitchell-marsh-and-marco-jansen-pull-out",
+   "date": "2026-12-14T07:53:57Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India’s cricket board will review Indian Premier League (IPL) contract rules after late withdrawals by Australia’s Mitchell Marsh and South Africa’s Marco Jansen, a senior official told AFP on Monday. All-rounder Marsh, Australia’s white-ball captain, announced his IPL retirement on Sunday, citing the need to spend more time with his family. Quick bowler Jansen pulled out last month to prioritise his mental well-being and international career. The withdrawals have disrupted preparations for their respective franchises, Lucknow Super Giants and Punjab Kings, ahead of Wednesday’s player auction ",
+   "score": 1
+  },
+  {
+   "id": "797158a29ef8",
+   "title": "Sikh group plans protests during Modi's US visit, urges Trump to exclude Indian PM from G20 summit",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051161/sikh-group-plans-protests-during-modis-us-visit-urges-trump-to-exclude-indian-pm-from-g20-summit",
+   "date": "2026-12-14T07:46:27Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "WASHINGTON: A Sikh nationalist organisation has announced demonstrations in Florida during Indian Prime Minister Narendra Modi’s visit to the United States for the G20 summit, urging President Donald Trump to exclude the Indian leader from the gathering. Sikhs for Justice (SFJ) has announced a two-day campaign, titled the “Khalistan Accountability Rally”, in Doral and Miami on Dec 14 and 15, coinciding with the 21st G20 leaders summit, being held at Trump National Doral, the US president’s golf resort in Florida. Modi is attending the gathering at Trump’s invitation. In its official statement,",
+   "score": 6
+  },
+  {
+   "id": "3be3d1e2a19c",
+   "title": "G20 meeting LIVE: Modi proposes initiatives on deregulation, affordable finance and seamless payments",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
+   "date": "2026-12-14T19:10:48Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Narendra Modi is slated to meet Donald Trump on the sidelines of the G20 meeting in Miami on December 14 at 2 a.m. IST; Commerce Secretary categorically stated that there would not be signing of any deal",
+   "score": 4
+  },
+  {
+   "id": "6cbc2569bd04",
+   "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudistrike-onhodeidah-hospital-kills-seven-people/article71815239.ece",
+   "date": "2026-12-14T16:15:43Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The incident comes ‌two days after the Houthis said Saudi airstrikes killed ‌at ⁠least 55 people at a detention facility ⁠in the northern city of Saada",
+   "score": 8
+  },
+  {
+   "id": "a7aa1396db2f",
+   "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+   "date": "2026-12-14T15:51:16Z",
+   "countries": [
+    "IRN",
+    "KWT"
+   ],
+   "desc": "Iran’s Revolutionary Guards say they targeted a communications centre used to guide U.S. drones at an air base in Kuwait, while Kuwait’s air defences responded to hostile drone threats",
+   "score": 8
+  },
+  {
+   "id": "7c8018d20fc6",
+   "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece",
+   "date": "2026-12-14T14:30:11Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "A new polio vaccination campaign has started in several Afghan Provinces, but women have been banned from administering the vaccines",
+   "score": 7,
+   "dup_of": "da7a27c01aac"
+  },
+  {
+   "id": "ac44b68cf36f",
+   "title": "Israel’s new government launches inquiry into October 7 security lapses",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israel-cabinet-unanimously-approves-state-inquiry-into-october-7-failures/article71813632.ece",
+   "date": "2026-12-14T13:56:15Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The investigation into the security failures that preceded the October 7, 2023 attack by the Palestinian militant ​group Hamas on Israel, in which around 1,200 people were killed and 251 taken hostage to Gaza, could take years",
+   "score": 8,
+   "dup_of": "22a6fce6075a"
+  },
+  {
+   "id": "4c335fbedd5c",
+   "title": "Navy chief, Japan's Admiral Saito explore avenues to bolster maritime cooperation",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece",
+   "date": "2026-12-14T13:25:25Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Admiral Saito, who is on an official visit to India from December 13 to 17, held discussions with Admiral Swaminathan on maritime security and various aspects of navy-to-navy cooperation",
+   "score": 5
+  },
+  {
+   "id": "e6c96c2e9a1b",
+   "title": "French supermarket cyber attack: EU adopts sanctions against Iran",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/french-supermarket-cyber-attack-eu-adopts-sanctions-against-iran/article71813958.ece",
+   "date": "2026-12-14T12:44:37Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "In November, ‌French officials ​accused Iran’s Revolutionary Guards of responsibility for ⁠the cyberattacks that knocked out commercial refrigerators ‌and freezers across France in October",
+   "score": 7,
+   "dup_of": "2b89322e003f"
+  },
+  {
+   "id": "b77be0d83250",
+   "title": "Modi checks on Google data centre in Vizag during Miami meeting with Sundar Pichai",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
+   "date": "2026-12-14T08:59:38Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The Google CEO calls the Vizag project one of the most advanced data centre projects anywhere in the world",
+   "score": 3
+  },
+  {
+   "id": "94e11ff6c9ed",
+   "title": "India-born Nithya Raman sworn in as Los Angeles Mayor",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/indian-born-nithya-raman-sworn-in-as-los-angeles-mayor/article71812730.ece",
+   "date": "2026-12-14T08:47:33Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Nithya Raman, 45, who ousted Los Angeles' incumbent Mayor, was sworn in to steer the city away from its “crisis of spirit” by making city government more functional",
+   "score": 2
+  },
+  {
+   "id": "c5e8cde1ed51",
+   "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+   "date": "2026-12-14T08:25:21Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The Microsoft Azure outage that halted IndiGo’s operations led to passengers being stranded in airports across India",
+   "score": 3
+  },
+  {
+   "id": "cab4d981fa04",
+   "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+   "date": "2026-12-14T08:23:14Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
+   "score": 3,
+   "dup_of": "c5e8cde1ed51"
+  },
+  {
+   "id": "382b5042b9ca",
+   "title": "Getting very close with India: Donald Trump on trade deal",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+   "date": "2026-12-14T07:19:01Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "PM Modi is likely to meet Mr. Trump on the margins of the two-day G20 Summit held at the Trump National Doral golf resort from Monday",
+   "score": 6
+  },
+  {
+   "id": "8e0fc95f56bd",
+   "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+   "date": "2026-12-14T04:09:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Eisenkot, who ousted longest-serving PM Benjamin Netanyahu, leads the 38th Israeli government. Liran Avisar Ben Horin is slated to become Israel’s first female finance minister",
+   "score": 7
+  },
+  {
+   "id": "01a033972c0f",
+   "title": "Police respond to report of active shooter at Indiana shopping mall, later say no ’imminent threat’",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/police-respond-to-report-of-active-shooter-at-indiana-shopping-mall-later-say-no-imminent-threat/article71812605.ece",
+   "date": "2026-12-14T00:56:47Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Police responded to reports of an active shooter at a shopping mall in Indiana but later said there was no imminent threat",
+   "score": 1
+  },
+  {
+   "id": "e88c7415766c",
+   "title": "اختلاف بغداد و اربیل بر سر نفت و مرزها؛ ایران، آمریکا و ترکیه چه نقشی دارند؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6vg2580v83jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T06:27:48Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "TUR"
+   ],
+   "desc": "دولت مرکزی عراق در تلاش است کنترل بیشتری بر منابع نفتی و گذرگاه‌های مرزی اقلیم کردستان به دست بگیرد، اما اختلاف بغداد و اربیل بر سر اختیارات دولت فدرال و اتهام قاچاق نفت، مانع دستیابی به توافق نهایی شده است. در این میان، رقابت ایران و آمریکا، منافع اقتصادی ترکیه و اختلاف‌های داخلی احزاب کرد نیز بر پیچیدگی این مناقشه افزوده‌اند.",
+   "score": 7
+  },
+  {
+   "id": "7b324d89cb0b",
+   "title": "از نخستین زن وزیر دارایی تا وزیر حامی مجازات اعدام؛ درباره کابینه جدید اسرائیل چه می‌دانیم؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cj20qe0ldynko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T05:17:30Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "بی‌بی‌سی در این گزارش به معرفی سیاستمدارانی می‌پردازد که وزارتخانه‌های کلیدی را در اختیار گرفته‌اند و سیاست داخلی و خارجی اسرائیل در سال‌های آینده تا حد زیادی به تصمیم‌های آنها بستگی خواهد داشت.",
+   "score": 6,
+   "dup_of": "8e0fc95f56bd"
+  },
+  {
+   "id": "947ef3780814",
+   "title": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6vg2yl09wlzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T18:06:25Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "التحالف يعلن إحباط محاولة هجوم بمسيّرة في الرياض والحوثيون يجدّدون دعوتهم إلى إخلاء ميناء جدة.",
+   "score": 8
+  },
+  {
+   "id": "399085d49af6",
+   "title": "إيران تعلن استهداف قاعدة علي السالم الجوية، والكويت تصفه بالـ\"تصعيد خطير\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8e39rxqg0pno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T13:51:08Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "وصفت الكويت الهجوم الإيراني على أراضيها بأنه \"تصعيد خطير\". وقال الحرس الثوري إنه دمّر مركزاً لتوجيه المسيّرات الأمريكية في قاعدة علي السالم الجوية، ردّاً على غارة أمريكية استهدفت جزيرة هنجام.",
+   "score": 9
+  },
+  {
+   "id": "36d0cc2c3b15",
+   "title": "إسرائيل تقر لجنة تحقيق في إخفاقات 7 أكتوبر وسط انقسام أهالي الضحايا",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cxq6e319d3gyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T17:19:24Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "أقرت الحكومة الإسرائيلية برئاسة غادي آيزنكوت تشكيل لجنة تحقيق رسمية في إخفاقات السابع من أكتوبر 2023، وسط انقسام عائلات الضحايا والرهائن بشأن آلية اختيار أعضائها واستقلاليتها. وسيمتد التحقيق إلى أكثر من عقد من السياسات والقرارات الإسرائيلية المتعلقة بقطاع غزة، بما يشمل أداء القيادتين السياسية والعسكرية والأجهزة الأمنية.",
+   "score": 7,
+   "dup_of": "c5f84b45f88e"
+  },
+  {
+   "id": "e5ac768cd020",
+   "title": "انفجار مرفأ بيروت: ماذا يعني استدعاء رئيس الوزراء الأسبق حسان دياب ووزراء سابقين؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw33gklkyz1eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T15:03:03Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "بعد أكثر من ست سنوات على انفجار مرفأ بيروت، استدعى المحقق العدلي طارق البيطار 30 شخصاً بينهم رئيس الحكومة الأسبق حسان دياب، للبتّ في توقيفهم أو تركهم أحراراً. ماذا تعني هذه الخطوة، وما الذي يفصل القضية عن المحاكمة؟",
+   "score": 6
+  },
+  {
+   "id": "4a6a03be5941",
+   "title": "مناصرو حزب الله يقطعون طرقات حيوية في بيروت بعد الاعتصام أمام المصرف المركزي صباحاً",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw074lmyd21mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T14:36:16Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "قطع مناصرون لحزب الله، صباح الاثنين، عدداً من الطرق المؤدية إلى منطقة الحمراء في العاصمة اللبنانية بيروت، في إطار احتجاجات مستمرة منذ نحو أسبوعين على قرار الحكومة إحالة قضية شحنة متفجرات تعود للحزب إلى المجلس العدلي.",
+   "score": 7,
+   "dup_of": "be4206e19a5c"
   }
  ]
 }

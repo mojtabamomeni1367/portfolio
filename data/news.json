@@ -1,7 +1,457 @@
 {
- "updated": "2026-12-14T00:59:10Z",
- "count": 292,
+ "updated": "2026-12-14T19:23:05Z",
+ "count": 307,
  "items": [
+  {
+   "id": "0ac710b9d4be",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+   "date": "2026-12-14T18:51:56Z",
+   "countries": [
+    "IRN",
+    "YEM"
+   ],
+   "score": 6,
+   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "title_en": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+   "summary_en": "OPEC Secretary General Haitham Al Ghais stated that the organization is capable of managing market instability resulting from conflicts in Iran and Yemen. He also projected that global oil demand will grow next year, disputing the International Energy Agency's forecast of a future surplus.",
+   "body_en": [
+    "In an interview with Al Jazeera, Al Ghais expressed skepticism regarding the IEA's forecasts, arguing instead that pent-up demand will expand by around 2.4 million barrels per day year-on-year. He maintained that OPEC will continue to serve as an anchor of stability amid disruption caused by the US-Israel conflict with Iran and regional volatility.",
+    "Addressing attacks on tankers in the Strait of Hormuz, the OPEC chief highlighted members' preparedness and alternative export paths, citing Saudi Arabia's East-West Pipeline. He added that producers have also repositioned supplies closer to Asian and European buyers to mitigate disruptions."
+   ],
+   "title_fa": "الغذیس: اوپک می‌تواند با بی‌ثباتی ناشی از درگیری در ایران و یمن مقابله کند",
+   "summary_fa": "هیثم الغیص، دبیرکل اوپک، اعلام کرد که این سازمان توانایی مهار بی‌ثباتی‌های بازار ناشی از جنگ در ایران و یمن را دارد. وی همچنین پیش‌بینی کرد که تقاضای جهانی نفت در سال آینده افزایش خواهد یافت و برآورد آژانس بین‌المللی انرژی درباره مازاد عرضه را رد کرد.",
+   "body_fa": [
+    "الغذیس در گفتگو با الجزیره نسبت به پیش‌بینی‌های آژانس بین‌المللی انرژی ابراز تردید کرد و گفت تقاضای انباشته سالانه حدود ۲٫۴ میلیون بشکه در روز افزایش می‌یابد. وی تأکید کرد که اوپک با وجود اختلالات ناشی از جنگ آمریکا و اسرائیل با ایران و بی‌ثباتی منطقه‌ای، همچنان عاملی برای حفظ ثبات بازار خواهد بود.",
+    "دبیرکل اوپک با اشاره به حملات به نفتکش‌ها در تنگه هرمز، به آمادگی این سازمان و مسیرهای صادراتی جایگزین از جمله خط لوله شرق به غرب عربستان سعودی اشاره کرد. وی همچنین افزود که تولیدکنندگان ذخایر خود را به بازارهای مصرف‌کننده در آسیا و اروپا نزدیک‌تر کرده‌اند تا تأثیر اختلالات را کاهش دهند."
+   ],
+   "title_ar": "الغيص: أوبك قادرة على التعامل مع عدم الاستقرار الناجم عن الصراع في إيران واليمن",
+   "summary_ar": "أكد الأمين العام لمنظمة أوبك، هيثم الغيص، أن المنظمة قادرة على التعامل مع حالة عدم الاستقرار في الأسواق الناتجة عن الصراع في إيران واليمن. وتوقع الغيص نمو الطلب العالمي على النفط العام المقبل، رافضاً توقعات وكالة الطاقة الدولية بشأن حدوث فائض مستقبلي في المعروض.",
+   "body_ar": [
+    "وفي مقابلة مع الجزيرة، أبدى الغيص تشككه تجاه توقعات وكالة الطاقة الدولية، مؤكداً أن الطلب سيسجل نمواً قوياً بنحو 2.4 مليون برميل يومياً على أساس سنوي. وشدد على أن أوبك ستبقى مصدراً للاستقرار في مواجهة التحديات الناجمة عن الحرب بين الولايات المتحدة وإسرائيل من جهة وإيران من جهة أخرى والاضطرابات الإقليمية.",
+    "وفيما يتعلق باستهداف ناقلات النفط في مضيق هرمز، أشار الأمين العام إلى جاهزية المنظمة ومسارات التصدير البديلة، لا سيما خط أنابيب شرق-غرب السعودي. وأضاف أن المنتجين قاموا كذلك بنقل الإمدادات إلى مواقع أقرب للمستهلكين في آسيا وأوروبا للحد من آثار تلك التعطيلات."
+   ]
+  },
+  {
+   "id": "2b89322e003f",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+   "date": "2026-12-14T18:44:48Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "title_en": "EU imposes new sanctions on Iran citing supermarket hacks",
+   "summary_en": "The European Union has imposed sanctions on the cyber unit of Iran's Islamic Revolutionary Guard Corps and several affiliated officers over attacks targeting supermarket refrigeration systems in France and other European nations.",
+   "body_en": [
+    "The sanctions, which include travel bans and asset freezes, target the IRGC's Shahid Kaveh cyber unit as well as individuals identified as Hamid Reza Lashgarian, Reza Salarvand, and Mahdi Lashgarian. The Council of Europe stated that the measures respond to persistent malicious cyber operations aimed at industrial control systems.",
+    "The decision follows cyberattacks in October that altered refrigerator temperatures at hundreds of French supermarkets, spoiling millions of euros in food and sparking fires. France blamed the IRGC for the sabotage, which was followed in November by similar cyber intrusions affecting retail businesses in 11 European countries."
+   ],
+   "title_fa": "اتحادیه اروپا به دلیل هک سوپرمارکت‌ها تحریم‌های جدیدی علیه ایران وضع کرد",
+   "summary_fa": "اتحادیه اروپا در واکنش به حملات سایبری به سیستم‌های برودتی سوپرمارکت‌ها در فرانسه و دیگر کشورهای اروپایی، تحریم‌هایی را علیه واحد سایبری سپاه پاسداران انقلاب اسلامی و چند تن از مسئولان آن اعمال کرد.",
+   "body_fa": [
+    "این تحریم‌ها شامل مسدود کردن دارایی‌ها و ممنوعیت سفر علیه واحد سایبری «شهید کاوه» متعلق به سپاه پاسداران و همچنین حمیدرضا لشگریان، رضا سالاروند و مهدی لشگریان است. شورای اروپا اعلام کرد این اقدامات در پاسخ به عملیات‌های مخرب علیه سیستم‌های کنترل صنعتی در فرانسه و سایر کشورها انجام گرفته است.",
+    "این تصمیم پس از آن اتخاذ شد که هک سامانه‌های برودتی در صدها سوپرمارکت فرانسه در ماه اکتبر موجب فاسد شدن حجم زیادی مواد غذایی و وقوع آتش‌سوزی شد. فرانسه سپاه پاسداران را مسئول این حمله دانست؛ رویدادی که در ماه نوامبر نیز فروشگاه‌هایی را در ۱۱ کشور اروپایی هدف قرار داد."
+   ],
+   "title_ar": "الاتحاد الأوروبي يفرض عقوبات جديدة على إيران على خلفية اختراق متاجر تجارية",
+   "summary_ar": "فرض الاتحاد الأوروبي عقوبات جديدة استهدفت الوحدة السيبرانية التابعة للحرس الثوري الإيراني وعدداً من مسؤوليها، إثر هجمات طالت أنظمة التبريد في متاجر بفرنسا ودول أوروبية أخرى.",
+   "body_ar": [
+    "وتشمل العقوبات تجميد الأصول وحظر السفر ضد وحدة «الشهيد كاوه» السيبرانية التابعة للحرس الثوري، إضافة إلى حميد رضا لشغريان ورضا سالاروند ومهدي لشغريان. وذكر مجلس أوروبا أن هذه الإجراءات تأتي رداً على أنشطة سيبرانية خبيثة وواسعة استهدفت أنظمة التحكم الصناعي في فرنسا ودول أخرى.",
+    "وجاء القرار عقب اختراقات طالت في أكتوبر أنظمة التبريد بمئات المتاجر الفرنسية وتسببت في تلف أغذية بملايين اليورو ونشوب حرائق. وحمّلت فرنسا الحرس الثوري مسؤولية ذلك الهجوم، الذي أعقبته استهدافات مماثلة في نوفمبر شملت متاجر في 11 دولة أوروبية."
+   ]
+  },
+  {
+   "id": "947ef3780814",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6vg2yl09wlzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T18:06:25Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+   "title_en": "Drone attack attempt foiled in Riyadh, and Houthis and Yemeni government trade accusations over hospital strikes",
+   "summary_en": "The Saudi-led coalition announced that it foiled an attempted Houthi drone attack targeting a civilian site in Riyadh, amid mutual accusations between the Houthis and the Yemeni government over strikes on healthcare facilities.",
+   "body_en": [
+    "A coalition spokesperson reported intercepting the attack without identifying the targeted site, while AFP reported hearing an explosion and seeing smoke rise near the Al Faisaliah Tower in central Riyadh. Concurrently, the Houthis renewed calls to evacuate the Jeddah port, framing it as a response to alleged Saudi strikes on the port of Ras Isa.",
+    "On the ground in Yemen, the Houthi-run health ministry claimed that an alleged Saudi airstrike on a hospital in Hodeidah killed seven people and injured nine others, though an official from the Yemeni government questioned this narrative, asserting that strikes hit military positions. Conversely, the internationally recognized government accused the Houthis of shelling the Al-Thawra General Hospital in Taiz, causing damage and a fire."
+   ],
+   "title_fa": "خنثی‌سازی تلاش برای حمله پهپادی در ریاض و اتهام‌زنی متقابل حوثی‌ها و دولت یمن درباره حمله به بیمارستان‌ها",
+   "summary_fa": "ائتلاف به رهبری عربستان سعودی اعلام کرد تلاش حوثی‌ها برای حمله پهپادی به یک مکان غیرنظامی در ریاض را خنثی کرده است؛ هم‌زمان حوثی‌ها و دولت یمن یکدیگر را به هدف قرار دادن مراکز درمانی متهم کردند.",
+   "body_fa": [
+    "سخنگوی ائتلاف بدون اشاره به محل دقیق اعلام کرد که حمله به یک مکان غیرنظامی در ریاض خنثی شده است، در حالی که خبرگزاری فرانسه از شنیده شدن صدای انفجار و مشاهده دود در نزدیکی برج الفیصلیه گزارش داد. هم‌زمان، حوثی‌ها با ادعای پاسخ به حملات عربستان به بندر رأس عیسی، بار دیگر خواستار تخلیه بندر جده شدند.",
+    "در یمن، وزارت بهداشت وابسته به حوثی‌ها اعلام کرد که در حمله منتسب به عربستان سعودی به بیمارستانی در استان حدیده، هفت نفر کشته و نه نفر زخمی شدند؛ هرچند یک مقام دولت شناخته‌شده یمن با رد این ادعا تأکید کرد حملات به اهداف نظامی بوده است. در مقابل، دولت یمن نیز حوثی‌ها را به بمباران بیمارستان دولتی الثوره در تعز و ایجاد آتش‌سوزی در آن متهم کرد."
+   ],
+   "title_ar": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+   "summary_ar": "أعلن التحالف بقيادة السعودية إحباط محاولة هجوم بطائرة مسيّرة للحوثيين باتجاه موقع مدني في الرياض، تزامناً مع تبادل الاتهامات بين الحوثيين والحكومة اليمنية بشأن قصف استهدف منشآت صحية.",
+   "body_ar": [
+    "أفاد المتحدث باسم التحالف بإحباط الهجوم دون تحديد الموقع المستهدف، في حين ذكرت وكالة فرانس برس سماع دوي انفجار وتصاعد دخان قرب برج الفيصلية وسط الرياض. في الوقت نفسه، جدد الحوثيون مطالبتهم بإخلاء ميناء جدة بدعوى الرد على استهداف سعودي لميناء رأس عيسى.",
+    "وعلى الصعيد الميداني، أعلنت وزارة الصحة التابعة للحوثيين مقتل سبعة أشخاص وإصابة تسعة في غارة اتهمت السعودية بشنها على مستشفى في محافظة الحديدة، وهو ما شكك فيه مسؤول بالحكومة اليمنية مؤكداً أن الضربات استهدفت مواقع عسكرية. في المقابل، اتهمت الحكومة اليمنية المعترف بها دولياً الحوثيين بقصف طال مستشفى الثورة العام في تعز وألحق به أضراراً."
+   ]
+  },
+  {
+   "id": "c4e328a6c0c6",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+   "date": "2026-12-14T16:42:25Z",
+   "countries": [
+    "ARE",
+    "IND",
+    "OMN"
+   ],
+   "score": 7,
+   "title": "India says sailors missing after attack on UAE boat near Oman",
+   "title_en": "India says sailors missing after attack on UAE boat near Oman",
+   "summary_en": "India's foreign ministry reported that two Indian crew members are missing and three others were injured after a UAE-flagged vessel was attacked off the coast of Oman. Six crew members were successfully rescued.",
+   "body_en": [],
+   "title_fa": "هند از مفقود شدن ملوانان پس از حمله به شناور اماراتی در نزدیکی عمان خبر داد",
+   "summary_fa": "وزارت امور خارجه هند اعلام کرد در پی حمله به یک شناور با پرچم امارات در سواحل عمان، دو خدمه هندی مفقود و سه نفر دیگر مجروح شده‌اند. شش تن از خدمه این شناور نجات یافتند.",
+   "body_fa": [],
+   "title_ar": "الهند تعلن فقدان بحارة إثر هجوم على سفينة إماراتية قبالة سواحل عمان",
+   "summary_ar": "أعلنت وزارة الخارجية الهندية فقدان اثنين من أفراد الطاقم الهندي وإصابة ثلاثة آخرين إثر تعرض سفينة ترفع علم الإمارات لهجوم قبالة سواحل عمان، مشيرة إلى إنقاذ ستة بحارة.",
+   "body_ar": []
+  },
+  {
+   "id": "a898baa61127",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
+   "date": "2026-12-14T16:21:16Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 7,
+   "title": "Police shoot dead 2 attackers in KP’s Bajaur after assault on polio vaccination team",
+   "title_en": "Police shoot dead 2 attackers in KP’s Bajaur after assault on polio vaccination team",
+   "summary_en": "Pakistani security forces shot dead two attackers in Khyber Pakhtunkhwa's Bajaur district following an armed assault that killed two polio vaccination workers.",
+   "body_en": [
+    "The assault occurred in the Lara Banda area of Khar tehsil on the third day of a nationwide anti-polio drive, as the vaccinators were heading to local residences. The two workers sustained critical gunshot injuries and died after being transported to the District Headquarters Hospital in Khar.",
+    "Police and Counter-Terrorism Department (CTD) personnel located the suspects during a subsequent search operation and killed them in a firefight, in which one CTD officer was also killed and another wounded. Authorities stated that one of the slain militants was wanted for numerous terrorism cases, including aiding a February suicide bombing at an Islamabad imambargah."
+   ],
+   "title_fa": "تیراندازی پلیس و کشته شدن ۲ مهاجم در باجور خیبر پختونخوا در پی حمله به تیم واکسیناسیون فلج اطفال",
+   "summary_fa": "نیروهای امنیتی پاکستان در پی حمله‌ای مسلحانه که به کشته شدن دو کارمند واکسیناسیون فلج اطفال انجامید، دو مهاجم را در منطقه باجور در خیبر پختونخوا به ضرب گلوله کشتند.",
+   "body_fa": [
+    "این حمله در سومین روز از کارزار سراسری مقابله با فلج اطفال، هنگام اعزام مأموران واکسیناسیون به منازل مسکونی در منطقه لارا باندا در بخش خار رخ داد. این دو کارمند هدف گلوله قرار گرفتند و پس از انتقال به بیمارستان مقر اصلی منطقه در خار جان باختند.",
+    "پلیس و اداره مبارزه با تروریسم طی عملیات جستجوی پس از این حادثه، مهاجمان را محاصره کردند و در درگیری متقابل هر دو نفر را کشتند؛ در این تیراندازی یک افسر اداره مبارزه با تروریسم نیز جان باخت و یک نفر دیگر زخمی شد. مقام‌ها اعلام کردند یکی از مهاجمان در پرونده‌های متعدد تروریستی از جمله همکاری در حمله انتحاری فوریه به یک امامبارگاه در حومه اسلام‌آباد تحت تعقیب بود."
+   ],
+   "title_ar": "الشرطة تقتل مهاجمَين بالرصاص في باجور بخيبر باختونخوا عقب اعتداء على فريق تطعيم ضد شلل الأطفال",
+   "summary_ar": "قتلت قوات الأمن الباكستانية مهاجمَين اثنين بالرصاص في منطقة باجور بإقليم خيبر باختونخوا، وذلك عقب هجوم مسلح أسفر عن مقتل اثنين من العاملين في مجال التطعيم ضد شلل الأطفال.",
+   "body_ar": [
+    "وقع الهجوم في منطقة لارا باندا التابعة لناحية خار في اليوم الثالث من حملة تطعيم وطنية ضد شلل الأطفال، وذلك أثناء توجه العاملين إلى منازل المنطقة. وأصيب العاملان بجروح بالغة جراء إطلاق النار عليهما، وتوفيا عقب نقلهما إلى مستشفى مقر المنطقة في خار.",
+    "وتمكنت قوات الشرطة وإدارة مكافحة الإرهاب من تحديد موقع المشتبه بهما خلال عملية تمشيط لاحقة وقضت عليهما في تبادل لإطلاق النار، أسفر أيضاً عن مقتل شرطي من إدارة مكافحة الإرهاب وإصابة آخر. وذكرت السلطات أن أحد المهاجمين القتلى كان مطلوباً في عدة قضايا إرهابية، من بينها التسهيل لهجوم انتحاري استهدف حسينية بأطراف إسلام آباد في فبراير."
+   ]
+  },
+  {
+   "id": "6cbc2569bd04",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/yemens-houthis-say-saudistrike-onhodeidah-hospital-kills-seven-people/article71815239.ece",
+   "date": "2026-12-14T16:15:43Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+   "title_en": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+   "summary_en": "The Houthi-run Health Ministry stated that a Saudi airstrike on a hospital in Yemen's Hodeidah province killed seven people and wounded nine others.",
+   "body_en": [
+    "There was no immediate comment from Saudi authorities, and Reuters could not independently verify the report. Meanwhile, an official in Yemen's internationally recognized government dismissed the Houthi claims, asserting that the airstrikes targeted military sites and command centers, while noting that the Houthis had previously used civilian facilities for military purposes.",
+    "The incident comes two days after the Houthis reported that Saudi airstrikes killed at least 55 people at a detention facility in Saada. The Houthis have since warned that they will escalate cross-border missile and drone strikes against Saudi energy infrastructure and commercial sites."
+   ],
+   "title_fa": "حوثی‌های یمن می‌گویند حمله عربستان به بیمارستانی در حدیده هفت کشته برجا گذاشته است",
+   "summary_fa": "وزارت بهداشت وابسته به حوثی‌ها اعلام کرد که در پی حمله هوایی عربستان سعودی به بیمارستانی در استان حدیده یمن، هفت نفر کشته و نه نفر زخمی شدند.",
+   "body_fa": [
+    "مقامات سعودی بلافاصله واکنشی نشان ندادند و رویترز نیز نتوانست این گزارش را به طور مستقل تأیید کند. در همین حال، یک مقام دولت شناخته‌شده بین‌المللی یمن ادعاهای حوثی‌ها را فاقد اعتبار دانست و تأکید کرد حملات مراكز فرماندهی و سایت‌های نظامی را هدف قرار داده است و حوثی‌ها سابقه استفاده از مراکز غیرنظامی برای اهداف نظامی را دارند.",
+    "این رویداد دو روز پس از آن رخ می‌دهد که حوثی‌ها اعلام کردند در حملات هوایی عربستان به یک بازداشتگاه در صعده دست‌کم ۵۵ نفر کشته شدند. حوثی‌ها هشدار داده‌اند که حملات پهپادی و موشکی برون‌مرزی خود علیه تأسیسات انرژی و مراکز تجاری عربستان سعودی را تشدید خواهند کرد."
+   ],
+   "title_ar": "الحوثيون في اليمن يقولون إن غارة سعودية على مستشفى في الحديدة أدت لمقتل سبعة أشخاص",
+   "summary_ar": "أعلنت وزارة الصحة التابعة للحوثيين مقتل سبعة أشخاص وإصابة تسعة آخرين إثر غارة جوية سعودية استهدفت مستشفى في محافظة الحديدة اليمنية.",
+   "body_ar": [
+    "لم يصدر تعليق فوري من السلطات السعودية على الحادثة، ولم يتسن لرويترز التحقق من صحة التقرير بشكل مستقل. في غضون ذلك، شكك مسؤول في الحكومة اليمنية المعترف بها دولياً في صحة ادعاءات الحوثيين، مشيراً إلى أن الضربات استهدفت مواقع عسكرية ومراكز قيادة، واتهم الحوثيين باستخدام المنشآت المدنية لأغراض عسكرية سابقاً.",
+    "يأتي هذا الهجوم بعد يومين من إعلان الحوثيين مقتل العشرات في غارات سعودية استهدفت مركز احتجاز في صعدة، وسط تحذيرات من الحوثيين بتصعيد ضرباتهم الصاروخية وبالطائرات المسيرة ضد البنية التحتية والمواقع التجارية السعودية."
+   ]
+  },
+  {
+   "id": "a7aa1396db2f",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait/article71812954.ece",
+   "date": "2026-12-14T15:51:16Z",
+   "countries": [
+    "IRN",
+    "KWT"
+   ],
+   "score": 8,
+   "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+   "title_en": "Kuwait condemns ‘dangerous escalation’ after Iranian drone attack",
+   "summary_en": "Kuwait has condemned what it described as a dangerous escalation following an Iranian drone attack that was intercepted by its air defences. Iran's state media reported that the Islamic Revolutionary Guard Corps targeted a communications facility at Ali Al-Salem air base.",
+   "body_en": [
+    "Kuwait's foreign ministry said the dawn drone assault constituted repeated aggression that undermines diplomatic efforts to reduce regional tensions, while the military confirmed it intercepted hostile drone threats. According to Iranian state news agency IRNA, the Islamic Revolutionary Guard Corps launched drone and missile strikes against a communications centre guiding U.S. drones at Kuwait's Ali Al-Salem air base.",
+    "The Revolutionary Guard also stated that the strike followed an unsuccessful U.S. raid against a communications tower on Iran's Hengam Island. Regional hostilities, which began with U.S. and Israeli strikes on Iran in February, have expanded to include attacks on Gulf Arab states hosting American military installations."
+   ],
+   "title_fa": "کویت «تنش‌زایی خطرناک» پس از حمله پهپادی ایران را محکوم کرد",
+   "summary_fa": "کویت در پی حمله پهپادی ایران که توسط پدافند هوایی آن رهگیری شد، این اقدام را تنش‌زایی خطرناک توصیف و آن را محکوم کرد. رسانه‌های دولتی ایران گزارش دادند که سپاه پاسداران انقلاب اسلامی یک مرکز مخابراتی را در پایگاه هوایی علی السالم هدف قرار داده است.",
+   "body_fa": [
+    "وزارت امور خارجه کویت اعلام کرد این حمله پهپادی سحرگاهی تداوم تجاوزاتی است که تلاش‌های دیپلماتیک برای کاهش تنش‌های منطقه‌ای را تضعیف می‌کند، و ارتش این کشور نیز از رهگیری اهداف متخاصم خبر داد. به گزارش خبرگزاری ایرنا، سپاه پاسداران با موشک و پهپاد یک مرکز ارتباطی هدایت پهپادهای آمریکایی را در پایگاه هوایی علی السالم کویت هدف قرار داد.",
+    "سپاه پاسداران همچنین اعلام کرد این اقدام در پی حمله هوایی ناموفق آمریکا به یک دکل مخابراتی در جزیره هنگام صورت گرفته است. درگیری‌های منطقه‌ای که در ماه فوریه با حملات آمریکا و اسرائیل به ایران آغاز شد، به حملات متقابل علیه کشورهای عرب خلیج فارس میزبان پایگاه‌های آمریکایی گسترش یافته است."
+   ],
+   "title_ar": "الكويت تندد بـ«التصعيد الخطير» بعد هجوم بطائرات مسيرة إيرانية",
+   "summary_ar": "أدانت الكويت ما وصفته بالتصعيد الخطير إثر هجوم بطائرات مسيرة إيرانية تصدت له دفاعاتها الجوية. وأفادت وسائل إعلام رسمية إيرانية بأن الحرس الثوري الإيراني استهدف مركز اتصالات في قاعدة علي السالم الجوية.",
+   "body_ar": [
+    "وقالت وزارة الخارجية الكويتية إن الهجوم بالمسيرات فجرًا يمثل استمرارًا لاعتداءات تقوض الجهود الدبلوماسية الرامية لخفض التوتر الإقليمي، فيما أكد الجيش الكويتي تصدي دفاعاته لأهداف جوية معادية. وأفادت وكالة «إرنا» الإيرانية بأن الحرس الثوري شن هجمات بصواريخ ومسيرات استهدفت مركز اتصالات لتوجيه الطائرات المسيرة الأمريكية في قاعدة علي السالم الجوية بالكويت.",
+    "كما أعلن الحرس الثوري أن هذا الاستهداف جاء بعد غارة جوية أمريكية غير ناجحة استهدفت برج اتصالات في جزيرة هينغام الإيرانية. وتوسعت المواجهات الإقليمية، التي اندلعت في فبراير إثر ضربات أمريكية وإسرائيلية على إيران، لتشمل هجمات على دول الخليج العربية التي تستضيف قواعد عسكرية أمريكية."
+   ]
+  },
+  {
+   "id": "e5ac768cd020",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw33gklkyz1eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T15:03:03Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 6,
+   "title": "انفجار مرفأ بيروت: ماذا يعني استدعاء رئيس الوزراء الأسبق حسان دياب ووزراء سابقين؟",
+   "title_en": "Beirut port explosion: What does summoning former prime minister Hassan Diab and former ministers mean?",
+   "summary_en": "Lebanese judicial investigator Tarek Bitar has summoned 30 people, including former Prime Minister Hassan Diab and ex-ministers, to determine whether to detain them or keep them free pending trial. The move precedes an upcoming indictment over the August 2020 Beirut port explosion, which killed more than 220 people.",
+   "body_en": [
+    "The summons list includes former interior minister Nouhad Machnouk alongside former military and security officials such as Jean Kahwaji, Abbas Ibrahim, and Tony Saliba. The hearings are intended to finalize each individual's legal status, with options including formal detention or release on residency bail, though released individuals may still face trial if referred to the Judicial Council.",
+    "Bitar concluded his investigation in March 2026 after filing charges against around 70 individuals, subsequently receiving an advisory opinion from the Court of Cassation's prosecution. The years-long probe had previously suffered protracted delays caused by legal challenges from accused officials, jurisdictional disputes, and clashes with judicial authorities."
+   ],
+   "title_fa": "انفجار بندر بیروت: احضار حسان دیاب، نخست‌وزیر اسبق و وزیران سابق به چه معناست؟",
+   "summary_fa": "طارق بیطار، بازپرس قضایی پرونده انفجار بندر بیروت، ۳۰ تن از جمله حسان دیاب نخست‌وزیر اسبق لبنان و چند وزیر سابق را احضار کرد تا درباره بازداشت یا آزادی آن‌ها تصمیم‌گیری کند. این اقدام پیش از صدور کیفرخواست نهایی درباره انفجار اوت ۲۰۲۰ صورت می‌گیرد که بیش از ۲۲۰ کشته بر جای گذاشت.",
+   "body_fa": [
+    "فهرست احضارشدگان علاوه بر نهاد المشنوق، وزیر کشور سابق، شامل مقامات نظامی و امنیتی پیشین از جمله جان قهوجی، عباس ابراهیم و طونی صلیبا می‌شود. هدف از این جلسات تعیین وضعیت حقوقی این افراد است که می‌تواند به بازداشت یا آزادی به قید وثیقه اقامتگاه بینجامد، هرچند افراد آزادشده نیز ممکن است در صورت ارجاع به شورای دادگستری همچنان محاکمه شوند.",
+    "بیطار تحقیقات خود را در مارس ۲۰۲۶ پس از طرح اتهام علیه حدود ۷۰ نفر به پایان رساند و سپس گزارش نظری دادستانی دیوان عالی را تحویل گرفت. این پرونده طی سال‌های گذشته به دلیل شکایت‌ها و اعتراض‌های متعدد مقام‌های متهم، اختلافات بر سر صلاحیت قضایی و کشمکش با مقامات دادستانی با توقف‌های مکرر روبه‌رو شده بود."
+   ],
+   "title_ar": "انفجار مرفأ بيروت: ماذا يعني استدعاء رئيس الوزراء الأسبق حسان دياب ووزراء سابقين؟",
+   "summary_ar": "استدعى المحقق العدلي في قضية انفجار مرفأ بيروت، القاضي طارق البيطار، 30 شخصاً بينهم رئيس الحكومة الأسبق حسان دياب ووزراء سابقون للبتّ في توقيفهم أو تركهم أحراراً. وتأتي هذه الخطوة تمهيداً لصدور القرار الاتهامي المرتقب بشأن الانفجار الذي وقع في أغسطس 2020 وأسفر عن مقتل أكثر من 220 شخصاً.",
+   "body_ar": [
+    "شملت التبليغات إلى جانب وزير الداخلية السابق نهاد المشنوق، قيادات عسكرية وأمنية سابقة من بينهم جان قهوجي وعباس إبراهيم وطوني صليبا. وتهدف الجلسات إلى حسم الوضع القانوني للمعنيين بإجراءات قد تتضمن التوقيف أو الترك بسند إقامة، مع إمكانية بقاء المتروكين مدعى عليهم إلى حين البتّ في إحالتهم إلى المجلس العدلي.",
+    "وكان البيطار قد أنهى تحقيقاته في مارس 2026 بعد الادعاء على نحو 70 شخصاً، وتسلّم لاحقاً مطالعة النيابة العامة التمييزية. وقد شهد التحقيق على مدى سنوات تعطيلاً متكرراً بسبب عشرات الدعاوى والطعون المقدمة من مسؤولين مدعى عليهم، فضلاً عن نزاعات الصلاحية والخلافات مع النيابة العامة التمييزية."
+   ]
+  },
+  {
+   "id": "399085d49af6",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8e39rxqg0pno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T13:51:08Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "إيران تعلن استهداف قاعدة علي السالم الجوية، والكويت تصفه بالـ\"تصعيد خطير\"",
+   "title_en": "Iran announces targeting Ali Al Salem Air Base, and Kuwait describes it as a 'dangerous escalation'",
+   "summary_en": "Kuwait described an Iranian attack on its territory as a \"dangerous escalation,\" while Iran's Islamic Revolutionary Guard Corps announced targeting an American drone control center at Ali Al Salem Air Base.",
+   "body_en": [
+    "The IRGC stated that it used missiles and drones to destroy a communications center used for directing American drones, in response to what it called a failed US airstrike on a communications tower on Iran's Hengam Island. In contrast, the Kuwaiti military announced that its air defenses engaged hostile drone attacks, explaining that the sounds of explosions were due to the interceptions.",
+    "The attack drew widespread condemnation, with the Arab League calling it a violation of Kuwait's sovereignty and a threat to regional stability, while urging Tehran to halt attacks. Saudi Arabia, Iraq, Jordan, and the United Arab Emirates also denounced the strikes and expressed full solidarity with Kuwait in defending its territory and sovereignty."
+   ],
+   "title_fa": "ایران از هدف قرار دادن پایگاه هوایی علی السالم خبر داد و کویت آن را «تنش‌آفرینی خطرناک» توصیف کرد",
+   "summary_fa": "کویت حمله ایران به خاک خود را یک «تنش‌آفرینی خطرناک» خواند، در حالی که سپاه پاسداران انقلاب اسلامی از هدف قرار دادن مرکز هدایت پهپادهای آمریکایی در پایگاه هوایی علی السالم خبر داد.",
+   "body_fa": [
+    "سپاه پاسداران انقلاب اسلامی اعلام کرد در پاسخ به آنچه حمله هوایی ناموفق آمریکا به یک دکل مخابراتی در جزیره هنگام ایران خواند، با موشک و پهپاد مرکز ارتباطی ویژه هدایت پهپادهای آمریکایی را هدف قرار داده و تخریب کرده است. در مقابل، ارتش کویت گزارش داد که پدافند هوایی این کشور با پهپادهای مهاجم مقابله کرده و صدای انفجارها ناشی از رهگیری این پرنده‌ها بوده است.",
+    "این حمله موجی از محکومیت‌ها را به دنبال داشت؛ اتحادیه عرب آن را نقض حاکمیت کویت و تهدیدی برای امنیت منطقه دانست و خواستار توقف این حملات شد. همچنین عربستان سعودی، عراق، اردن و امارات متحده عربی ضمن محکوم کردن حملات، همبستگی کامل خود را با کویت در دفاع از حاکمیت و تمامیت ارضی‌اش اعلام کردند."
+   ],
+   "title_ar": "إيران تعلن استهداف قاعدة علي السالم الجوية، والكويت تصفه بالـ\"تصعيد خطير\"",
+   "summary_ar": "وصفت الكويت الهجوم الإيراني على أراضيها بأنه «تصعيد خطير»، في حين أعلن الحرس الثوري الإيراني استهداف مركز لتوجيه الطائرات المسيرة الأمريكية في قاعدة علي السالم الجوية.",
+   "body_ar": [
+    "أوضح الحرس الثوري الإيراني أنه استخدم صواريخ ومسيرات لتدمير مركز اتصالات مخصص لتوجيه المسيرات الأمريكية، رداً على ما وصفها بغارة أمريكية فاشلة استهدفت برج اتصالات في جزيرة هنگام الإيرانية. في المقابل، أعلن الجيش الكويتي أن دفاعاته الجوية تصدت لهجمات بطائرات مسيرة معادية، مشيراً إلى أن أصوات الانفجارات نتجت عن عمليات الاعتراض.",
+    "أثار هذا الهجوم إدانات واسعة، حيث اعتبرته جامعة الدول العربية انتهاكاً لسيادة الكويت وتهديداً لأمن المنطقة، مطالبة طهران بوقف اعتداءاتها. كما أعربت كل من السعودية والعراق والأردن والإمارات عن استنكارها الشديد للهجمات وتضامنها التام مع الكويت لحماية أراضيها وسيادتها."
+   ]
+  },
+  {
+   "id": "fa255446cf37",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051170/great-improvement-being-reported-in-kps-security-situation-pm-tells-apex-committee-meeting-in-peshawar",
+   "date": "2026-12-14T12:51:37Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 6,
+   "title": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
+   "title_en": "‘Great improvement’ being reported in KP’s security situation, PM tells apex committee meeting in Peshawar",
+   "summary_en": "Prime Minister Shehbaz Sharif told a federal apex committee meeting in Peshawar that significant improvements in Khyber Pakhtunkhwa's security situation have been observed following the imposition of governor's rule and emergency measures. Sharif credited the progress to a unified government approach and coordinated action by civilian leadership and the military.",
+   "body_en": [
+    "During the review of the measures enacted over the past two months, Sharif announced that the central government had released Rs60 billion of an allocated Rs160 billion uplift package for the province, with significant funds reserved for merged areas. He also detailed salary increases of up to 75 percent for police personnel serving in challenging regions and promised substantial spending on police equipment.",
+    "KP Governor Faisal Karim Kundi presented preliminary police data indicating a downturn in security-related fatalities, suicide attacks, and extortion incidents since October. The committee reiterated that operations and institutional reforms, including the oversight of religious seminaries, will continue until governance, peace, and stability are fully established in the province."
+   ],
+   "title_fa": "شهباز شریف در نشست کمیته عالی در پیشاور: «بهبود چشمگیری» در وضعیت امنیتی خیبر پختونخوا گزارش شده است",
+   "summary_fa": "شهباز شریف، نخست‌وزیر پاکستان، در جلسه کمیته عالی فدرال در پیشاور اعلام کرد که پس از برقراری حکومت فرمانداری و وضعیت اضطراری، پیشرفت‌های چشمگیری در وضعیت امنیتی خیبر پختونخوا حاصل شده است. شریف این دستاورد را نتیجه رویکرد هماهنگ سراسر دولت و همکاری میان رهبری غیرنظامی و ارتش دانست.",
+   "body_fa": [
+    "شریف در بررسی اقدامات انجام‌شده طی دو ماه گذشته اعلام کرد که دولت مرکزی ۶۰ میلیارد روپیه از بودجه عمرانی ۱۶۰ میلیاردی اختصاص‌یافته به استان را تحویل داده و مبالغ درخور توجهی را به مناطق ادغام‌شده اختصاص داده است. وی همچنین از افزایش حقوق تا سقف ۷۵ درصد برای نیروهای پلیس در مناطق دشوار و اختصاص بودجه‌های میلیاردی برای تجهیز آنان خبر داد.",
+    "فیصل کریم کندی، فرماندار خیبر پختونخوا، آمار اولیه‌ای از پلیس ارائه کرد که نشان‌دهنده کاهش تلفات امنیتی، حملات انتحاری و باج‌گیری‌ها از ماه اکتبر تاکنون است. این کمیته تأکید کرد که تدابیر و اصلاحات نهادی، از جمله ثبت و ساماندهی مدارس دینی، تا زمان برقراری کامل حاکمیت مؤثر، صلح و ثبات در استان ادامه خواهد یافت."
+   ],
+   "title_ar": "شهباز شريف يؤكد في اجتماع اللجنة العليا في بيشاور تسجيل «تحسن كبير» في الوضع الأمني بخيبر بختونخوا",
+   "summary_ar": "أعلن رئيس الوزراء شهباز شريف، خلال اجتماع للجنة العليا الفدرالية في بيشاور، عن تسجيل تحسن كبير في الوضع الأمني في إقليم خيبر بختونخوا عقب فرض حكم الحاكم وإعلان حالة الطوارئ. وعزا شريف هذا التقدم إلى التنسيق الكامل بين أجهزة الدولة والتعاون المشترك بين القيادة المدنية والجيش.",
+   "body_ar": [
+    "وخلال مراجعة الإجراءات المتخذة على مدار الشهرين الماضيين، أوضح شريف أن الحكومة المركزية سلمت 60 مليار روبية من أصل 160 مليار روبية مخصصة لتنمية الإقليم، مع توجيه حصة كبرى للمناطق المدمجة. كما أشار إلى زيادة رواتب الشرطة بنسبة تصل إلى 75 بالمئة في المناطق الصعبة وتوفير عتاد بمليارات الروبيات لدعمهم.",
+    "من جانبه، استعرض حاكم الإقليم فيصل كريم كوندي بيانات أولية للشرطة تظهر انخفاضاً في الوفيات الأمنية والهجمات الانتحارية وحوادث الابتزاز منذ أكتوبر الماضي. وأكد الاجتماع استمرار الجهود والإصلاحات المؤسسية، بما في ذلك تنظيم المدارس الدينية، لتحقيق الاستقرار والحكم الرشيد في الإقليم."
+   ]
+  },
+  {
+   "id": "9bd4d593adec",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
+   "date": "2026-12-14T12:00:52Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "‘Bigger than one man’: Democrats on what Israel’s new government means for Gaza",
+   "title_en": "‘Bigger than one man’: Democrats on what Israel’s new government means for Gaza",
+   "summary_en": "Congressional Democrats preparing to assume control of committees in January have welcomed the ouster of Benjamin Netanyahu following the swearing-in of Gadi Eisenkot as Israeli prime minister, but they signaled that Congress will maintain pressure on Israel over Gaza and the West Bank. Lawmakers emphasized that changing leadership alone will not suffice to alter Israel's regional policies without external accountability.",
+   "body_en": [
+    "Progressive and newly elected lawmakers, such as Senator-elect Abdul El-Sayed, insisted that the United States must hold Israel accountable, oppose war crimes, and end unconditional military assistance. Other influential figures, including incoming Senate Foreign Relations Committee chair Chris Coons, congratulated Eisenkot but set out urgent priorities, including halting settlement expansion, curbing settler violence, facilitating humanitarian aid, and moving toward Palestinian self-determination.",
+    "Eisenkot leads a broad center-right coalition governing as a minority with external support from the Arab-led Ra'am party, while facing continued conflict as Israeli strikes killed at least 20 Palestinians on his first day in office. Despite replacing Netanyahu, Eisenkot shares similar stances on key issues, having already warned the Knesset that Hamas continues to control Gaza and rearm."
+   ],
+   "title_fa": "«بزرگ‌تر از یک فرد»: دیدگاه دموکرات‌ها درباره معنای دولت جدید اسرائیل برای غزه",
+   "summary_fa": "دموکرات‌های کنگره که در ماه ژانویه کنترل کمیته‌ها را به دست می‌گیرند، از برکناری بنیامین نتانیاهو و سوگند گادی آیزنکوت به عنوان نخست‌وزیر جدید اسرائیل ابراز خرسندی کرده‌اند، اما تأکید دارند که کنگره باید فشارها بر اسرائیل درباره غزه و کرانه باختری را حفظ کند. قانون‌گذاران خاطرنشان کردند که تغییر نخست‌وزیر به تنهایی برای دگرگونی سیاست‌های اسرائیل بدون پاسخگویی خارجی کافی نخواهد بود.",
+   "body_fa": [
+    "قانون‌گذاران مترقی و اعضای تازه‌راه‌یافته مانند سناتور منتخب عبدالالسید تأکید کردند که ایالات متحده باید اسرائیل را پاسخگو کند، با جنایات جنگی مقابله نماید و به کمک‌های نظامی نامشروط پایان دهد. چهره‌های پرنفوذی مانند کریس کونز، رئیس آتی کمیته روابط خارجی سنا، نیز ضمن تبریک به آیزنکوت، اولویت‌هایی از جمله توقف شهرک‌سازی‌ها، مهار خشونت شهرک‌نشینان، تسهیل کمک‌های بشردوستانه و حرکت به سوی خودمختاری فلسطینیان را مطرح کردند.",
+    "آیزنکوت رهبری ائتلافی از احزاب میانه‌رو-راست را بر عهده دارد که به صورت اقلیت و با حمایت خارجی حزب عربی رعام فعالیت می‌کند، در حالی که در نخستین روز کار وی دست‌کم ۲۰ فلسطینی در حملات اسرائیل جان باختند. با وجود جانشینی نتانیاهو، آیزنکوت در برخی مسائل اساسی مواضع نزدیکی با او دارد و به کنست اعلام کرده است که حماس همچنان کنترل غزه را در دست دارد و در حال تسلیح مجدد است."
+   ],
+   "title_ar": "«أكبر من مجرد رجل واحد»: ديمقراطيون يقيّمون دلالات حكومة إسرائيل الجديدة بالنسبة لغزة",
+   "summary_ar": "رحب الديمقراطيون الذين يستعدون لقيادة لجان الكونغرس في يناير برحيل بنيامين نتنياهو بعد أداء غادي آيزنكوت اليمين رئيساً لوزراء إسرائيل، لكنهم شددوا على أن الكونغرس يجب أن يواصل الضغط بشأن غزة والضفة الغربية. وأكد مشرعون أن مجرد تغيير القيادة لن يؤدي بمفرده إلى تحول سياسات إسرائيل دون مساءلة خارجية.",
+   "body_ar": [
+    "وشدد مشرعون تقدميون وجدد، مثل السناتور المنتخب عبد السيد، على ضرورة محاسبة إسرائيل ووقف التمويل العسكري غير المشروط والتصدي لجرائم الحرب. كما هنأ كريس كونز، المرشح لرئاسة لجنة العلاقات الخارجية بمجلس الشيوخ، آيزنكوت وحدد أولويات تتضمن وقف بناء المستوطنات، ومحاسبة المستوطنين العنيفين، وتسهيل المساعدات الإنسانية، ودعم حق تقرير المصير للفلسطينيين.",
+    "ويقود آيزنكوت ائتلافاً من يمين الوسط يحكم كأقلية بدعم خارجي من حزب القائمة العربية الموحدة (رعام)، في وقت تشهد فيه الأرض توترات مستمرة حيث قُتل ما لا يقل عن 20 فلسطينياً في غارات إسرائيلية في أول أيامه بمنصبه. ورغم خلافه مع نتنياهو، فإن مواقف آيزنكوت تتلاقى معه في قضايا جوهرية، إذ أبلغ الكنيست أن حركة حماس لا تزال تسيطر على غزة وتعيد تسليح نفسها."
+   ]
+  },
+  {
+   "id": "6fae484ea933",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-summons-former-pm-dozens-others-over-beirut-port-blast?traffic_source=rss",
+   "date": "2026-12-14T11:58:35Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+   "title_en": "Lebanon judge summons former PM, dozens others over Beirut port blast",
+   "summary_en": "Lebanese investigative judge Tarek Bitar has summoned 30 individuals, including former Prime Minister Hassan Diab, in connection with the 2020 Beirut port explosion.",
+   "body_en": [
+    "A judicial official confirmed that those called include political, security, judicial, and administrative figures who had faced questioning earlier in the investigation. The judge set the end of the week for their appearances to inform them of upcoming decisions, which may include arrest warrants, ahead of an indictment anticipated in the coming weeks.",
+    "The long-stalled inquiry into the ammonium nitrate blast, which killed over 220 people and wounded thousands, had faced significant political resistance and legal challenges, notably from Hezbollah and its allies. Legal hurdles against Bitar's work have since been removed, enabling him to resume proceedings following changes in Lebanon's political balance."
+   ],
+   "title_fa": "قاضی لبنانی نخست‌وزیر سابق و ده‌ها تن دیگر را در پرونده انفجار بندر بیروت احضار کرد",
+   "summary_fa": "طارق بیطار، قاضی تحقیق لبنانی، ۳۰ نفر از جمله حسان دیاب نخست‌وزیر پیشین را در ارتباط با انفجار سال ۲۰۲۰ بندر بیروت احضار کرده است.",
+   "body_fa": [
+    "یک مقام قضایی تأیید کرد افراد احضارشده شامل چهره‌های سیاسی، امنیتی، قضایی و اداری هستند که پیش‌تر نیز در این پرونده بازجویی شده بودند. این قاضی پایان هفته جاری را به عنوان مهلت حضور این افراد برای ابلاغ تصمیمات آتی خود—از جمله صدور احکام بازداشت احتمالی—پیش از ارائه کیفرخواست مورد انتظار در هفته‌های آینده تعیین کرده است.",
+    "تحقیقات این پرونده انفجار نیترات آمونیوم که بیش از ۲۲۰ کشته و هزاران زخمی بر جای گذاشت، مدت‌ها به دلیل موانع سیاسی و دعاوی حقوقی، به ویژه از سوی حزب‌الله و متحدانش، متوقف مانده بود. این موانع قانونی در پی تغییر موازنه قوا در لبنان برطرف شد و امکان ادامه پیگیری‌های بیطار را فراهم کرد."
+   ],
+   "title_ar": "قاضٍ لبناني يستدعي رئيساً سابقاً للحكومة وعشرات آخرين في قضية انفجار مرفأ بيروت",
+   "summary_ar": "استدعى قاضي التحقيق اللبناني طارق بيطار 30 شخصاً، من بينهم رئيس الوزراء الأسبق حسان دياب، في إطار التحقيق في انفجار مرفأ بيروت عام 2020.",
+   "body_ar": [
+    "وأكد مسؤول قضائي أن المستدعين يشملون شخصيات سياسية وأمنية وقضائية وإدارية سبق استجوابها في سياق التحقيق. وحدد القاضي نهاية هذا الأسبوع موعداً لمثولهم لإبلاغهم بالقرارات المزمع اتخاذها بحقهم، والتي قد تشمل مذكرات توقيف، تمهيداً لصدور قراره الاتهامي المرتقب خلال الأسابيع المقبلة.",
+    "وكان التحقيق في انفجار نترات الأمونيوم، الذي أودى بحياة أكثر من 220 شخصاً وأصاب الآلاف، قد تعطل لفترة طويلة جراء نزاعات سياسية وقانونية قادتها حملات من حزب الله وحلفائه، قبل أن تُرفع لاحقاً عوائق قانونية عديدة كانت تعترض عمل بيطار، ما أتاح له استئناف إجراءاته بعد تغير موازين القوى في البلاد."
+   ]
+  },
+  {
+   "id": "2f8f3c78c450",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+   "date": "2026-12-14T11:48:32Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "title_en": "Hospital struck in Taiz as fighting intensifies across Yemen",
+   "summary_en": "A hospital was struck and five civilians were killed in Taiz as fighting escalated between Houthi forces and the Saudi-backed Yemeni government. Authorities reported that mortar shells hit the prosthetic limbs centre at al-Thawra General Hospital.",
+   "body_en": [
+    "Hospital officials in the besieged city of Taiz reported that two mortar shells fired from Houthi positions struck the prosthetic limbs and physiotherapy department at al-Thawra General Hospital, causing extensive damage. Local authorities stated that shelling and sniper fire also killed five civilians and injured 19 others across the city.",
+    "The internationally recognised Yemeni government condemned the strike as a war crime, while the hospital's administration held the Houthis responsible for disrupting care for hundreds of amputees. The assault came amid wider clashes across the country and increased Houthi attacks against Saudi Arabia, prompting U.S. President Donald Trump to warn that Washington might take action."
+   ],
+   "title_fa": "اصابت حمله به بیمارستانی در تعز همزمان با تشدید درگیری‌ها در سراسر یمن",
+   "summary_fa": "همزمان با تشدید درگیری‌ها میان نیروهای حوثی‌ها و دولت یمنِ تحت حمایت عربستان، پنج غیرنظامی کشته شدند و بیمارستانی در تعز هدف قرار گرفت. مقامات گزارش دادند که گلوله‌های خمپاره به مرکز پروتز و فیزیوتراپی بیمارستان دولتی الثوره اصابت کرده است.",
+   "body_fa": [
+    "مسئولان بیمارستان در شهر محاصره‌شده تعز اعلام کردند که دو گلوله خمپاره شلیک‌شده از مواضع حوثی‌ها به بخش پروتز و فیزیوتراپی بیمارستان دولتی الثوره اصابت کرد و خسارات گسترده‌ای بر جای گذاشت. مقامات محلی همچنین گفتند گلوله‌باران و تیراندازی تک‌تیراندازان به کشته شدن پنج غیرنظامی و زخمی شدن ۱۹ تن دیگر انجامید.",
+    "دولت یمن این حمله را جنایت جنگی خواند و ریاست بیمارستان نیز حوثی‌ها را مسئول پیامدهای اختلال در درمان صدها فرد قطع‌عضو دانست. این رویداد در بحبوحه درگیری‌های گسترده‌تر در کشور و افزایش حملات حوثی‌ها به عربستان رخ داد که با هشدار دونالد ترامپ، رئیس‌جمهور آمریکا، درباره احتمال اقدام واشینگتن همراه شد."
+   ],
+   "title_ar": "قصف مستشفى في تعز مع اشتداد القتال في مختلف أنحاء اليمن",
+   "summary_ar": "تعرض مستشفى للقصف وقُتل خمسة مدنيين في مدينة تعز مع تصاعد وتيرة القتال بين الحوثيين والقوات الحكومية اليمنية المدعومة من السعودية. وأفادت السلطات بإصابة مركز الأطراف الصناعية في مستشفى الثورة العام بقذائف هاون.",
+   "body_ar": [
+    "أفاد مسؤولون في مستشفى الثورة العام بمدينة تعز المحاصرة بأن قذيفتي هاون أُطلقتا من مواقع الحوثيين استهدفتا مركز الأطراف الصناعية والعلاج الطبيعي، ما أسفر عن أضرار مادية واسعة. وأوضحت السلطات المحلية أن القصف ونيران القناصة أوديا بحياة خمسة مدنيين وأصابا 19 آخرين في أرجاء المدينة.",
+    "ونددت الحكومة اليمنية المعترف بها دولياً بالقصف ووصفته بأنه جريمة حرب، وحملت إدارة المركز الحوثيين مسؤولية تعطل خدمات مئات مبتوري الأطراف. وجاء الهجوم وسط تصعيد عسكري أوسع في اليمن وزيادة هجمات الحوثيين على السعودية، ما دفع الرئيس الأمريكي دونالد ترامب للتحذير من أن واشنطن قد تضطر للتحرك."
+   ]
+  },
+  {
+   "id": "e88c7415766c",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6vg2580v83jo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-14T06:27:48Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "TUR"
+   ],
+   "score": 7,
+   "title": "اختلاف بغداد و اربیل بر سر نفت و مرزها؛ ایران، آمریکا و ترکیه چه نقشی دارند؟",
+   "title_en": "Dispute between Baghdad and Erbil over oil and borders; what role do Iran, the US, and Turkey play?",
+   "summary_en": "The Iraqi federal government and the Kurdistan Regional Government remain in a dispute over federal efforts to expand control over northern oilfields and border crossings.",
+   "body_en": [
+    "Iraqi Prime Minister Ali Zaidi announced measures in late November to assert control over regional oilfields, petroleum exports, and unofficial border passages, accusing the regional government of enabling oil smuggling. While bilateral talks in Baghdad resolved three out of four contentious matters, disagreement persists over constitutional interpretations and border control, where federal forces have already shut two transit points.",
+    "The standoff carries wider regional implications, engaging competing American and Iranian interests as well as Turkish concerns over cross-border oil flow. The United States has endorsed Zaidi's centralization efforts, while officials and diplomats from both Turkey and Iran have visited Baghdad and Erbil to advocate for a peaceful resolution under the Iraqi constitution."
+   ],
+   "title_fa": "اختلاف بغداد و اربیل بر سر نفت و مرزها؛ ایران، آمریکا و ترکیه چه نقشی دارند؟",
+   "summary_fa": "دولت مرکزی عراق و دولت اقلیم کردستان بر سر تلاش‌های بغداد برای افزایش کنترل دولت فدرال بر میدان‌های نفتی و گذرگاه‌های مرزی شمال کشور با یکدیگر اختلاف دارند.",
+   "body_fa": [
+    "علی زیدی، نخست‌وزیر عراق، در اواخر نوامبر اقداماتی را برای کنترل میدان‌های نفتی، صادرات و بستن گذرگاه‌های غیررسمی اعلام کرد و اقلیم کردستان را به قاچاق نفت متهم ساخت. هرچند دو طرف در مذاکرات بغداد سه مورد از چهار اختلاف اصلی را حل کردند، اما اختلافات بر سر مرزها و تفسیر قانون اساسی ادامه دارد و نیروهای فدرال دو گذرگاه غیررسمی را بسته‌اند.",
+    "این تنش‌ها ابعاد منطقه‌ای گسترده‌تری یافته و با منافع متضاد آمریکا و ایران و همچنین نگرانی‌های ترکیه در خصوص مسیرهای صادرات نفت گره خورده است. واشنگتن از اقدامات زیدی برای اعمال حاکمیت حمایت کرده، در حالی که مقامات و دیپلمات‌های ایران و ترکیه با سفر به بغداد و اربیل بر حل مسالمت‌آمیز اختلافات در چارچوب قانون اساسی عراق تأکید کرده‌اند."
+   ],
+   "title_ar": "الخلاف بين بغداد وأربيل حول النفط والحدود؛ ما هو دور إيران والولايات المتحدة وتركيا؟",
+   "summary_ar": "تخوض الحكومة الاتحادية العراقية وحكومة إقليم كردستان خلافاً حول مساعي بغداد لتعزيز سيطرة الحكومة الاتحادية على حقول النفط والمعابر الحدودية شمالي البلاد.",
+   "body_ar": [
+    "أعلن رئيس الوزراء العراقي علي الزيدي في أواخر نوفمبر عن تدابير لفرض سيطرة الحكومة الاتحادية على حقول النفط والصادرات وإغلاق المعابر غير الرسمية، متهماً حكومة الإقليم بالتورط في تهريب النفط. ورغم أن المحادثات الثنائية في بغداد حسمت ثلاثة من أصل أربعة ملفات عالقة، لا يزال الخلاف قائماً بشأن إدارة الحدود وتفسير الدستور، حيث أغلقت القوات الاتحادية معبرين غير رسميين.",
+    "وتحمل هذه التوترات أبعاداً إقليمية ترتبط بالتنافس بين واشنطن وطهران ومخاوف تركيا بشأن تدفقات النفط عبر أراضيها. وقد أيدت الولايات المتحدة جهود الزيدي لبسط سلطة الدولة، في حين زار مسؤولون ودبلوماسيون من تركيا وإيران كلاً من بغداد وأربيل للدعوة إلى تسوية الخلافات سلمياً ووفق أحكام الدستور العراقي."
+   ]
+  },
+  {
+   "id": "8e0fc95f56bd",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/gadi-eisenkotisraelprime-minister-whoare-ministers-in-new-government/article71803014.ece",
+   "date": "2026-12-14T04:09:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+   "title_en": "Who are the ministers in Gadi Eisenkot’s new Israel government?",
+   "summary_en": "Gadi Eisenkot has been sworn in as Israel's prime minister after the Knesset narrowly approved his diverse coalition government, replacing long-serving leader Benjamin Netanyahu.",
+   "body_en": [
+    "Eisenkot formed a 23-member cabinet—which includes a record 10 women—drawing support from a coalition spanning left to right, along with backing from lawmakers of United Torah Judaism and the Arab-dominated Ra'am party. Under the agreements, Eisenkot also serves as Minister of the Interior and Minister of Religious Services, while Yoram Cohen of Yashar was appointed Deputy Prime Minister.",
+    "The new cabinet features Avigdor Liberman as Defence Minister and designated acting Prime Minister, alongside Yair Lapid as Foreign Minister and Yair Golan in charge of internal security. Avisar Ben Horin takes the helm as Israel's first female finance minister, joining other appointed ministers including Oded Forer for Justice and Adi Altschuler for Education."
+   ],
+   "title_fa": "وزیران دولت جدید گادی آیزنکوت در اسرائیل چه کسانی هستند؟",
+   "summary_fa": "گادی آیزنکوت پس از رأی اعتماد شکننده کنست به دولت ائتلافی متنوع او، به عنوان نخست‌وزیر جدید اسرائیل سوگند یاد کرد و جانشین بنیامین نتانیاهو شد.",
+   "body_fa": [
+    "آیزنکوت کابینه‌ای متشکل از ۲۳ وزیر تشکیل داده است که با حضور ۱۰ زن رکوردی تازه به جا گذاشته و از احزاب چپ، راست و همچنین نمایندگانی از یهودیت توراتی متحد و حزب عمدتاً عربی رعد تشکیل شده است. بر اساس توافقات ائتلاف، آیزنکوت هم‌زمان وزارتخانه‌های کشور و خدمات دینی را بر عهده خواهد داشت و یورام کوهن از حزب یاشار به عنوان معاون نخست‌وزیر منصوب شده است.",
+    "در این کابینه، آویگدور لیبرمن به عنوان وزیر دفاع و سرپرست موقت نخست‌وزیری، یائیر لاپید به عنوان وزیر امور خارجه و یائیر گولان در مقام مسئول امنیت داخلی معرفی شده‌اند. همچنین آویسار بن هورین به عنوان نخستین وزیر زن دارایی فعالیت خواهد کرد و اودد فورر وزارت دادگستری و عدی آلتشولر وزارت آموزش را بر عهده گرفته‌اند."
+   ],
+   "title_ar": "من هم الوزراء في حكومة غادي آيزنكوت الجديدة في إسرائيل؟",
+   "summary_ar": "أدى غادي آيزنكوت اليمين الدستورية رئيساً لوزراء إسرائيل بعد نيل حكومته الائتلافية المتنوعة ثقة الكنيست بفارق ضئيل، خلفاً لرئيس الوزراء الأطول بقاءً في المنصب بنيامين نتنياهو.",
+   "body_ar": [
+    "شكل آيزنكوت حكومة تضم 23 وزيراً، من بينهم 10 نساء في سابقة تاريخية، بدعم من ائتلاف يضم أطيافاً من اليسار إلى اليمين بالإضافة إلى نواب من يهدوت هتوراه وحزب القائمة الموحدة (رعام). وبموجب الاتفاقات الائتلافية، يتولى آيزنكوت أيضاً حقيبتي الداخلية والخدمات الدينية، في حين عُين يورام كوهين من حزب يشار نائباً لرئيس الوزراء.",
+    "ويضم التشكيل الحكومي أفيغدور ليبرمان وزيراً للدفاع وقائماً بأعمال رئيس الوزراء، إلى جانب يائير لابيد وزيراً للخارجية ويائير غولان مسؤولاً عن الأمن الداخلي. كما أصبحت أفيسار بن هورين أول امرأة تتولى وزارة المالية، بينما عُين عوديد فورير وزيراً للعدل وعدي ألتشولر وزيرة للتعليم."
+   ]
+  },
   {
    "id": "252707e76a05",
    "lang": "en",
