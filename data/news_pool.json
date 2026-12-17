@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:56:33Z",
+ "updated": "2026-12-17T10:04:32Z",
  "items": [
   {
    "id": "286a0c28ab56",
@@ -1798,6 +1798,536 @@
    "desc": "قال مصدر بوزارة الطاقة السعودية إن الهجوم تسبب في انقطاع التيار الكهربائي عن عدد محدود من المشتركين بالمنطقة.",
    "score": 7,
    "dup_of": "c7567ca66756"
+  },
+  {
+   "id": "a601ed24888b",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T06:22:05Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "score": 8,
+   "dup_of": "2e02bb2d86af"
+  },
+  {
+   "id": "769fcad1af30",
+   "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T01:42:43Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+   "score": 2
+  },
+  {
+   "id": "012603606eed",
+   "title": "Israel’s new cabinet promises change. What have members said on Palestine?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+   "date": "2026-12-17T09:07:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
+   "score": 6,
+   "dup_of": "4d2ff53b6117"
+  },
+  {
+   "id": "b08b03fb37bb",
+   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+   "date": "2026-12-17T08:35:06Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "fea521a5f72e",
+   "title": "US House rejects $1.15 trillion defence bill for third time",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+   "date": "2026-12-17T08:28:33Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
+   "score": 4
+  },
+  {
+   "id": "36450e47b58c",
+   "title": "Lebanon: Restoring sovereignty and securing justice",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+   "date": "2026-12-17T08:09:15Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "A UN report on Israeli violations must pave the way for accountability and the safe return of displaced Lebanese.",
+   "score": 4
+  },
+  {
+   "id": "8893c90bdbde",
+   "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+   "date": "2026-12-17T07:49:26Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
+   "score": 6,
+   "dup_of": "966dd880a3e3"
+  },
+  {
+   "id": "59e18d853663",
+   "title": "Death toll rises to 33 in India coal mine explosion",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+   "date": "2026-12-17T07:29:23Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+   "score": 3
+  },
+  {
+   "id": "cb1ce8fc09b1",
+   "title": "Why are the Houthis targeting Yemen’s coastguard?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "date": "2026-12-17T05:40:54Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
+   "score": 6
+  },
+  {
+   "id": "6580e2b8d40c",
+   "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+   "date": "2026-12-17T05:31:23Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow.",
+   "score": 7,
+   "dup_of": "4f7505bf7711"
+  },
+  {
+   "id": "6441d155ca2d",
+   "title": "Arabs bear the brunt of anti-govt protests in Israel",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+   "date": "2026-12-17T04:17:18Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+   "score": 6,
+   "dup_of": "f48f8a6d72f9"
+  },
+  {
+   "id": "bdf2cf67b740",
+   "title": "PSG beat Sundowns to retain Intercontinental Cup title",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
+   "date": "2026-12-17T03:48:46Z",
+   "countries": [
+    "QAT"
+   ],
+   "desc": "Paris Saint Germain have defended their Fifa Intercontinental Cup title after beating Sundowns in Doha.",
+   "score": 1
+  },
+  {
+   "id": "ef6cb7046baf",
+   "title": "FCC suspends ECP schedule for local govt polls in 21 districts of Punjab",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-local-govt-polls-in-21-districts-of-punjab",
+   "date": "2026-12-17T08:21:08Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Federal Constitutional Court (FCC) on Thursday suspended the Election Commission of Pakistan’s (ECP) schedule for holding local government (LG) elections in 21 districts of Punjab on Feb 7, 2027. A two-member bench, headed by Chief Justice Aminuddin Khan and including Justice Aamer Farooq, took up a challenge instituted earlier this week by a private citizen from Bhakkar, Zubair Nawaz Khan, questioning the validity of the Dec 2 notification under which ECP had issued the election schedule for local bodies. Following the hearing, a two-page FCC order said the Dec 2 ECP notificati",
+   "score": 4
+  },
+  {
+   "id": "baa87c63955a",
+   "title": "Pakistan stands ready to provide further assistance, PM tells Maldives president in wake of Cyclone Kaani",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051854/pakistan-stands-ready-to-provide-further-assistance-pm-tells-maldives-president-in-wake-of-cyclone-kaani",
+   "date": "2026-12-17T07:23:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif held a telephone conversation with Maldives President Dr Mohamed Muizzu and expressed his heartfelt sympathies over the devastation caused by Cyclone Kaani. The Maldives was hit by a cyclone for the first time in 150 years last week, with the storm bringing torrential rain and strong winds to the Indian Ocean archipelago. The country declared a national state of disaster, while thousands of residents were evacuated from their homes ahead of the cyclone. According to a statement issued by the Prime Minister’s Office (PMO) on Thursday, Shehbaz expressed Pakistan’s c",
+   "score": 3
+  },
+  {
+   "id": "604aa15c4248",
+   "title": "Airspace ban on Indian aircraft extended till Jan 24",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051862/airspace-ban-on-indian-aircraft-extended-till-jan-24",
+   "date": "2026-12-17T09:43:12Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA). The previous extension of the ban was set to expire on Dec 24. “Pakistan airspace not available for Indian registered aircraft and aircraft operated/owned or leased by Indian airlines/operators, including military flights,” the Notam said. According to the notice, the ban will remain in place until 04:59am PKT on Jan 24 (23:59 UTC on Jan 23). The country’s airspace is divided into two flight information regions (FIRs) — Karachi and Lah",
+   "score": 5
+  },
+  {
+   "id": "49e9e2a8cb15",
+   "title": "US police arrest two Indian nationals over theft, recover more than $200m in stolen Nvidia chips",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051855/us-police-arrest-two-indian-nationals-over-theft-recover-more-than-200m-in-stolen-nvidia-chips",
+   "date": "2026-12-17T07:54:11Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Police near Los Angeles have arrested two Indian nationals and recovered more than $200 million worth of stolen Nvidia microchips after intercepting a stolen truck trailer and locating a second one, Fox News reported. Police officers in Ontario, east of Los Angeles, stopped the tractor-trailer on a freeway on December 9 after responding to a report of a theft, Fontana police said in a statement on Tuesday. Officers arrested the driver Amrinder Singh, 25, and recovered the truck, trailer and cargo. Investigators subsequently identified two vehicles suspected of following the stolen truck and lo",
+   "score": 2
+  },
+  {
+   "id": "ac402ea3bf4a",
+   "title": "UAE introduces 10-day matrimonial leave for federal govt employees",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051857/uae-introduces-10-day-matrimonial-leave-for-federal-govt-employees",
+   "date": "2026-12-17T09:34:03Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "The United Arab Emirates has introduced 10 days of matrimonial leave and extended maternity benefits for its federal government employees, it emerged on Thursday. UAE-based media outlets reported on Wednesday that Vice President and Prime Minister Sheikh Mohammed bin Rashid Al Maktoum had approved changes to the federal government human resources legislation to support families and promote work-life balance. Following the amendments, mothers working for the federal government can now take two paid hours of leave a day to look after their child until the child reaches the age of one, instead of",
+   "score": 2
+  },
+  {
+   "id": "754ba3b86da6",
+   "title": "India coal mine blast toll rises to 33, dozens trapped",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051860/india-coal-mine-blast-toll-rises-to-33-dozens-trapped",
+   "date": "2026-12-17T08:36:26Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The death ​toll from an explosion at an Indian coal mine that trapped about 60 miners underground had risen to ‌33 on Thursday, officials said. Rescuers have located 15 more bodies, adding to the 17 recovered late on Tuesday and on Wednesday, officials at the scene said. One person was killed in Sunday’s explosion. Carbon monoxide levels in several sections of the mine have crossed 40 times the permissible limit, experts ​said, with rescuers and officials privately telling Reuters that the chances of finding any survivors were low. VIDEO | West Bengal: Relief and rescue work continue at Asanso",
+   "score": 3,
+   "dup_of": "59e18d853663"
+  },
+  {
+   "id": "d6e33529d38b",
+   "title": "Nepal demands probe into Israeli strike that killed 4 of its UN peacekeepers in Syria",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
+   "date": "2026-12-17T08:51:40Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Nepal called for an investigation into the deaths of four of its nationals serving as UN peacekeepers in southern Syria who were killed when a shell fired by the Israeli military struck a United Nations facility on Wednesday. The peacekeepers were part of the UN Disengagement Observer Force, which is deployed in the buffer zone in the Israeli-occupied Golan Heights, UN peacekeeping chief Jean-Pierre Lacroix said. Nepal is the largest contributor among 13 countries providing troops to the force. “Such attacks are utterly unacceptable and constitute a grave violation of international law and the",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "3f0fce7c0c87",
+   "title": "Car loans rise to Rs417bn",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051817/car-loans-rise-to-rs417bn",
+   "date": "2026-12-17T01:56:53Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Out­stan­ding car loans rose marginally for the 24th consecutive month to Rs417.26 billion at the end of November from Rs416.5bn in October, data released by the State Bank of Pakistan (SBP) showed. One reason for the meagre rise in November financing compared to previous months was uncertainty over the implementation of the Auto Policy 2026-31. Non-implementation of the auto policy has dampened buyers’ sentiment, as they hold off on fresh purchases in anticipation of a price fall from proposed duty and tax cuts. Sales of cars, vans, and pickups clocked in at 13,973 units in November,",
+   "score": 2
+  },
+  {
+   "id": "d35e9f8ca632",
+   "title": "R4+E4 moot to renew push for US-Iran peace process revival",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051811/r4e4-moot-to-renew-push-for-us-iran-peace-process-revival",
+   "date": "2026-12-17T02:31:12Z",
+   "countries": [
+    "EGY",
+    "IRN",
+    "PAK",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "ISLAMABAD: The quadrilateral grouping of Pakistan, Turkiye, Egypt and Saudi Arabia will meet as a group as well as with its four European partners over the next two days to explore ways for breaking the impasse in the US-Iran process, besides discussing the broader security situation in the Middle East. Deputy Prime Minister and Foreign Minister Ish­aq Dar departed Islamabad for Berlin on Wednesday to participate in the R4 and R4+E4 ministerial meetings, the Foreign Office said. First there will be a ministerial coordination meeting of the R4, comprising Pakistan, Saudi Arabia, Turkiye and Egy",
+   "score": 8
+  },
+  {
+   "id": "c1885d79e4b8",
+   "title": "IMF says no talks with govt on new provinces",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+   "date": "2026-12-17T02:42:48Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Fund’s mission chief says Pakistan’s automobile policy under discussion to avoid costly fiscal incentives • Tax reforms, energy subsidies and private-sector growth remain key priorities • IMF warns growth outlook remains weak despite programme progress • SBP receives $1.2bn tranche, taking reserves to $23bn ISLAMABAD/KARACHI: The International Monetary Fund (IMF) has said it has not received any plan from Pakistan regarding the much-discussed creation of new provinces and has, therefore, held no discussions with the authorities on the subject under the ongoing fund programme, which requires ",
+   "score": 4
+  },
+  {
+   "id": "4fe0b933b7ba",
+   "title": "Punjab CM Maryam inaugurates Pera body cam project",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051809/punjab-cm-maryam-inaugurates-pera-body-cam-project",
+   "date": "2026-12-17T02:56:09Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Punjab Chi­ef Minister Maryam Naw­az on Wednesday inaugurated the body camera project at the Punjab Enf­orcement and Regulatory Authority (Pera) and announced the launch of digital monitoring of field force vehicles and enforcement squads. She also announced the establishment of a new Pera Training Academy at Manawan, Lahore, and the introduction of a promotion structure for officers. Body cameras are wearable devices that record audio and video of official actions for use as evidence. In the first phase, 2,500 cameras will be acquired. Chief Minister Maryam Nawaz Sharif Attends PERA G",
+   "score": 2
+  },
+  {
+   "id": "a20418c8651e",
+   "title": "Climate change exposing Pakistan to serious water shortages, flood risks",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051720/climate-change-exposing-pakistan-to-serious-water-shortages-flood-risks",
+   "date": "2026-12-17T02:13:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Climate change is altering the seasonal flow patterns of the River Indus, potentially exposing Pakistan to serious water shortages and increased flood risks in the coming decades, according to a new scientific report presented at the United Nations Water Conference. The assessment, led by the International Centre for Integrated Mountain Development (ICIMOD), was prepared by more than 60 experts from Pakistan, India, China and Afghanistan. According to the report, a shift from snowfall to rainfall in the upper Indus Basin is expected to advance the peak river flows from August to July. ",
+   "score": 4
+  },
+  {
+   "id": "9e179fe81534",
+   "title": "Security concerns no ground to deny treatment to ailing prisoner, SHC rules",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051745/security-concerns-no-ground-to-deny-treatment-to-ailing-prisoner-shc-rules",
+   "date": "2026-12-17T02:02:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: The Sindh High Court has observed that security concerns cannot be made a ground for denying or delaying the requisite medical treatment to an ailing prisoner, as access to healthcare is an integral part of the fundamental right to life and dignity. A two-judge constitutional bench of the SHC headed by Justice Muhammad Saleem Jessar directed the jail authorities to provide medical treatment, necessary diagnostic investigations and regular consultations to an undertrial prisoner (UTP), who was arrested in a blasphemy case. It also said that whenever he needed to be taken to a hospital ",
+   "score": 3
+  },
+  {
+   "id": "c818cf1a8c2f",
+   "title": "Water treaties under siege",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051766/water-treaties-under-siege",
+   "date": "2026-12-17T04:08:39Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ON Dec 12, the Ganges Water Sharing Treaty lapsed at the end of its 30-year term. It was renewable only by mutual consent. On Jan 1, the lean season begins at Farakka, and for the first time since 1996 there will be no agreed formula for dividing what flows past the barrage. Islamabad may be tempted to treat Farakka as a distant problem, since Pakistan has no standing there and enough trouble on the Indus. But that reading, however understandable, is wrong. In April 2025, India placed the Indus Waters Treaty in abeyance, a status the treaty does not provide for. Twenty months later, the Ganges",
+   "score": 4
+  },
+  {
+   "id": "81477971d587",
+   "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051844/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026",
+   "date": "2026-12-17T06:45:06Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "It was the year we lost Dolly Parton and Michael Caine, Catherine O’Hara and David Hockney. From supreme leaders and feminist pioneers to designers, philosophers, economists and Holocaust survivors, here are some of the most notable deaths so far of 2026. January January 3: Eva Schloss, step-sister of Anne Frank and Auschwitz survivor, spent decades educating about the Holocaust. Aged 96. January 7: Renee Good, mother of three, shot and killed by a US immigration agent in Minneapolis while behind the wheel of her car. Aged 37. January 13: Claudette Colvin, civil rights pioneer, forerunner to R",
+   "score": 3
+  },
+  {
+   "id": "81c51299a14a",
+   "title": "Certification being made easy to boost exports: PM Shehbaz",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
+   "date": "2026-12-17T02:50:02Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Prime Minister Shehbaz Sharif on Wednesday said the government was working to simplify certification procedures to facilitate access for Pakistani products to international markets and address difficulties faced by exporters. He directed the relevant government departments to remove obstacles faced by exporters and the business community, stressing the need to promote a conducive business environment for expediting economic growth. The prime minister made these remarks during a meeting with a delegation of business representatives, where discussions focused on increasing exports, pr",
+   "score": 3
+  },
+  {
+   "id": "59281f6840b6",
+   "title": "Jansen, Marsh pullouts suggest IPL’s attraction may be waning",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051780/jansen-marsh-pullouts-suggest-ipls-attraction-may-be-waning",
+   "date": "2026-12-17T05:16:29Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "NEW DELHI: Cricket’s best players once made the Indian Premier League (IPL) the centre of their annual calendar. Now some of them are questioning the tournament’s allure. The world’s richest Twenty20 league, with a brand value estimated at $11.5 billion by one consultancy, has been the automatic choice for elite players since its inaugural season in 2008. Two withdrawals in as many weeks, however, have raised issues ahead of the 10-team league’s 20th edition next year. Punjab Kings all-rounder Marco Jansen was the first to withdraw. The South African said he was prepared to forgo his $830,000 ",
+   "score": 1
+  },
+  {
+   "id": "47b68f317235",
+   "title": "Ex-LHC judge Raheel Kamran urges JCP to introduce recusal rules",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051773/ex-lhc-judge-raheel-kamran-urges-jcp-to-introduce-recusal-rules",
+   "date": "2026-12-17T03:09:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: A former Lahore High Court judge has suggested, in a representation to the Judicial Commission of Pakistan (JCP) — a constitutional body that appoints judges to the superior judiciary — amending the commission’s rules to require its members to disclose any conflict of interest before each meeting. Advocate Raheel Kamran Sheikh, who recently resigned from the LHC for personal reasons, has suggested that the JCP frame rules under clauses (4) and (20) of Article 175-A of the Constitution, which empower the commission to make rules regulating its procedure, including criteria for assess",
+   "score": 3
+  },
+  {
+   "id": "7dcb3c1aaf53",
+   "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+   "date": "2026-12-17T09:26:51Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Prolonged Russian blockades and port disruptions in the Black Sea have stalled key Ukrainian grain exports, adding pressure to global food prices and vulnerable importing nations, especially in several African and Asian countries",
+   "score": 6
+  },
+  {
+   "id": "0455f69eec58",
+   "title": "Indian-origin man kills wife and daughter before shooting self in California home: reports",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/indian-origin-man-kills-wife-and-daughter-before-shooting-self-in-california-home-reports/article71826071.ece",
+   "date": "2026-12-17T07:30:03Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The deaths put a spotlight on the family’s finances, with property records showing the family’s home had entered pre-foreclosure in October, the New York Post reported",
+   "score": 1
+  },
+  {
+   "id": "f2b9704875b5",
+   "title": "Indian national arrested in U.S. on charges of ‘human smuggling’",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/indian-national-arrested-in-us-on-charges-of-human-smuggling/article71825753.ece",
+   "date": "2026-12-17T05:24:54Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The accused coordinated border crossings with co-conspirators through encrypted messages",
+   "score": 2
+  },
+  {
+   "id": "c3f65f44c0e6",
+   "title": "Two Houthi missiles targeting kingdom shot down, says Saudi coalition",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/two-houthi-missiles-targeting-kingdom-shot-down-says-saudi-coalition/article71825617.ece",
+   "date": "2026-12-17T04:21:46Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The coalition, which supports Yemen’s internationally recognised government, has been exchanging fire with the Houthis since a four-year truce collapsed earlier this year",
+   "score": 8
+  },
+  {
+   "id": "75122668a903",
+   "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+   "date": "2026-12-17T02:27:17Z",
+   "countries": [
+    "IND",
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "0ef1416358ed",
+   "title": "From Operation Blue Star to CEPA: The changing course of India-Canada ties",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-canada-relationship-timeline-history/article71817762.ece",
+   "date": "2026-12-16T06:30:31Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "From the fallout of Operation Blue Star in 1984 to a renewed strategic partnership, here are the key milestones in India-Canada relations.",
+   "score": 4
+  },
+  {
+   "id": "dd94271a7b1a",
+   "title": "بحران انرژی در ایران، مخالفت برخی نظامیان آمریکایی با جنگ و اخراج مهاجران ایرانی",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6kg77ewv2mno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T09:13:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "چگونه کشوری با یکی از بزرگ‌ترین ذخایر گاز طبیعی جهان، در آستانه زمستان برای تامین انرژی شهروندان و صنایع خود با بحران روبه‌رو شده است؟ روزنامه نیویورک تایمز در گزارشی به بررسی بحران انرژی ایران پرداخته که هم از پیامدهای جنگ است و هم ریشه در سیاست‌گذاری‌های داخلی دارد.",
+   "score": 6,
+   "skip": true
+  },
+  {
+   "id": "e636a2724672",
+   "title": "قمار تهران و واشنگتن بر سر زمان؛ کدام طرف زودتر عقب‌نشینی می‌کند؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ck0jx0nqlpzzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T05:13:07Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "کمتر از شش ماه پیش، هنگامی که معاون رئیس‌جمهور آمریکا و رئیس مجلس ایران برای مذاکره به سوئیس رفتند، از احتمال دستیابی به توافقی صحبت می‌شد که به چند دهه اختلاف بر سر برنامه هسته‌ای ایران پایان دهد و زمینه‌ساز رفع بخش عمده تحریم‌های اقتصادی این کشور شود.",
+   "score": 7
+  },
+  {
+   "id": "a11cc82895e0",
+   "title": "ما دور قوات اليونيفيل في جنوب لبنان؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c4g94qvp95lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T07:58:51Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "المراقبة، الردع، الدعم هي المهام الرئيسية الثلاث لقوات يونيفيل الأممية التي تواصل انتشارها لنحو نصف قرن جنوبي لبنان",
+   "score": 4
   }
  ]
 }
