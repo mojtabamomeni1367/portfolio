@@ -1,7 +1,337 @@
 {
  "month": "2026-12",
- "count": 14,
+ "count": 25,
  "items": [
+  {
+   "id": "b38e9e16f5c3",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+   "date": "2026-12-02T16:56:00Z",
+   "countries": [
+    "ARE"
+   ],
+   "score": 7,
+   "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+   "title_en": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
+   "summary_en": "The United Arab Emirates has withdrawn from the Quad diplomatic grouping on Sudan, a move aimed at proving its commitment to a ceasefire and civilian transition while attempting to ease UK opposition to Lana Nusseibeh's campaign for UN secretary general.",
+   "body_en": [
+    "The UAE foreign ministry stated on Wednesday that its decision to leave the Quad—which includes Egypt, the US, and Saudi Arabia—was prompted by differences over the transfer of power to a civilian government, adding that its future role in Sudan would be strictly humanitarian. The Sudanese Armed Forces had previously refused to engage with Quad initiatives due to Abu Dhabi's involvement and allegations that the UAE armed the Rapid Support Forces (RSF), a charge the UAE denies.",
+    "Observers and diplomats suggest the withdrawal is tied to Lana Nusseibeh's campaign to succeed António Guterres as UN secretary general. The UK remains the sole permanent UN Security Council member exercising a veto against her candidacy, largely due to concerns over the UAE's role in the Sudan conflict."
+   ],
+   "title_fa": "خروج امارات از ائتلاف سودان به امید لغو وتوی بریتانیا درباره نامزد دبیرکلی سازمان ملل",
+   "summary_fa": "امارات متحده عربی از گروه دیپلماتیک «چهارجانبه» درباره سودان خارج شد؛ اقدامی که هدف آن نشان دادن تعهد به آتش‌بس و انتقال قدرت به غیرنظامیان و همچنین تلاش برای کاهش مخالفت بریتانیا با نامزدی لانا نسیبه برای دبیرکلی سازمان ملل عنوان شده است.",
+   "body_fa": [
+    "وزارت امور خارجه امارات روز چهارشنبه اعلام کرد تصمیم این کشور برای خروج از ائتلاف چهارجانبه — شامل مصر، آمریکا و عربستان سعودی — به دلیل اختلافات در مورد انتقال قدرت به یک حکومت غیرنظامی بوده و نقش آتی آن در سودان صرفاً بشردوستانه خواهد بود. پیش از این، نیروهای مسلح سودان به دلیل حضور ابوظبی و اتهام تجهیز نیروهای پشتیبانی سریع (RSF) توسط امارات، از تعامل با طرح‌های این گروه خودداری کرده بودند؛ اتهامی که امارات آن را تکذیب می‌کند.",
+    "تحلیلگران و دیپلمات‌ها بر این باورند که این خروج با تلاش‌های لانا نسیبه برای جانشینی آنتونیو گوترش در سمت دبیرکلی سازمان ملل مرتبط است. بریتانیا همچنان تنها عضو دائم شورای امنیت است که نامزدی نسیبه را وتو می‌کند، مسئله‌ای که عمدتاً به نگرانی‌ها درباره نقش امارات در درگیری‌های سودان مربوط می‌شود."
+   ],
+   "title_ar": "الإمارات تنسحب من التحالف الخص بالسياسات في السودان أملًا في رفع المملكة المتحدة الفيتو عن مرشحتها لأمانة الأمم المتحدة",
+   "summary_ar": "أعلنت دولة الإمارات العربية المتحدة انسحابها من المجموعة الدبلوماسية \"الرباعية\" الخاصة بالسودان، في خطوة تهدف إلى إثبات التزامها بوقف إطلاق النار والتحول المدني، ومحاولة تخفيف المعارضة البريطانية لترشح لانا نسيبة لمنصب الأمين العام للأمم المتحدة.",
+   "body_ar": [
+    "أعلنت وزارة الخارجية الإماراتية يوم الأربعاء أن قرارها بالانسحاب من المجموعة الرباعية — التي تضم مصر والولايات المتحدة والسعودية — جاء بسبب خلافات حول نقل السلطة إلى حكومة مدنية، مضيفة أن دورها المستقبلي في السودان سيكون إنسانيًا محصنًا. وكانت القوات المسلحة السودانية قد رفضت سابقًا التعامل مع مبادرات الرباعية بسبب مشاركة أبوظبي واتهامات بدعمها لقوات الدعم السريع بالأسلحة، وهو ما تنفيه الإمارات.",
+    "ويرى دبلوماسيون ومراقبون أن هذا الانسحاب مرتبط بالحملة التي تخوضها لانا نسيبة لخلافة أنطونيو غوتيريش في منصب الأمين العام للأمم المتحدة. وتعد المملكة المتحدة العضو الدائم الوحيد في مجلس الأمن الذي يفرض فيتو على ترشحها، ويرجع ذلك بشكل أساسي إلى المخاوف المتعلقة بدور الإمارات في الصراع السوداني."
+   ]
+  },
+  {
+   "id": "daa7311741ec",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2048563/israel-dismantles-6-west-bank-settler-outposts-after-wave-of-attacks-on-churches",
+   "date": "2026-12-02T15:34:03Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israel dismantles 6 West Bank settler outposts after wave of attacks on churches",
+   "title_en": "Israel dismantles 6 West Bank settler outposts after wave of attacks on churches",
+   "summary_en": "Israeli forces dismantled six unauthorized settler outposts in the West Bank following a wave of attacks on Christian churches and a monastery that drew widespread condemnation.",
+   "body_en": [
+    "The Israeli military announced on Wednesday that its forces, along with border police, executed operations under \"Operation Milestone\" against six illegal outposts identified as hotspots for violence and extremist crimes. Officials reported arresting eight suspects and confiscating vehicles, construction materials, and energy equipment.",
+    "The operations occurred a day after attacks on two churches and a monastery at the start of the Advent season. The incidents prompted condemnation from Pope Leo, US Ambassador Mike Huckabee, and Israeli politicians across the political spectrum, including Finance Minister Bezalel Smotrich."
+   ],
+   "title_fa": "اسرائیل ۶ کانون شهرک‌سازی در کرانه باختری را پس از موجی از حملات به کلیساها برچید",
+   "summary_fa": "نیروهای اسرائیلی در پی موجی از حملات به کلیساها و یک صومعه مسیحی که محکومیت‌های گسترده‌ای را به همراه داشت، شش کانون غیرقانونی شهرک‌نشینان را در کرانه باختری برچیدند.",
+   "body_fa": [
+    "ارتش اسرائیل روز چهارشنبه اعلام کرد که نیروهایش به همراه پلیس مرزی، عملیاتی را در قالب «عملیات سنگ‌نشان» علیه شش پایگاه غیرقانونی که به عنوان کانون‌های خشونت و جرایم افراطی شناخته می‌شوند، اجرا کردند. مقامات از بازداشت هشت مظنون و ضبط وسایل نقلیه، مصالح ساختمانی و تجهیزات انرژی خبر دادند.",
+    "این عملیات یک روز پس از حمله به دو کلیسا و یک صومعه در آغاز فصل ظهور مسیحیان انجام شد. این حوادث محکومیت پاپ لئو، مایک هاکابی سفیر آمریکا و سیاستمداران اسرائیلی از طیف‌های مختلف از جمله بزالل اسموتریچ وزیر دارایی را به دنبال داشت."
+   ],
+   "title_ar": "إسرائيل تفكك 6 بؤر استيطانية في الضفة الغربية بعد موجة من الهجمات على الكنائس",
+   "summary_ar": "فككت القوات الإسرائيلية ست بؤر استيطانية غير قانونية في الضفة الغربية في أعقاب موجة هجمات استهدفت كنائس ومقبرة مسيحية وأثارت إدانة واسعة النطاق.",
+   "body_ar": [
+    "أعلن الجيش الإسرائيلي يوم الأربعاء أن قواته، بالتعاون مع شرطة الحدود، نفذت عمليات في إطار \"عملية ميلستون\" ضد ست بؤر استيطانية غير قانونية تُعد مراكز للحياد والجرائم المتطرفة. وأفادت السلطات باعتقال ثمانية مشتبه بهم ومصادرة مركبات ومعدات بناء وأجهزة طاقة.",
+    "وجاءت هذه العمليات بعد يوم واحد من هجمات استهدفت كنيستين وديرًا مع بداية موسم المجيء المسيحي. وتسببت هذه الاعتداءات في إدانات من البابا ليون، والسفير الأمريكي مايك هاكابي، وسياسيين إسرائيليين من مختلف الأطياف بمن فيهم وزير المالية بتسلئيل سموتريتش."
+   ]
+  },
+  {
+   "id": "b30e78bcaf85",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T13:50:57Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+   "title_en": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+   "summary_en": "European Union naval forces boarded the unsanctioned, flagless tanker Soufia 1 in the Arabian Sea as part of efforts to clamp down on Russia's 'shadow fleet' evading Western oil sanctions.",
+   "body_en": [
+    "Operation Atalanta forces boarded the vessel roughly 100 kilometers off the coast of Oman on Tuesday morning and confirmed it was operating without a flag. The ship's master cooperated, allowing Spanish troops aboard the uncargoed tanker, which had 24 crew members present.",
+    "Shipping data analyzed by BBC Verify indicates that the Soufia 1 has carried millions of barrels of both Iranian and Russian crude oil since 2021, primarily delivering to Chinese ports. The vessel has operated under multiple names and false flag registrations in recent years."
+   ],
+   "title_fa": "نیروی اتحادیه اروپا وارد یک کشتی مشکوک به عضویت در «ناوگان سایه» روسیه در دریای عرب شد",
+   "summary_fa": "نیروهای دریایی اتحادیه اروپا نفتکش بدون پرچم و تحریم‌شده «سوفیا ۱» را در دریای عرب توقیف و بازرسی کردند؛ اقدامی که در راستای تشدید فشارها بر «ناوگان سایه» روسیه برای دور زدن تحریم‌های نفتی غرب انجام شد.",
+   "body_fa": [
+    "نیروهای عملیات آتالانتا صبح روز سه‌شنبه در حدود ۱۰۰ کیلومتری سواحل عمان وارد این کشتی شده و تأیید کردند که بدون پرچم رسمی در حال حرکت بوده است. ناخدای کشتی همکاری کرد و به نیروهای اسپانیایی اجازه داد تا وارد این نفتکش خالی از محموله که دارای ۲۴ خدمه بود، شوند.",
+    "داده‌های کشتیرانی تحلیل‌شده توسط بی‌بی‌سی نشان می‌دهد نفتکش سوفیا ۱ از سال ۲۰۲۱ میلیون‌ها بشکه نفت خام ایران و روسیه را به‌ویژه به مقاصد بنادر چین حمل کرده است. این شناور طی سال‌های اخیر تحت چندین نام و با ثبت پرچم‌های غیرواقعی فعالیت داشته است."
+   ],
+   "title_ar": "قوة أوروبية تعترض سفينة يُشتبه بانتمائها لـ\"أسطول الظل\" الروسي في بحر العرب",
+   "summary_ar": "اعتلت قوات تابعة للبحرية الأوروبية الناقلة \"سوفيا 1\" الخالية من علم دولي في بحر العرب، وذلك في إطار جهود التضييق على \"أسطول الظل\" الروسي الذي يلتف على العقوبات النفطية الغربية.",
+   "body_ar": [
+    "اعتلت قوات عملية \"أتالانتا\" السفينة صباح الثلاثاء على بعد نحو 100 كيلومتر قبالة سواحل عمان، وأكدت أنها كانت تبحر دون علم دولي. وتعاون قبطان السفينة مع القوات الإسبانية وسَمح لها بالصعود إلى الناقلة التي لم تكن تحمل شحنة وكان على متنها 24 فردًا من الطاقم.",
+    "وتشير بيانات الملاحة البحرية التي حللتها بي بي سي إلى أن الناقلة \"سوفيا 1\" نقلت ملايين البراميل من النفط الخام الإيراني والروسي منذ عام 2021، متجهة بشكل رئيسي إلى الموانئ الصينية. وقد عملت السفينة بأسماء متعددة وتسجيلات أعلام مزيفة خلال السنوات الأخيرة."
+   ]
+  },
+  {
+   "id": "b7561c114090",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmp3veyr1y34o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T08:51:28Z",
+   "countries": [
+    "IRQ"
+   ],
+   "score": 7,
+   "title": "الحكومة العراقية تعلن الاتفاق مع إقليم كردستان على تسوية ثلاث قضايا خلافية وبقاء قضية عالقة",
+   "title_en": "Iraqi government announces agreement with Kurdistan Region on three disputed issues, one remains unresolved",
+   "summary_en": "The Iraqi federal government and the Kurdistan Regional Government reached an agreement to resolve three out of four disputed issues during a national dialogue meeting held in Baghdad.",
+   "body_en": [
+    "According to the Prime Minister's media office, participants emphasized adherence to Iraq's unity, sovereignty, and constitutional framework, agreeing to form a joint committee representing the main Kurdish parties to follow up on implementation. The specifics of the agreed-upon points and the remaining unresolved issue were not officially disclosed.",
+    "Following the meeting, Kurdistan Region Prime Minister Masrour Barzani affirmed that the regional delegation defended the constitutional rights and status of the Kurdistan Region. The dialogue comes amid ongoing tensions regarding the management of oil fields, border crossings, and federal troop deployments."
+   ],
+   "title_fa": "دولت عراق از توافق با اقلیم کردستان بر سر حل سه مسئله مورد اختلاف و باقی ماندن یک موضوع خبر داد",
+   "summary_fa": "دولت مرکزی عراق و حکومت اقلیم کردستان در جریان نشست گفتگوی ملی در بغداد، بر سر حل سه مورد از چهار مسئله مورد اختلاف به توافق دست یافتند.",
+   "body_fa": [
+    "طبق اعلام دفتر مطبوعاتی نخست‌وزیر عراق، شرکت‌کنندگان در نشست بر پایبندی به تمامیت ارضی، حاکمیت و قانون اساسی عراق تأکید کرده و با تشکیل کمیته‌ای مشترک متشکل از نمایندگان دو حزب اصلی کردی برای پیگیری توافقات موافقت کردند. جزئیات موارد توافق‌شده و مسئله چهارم اعلام نشده است.",
+    "پس از این نشست، مسرور بارزانی نخست‌وزیر اقلیم کردستان تأکید کرد که هیئت اقلیم از حقوق دستوری و جایگاه قانونی اقلیم دفاع کرده است. این گفتگوها در میان تداوم اختلافات بر سر مدیریت میادین نفتی، گذرگاه‌های مرزی و استقرار نیروهای اتحادیه انجام شد."
+   ],
+   "title_ar": "الحكومة العراقية تعلن الاتفاق مع إقليم كردستان على تسوية ثلاث قضايا خلافية وبقاء قضية عالقة",
+   "summary_ar": "أعلنت الحكومة العراقية التوصل إلى اتفاق مع حكومة إقليم كردستان على تسوية ثلاث من أصل أربع قضايا خلافية خلال اجتماع للحوار الوطني عُقد في بغداد بمشاركة كبار المسؤولين والقوى السياسية العراقية.",
+   "body_ar": [
+    "وقال المكتب الإعلامي لرئيس الوزراء إن المجتمعين أكدوا الالتزام بوحدة العراق وسيادته ونظامه الاتحادي، واعتماد الدستور مرجعية، واتفقوا على تشكيل لجنة تضم ممثلين عن الحزبين الكرديين الرئيسيين لمتابعة التنفيذ. ولم تكشف الحكومة عن طبيعة القضايا الثلاث التي جرى الاتفاق بشأنها أو القضية الرابعة العالقة.",
+    "وأكد رئيس حكومة إقليم كردستان مسرور بارزاني أن وفد الإقليم دفاع عن \"الحقوق الدستورية لشعب كردستان\" و\"الكيان الدستوري للإقليم\". وجاء الاجتماع في ظل خلافات بشأن إدارة الحقول النفطية والمنافذ الحدودية ونشر القوات الاتحادية."
+   ]
+  },
+  {
+   "id": "256ff355c39e",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6evr8d9l17yo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-02T02:21:27Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "ملف متفجرات ضهر البيدر أمام المجلس العدلي: حزب الله يحذّر ومقتل جندي خلال احتجاجات",
+   "title_en": "Dahr el-Baidar explosives case referred to Judicial Council as Hezbollah warns of crisis and soldier dies in protests",
+   "summary_en": "The Lebanese cabinet has referred a seized Hezbollah explosives shipment from Dahr el-Baidar to the Judicial Council, sparking protests by group supporters during which a Lebanese soldier was killed.",
+   "body_en": [
+    "The Lebanese cabinet, chaired by President Joseph Aoun, decided to refer the case of explosives intercepted last October in Dahr el-Baidar to the Judicial Council. In protest, two Hezbollah-affiliated ministers walked out of the meeting, while the group condemned the move as a \"decision of discord\" pushing the country toward an internal explosion. Conversely, U.S. Secretary of State Marco Rubio welcomed the move as an important milestone in asserting state authority.",
+    "Hezbollah supporters responded to calls from leadership by blocking major roads and burning tires around Beirut. The Lebanese Army reported that a soldier died after being struck by a car near the airport road, while Prime Minister Nawaf Salam stated that the perpetrator would face justice, emphasizing that the right to protest does not justify violence against security forces."
+   ],
+   "title_fa": "ارجاع پرونده انفجاری ضهر البیدر به شورای عالی قضایی؛ هشدار حزب‌الله و کشته شدن یک سرباز در جریان اعتراضات",
+   "summary_fa": "دولت لبنان پرونده محموله مواد منفجره کشف‌شده متعلق به حزب‌الله در منطقه ضهر البیدر را به شورای عالی قضایی ارجاع داد؛ تصمیمی که اعتراضات گسترده طرفداران این گروه و کشته شدن یک سرباز ارتش را به همراه داشت.",
+   "body_fa": [
+    "کابینه لبنان به ریاست جوزاف عون پرونده مواد منفجره توقیف‌شده در اکتبر گذشته در منطقه ضهر البیدر را به شورای عالی قضایی ارجاع داد. در اعتراض به این تصمیم، دو وزیر وابسته به حزب‌الله جلسه هیئت دولت را ترک کردند و این گروه تصمیم مذکور را «اقدامی فتنه انگیز» خواند که کشور را به سمت انفجار داخلی می‌برد. در مقابل، مارکو روبیو، وزیر امور خارجه آمریکا، از این اقدام دولت تمجید کرد و آن را گامی مهم در تثبیت اقتدار دولت دانست.",
+    "در پی فراخوان حزب‌الله، معترضان و طرفداران این گروه با مسدود کردن راه‌ها و آتش زدن لاستیک‌ها در بیروت و اطراف آن دست به تظاهرات زدند. ارتش لبنان اعلام کرد یک سرباز در جریان اجرای تدابیر امنیتی در مسیر فرودگاه بر اثر برخورد خودرو کشته شده است. نواف سلام، نخست‌وزیر لبنان، نیز تأکید کرد که حق اعتراض هرگز خشونت و حمله به نیروهای امنیتی را توجیه نمی‌کند."
+   ],
+   "title_ar": "ملف متفجرات ضهر البيدر أمام المجلس العدلي: حزب الله يحذّر ومقتل جندي خلال احتجاجات",
+   "summary_ar": "أحالت الحكومة اللبنانية قضية شحنة المتفجرات المضبوطة في منطقة ضهر البيدر والتابعة لحزب الله إلى المجلس العدلي، ما أثار احتجاجات واسعة لمناصري الحزب قُتل خلالها جندي في الجيش اللبناني.",
+   "body_ar": [
+    "قرر مجلس الوزراء اللبناني، برئاسة الرئيس جوزاف عون، إحالة ملف المتفجرات التي تم اعتراضها في أكتوبر الماضي في ضهر البيدر إلى المجلس العدلي. واحتجاجاً على هذا القرار، انسحب وزيرا حزب الله من الجلسة، فيما وصف الحزب الخطوة بأنها «قرار فتنة» يضع البلاد على حافة الانفجار الداخلي. في المقابل، رحب وزير الخارجية الأمريكي ماركو روبيو بقرار الحكومة واعتبره محطة مهمة لتعزيز استقلال لبنان وسلطة الدولة.",
+    "وشهدت العاصمة بيروت ومحيطها قطعاً للطرقات وإحراقاً للإطارات من قبل مناصري حزب الله بدعوة من قيادتهم. وأعلن الجيش اللبناني مقتل أحد جنوده بعدما صدمته سيارة أثناء تنفيذ إجراءات أمنية على طريق المطار، بينما أكد رئيس الوزراء نواف سلام أن مرتكب الحادث ينال عقابه وأن حق الاحتجاج لا يبرر العنف والتعدي على القوى الأمنية."
+   ]
+  },
+  {
+   "id": "f4ddcfcdd3c9",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/lebanon-government-hardens-stance-on-hezbollah-despite-street-protests/article71767683.ece",
+   "date": "2026-12-02T02:18:04Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Lebanon government hardens stance on Hezbollah despite street protests",
+   "title_en": "Lebanon government hardens stance on Hezbollah despite street protests",
+   "summary_en": "Lebanon's cabinet has referred the seizure of a Hezbollah explosives shipment to the Judicial Council, sparking widespread road blockades by the group's supporters and leading to the death of a Lebanese soldier.",
+   "body_en": [
+    "The Lebanese cabinet, led by President Joseph Aoun, voted to send the case of half a tonne of explosives seized in Dahr al-Baidar to the court specializing in state security crimes. Two ministers affiliated with Hezbollah walked out of the cabinet session, and the movement warned that the \"authoritarian decision\" threatened national stability. U.S. Secretary of State Marco Rubio praised the move as an important step in asserting state sovereignty over armed activity.",
+    "Following calls to demonstrate, hundreds of Hezbollah supporters gathered in Beirut, blocking main arteries including the airport road with burning tires and debris. During the unrest, a Lebanese soldier was struck and killed by a vehicle, prompting Prime Minister Nawaf Salam to state that the perpetrator would be brought to justice and that protest cannot justify violence."
+   ],
+   "title_fa": "سرنوشت پرونده حزب‌الله در هیئت دولت لبنان با وجود اعتراضات خیابانی سخت‌تر شد",
+   "summary_fa": "دولت لبنان پرونده توقیف محموله مواد منفجره حزب‌الله را به شورای عالی قضایی ارجاع داد که این امر موجب مسدود شدن راه‌ها توسط طرفداران این گروه و کشته شدن یک سرباز لبنانی شد.",
+   "body_fa": [
+    "کابینه لبنان به ریاست جوزاف عون تصمیم گرفت پرونده توقیف نیم تن مواد منفجره در ضهر البیدر را به دادگاه ویژه جرایم امنیت ملی ارجاع دهد. دو وزیر وابسته به حزب‌الله در اعتراض، جلسه را ترک کردند و حزب‌الله هشدار داد که این «تصمیم خودخواهانه» ثبات کشور را تهدید می‌کند. در مقابل، مارکو روبیو، وزیر امور خارجه آمریکا، از این اقدام به عنوان گامی مهم در اعمال حاکمیت دولت بر فعالیت‌های مسلحانه تمجید کرد.",
+    "در پی فراخوان تظاهرات، صدها تن از طرفداران حزب‌الله در بیروت تجمع کرده و راه‌های اصلی از جمله مسیر فرودگاه را مسدود کردند. در جریان این ناآرامی‌ها، یک سرباز لبنانی بر اثر برخورد با خودرو کشته شد و نواف سلام، نخست‌وزیر، تأکید کرد که عامل این حادثه مجازات خواهد شد و اعتراض نمی‌تواند خشونت را توجیه کند."
+   ],
+   "title_ar": "الحكومة اللبنانية تشدد موقفها ضد حزب الله رغم الاحتجاجات في الشارع",
+   "summary_ar": "أحالت الحكومة اللبنانية قضية ضبط شحنة متفجرات تابعة لحزب الله إلى المجلس العدلي، مما أدى إلى قطع طرقات واسع من قبل مناصري الحزب ومقتل جندي لبناني.",
+   "body_ar": [
+    "قرر مجلس الوزراء اللبناني، برئاسة الرئيس جوزاف عون، إحالة قضية ضبط نصف طن من المتفجرات في ضهر البيدر إلى المحكمة المختصة بجرائم أمن الدولة. وانسحب وزيران محسوبان على حزب الله من الجلسة، حذر الحزب من أن هذا \"القرار الاستبدادي\" يهدد استقرار البلاد. في المقابل، أشاد وزير الخارجية الأمريكي ماركو روبيو بالقرار واعتبره خطوة مهمة لفرض سيادة الدولة على الأنشطة المسلحة.",
+    "وعقب دعوات التظاهر، تجمع مئات من مناصري حزب الله في بيروت وقطعوا الطرق الرئيسية بما فيها طريق المطار باستخدام الإطارات المشتعلة. وخلال الاضطرابات، قُتل جندي لبناني إثر تصادمه مع سيارة، وتعهد رئيس الوزراء نواف سلام بمحاسبة الفاعل مشدداً على أن حق التظاهر لا يبرر أعمال الشغب."
+   ]
+  },
+  {
+   "id": "33d3a7a15d4e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+   "date": "2026-12-02T01:53:44Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Lebanese soldier killed during Hezbollah protests",
+   "title_en": "Lebanese soldier killed during Hezbollah protests",
+   "summary_en": "A Lebanese soldier was killed during protests against the government's decision to prosecute 13 people accused of smuggling explosives for Hezbollah.",
+   "body_en": [
+    "Supporters blocked roads across Beirut after Hezbollah denounced the government's legal proceedings as \"high treason.\""
+   ],
+   "title_fa": "کشته شدن یک سرباز لبنانی در جریان اعتراضات حزب‌الله",
+   "summary_fa": "یک سرباز لبنانی در جریان اعتراضات به تصمیم دولت برای محاکمه ۱۳ نفر به اتهام قاچاق مواد منفجره برای حزب‌الله کشته شد.",
+   "body_fa": [
+    "معترضان و طرفداران پس از آنکه حزب‌الله اقدام قانونی دولت را «خیانت بزرگ» خواند، راه‌ها را در سراسر بیروت مسدود کردند."
+   ],
+   "title_ar": "مقتل جندي لبناني خلال احتجاجات لحزب الله",
+   "summary_ar": "قُتل جندي لبناني خلال احتجاجات ضد قرار الحكومة محاكمة 13 شخصاً متهمين بتهريب متفجرات لصالح حزب الله.",
+   "body_ar": [
+    "وقام مناصرون بقطع الطرق في أنحاء بيروت بعد أن وصفت قيادة حزب الله خطوة الحكومة بأنها «خيانة عظمى»."
+   ]
+  },
+  {
+   "id": "2cb3b961678b",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine?traffic_source=rss",
+   "date": "2026-12-02T00:18:17Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "SYR"
+   ],
+   "score": 8,
+   "title": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+   "title_en": "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
+   "summary_en": "The UN General Assembly voted overwhelmingly in favour of a resolution demanding that Israel end its unlawful presence in occupied Palestinian territory and reaffirming support for a two-state solution.",
+   "body_en": [
+    "The resolution, introduced by Senegal, passed with 151 votes in favour, eight against, and 17 abstentions. Israel, the United States, and Argentina were among those voting against the text, which seeks to end Israeli settlement activity and reaffirms the Palestinian right to self-determination along pre-1967 borders.",
+    "Palestine's UN envoy, Riyad Mansour, welcomed the result, while Israel's ambassador, Danny Danon, denounced the UN's mechanisms as biased against Israel. The assembly also passed a separate resolution opposing Israel's occupation of the Syrian Golan Heights."
+   ],
+   "title_fa": "مجمع عمومی سازمان ملل خواستار پایان دادن به «حضور غیرقانونی» اسرائیل در فلسطین شد",
+   "summary_fa": "مجمع عمومی سازمان ملل متحد با اکثریت قاطع به قطعنامه‌ای رای داد که خواستار پایان دادن به حضور غیرقانونی اسرائیل در سرزمین‌های اشغالی فلسطین است و بر حمایت از راهکار دو کشوری تاکید می‌کند.",
+   "body_fa": [
+    "این قطعنامه که توسط سنگال ارائه شد، با ۱۵۱ رای موافق، ۸ رای مخالف و ۱۷ رای ممتنع به تصویب رسید. اسرائیل، ایالات متحده و آرژانتین از جمله کشورهایی بودند که به این متن رای منفی دادند؛ متنی که خواستار توقف فعالیت‌های شهرک‌سازی اسرائیل است و بر حق تعیین سرنوشت مردم فلسطین بر اساس مرزهای پیش از سال ۱۹۶۷ تاکید دارد.",
+    "ریاض منصور، نماینده فلسطین در سازمان ملل متحد، از این تصمیم استقبال کرد، در حالی که دنی دانون، سفیر اسرائیل، سازوکارهای سازمان ملل را علیه اسرائیل و یک‌جانبه‌گرایانه خواند. مجمع عمومی همچنین قطعنامه جداگانه‌ای را در مخالفت با اشغال بلندی‌های جولان سوریه توسط اسرائیل به تصویب رساند."
+   ],
+   "title_ar": "الجمعية العامة للأمم المتحدة تؤيد إنهاء \"الوجود غير القانوني\" لإسرائيل في فلسطين",
+   "summary_ar": "صوتت الجمعية العامة للأمم المتحدة بأغلبية ساحقة لصالح قرار يطالب إسرائيل بإنهاء وجودها غير القانوني في الأراضي الفلسطينية المحتلة ويؤكد الدعم لحل الدولتين.",
+   "body_ar": [
+    "اعتُمد القرار الذي قدمته السنغال بأغلبية 151 صوتاً مقابل 8 أصوات معارضة وامتناع 17 دولة عن التصويت. وكانت إسرائيل والولايات المتحدة والأرجنتين من بين الدول التي تصدت للقرار، الذي يسعى إلى إنهاء النشاط الاستيطاني الإسرائيلي ويؤكد حق الشعب الفلسطيني في تقرير المصير وفق حدود ما قبل عام 1967.",
+    "ورحب مبعوث فلسطين لدى الأمم المتحدة، رياض منصور، بالنتيجة، بينما ندد سفير إسرائيل، داني دانون، بآليات الأمم المتحدة واصفاً إياها بالمنحازة ضد إسرائيل. كما أقرت الجمعية العامة قراراً منفصلاً يعارض احتلال إسرائيل لهضبة الجولان السورية."
+   ]
+  },
+  {
+   "id": "5f8d8b2b9c6d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
+   "date": "2026-12-02T00:00:00Z",
+   "countries": [
+    "IRN",
+    "QAT",
+    "SAU"
+   ],
+   "score": 9,
+   "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+   "title_en": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
+   "summary_en": "Saudi Arabia and Qatar have signed a defence pact aimed at enhancing joint coordination amid rising regional tensions.",
+   "body_en": [
+    "Saudi Arabia and Qatar signed a defence agreement to strengthen their joint coordination as tensions continue to heighten across the region."
+   ],
+   "title_fa": "زنده درباره جنگ ایران: عربستان و قطر پیمان دفاعی برای هماهنگی مشترک امضا کردند",
+   "summary_fa": "عربستان سعودی و قطر در میان افزایش تنش‌های منطقه‌ای، یک پیمان دفاعی برای تقویت هماهنگی مشترک امضا کردند.",
+   "body_fa": [
+    "عربستان سعودی و قطر در همگام با افزایش تنش‌ها در منطقه، توافقنامه‌ای دفاعی را با هدف تقویت هماهنگی‌های مشترک بین دو کشور به امضا رساندند."
+   ],
+   "title_ar": "تغطية مباشرة للحرب على إران: السعودية وقطر توقعان اتفاقية دفاعية للتنسيق المشترك",
+   "summary_ar": "وقعت السعودية وقطر اتفاقية دفاعية تعزيزاً للتنسيق المشترك وسط تصاعد التوترات الإقليمية.",
+   "body_ar": [
+    "وقّعت المملكة العربية السعودية ودولة قطر اتفاقية دفاعية تهدف إلى تعزيز التنسيق المشترك بينهما في ظل تصاعد التوترات في المنطقة."
+   ]
+  },
+  {
+   "id": "c947db00bc1e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+   "date": "2026-12-01T22:58:14Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Yemeni government forces attack Houthi-held territory as battles spread",
+   "title_en": "Yemeni government forces attack Houthi-held territory as battles spread",
+   "summary_en": "Yemeni government forces have launched a major offensive targeting dozens of Houthi positions across the country, as heavy fighting spreads across several fronts.",
+   "body_en": [
+    "Spokesperson Colonel Majid al-Nazili stated that pro-government forces carried out 576 attacks against the Houthis as part of the \"Dawn of Yemen\" offensive, targeting sites in Sanaa and other regions. The military claimed to have neutralized 78 commanders and fighters and damaged or destroyed 61 military vehicles.",
+    "Heavy ground combat continues in the Marib governorate, where extensive defensive trenches built by the Houthis have complicated military advances. Air strikes by the Saudi-led coalition also targeted Houthi-controlled strategic points near Taiz, while government troops reported repelling Houthi offensives in nearby mountainous areas."
+   ],
+   "title_fa": "نیروهای دولت یمن هم‌زمان با گسترش نبردها به مناطق تحت کنترل حوثی‌ها حمله کردند",
+   "summary_fa": "نیروهای دولتی یمن حمله گسترده‌ای را علیه ده‌ها موضع حوثی‌ها در سراسر کشور آغاز کرده‌اند، در حالی که درگیری‌های شدید در چندین جبهه رو به گسترش است.",
+   "body_fa": [
+    "سرهنگ مجید النزیلی، سخنگوی ارتش، اعلام کرد که نیروهای حامی دولت در قالب عملیات «سپیده‌دم یمن» ۵۷۶ حمله علیه حوثی‌ها از جمله در صنعا و سایر مناطق انجام داده‌اند. به گفته وی، در این عملیات ۷۸ فرمانده و جنگجو کشته یا زخمی شده و ۶۱ خودرو و تجهیزات نظامی تخریب یا آسیب دیده‌اند.",
+    "نبردهای سنگین زمینی در استان مأرب ادامه دارد، جایی که خندق‌های دفاعی گسترده احداث‌شده توسط حوثی‌ها پیشروی را پیچیده کرده است. هم‌زمان، حملات هوایی ائتلاف به رهبری عربستان سعودی مواضع استراتژیک حوثی‌ها در تعز را هدف قرار داد و نیروهای دولتی نیز از دفع حملات حوثی‌ها در مناطق کوهستانی اطراف خبر دادند."
+   ],
+   "title_ar": "القوات الحكومية اليمنية تهاجم مناطق سيطرة الحوثيين مع اتساع رقعة المعارك",
+   "summary_ar": "شنت القوات الحكومية اليمنية هجوماً واسعاً استهدف عشرات المواقع التابعة للحوثيين في سرايا متعددة من البلاد، وسط اتساع رقعة المواجهات العنيفة على عدة جبهات.",
+   "body_ar": [
+    "صرح المتحدث باسم الجيش، العقيد مجيد النزيلي، بأن القوات الموالية للحكومة نفذت 576 هجوماً ضد الحوثيين ضمن عملية \"فجر اليمن\"، مستهدفة مواقع في صنعاء ومناطق أخرى. وأكد الجيش تحييد 78 قيادياً ومقاتلاً وتدمير أو إلحاق الأضرار بـ 61 آلية ومعدة عسكرية.",
+    "وتتواصل المعارك الأرضية الضارية في محافظة مأرب، حيث أدت الخنادق الدفاعية الامتدادية التي حفرها الحوثيون إلى تعقيد المواجهات. كما استهدفت غارات جوية للتحالف بقيادة السعودية مواقع استراتيجية للحوثيين قرب تعز، في حين أعلنت القوات الحكومية صد هجمات للحوثيين في مناطق جبلية مجاورة."
+   ]
+  },
+  {
+   "id": "b0931cb57e47",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c3j4r1pqw8j4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-01T22:55:41Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "مقتل 60 من القوات الحكومية اليمنية في هجوم حوثي داخل السعودية وسط تصاعد المواجهات",
+   "title_en": "60 Yemeni government troops killed in Houthi attack inside Saudi Arabia amid escalating clashes",
+   "summary_en": "A Houthi missile attack targeting a residence in the Saudi border village of Ath-Thawaylah killed 60 Yemeni government troops and injured over 150 others.",
+   "body_en": [
+    "Military sources reported that three missiles struck the Yemeni unit, which was recently redeployed under Saudi directives to the Asir region from Aden. The victims were transported to local hospitals, while the Houthis released video footage claiming to show snipers targeting troops and military vehicles along the frontier.",
+    "The strike forms part of a wider military escalation, with the coalition intercepting several Houthi cruise missiles and drones launched towards Saudi Arabia, while Houthi media reported heavy Saudi air strikes and shelling across multiple Yemeni governorates."
+   ],
+   "title_fa": "مقتل ۶۰ تن از نیروهای دولتی یمن در حمله حوثی‌ها در داخل خاک عربستان هم‌زمان با افزایش درگیری‌ها",
+   "summary_fa": "بر اثر حمله موشکی حوثی‌ها به محل استقرار نیروهای دولتی یمن در روستای مرزی الثویله در خاک عربستان، ۶۰ تن از این نیروها کشته و بیش از ۱۵۰ نفر زخمی شدند.",
+   "body_fa": [
+    "منابع نظامی گزارش دادند که سه موشک به این واحد نظامی یمن که اخیراً با دستور عربستان از عدن به منطقه عسیر منتقل شده بود، اصابت کرده است. مجروحان به بیمارستان‌های عسیر منتقل شدند و حوثی‌ها نیز ویدیوهایی منتشر کردند که ادعا می‌شود صحنه‌های تیراندازی به نیروها و تجهیزات در مناطق مرزی را نشان می‌دهد.",
+    "این حمله بخشی از تشدید درگیری‌ها در منطقه است؛ ائتلاف اعلام کرد چند موشک کروز و پهپاد شلیک‌شده به سمت عربستان را رهگیری و منهدم کرده است، در حالی که رسانه‌های حوثی از حملات هوایی و توپخانه‌ای سنگین عربستان به استان‌های مختلف یمن خبر دادند."
+   ],
+   "title_ar": "مقتل 60 من القوات الحكومية اليمنية في هجوم حوثي داخل السعودية وسط تصاعد المواجهات",
+   "summary_ar": "قُتل 60 من عناصر القوات الحكومية اليمنية وجُرح أكثر من 150 آخرون في هجوم صاروخي شنته جماعة الحوثي استهدف مقر إقامتهم في قرية الثويلة السعودية الحدودية.",
+   "body_ar": [
+    "أفادت مصادر عسكرية بأن ثلاثة صواريخ استهدفت القوة اليمنية التي نُقلت مؤخراً بأوامر سعودية من عدن إلى منطقة عسير. ونُقل المصابون إلى مستشفيات المنطقة، بينما نشر الحوثيون مقاطع فيديو قالوا إنها توثق عمليات قنص لضباط وآليات في الجبهات الحدودية.",
+    "ويأتي الهجوم في إطار تصعيد عسكري واسع، حيث أعلن التحالف اعتراض صواريخ كروز ومسيرات أطلقها الحوثيون باتجاه السعودية، في حين أفادت وسائل إعلام حوثية بتعرض عدة محافظات يمنية لغارات جوية وقصف مدفعي مكثف."
+   ]
+  },
   {
    "id": "a7d4fe711070",
    "lang": "en",

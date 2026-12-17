@@ -1,829 +1,6 @@
 {
- "updated": "2026-12-16T19:30:33Z",
+ "updated": "2026-12-17T01:56:33Z",
  "items": [
-  {
-   "id": "61d3b91c29c1",
-   "title": "Israel and EU's top diplomats promise to repair strained relations",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T14:46:47Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-   "score": 7
-  },
-  {
-   "id": "7523eea84047",
-   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T07:53:41Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-   "score": 3,
-   "dup_of": "e32c28cd3e54"
-  },
-  {
-   "id": "4c2b99d83911",
-   "title": "US signs trade deals with Vietnam and India at G20",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T04:05:57Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-   "score": 8,
-   "dup_of": "edbdafbdcd5a"
-  },
-  {
-   "id": "872fb9f54ce1",
-   "title": "Gaza’s conjoined newborn twins need urgent evacuation",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-   "date": "2026-12-15T15:02:43Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
-   "score": 6
-  },
-  {
-   "id": "9f16fcf29bce",
-   "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-   "date": "2026-12-15T14:07:09Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
-   "score": 6
-  },
-  {
-   "id": "9b69fd8f09a8",
-   "title": "Hezbollah protesters stage sit-in at Beirut courthouse",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
-   "date": "2026-12-15T13:56:43Z",
-   "countries": [
-    "LBN"
-   ],
-   "desc": "Military presence tightens as demonstrators demand release of detainees linked to explosives case.",
-   "score": 6
-  },
-  {
-   "id": "a8c3a90df42f",
-   "title": "UK battles Hamas in court over ‘terror group’ designation",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss",
-   "date": "2026-12-15T13:49:49Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "UK home secretary seeks to dismiss Hamas appeal challenging its designation as a 'terrorist group' in the UK.",
-   "score": 7
-  },
-  {
-   "id": "137db6bd94fe",
-   "title": "India opens rare-earth magnet facility: Why that matters",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
-   "date": "2026-12-15T13:46:22Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India currently imports all of its rare-earth permanent magnets, and 90 percent come from China.",
-   "score": 3,
-   "dup_of": "1b26bab40f53"
-  },
-  {
-   "id": "a935910513e5",
-   "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-   "date": "2026-12-15T12:18:24Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.",
-   "score": 5,
-   "dup_of": "5a466527d7d8"
-  },
-  {
-   "id": "729afdf718e1",
-   "title": "Photographer tells stories of children’s realities in Gaza",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-   "date": "2026-12-15T11:58:16Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.",
-   "score": 4
-  },
-  {
-   "id": "ee6c8dac1aba",
-   "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
-   "date": "2026-12-15T11:38:48Z",
-   "countries": [
-    "IRN",
-    "ISR"
-   ],
-   "desc": "Israel's new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.",
-   "score": 5
-  },
-  {
-   "id": "67bffff85c3d",
-   "title": "Aden: Between the Houthi threat and political disputes",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-   "date": "2026-12-15T11:36:36Z",
-   "countries": [
-    "YEM"
-   ],
-   "desc": "The Yemeni government's main challenge in Aden is not the Houthi expansion but conflicting political projects.",
-   "score": 7
-  },
-  {
-   "id": "0aa0ebe7558b",
-   "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-   "date": "2026-12-15T11:15:33Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
-   "score": 7,
-   "dup_of": "e469d3338434"
-  },
-  {
-   "id": "16e368122cb4",
-   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-   "date": "2026-12-15T11:02:09Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Former PM is turning street violence into a weapon against the fragile arithmetic of Israel's new government.",
-   "score": 8
-  },
-  {
-   "id": "59b232b01473",
-   "title": "At least 50 miners trapped in an Indian coal mine 36 hours after blast",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss",
-   "date": "2026-12-15T10:53:25Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Rescue efforts intensify as teams face debris and toxic gases to save dozens of miners trapped in an Indian coal mine.",
-   "score": 3,
-   "dup_of": "e32c28cd3e54"
-  },
-  {
-   "id": "4d2ff53b6117",
-   "title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
-   "date": "2026-12-15T10:47:38Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Israel's new government has promised a break from the Netanyahu regime, but killings in Gaza continue.",
-   "score": 6
-  },
-  {
-   "id": "65e4d1a25ceb",
-   "title": "Palestine Action barrister appeals UK contempt of court charges",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
-   "date": "2026-12-15T10:28:24Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "Menon is accused of violating a judge’s order when delivering a closing speech on behalf of a Palestine Action client.",
-   "score": 3
-  },
-  {
-   "id": "1e0fc9153737",
-   "title": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-   "date": "2026-12-15T12:59:25Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Yair Lapid, seeking to rebuild relations with EU, says Netanyahu government did not do enough to stop attacks Israel’s new foreign minister has said the failure to tackle violence by extremist settlers against innocent Palestinians in the West Bank “brings shame on us”, as he sought to rebuild relations with the EU. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s intern",
-   "score": 7
-  },
-  {
-   "id": "100147875f1e",
-   "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
-   "date": "2026-12-15T12:00:07Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric data An NHS doctor has said he has been “failed by the system” after UK government red tape left him unable to reunite with his wife, who is stuck in Gaza, where Israeli strikes continue unabated . Ahmad Alborno, a Palestinian doctor working in the NHS, has been unable to reunite with his wife, Israa Haboush, because of a Home Office requirement for biometric data for a visa application. It is a bureaucratic issue that has come under fire for making it impossible for people stranded in war zone",
-   "score": 4
-  },
-  {
-   "id": "113bc68b224c",
-   "title": "What does Netanyahu’s departure mean for the US? | Moustafa Bayoumi",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/netanyahu-eisenkot-us",
-   "date": "2026-12-15T11:00:06Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "The former prime minister made the American myth of Israel harder to sustain. Will Eisenkot’s ascent shift the narrative? To Palestinians and their supporters in the United States, there have always been two versions of the state of Israel: the Israel that exists and the Israel of the American liberal imagination. The former is one that has denied Palestinians their rights to enable the creation, maintenance and expansion of a Jewish state. The latter, the Israel of the American liberal imagination, is a paragon of democracy, a mirror-image of the American experiment but on the eastern Mediter",
-   "score": 4,
-   "dup_of": "1e0fc9153737"
-  },
-  {
-   "id": "9526984804ad",
-   "title": "Palestine has been abandoned again. Stop the excuses and allow us to vote | Samer Sinijlawi",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/15/palestine-abandoned-vote-postponing-elections-war-hamas",
-   "date": "2026-12-15T08:00:15Z",
-   "countries": [
-    "PSE"
-   ],
-   "desc": "The postponing of elections is a tactic to preserve the corrupt status quo – but neither the war nor a possible Hamas victory justify silencing citizens Samer Sinijlawi is the leader of Palestinian political party Masar Jadid (New Path) Several European governments recently recognised the state of Palestine, presenting this act as part of a process that would include political reform and elections. However, the Palestinian Authority, currently led by the Fatah party, has delivered neither reform nor elections. The legislative election scheduled for 28 November 2026 was postponed until 11 Septe",
-   "score": 4
-  },
-  {
-   "id": "17ee7d3ab6aa",
-   "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-   "date": "2026-12-15T06:00:12Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus. Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the gover",
-   "score": 5
-  },
-  {
-   "id": "5a466527d7d8",
-   "title": "Morocco appoints first ambassador to Israel to deepen ties",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "date": "2026-12-14T22:54:23Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants. Continue reading",
-   "score": 7
-  },
-  {
-   "id": "3bfb8fd965bc",
-   "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
-   "lang": "en",
-   "source": "France 24",
-   "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
-   "date": "2026-12-15T07:01:28Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under Benjamin Netanyahu. The visit, which includes a stop in the occupied West Bank, comes as Israel continues to bomb Gaza and rights groups urge the EU to keep up pressure.",
-   "score": 7,
-   "dup_of": "61d3b91c29c1"
-  },
-  {
-   "id": "5b4c2371b68e",
-   "title": "Quarterly BISP payments to rise to Rs18,000 from January, minister tells Senate",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051416/quarterly-bisp-payments-to-rise-to-rs18000-from-january-minister-tells-senate",
-   "date": "2026-12-15T13:56:55Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: Quarterly stipends under the Benazir Income Support Programme (BISP) would increase from Rs14,500 to Rs18,000 from January, Poverty Alleviation and Social Safety Minister Syed Imran Ahmad Shah told the Senate on Tuesday. He further said that 10.2 million beneficiaries would receive payments through digital wallets under the social support programme. “This move is in line with Prime Minister Shehbaz Sharif’s vision of digitisation, transparency and protecting the dignity of women beneficiaries,” he said, adding that around 8m SIM cards had already been distributed among BISP benefici",
-   "score": 3
-  },
-  {
-   "id": "1640d7ca3f17",
-   "title": "2 polio workers sans security robbed during vaccination drive in Karachi",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051417/2-polio-workers-sans-security-robbed-during-vaccination-drive-in-karachi",
-   "date": "2026-12-15T14:44:04Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: A husband-wife duo, who are polio workers, were robbed of cash and a mobile phone during a vaccination drive in the absence of a security team in Karachi’s Manghopir on Tuesday, an official told Dawn . Manghopir Station House Officer Shaukat Ali Awan said the couple was participating in the ongoing polio campaign in Mohammad Khan Colony when armed pillion riders approached them around 9:30am. “They robbed the couple of Rs10,000 cash and a mobile phone at gunpoint and fled,” he added. A first information report (FIR) of the incident has been registered at Manghopir police station on th",
-   "score": 4,
-   "dup_of": "9b69fd8f09a8"
-  },
-  {
-   "id": "a9046233ab12",
-   "title": "CM Bugti tables resolution condemning Reko Diq attack in Balochistan Assembly",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051427/cm-bugti-tables-resolution-condemning-reko-diq-attack-in-balochistan-assembly",
-   "date": "2026-12-15T14:57:22Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Balochistan Chief Minister Mir Sarfraz Bugti on Tuesday tabled a joint resolution in the provincial assembly, condemning the terrorist attack on the Reko Diq mining camp . Earlier this month, eight people, including three foreigners, were killed on Saturday after terrorists attacked the copper-and-gold mining project camp in Balochistan’s Chagai and took about 23 hostages . The government said nearly 1,000 were rescued in the ensuing day-long clearance operation , while all seven terrorists were eliminated and a soldier embraced martyrdom during the action. Interior Minister Mohsin Naqvi also ",
-   "score": 5
-  },
-  {
-   "id": "0a11b80f56a2",
-   "title": "Mir Raza murder case: SHC issues notices on pleas filed by family seeking information on implementation of judicial report",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051408/mir-raza-murder-case-shc-issues-notices-on-pleas-filed-by-family-seeking-information-on-implementation-of-judicial-report",
-   "date": "2026-12-15T15:12:26Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: The Sindh High Court (SHC) on Tuesday issued notices to respondents on three petitions filed by the family of slain businessman Mir Raza Ali seeking information regarding the implementation of directives issued in a judicial inquiry report . On Oct 20, a judicial commission formed to investigate the circumstances and possible negligence in Ali’s murder case pointed out the police’s “epic failure” in their investigation. Sindh Home Minister Ziaul Hassan Lanjar subsequently announced on Oct 23 that a joint investigation team (JIT) would be formed in accordance with the recommendations o",
-   "score": 3
-  },
-  {
-   "id": "f7f176aeaabe",
-   "title": "PM Shehbaz announces 25,000 Chromebooks, scholarships for AJK's youth",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051425/pm-shehbaz-announces-25000-chromebooks-scholarships-for-ajks-youth",
-   "date": "2026-12-15T14:50:38Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Prime Minister Shehbaz Sharif on Tuesday announced the distribution of 25,000 Chromebooks among students in Azad Jammu and Kashmir (AJK). Addressing the Chromebook distribution ceremony in Muzaffarabad, the premier reaffirmed the federal government’s commitment to promoting education, merit and youth development. The prime minister said the federal government would distribute 500,000 Chromebooks across the country, including 25,000 among students from AJK over the next two years. He emphasised that hard work would be the sole criterion for receiving the devices. Announcing a series of educatio",
-   "score": 3,
-   "dup_of": "16e368122cb4"
-  },
-  {
-   "id": "17c1546c49f1",
-   "title": "Govt to look into cases of PTI workers detained under MPO in Islamabad, KP: law minister",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051393/govt-to-look-into-cases-of-pti-workers-detained-under-mpo-in-islamabad-kp-law-minister",
-   "date": "2026-12-15T13:26:08Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: Law Minister Azam Nazeer Tarar said on Tuesday that the cases of PTI workers and members detained under the Maintenance of Public Order (MPO) Ordinance in Islamabad and Khyber Pakhtunkhwa would be looked into. Scores of PTI workers and members, including lawmakers, have been detained following the Oct 11 imposition of governor’s rule and emergency in Khyber Pakhtunkhwa. Sohail Afridi, who has been rendered non-functional as the chief minister after the imposition of governor’s rule, has also been detained . The matter was raised by PTI Chairman Barrister Gohar Ali Khan in the Nation",
-   "score": 3
-  },
-  {
-   "id": "ade8d8302649",
-   "title": "IPL feels the heat as Pakistan Super League lures away overseas players",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051409/ipl-feels-the-heat-as-pakistan-super-league-lures-away-overseas-players",
-   "date": "2026-12-15T12:15:49Z",
-   "countries": [
-    "IND",
-    "PAK"
-   ],
-   "desc": "The 10 Indian Premier League (IPL) franchises will spend a combined $32.5 million at Wednesday’s mini-auction, but some big names will be missing as the Pakistan Super League (PSL) mounts its first head-on challenge to the world’s richest Twenty20 competition. The PSL’s Hyderabad Kingsmen have convinced Australia’s T20 captain, Mitchell Marsh, to leave his IPL side Lucknow Super Giants for a reported $8.4m three-year deal. Marsh walked away from the 11-week IPL to spend more time with his young family and is now set to earn a record $280,000 per match in the PSL, which runs for just six weeks,",
-   "score": 2
-  },
-  {
-   "id": "c4ef391181ff",
-   "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051406/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast",
-   "date": "2026-12-15T11:22:19Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Rescue teams are struggling to reach at least 50 miners trapped in a coal mine in eastern India, 36 hours after ​the miners were cut off by an explosion late on Sunday that killed at least one person, authorities said on Tuesday. The teams have ‌established ventilation down to the mine’s 27th level out of 32, Eastern Coalfields Ltd (ECL) said, without disclosing the cause of the blast. The incident has renewed scrutiny of mine safety at a time when the industry is ramping up capacity. Mine deaths have almost doubled since 2022, prompting a union to call for an end to privately operated mines. ",
-   "score": 3,
-   "dup_of": "e32c28cd3e54"
-  },
-  {
-   "id": "57cafc34cfce",
-   "title": "KP bans 'unauthorised' police peace committees, bars cops from 'promoting factional interests'",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051387/kp-bans-unauthorised-police-peace-committees-bars-cops-from-promoting-factional-interests",
-   "date": "2026-12-15T07:00:26Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "The Khyber Pakhtunkhwa Police have banned “Aman committees” in the province, citing concerns over “certain police officers and officials in forming unauthorised and illegal associations”. Adviser to the KP Governor on Information, Samar Haroon Bilour, on Tuesday shared a notification issued by the inspector general’s office on Dec 14, announcing the ban. “The competent authority has taken serious notice of the involvement of certain police officers and officials in forming unauthorised and illegal associations and groups which are contrary to Rule 14.49 of Police Rules 1934 and the principles ",
-   "score": 4
-  },
-  {
-   "id": "edbdafbdcd5a",
-   "title": "US, India sign trade deal on G20 summit sidelines",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051374/us-india-sign-trade-deal-on-g20-summit-sidelines",
-   "date": "2026-12-15T04:15:44Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "The United States and India signed a trade deal on Monday on the sidelines of the G20 leaders’ summit in Miami, with President Donald Trump calling it “one of the biggest” among such pacts. The deal has been months in the making, and Trump added Monday at a meeting with Indian Prime Minister Narendra Modi that it was worth some “$500 billion.” Trump also said the deal involved the purchase of some Boeing aircraft. US Trade Representative Jamieson Greer said that India had committed to “eliminate or reduce tariffs” on US industrial goods and various US food and agricultural products. “In additi",
-   "score": 8
-  },
-  {
-   "id": "13d552c06a54",
-   "title": "Pakistan, seven other countries express concern over military escalation in Sudan's Blue Nile region",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051377/pakistan-seven-other-countries-express-concern-over-military-escalation-in-sudans-blue-nile-region",
-   "date": "2026-12-15T05:03:13Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "Pakistan and seven other countries have expressed grave concern over the recent military escalation in Sudan, particularly in the Blue Nile region, and reports of military build-ups along the country’s eastern borders. In a joint statement issued by the Ministry of Foreign Affairs on Tuesday, the eight countries called for restraint and urged all parties to avoid actions that could lead to further escalation. The statement was issued jointly by Egypt, Kuwait, Oman, Pakistan, Qatar, Saudi Arabia, Somalia and Turkiye. The countries reaffirmed their commitment to Sudan’s sovereignty, unity, indep",
-   "score": 6
-  },
-  {
-   "id": "1a6de40eb5f8",
-   "title": "Three Russian workers at nuclear plant die in Bangladesh: police",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051389/three-russian-workers-at-nuclear-plant-die-in-bangladesh-police",
-   "date": "2026-12-15T07:45:03Z",
-   "countries": [
-    "BGD"
-   ],
-   "desc": "Three Russians employed at Bangladesh’s first nuclear power plant died from cardiovascular conditions over 10 days, police have said, prompting Moscow to reinforce its medical specialists at the site. Some 30,000 Russians work at the Rooppur nuclear plant , built with the help of Russian state nuclear corporation Rosatom. Neither the Bangladeshi authorities nor the Russian group have reported any incident at the plant, but Rosatom noted the difficulty that the hot local weather posed for Russian workers. The 2.4-gigawatt facility, located 160 kilometres (100 miles) northwest of capital Dhaka, ",
-   "score": 3
-  },
-  {
-   "id": "e469d3338434",
-   "title": "India, US finalise interim trade deal. What's in it for both sides?",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051428/india-us-finalise-interim-trade-deal-whats-in-it-for-both-sides",
-   "date": "2026-12-15T14:24:10Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India and the US have finalised an interim trade deal under which New Delhi expects to incur lower tariffs in exchange for buying American goods worth $500 billion, as the two countries seek to double bilateral trade by 2030. US President Donald Trump and Indian Prime Minister Narendra Modi agreed to the deal at the G20 summit in Florida, putting bilateral ties back on track after months of tension over Washington’s shifting tariffs on Indian goods. The agreement, which still requires final signatures and domestic legal approvals, is the first stage in a broader bilateral trade pact. Here are ",
-   "score": 7,
-   "dup_of": "1959a7429f1b"
-  },
-  {
-   "id": "a6c2e1c6a350",
-   "title": "Other polio deaths",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051336/other-polio-deaths",
-   "date": "2026-12-15T14:13:23Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "THE state is battling polio on two fronts: a virus that has yet to be defeated and a homicidal mindset that contributes significantly to its persistence. There are several reasons why, despite the reduction in polio cases over the years, Pakistan remains one of the world’s last two polio-endemic countries. But as the year draws to a close, it is the second front that has dominated the ongoing four-day anti-polio drive in the country. The campaign got off to an inauspicious start when, on Saturday, a police constable guarding a polio team in Bajaur was killed , while on Monday, gunmen shot dead",
-   "score": 3
-  },
-  {
-   "id": "b8469ddbdc1b",
-   "title": "Pakistan, 3 regional powers step up Afghan diplomacy",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
-   "date": "2026-12-15T02:40:01Z",
-   "countries": [
-    "AFG",
-    "IRN",
-    "PAK"
-   ],
-   "desc": "PAKISTAN, Iran, Chi­na and Russia agreed on Monday to strengthen regional coordination and hold more frequent consultations on Afghanistan during a meeting of their special representatives in Tehran, amid heightened tensions between Islam­abad and Kabul, Arab News reported . The meeting came against the backdrop of a Dec 5 attack on the Reko Diq copper and gold mining project in Balochistan that killed nine people, including three foreign nationals. “The meeting underscored the importance of enhanced regional coordination, with participating countries agreeing to maintain regular and more freq",
-   "score": 7
-  },
-  {
-   "id": "f3d4d181717c",
-   "title": "Coal terminal ‘failures’ threaten electricity generation",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
-   "date": "2026-12-15T02:19:00Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: State-run Jams­horo Power Company Ltd (JPCL) is seeking alternative coal-handling arrangements at ports, citing alleged recurring problems at the Pakistan International Bulk Term­inal (PIBT), the country’s only coal facility, and LNG supply constraints that are affecting power generation. The move came after PIBT shrugged off concerns raised by JPCL over potential disruptions to coal supplies and their negative impact on power generation due to conveyor belt problems, saying the two had no contractual relationship. JPCL is a 660MW coal-based power plant and is crucial to meeting ele",
-   "score": 3
-  },
-  {
-   "id": "8b2cbb87cb9b",
-   "title": "Dubai conducts successful test of flying taxi",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051338/dubai-conducts-successful-test-of-flying-taxi",
-   "date": "2026-12-15T04:46:10Z",
-   "countries": [
-    "ARE"
-   ],
-   "desc": "DUBAI: Dubai announced on Monday that it had successfully completed the first test flight of its electric flying taxi ahead of a planned commercial launch next year. The glitzy emirate’s Roads and Transport Authority posted on X that it had successfully conducted “the first piloted operational test flight of an electric vertical take-off and landing (eVTOL) air taxi between two dedicated and certified urban air taxi vertiports”. The flight, made in conjunction with Joby Aviation, lasted around 10 minutes and took the flying taxi from Dubai International Airport to the city’s touristy marina ne",
-   "score": 2
-  },
-  {
-   "id": "16a46dc6e1bc",
-   "title": "Amid debate over new provinces, Bilawal asks PPP to consult all parties on new LG law in Sindh",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051287/amid-debate-over-new-provinces-bilawal-asks-ppp-to-consult-all-parties-on-new-lg-law-in-sindh",
-   "date": "2026-12-15T02:19:52Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "• Chairs meeting to review devolution of powers at grassroots level • Saeed Ghani says move has nothing to do with new provinces; terms it part of implementation of party manifesto KARACHI: As the debate over the creation of new provinces and administrative units continues to gather political momentum in the country, the Pakistan Peoples Party has initiated work on a new local government (LG) law aimed at transferring more powers to the grassroots level. A meeting chaired by PPP chairman Bilawal Bhutto-Zardari at Bilawal House on Monday reviewed progress on the proposed devolution of additiona",
-   "score": 3
-  },
-  {
-   "id": "9851ad43b69a",
-   "title": "Senate body leans against fixed export dates for kinnow, mango",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
-   "date": "2026-12-15T04:10:29Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "ISLAMABAD: The Sen­ate Standing Committee on Commerce has directed the Ministry of Commerce to review its policy of setting mandatory start dates for kinnow and mango exports, questioning why the restrictions should not be abolished in favour of an open, demand-driven regime. During a meeting at Parliament House chaired by Senator Anusha Rahman, the committee also reviewed the proposed Insurance Bill 2026 and ordered a comparative analysis of international reinsurance laws before proceeding further with the legislation. The directive on fruit exports followed complaints from the Pakistan Fruit",
-   "score": 3
-  },
-  {
-   "id": "658a4daa1307",
-   "title": "Businesses reject high interest rate",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051345/businesses-reject-high-interest-rate",
-   "date": "2026-12-15T03:12:52Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "KARACHI: Foreign investors welcomed the State Bank’s status quo decision , while local businesses warned that prolonged monetary tightening could stifle industrial growth, curb private-sector lending and undermine export competitiveness. Overseas Investors Chamber of Commerce and Industry (OICCI) Secretary General M. Abdul Aleem called the SBP’s decision a prudent, balanced approach that safeguards price stability while supporting Pakistan’s gradual economic recovery. Amid elevated headline inflation at 9.7 per cent in November, easing monthly price pressures, stronger foreign exchange reserve",
-   "score": 2
-  },
-  {
-   "id": "7e84e44add24",
-   "title": "Two killed, eight injured in blast outside police station in Pakistan's Sindh",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/two-killed-eight-injured-in-blast-outside-police-station-in-pakistans-sindh/article71817784.ece",
-   "date": "2026-12-15T11:43:48Z",
-   "countries": [
-    "PAK"
-   ],
-   "desc": "The blast happened at around 7.30 a.m. just outside the Akri police station in Khairpur District, according to Senior Superintendent of Police (SSP) Khairpur Amjad Sheikh",
-   "score": 6
-  },
-  {
-   "id": "baf531cf613e",
-   "title": "Three, including Bangladeshi national, held for allegedly smuggling SIM cards to aid Pakistani intelligence",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/threeincluding-bangladeshi-nationalheld-for-allegedly-smuggling-sims-to-aid-pakistani-intelligence/article71817660.ece",
-   "date": "2026-12-15T11:37:07Z",
-   "countries": [
-    "BGD",
-    "IND",
-    "PAK"
-   ],
-   "desc": "The agency suspects these SIM cards may have been used to transmit classified details regarding the Indian Air Force and the Indian Navy",
-   "score": 4
-  },
-  {
-   "id": "0ef1416358ed",
-   "title": "From Operation Blue Star to CEPA: The changing course of India-Canada ties",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/india-canada-relationship-timeline-history/article71817762.ece",
-   "date": "2026-12-15T11:27:17Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "From the fallout of Operation Blue Star in 1984 to a renewed strategic partnership, here are the key milestones in India-Canada relations.",
-   "score": 5
-  },
-  {
-   "id": "37faee38aa9e",
-   "title": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
-   "date": "2026-12-15T10:58:43Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "In the coming months, the U.S. and India expect to undertake their respective domestic processes to prepare the agreement for signature and entry into force, the U.S. Embassy in India said in a readout on Tuesday",
-   "score": 7,
-   "dup_of": "e469d3338434"
-  },
-  {
-   "id": "a281ef60e1d6",
-   "title": "India-Canada relations: Can new agreements put past tensions to rest? | The Hindu Editorial",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/videos/india-canada-relations-can-new-agreements-put-past-tensions-to-rest-the-hindu-editorial/article71817685.ece",
-   "date": "2026-12-15T10:27:43Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India and Canada are moving towards a major diplomatic reset under Prime Ministers Narendra Modi and Mark Carney, with agreements covering trade, defence, energy, security and mobility. The proposed Comprehensive Economic Partnership Agreement (CEPA), expected to be signed in 2027, could eliminate tariffs on nearly all goods and potentially double bilateral trade from around $30 billion.",
-   "score": 4
-  },
-  {
-   "id": "1959a7429f1b",
-   "title": "India, U.S. announce ‘substantial conclusion’ of interim trade deal",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
-   "date": "2026-12-15T09:59:08Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "PM Modi described the deal as ‘important’ and said it creates new history for the India-U.S. relationship",
-   "score": 8
-  },
-  {
-   "id": "1b26bab40f53",
-   "title": "Iran claims drone attack on air base in Kuwait used by U.S. forces",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-us-forces/article71816476.ece",
-   "date": "2026-12-15T08:48:51Z",
-   "countries": [
-    "IRN",
-    "KWT"
-   ],
-   "desc": "Iran's paramilitary Revolutionary Guard said it targeted a “radio command-and-control center for American drones supporting oil smuggling” at the Ali Al Salem Air Base in Kuwait",
-   "score": 8,
-   "dup_of": "c7d33218712c"
-  },
-  {
-   "id": "a0bc07f2d4d6",
-   "title": "Back on track: On India-Canada bilateral ties",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece",
-   "date": "2026-12-15T07:28:44Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India and Canada have been brought together by transactional pragmatism",
-   "score": 4
-  },
-  {
-   "id": "c93647ebd9b8",
-   "title": "While IPCC scientists wait, nations spend years squabbling over a calendar",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece",
-   "date": "2026-12-15T06:38:22Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028. India and some other developing countries have argued that doing so would compromise their ability to participate on equitable terms",
-   "score": 2
-  },
-  {
-   "id": "543dc3b7a12c",
-   "title": "ترامپ: ترکیه تعداد زیادی جنگنده اف-۳۵ می‌خواهد و پذیرفته‌ است که مسئله اس-۴۰۰ را حل‌ کند",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/c6j4r7nnk0djo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T13:13:30Z",
-   "countries": [
-    "TUR"
-   ],
-   "desc": "دونالد ترامپ، رئیس‌جمهور آمریکا، پس از دیدار دوجانبه با رجب طیب اردوغان، رئیس‌جمهور ترکیه، گفت که ترکیه به دنبال دریافت تعداد زیادی جنگنده اف-۳۵ است؛ او افزود: «به همین دلیل است که ما در حال مذاکره با آنها هستیم.» در اول دسامبر، آقای ترامپ اشاره کرده بود که آنکارا پذیرفته است سامانه‌های اس-۴۰۰ روسیه را کنار بگذارد، هرچند در آن زمان به توافقی رسمی اشاره‌ای نکرده بود.",
-   "score": 8
-  },
-  {
-   "id": "02d1468abdc9",
-   "title": "زینب بنتهیله اولین سفیر مراکش در اسرائیل شد",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/crp3egy00kg5o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T14:07:34Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "محمد ششم، پادشاه مراکش، زینب بنتهیله را به‌عنوان نخستین سفیر این کشور در اسرائیل منصوب کرد. این انصاب گامی در جهت ارتقای سطح روابط دیپلماتیک دو کشور و تبدیل دفتر ارتباطی مراکش در اسرائیل به سفارتخانه‌ای رسمی به شمار می‌رود. تا پیش از این انتصاب، روابط دیپلماتیک دو کشور از طریق دفاتر ارتباطی اداره می‌شد. این تصمیم چند روز پس از آن اعلام شد که گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، از این اقدام استقبال کرد و آن را فرصتی برای گشودن فصل تازه‌ای در روابط دو کشور دانست.",
-   "score": 7,
-   "dup_of": "af8217aac2ce"
-  },
-  {
-   "id": "826d7bc7db42",
-   "title": "رهبری بدون مرجعیت؛ چه چیزی در حاکمیت ایران در حال تغییر است؟",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/cqx2xz50z6plo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T07:46:44Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "تلاش‌ها برای مرجعیت مجتبی خامنه‌ای با چه هدفی صورت می‌گیرد و نپذیرفتن این جایگاه چه پیامدهایی می‌تواند برای مناسبات قدرت در جمهوری اسلامی و نفوذ مذهبی آن در خارج از ایران داشته باشد؟",
-   "score": 9
-  },
-  {
-   "id": "1f93d5f6fba0",
-   "title": "از تغییر رویکرد اسرائیل تا نفوذ محسن رضایی؛ رسانه‌های آمریکا درباره جنگ ایران چه می‌گویند؟",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/c6e3d03w5y7lo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T08:15:17Z",
-   "countries": [
-    "IRN",
-    "ISR"
-   ],
-   "desc": "کنار رفتن بنیامین نتانیاهو از قدرت و رویکرد متفاوت نخست‌وزیر جدید اسرائیل در قبال ایران، تلاش آمریکا برای مذاکره مستقیم با محسن رضایی و گسترش تهدیدهای منتسب به جمهوری اسلامی به خارج از خاورمیانه، از موضوعاتی است که رسانه‌های آمریکایی به آنها پرداخته‌اند. همزمان، روایت حمله به یک کشتی حامل گاز در تنگه هرمز، ابعاد انسانی ادامه جنگ را برجسته کرده است. در این مطلب، نگاهی داریم به گزارش‌های نیویورک تایمز، نیویورکر و وال‌استریت ژورنال درباره جنگ با ایران.",
-   "score": 7
-  },
-  {
-   "id": "e5368b52ec77",
-   "title": "هجوم جديد على خفر السواحل في عدن، والسعودية تعلن اعتراض صاروخ وست مسيّرات",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c61wrvegrq7vo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T12:03:22Z",
-   "countries": [
-    "YEM"
-   ],
-   "desc": "أعلن التحالف بقيادة السعودية اعتراض ست مسيّرات حوثية، فيما اتهم الحوثيون المملكة بقتل ثلاثة أطفال في غارة على تعز، وسط تصاعد المعارك وتفاقم الأزمة الإنسانية في المدينة المحاصرة.",
-   "score": 9,
-   "dup_of": "4a8f0699051c"
-  },
-  {
-   "id": "b232dbaccdcb",
-   "title": "السلطات السورية تعتقل \"قيادي تنظيم الدولة\" سليمان العكال",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6g7lx0ke77eo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T14:05:44Z",
-   "countries": [
-    "SYR"
-   ],
-   "desc": "اعتقال سليمان العكال، الذي تصفه السلطات السورية بأنه قيادي في تنظيم الدولة وتتهمه بإحراق الطيار الأردني معاذ الكساسبة حياً في الرقة عام 2015، وشقيقه عبد الله العكال.",
-   "score": 8
-  },
-  {
-   "id": "af8217aac2ce",
-   "title": "المغرب يعيّن زينب بنتهيلة أول سفيرة له لدى إسرائيل",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c9e85lvp45v3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T06:49:58Z",
-   "countries": [
-    "ISR"
-   ],
-   "desc": "عيّن ملك المغرب محمد السادس زينب بنتهيلة أول سفيرة لبلاده لدى إسرائيل، رافعاً بذلك مستوى التمثيل الدبلوماسي من مكتب اتصال إلى سفارة. وجاء الإعلان عن التعيين، الاثنين، بعد ترحيب الملك بتولّي غادي آيزنكوت رئاسة الحكومة الإسرائيلية.",
-   "score": 7
-  },
-  {
-   "id": "0eec6fb2ac13",
-   "title": "أين وصية خامنئي بعد تسعة أشهر من مقتله؟",
-   "lang": "ar",
-   "source": "BBC Arabic",
-   "url": "https://www.bbc.com/arabic/articles/c6zjrzl3djewo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T04:43:28Z",
-   "countries": [
-    "IRN"
-   ],
-   "desc": "ماذا وراء تأخير نشر وصية المرشد الأعلى الإيراني السابق آية الله خامنئي الذي قتله هجوم أمريكي إسرائيلي مع بداية الحرب أوائل العام الجاري؟",
-   "score": 9
-  },
   {
    "id": "286a0c28ab56",
    "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
@@ -850,32 +27,6 @@
    "desc": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
    "score": 5,
    "dup_of": "1959a7429f1b"
-  },
-  {
-   "id": "47f4c6aa21b5",
-   "title": "Top court asks for Air India crash report to be submitted confidentially",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T11:29:12Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Global standards on aircraft accident investigations require countries to make reports public.",
-   "score": 3
-  },
-  {
-   "id": "28bf0a49e407",
-   "title": "How India became the world's 'protest capital'",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-15T00:31:52Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
-   "score": 3
   },
   {
    "id": "c5ff2c457b68",
@@ -1237,20 +388,6 @@
    "score": 2
   },
   {
-   "id": "82a94276315b",
-   "title": "10 civilians martyred, 6 terrorists killed as clearance operation launched in Balochistan's Pasni: ISPR",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr",
-   "date": "2026-12-15T19:04:13Z",
-   "countries": [
-    "IND",
-    "PAK"
-   ],
-   "desc": "The military’s media affairs wing said on Tuesday that 10 civilians were martyred while six terrorists were killed as security forces launched a clearance operation in Balochistan’s Pasni. According to Inter-Services Public Relations (ISPR), India-sponsored terrorists of Fitna al Hindustan attempted to carry out terrorist activities in Gwadar district’s Pasni tehsil, threatening the local population and traffic on the Coastal Highway. The state has designated Balochistan-based terrorist groups as Fitna al-Hindustan to highlight India’s alleged role in terrorism and destabilisation across Pakis",
-   "score": 8
-  },
-  {
    "id": "1b71c3b780a9",
    "title": "Presidents of Maldives, Bangladesh discuss revitalising SAARC",
    "lang": "en",
@@ -1334,35 +471,6 @@
    "desc": "India and the U.S. issued a joint statement on December 14, announcing “substantial conclusion” of the negotiations",
    "score": 6,
    "dup_of": "1959a7429f1b"
-  },
-  {
-   "id": "a5d75034d02b",
-   "title": "Trump says Turkey will receive F-35 warplanes ‘quickly’",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/trump-says-turkey-will-receive-f-35-warplanes-quickly/article71819899.ece",
-   "date": "2026-12-15T21:02:55Z",
-   "countries": [
-    "TUR"
-   ],
-   "desc": "The United States kicked Turkey out of the F-35 program in 2019 over Ankara's decision to purchase the Russian S-400 air defense system two years earlier",
-   "score": 7,
-   "dup_of": "543dc3b7a12c"
-  },
-  {
-   "id": "553cb22ca521",
-   "title": "Israel seeks reset with EU top diplomat, vows action on settlers",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/israel-seeks-reset-with-eu-top-diplomat-vows-action-on-settlers/article71819585.ece",
-   "date": "2026-12-15T17:05:45Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "desc": "In a drastic shift in tone, Foreign Minister Yair Lapid acknowledged legitimate criticism over extremist Israeli settlers’ rampant violence against Palestinians in the occupied West Bank",
-   "score": 7,
-   "dup_of": "61d3b91c29c1"
   },
   {
    "id": "a215a40e71fe",
@@ -2344,33 +1452,6 @@
    "dup_of": "9e75f2e1363c"
   },
   {
-   "id": "3be3d1e2a19c",
-   "title": "G20 summit updates: Industry bodies cheer 'substantial conclusion' of interim agreement",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece",
-   "date": "2026-12-15T17:42:29Z",
-   "countries": [
-    "IND"
-   ],
-   "desc": "Industry bodies in India and the U.S. welcomed the announcement of a \"substantial conclusion\" of an Interim Bilateral Trade Agreement, saying it would give exporters certainty",
-   "score": 4,
-   "dup_of": "1959a7429f1b"
-  },
-  {
-   "id": "7c8018d20fc6",
-   "title": "Afghanistan’s Taliban authorities ban women health workers from the polio vaccination campaign",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/afghanistans-taliban-authorities-ban-women-health-workers-from-the-polio-vaccination-campaign/article71814669.ece",
-   "date": "2026-12-15T04:22:59Z",
-   "countries": [
-    "AFG"
-   ],
-   "desc": "A new polio vaccination campaign has started in several Afghan Provinces, but women have been banned from administering the vaccines",
-   "score": 7
-  },
-  {
    "id": "576f96c72d6e",
    "title": "ترخیص نظامی آمریکایی به دلیل «مخالفت وجدانی‌» با جنگ ایران",
    "lang": "fa",
@@ -2491,6 +1572,232 @@
    ],
    "desc": "يتصدر \"الحشد الشعبي\" المشهد الأمني والسياسي في العراق منذ تأسيسه عام 2014 لمحاربة تنظيم الدولة الإسلامية، قبل أن يتحول إلى قوة رسمية ضمن القوات المسلحة العراقية.",
    "score": 4
+  },
+  {
+   "id": "4f7505bf7711",
+   "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+   "date": "2026-12-17T01:02:48Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+   "score": 7
+  },
+  {
+   "id": "c21e82b35801",
+   "title": "Israeli attack on UN troops raises questions over Syria mission",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+   "date": "2026-12-17T00:24:27Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+   "score": 8,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "f63375f613cd",
+   "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+   "date": "2026-12-17T00:21:08Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+   "score": 8,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "f7abb1d037a5",
+   "title": "Another miserable night in Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+   "date": "2026-12-17T00:07:52Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
+   "score": 3
+  },
+  {
+   "id": "c7567ca66756",
+   "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+   "date": "2026-12-17T00:00:00Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+   "score": 7,
+   "skip": true
+  },
+  {
+   "id": "62d4b83197d5",
+   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "date": "2026-12-16T22:32:00Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+   "score": 5,
+   "dup_of": "9b69fd8f09a8"
+  },
+  {
+   "id": "12a18afebfb0",
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "date": "2026-12-16T21:04:10Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+   "score": 4
+  },
+  {
+   "id": "2c6b93fc48f5",
+   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+   "date": "2026-12-16T20:50:26Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+   "score": 5
+  },
+  {
+   "id": "75a52138830e",
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+   "date": "2026-12-16T20:08:52Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+   "score": 4,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "645bc4b778b4",
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "date": "2026-12-16T20:04:59Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+   "score": 5
+  },
+  {
+   "id": "510d12afe1d2",
+   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+   "date": "2026-12-16T19:53:55Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+   "score": 3
+  },
+  {
+   "id": "8c2a84ea3969",
+   "title": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+   "date": "2026-12-16T23:37:44Z",
+   "countries": [
+    "IND",
+    "IRN"
+   ],
+   "desc": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+   "score": 6
+  },
+  {
+   "id": "581b0e7ba025",
+   "title": "ترامپ: شی جین‌پینگ خواهان پایان جنگ ایران است",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c6vg22x1x3g4t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T01:46:51Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "دونالد ترامپ که سه‌شنبه شب در پایان اجلاس گروه ۲۰ با شی جین‌پینگ در یک ضیافت شام درباره مسائل مهم مورد توجه دو کشور گفتگو کرد به خبرنگاران گفته رئیس‌جمهور چین خواهان پایان جنگ ایران است. یک افسر نیروی هوایی آمریکا به علت «مخالفت اخلاقی» با جنگ ایران و به ویژه هدف قرار دادن دبستان دخترانه میناب، از ارتش آمریکا جدا شده است. در عراق، تنش میان دولت و کتائب حزب‌الله تشدید شده است چرا که نخست‌وزیر این کشور یک لشکر زرهی را به سوی استان بابل روانه کرده که یکی از پایگاه‌های مهم کتائب است.",
+   "score": 7
+  },
+  {
+   "id": "a31172910d61",
+   "title": "کانادا، ایران را به تیراندازی در کنیسه‌های تورنتو و کنسولگری آمریکا مرتبط دانست",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cmjwjjddjyego?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T22:10:34Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "نخست وزیر مارک کارنی در سخنان پایان سال خود قول داد که ایران را پاسخگو نگه دارد و از نحوه برخورد دولتش با چالش‌های پیش روی حاکمیت کانادا، از جمله تعرفه‌های آمریکا، تمجید کرد.",
+   "score": 7
+  },
+  {
+   "id": "5200c9d1a187",
+   "title": "چهار صلح‌بان سازمان ملل در پی آتش توپخانه اسرائیل در جنوب سوریه کشته شدند",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ckvg2231qg8eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T21:17:50Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "سازمان ملل متحد اعلام کرد چهار نیروی حافظ صلح آن روز چهارشنبه ۱۶ دسامبر/۲۵ آذر، بر اثر اصابت گلوله توپخانه ارتش اسرائیل به یک مرکز متعلق به صلح‌بانان این سازمان در منطقه کوه هرمون در جنوب سوریه کشته شدند. هر چهار قربانی از اتباع نپال و اعضای نیروی ناظر سازمان ملل برای جداسازی نیروهای اسرائیل و سوریه (UNDOF) بودند.",
+   "score": 8,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "faf49e6d6ca0",
+   "title": "التحالف بقيادة السعودية يعلن تعرض محطة كهرباء في جازان لـ \"مقذوف أطلقه الحوثيون\" دون وقوع إصابات",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c804wwp7dg62o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-16T22:33:14Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "قال مصدر بوزارة الطاقة السعودية إن الهجوم تسبب في انقطاع التيار الكهربائي عن عدد محدود من المشتركين بالمنطقة.",
+   "score": 7,
+   "dup_of": "c7567ca66756"
   }
  ]
 }
