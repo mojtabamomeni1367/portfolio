@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:09:51Z",
+ "updated": "2026-12-18T05:32:35Z",
  "items": [
   {
    "id": "4f7505bf7711",
@@ -347,7 +347,8 @@
     "PAK"
    ],
    "desc": "Pakistan has extended its airspace ban on Indian aircraft until Jan 24, according to a Notice to Airmen (Notam) issued by the Pakistan Airports Authority (PAA). The previous extension of the ban was set to expire on Dec 24. “Pakistan airspace not available for Indian registered aircraft and aircraft operated/owned or leased by Indian airlines/operators, including military flights,” the Notam said. According to the notice, the ban will remain in place until 04:59am PKT on Jan 24 (23:59 UTC on Jan 23). The country’s airspace is divided into two flight information regions (FIRs) — Karachi and Lah",
-   "score": 5
+   "score": 5,
+   "dup_of": "fa051d56099a"
   },
   {
    "id": "49e9e2a8cb15",
@@ -1384,8 +1385,7 @@
     "PAK"
    ],
    "desc": "The decision signals there is little immediate prospect of easing aviation restrictions despite the high commercial costs they impose on airlines operating between India and international destinations",
-   "score": 6,
-   "dup_of": "604aa15c4248"
+   "score": 6
   },
   {
    "id": "3d46ed4ab2f6",
@@ -1800,6 +1800,357 @@
    ],
    "desc": "نظرسنجی گالوپ از افزایش کم‌سابقه نارضایتی ایرانیان حکایت دارد. بی‌بی‌سی فارسی در گفت‌وگو با کارشناسان، ابعاد تغییر افکار عمومی و چالش‌های سنجش آن در شرایط جنگ و سرکوب را بررسی کرده است.",
    "score": 7
+  },
+  {
+   "id": "0ab5dc825778",
+   "title": "Israelis block roads in violent anti-government protests",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+   "date": "2026-12-18T03:53:14Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+   "score": 6
+  },
+  {
+   "id": "18a695fb61bd",
+   "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+   "date": "2026-12-18T01:28:51Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+   "score": 7,
+   "dup_of": "a31172910d61"
+  },
+  {
+   "id": "2766e05234a5",
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "date": "2026-12-18T00:07:56Z",
+   "countries": [
+    "EGY",
+    "PSE"
+   ],
+   "desc": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+   "score": 8,
+   "dup_of": "d8dcf0a7e0e2"
+  },
+  {
+   "id": "3b7adc77c943",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "date": "2026-12-18T00:00:00Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+   "score": 9,
+   "dup_of": "7553a9ad8ca7"
+  },
+  {
+   "id": "f4261a808291",
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "date": "2026-12-17T22:31:11Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+   "score": 3
+  },
+  {
+   "id": "19e889c77454",
+   "title": "Two Iranian men jailed for spying on UK-based journalists",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+   "date": "2026-12-18T01:34:24Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convicted last month of carrying out surveillance on journalists who worked for London-based Iran International, a Persian-language television station critical of Tehran, between August 2024 ⁠and March last year. Continue reading...",
+   "score": 7
+  },
+  {
+   "id": "74aba60aa0d9",
+   "title": "DPM Dar, Ed Miliband discuss next UN chief selection",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052050/dpm-dar-ed-miliband-discuss-next-un-chief-selection",
+   "date": "2026-12-18T02:40:21Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Deputy Prime Minister and Foreign Minister Ishaq Dar and British Foreign Secretary Ed Miliband on Thursday discussed the election of the next United Nations secretary general amid a continuing deadlock in the Security Council over the selection of a successor to António Guterres. The two leaders, according to a Foreign Office statement, discussed the “current progress regarding the election of the new Secretary General of the UN” and underscored the importance of continued consultations and close coordination, particularly at the United Nations. The telephone conversation took place",
+   "score": 4
+  },
+  {
+   "id": "3534d118958c",
+   "title": "Pakistan, China agree to deepen maritime cooperation",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation",
+   "date": "2026-12-18T02:18:03Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakis­tan and China agreed on Thu­rsday to further deepen their strategic maritime cooperation in the Indian Ocean, identifying port development, maritime sec­urity, energy and technology as the areas of focus. The understanding was reached at the 6th round of the Pakistan-China dialogue on maritime cooperation in Islamabad, co-chaired by Hou Yanqi, the Chinese director general of boundary and ocean affairs, and Dr Mohammad Faisal, additional secretary for Asia-Pacific at Pakistan’s Foreign Office. The 6th round of Pakistan-China Dialogue on Maritime Cooperation was held today, co-c",
+   "score": 6
+  },
+  {
+   "id": "262562679a7d",
+   "title": "PTI seeks proof of life for ‘missing’ KP leaders",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052064/pti-seeks-proof-of-life-for-missing-kp-leaders",
+   "date": "2026-12-18T02:26:02Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The PTI on Thursday urged the government to provide proof of life and whereabouts of its allegedly detained leaders, including Khyber Pakhtun­khwa’s non-functional chief minister Soh­ail Afridi and Provincial Assembly Speaker Babar Saleem Swati. The party has expressed concern over detention of elected representatives and suspension of provincial autonomy. The whereabouts of several PTI leaders, including Mr Afridi, are unknown since imposition of emergency and governor’s rule in KP. Speaking at a news conference at the parliament house, PTI Chairman Barrister Gohar Ali Khan, former",
+   "score": 6
+  },
+  {
+   "id": "82eaa68cc44b",
+   "title": "Rules for support to terror victims notified, IHC told",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told",
+   "date": "2026-12-18T02:47:48Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The federal government has notified a policy framework for providing a support package to people martyred or injured in terrorism-related incidents, the Ministry of Interior has informed the Islamabad High Court (IHC). The ministry submitted a compliance report to Justice Arbab Muhammad Tahir during the hearing of a writ petition filed by Muhammad Asif against the Federation of Pakistan and others, seeking compensation for victims of the Nov 11, 2025 terrorist attack at Islamabad’s district courts. According to the report, following the court’s earlier order of Dec 1, the interior d",
+   "score": 4
+  },
+  {
+   "id": "6d7192010127",
+   "title": "Indian merchant facing fraud charges acting as ‘intermediary’ in Iran talks, newspaper says",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052053/indian-merchant-facing-fraud-charges-acting-as-intermediary-in-iran-talks-newspaper-says",
+   "date": "2026-12-18T05:01:06Z",
+   "countries": [
+    "IND",
+    "IRN"
+   ],
+   "desc": "WASHINGTON: An Indian businessperson facing allegations of defrauding investors of more than $43 million has emerged as an unofficial intermediary in US-Iran talks, gaining access to senior officials in President Donald Trump’s administration, according to media reports. Iran, however, has not publicly acknowledged any relationship with Gaurav Srivastava, 36, or confirmed his claimed links with senior Iranian officials. His reported contacts with Tehran appear to rest largely on his own assertions and accounts from American and regional sources rather than any official endorsement from the Ira",
+   "score": 7
+  },
+  {
+   "id": "8b1aa04a487a",
+   "title": "State Bank governor stresses reforms for foreign direct investment",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052032/state-bank-governor-stresses-reforms-for-foreign-direct-investment",
+   "date": "2026-12-18T02:27:56Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: State Bank of Pakistan Governor Jameel Ahmad stressed the need for structural reforms as global competition to attract foreign direct investment (FDI) intensifies. Delivering an inaugural speech at the 26th Zahid Husain Memorial Lecture Series at the State Bank of Pakistan (SBP) headquarters on Thursday, Mr Ahmad said macroeconomic stability, policy predictability, stronger institutions, a level playing field and a business-friendly environment are key to attracting investment inflows. Mr Ahmad emphasised that foreign capital is vital not only to meet immediate financing needs, but al",
+   "score": 4
+  },
+  {
+   "id": "895dd14977d4",
+   "title": "SHC orders teenage girl’s release from shelter home after she testifies in freewill marriage case",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052007/shc-orders-teenage-girls-release-from-shelter-home-after-she-testifies-in-freewill-marriage-case",
+   "date": "2026-12-18T03:40:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Without going into the controversy of her age and validity of the wedlock, the Sindh High Court (SHC) has ordered the release of a teenage girl from a shelter home and allowed her to go with the male petitioner after her testimony in a free-will marriage case. The SHC also directed police to place the deposition of the girl, recorded during the hearing in the high court, before the magistrate concerned and submit the final/supplementary report after completion of the investigation of the case. A two-judge constitutional bench headed by Justice Muhammad Saleem Jessar further said that ",
+   "score": 2
+  },
+  {
+   "id": "0817006d0b76",
+   "title": "Toll rises to 36 as 18 more bodies found after mine blast in India",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052060/toll-rises-to-36-as-18-more-bodies-found-after-mine-blast-in-india",
+   "date": "2026-12-18T02:43:52Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "ASANSOL: As many as 18 more bodies were found underground on Wednesday after last week’s coal mine explosion in India’s West Bengal state, taking the death toll to 36. Fears grew for over 20 workers still trapped at the Chinakuri mine in the industrial hub of Asansol. The blast struck late on Sunday after a buildup of toxic methane gas, trapping 58 workers deep underground. After 18 bodies and three survivors had been pulled out of the mine two days ago, “teams have found 18 more bodies” on Wednesday, rescue chief Keshab Banerjee said. “All the bodies are severely decomposed,” he added, saying",
+   "score": 4
+  },
+  {
+   "id": "6b3085201abb",
+   "title": "Textile exports rise 7.21pc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052026/textile-exports-rise-721pc",
+   "date": "2026-12-18T03:15:27Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakistan’s textile and clothing exports grew by 7.21 per cent to $8.379 billion in 5MFY27, from $7.815bn in the corresponding period last year, mainly driven by higher export proceeds from readymade garments, cotton yarn and knitwear. In November, textile and clothing exports grew by 11.09pc to $1.581bn from $1.423bn in the corresponding month last year, the Pakistan Bureau of Statistics said on Thursday. However, they declined by 7.18pc from $1.704bn in October. The monthly decline was largely driven by lower export proceeds from knitwear, cotton cloth, bedwear, towels and syntheti",
+   "score": 3
+  },
+  {
+   "id": "8c9ab8360f21",
+   "title": "Firms asked to submit accounts electronically",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052021/firms-asked-to-submit-accounts-electronically",
+   "date": "2026-12-18T00:45:10Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Fe­­d­eral Board of Revenue (FBR) has made it mandatory for companies to submit their financial statements in an electronically readable format along with income tax returns from tax year 2026 onwards. The decision was notified through SRO 2394(I)/2026 issued on Thursday, introducing amendments to the Income Tax Rules 2002. Under the amended rules, companies will be required to furnish their financial statements exclusively through the FBR’s IRIS portal in accordance with prescribed data structures, reporting formats, validation rules and other technical specifications. The FBR ",
+   "score": 2
+  },
+  {
+   "id": "5e568dd4c4e6",
+   "title": "Development hoax",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052028/development-hoax",
+   "date": "2026-12-18T03:27:17Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "THE figures are damning. Forty per cent of all children in Pakistan suffer from stunting. Twenty-five million children are out of school. Close to 30 pregnant women die during childbirth daily, which equates to the second-worst maternal mortality rate in South Asia. The National Assembly just heard that 72m people now live in poverty, translating to a rate of almost 30pc. State apologists tell us, ad nauseam, that things are getting better. The economy has ‘stabilised’, and rivers of milk and honey will soon flow. Extracting the plethora of mineral riches under our mountains, further damming o",
+   "score": 2
+  },
+  {
+   "id": "7ef3b90dfa85",
+   "title": "Reframing and reorganising",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052034/reframing-and-reorganising",
+   "date": "2026-12-18T03:15:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "AROUND 40 per cent of enrolled children attend private schools in Pakistan. Though discussions on elite, high-fee private schools capture much media space, most private schools fall in the low- to medium-fee category. School fees start from as low as a few hundred rupees per child each month. Under public-private partnerships, provincial governments pay private providers approximately Rs900 to Rs2,000 per child per month, depending on the grade level and other factors. Total enrolments in high-fee schools are no more than 2pc to 3pc of the total number of enrolled children. More children go to",
+   "score": 2
+  },
+  {
+   "id": "34bcc92ad1bf",
+   "title": "Going hungry",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052036/going-hungry",
+   "date": "2026-12-18T03:06:37Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "WHAT does it say about the state’s priorities that 1.6m people in rural Pakistan face food shortages so severe that their plight qualifies as an emergency? Nearly a million of them live in Sindh and Balochistan. They are among the 14.7m people who, according to the latest Integrated Food Security Phase Classification report, f ace crisis levels of acute food insecurity or worse this quarter. The assessment covers some 80m rural residents of 71 districts — fewer than half the districts in the four provinces. Of the four provinces, Balochistan has the highest proportion of rural residents facing",
+   "score": 2
+  },
+  {
+   "id": "721b20593b6b",
+   "title": "Pakistan, China agree to deepen bilateral maritime cooperation",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-china-agree-to-deepen-bilateral-maritime-cooperation/article71829800.ece",
+   "date": "2026-12-18T04:40:05Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The announcement came after officials from the two countries met for the 6th round of the China-Pakistan Dialogue on Maritime Cooperation in Islamabad",
+   "score": 6,
+   "dup_of": "3534d118958c"
+  },
+  {
+   "id": "86c89367e3c7",
+   "title": "At least 15 people injured in clashes in southwestern Bangladesh ahead of Hasina’s planned return",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/several-people-injured-in-clashes-in-southwestern-bangladesh-ahead-of-hasinas-planned-return/article71829789.ece",
+   "date": "2026-12-18T04:37:48Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Awami League activists threatening a siege of the Jazira police station were stopped by Border Guard Bangladesh, Special Response Battalion, and Ansar forces, Ittefaq reported",
+   "score": 7
+  },
+  {
+   "id": "0c392b03643c",
+   "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
+   "date": "2026-12-17T07:13:23Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The EU is currently in the process of framing or implementing several environmental measures that could affect trade in the future, while the U.S. still has to finalise its baseline tariffs",
+   "score": 6
+  },
+  {
+   "id": "0f299fab1066",
+   "title": "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/two-indians-arrested-with-nvidia-chips-worth-over-200-million-in-stolen-trucks/article71824488.ece",
+   "date": "2026-12-17T04:35:07Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Fox News reported that the FBI is investigating the case from the national security perspective",
+   "score": 2
+  },
+  {
+   "id": "a88ba465e83e",
+   "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+   "date": "2026-12-16T22:39:31Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
+   "score": 7,
+   "dup_of": "9e75f2e1363c"
+  },
+  {
+   "id": "da0024e4ad72",
+   "title": "ام‌آی۵ چگونه طرح «ترور» منتسب به ایران را در لندن خنثی کرد؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cv2d99z66j05o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-17T23:25:41Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "مصطفی سپهوند، ۴۱ ساله، و فرهاد جوادی‌منش، ۴۶ ساله، به جرم کمک به سپاه پاسداران انقلاب اسلامی ایران در بریتانیا مجرم شناخته شدند.",
+   "score": 7,
+   "dup_of": "19e889c77454"
+  },
+  {
+   "id": "78bc0125203c",
+   "title": "مجلس السلام التابع لترامب يعلن اتفاقاً مع مصر لتشكيل قوة شرطة جديدة في غزة",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c8y5xx1339lqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T04:55:01Z",
+   "countries": [
+    "EGY",
+    "PSE"
+   ],
+   "desc": "اتفاق بين مصر ومجلس السلام لتدريب نحو 3 آلاف شرطي فلسطيني في غزة.",
+   "score": 8,
+   "dup_of": "d8dcf0a7e0e2"
   }
  ]
 }
