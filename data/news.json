@@ -1,36 +1,302 @@
 {
- "updated": "2026-12-18T12:56:36Z",
- "count": 355,
+ "updated": "2026-12-18T19:58:48Z",
+ "count": 368,
  "items": [
   {
-   "id": "eee88a98d070",
+   "id": "f6aed84f341b",
    "lang": "en",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-   "date": "2026-12-18T12:06:21Z",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+   "date": "2026-12-18T18:45:27Z",
+   "countries": [
+    "IRQ",
+    "SYR"
+   ],
+   "score": 7,
+   "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "title_en": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "summary_en": "US special envoy Tom Barrack expressed support for Iraqi Prime Minister Ali al-Zaidi's efforts to disarm armed factions and bring all weapons under state authority.",
+   "body_en": [
+    "In an interview with Al Jazeera, Barrack praised al-Zaidi for visiting Jurf al-Sakhar, noting he was the first Iraqi premier to visit the former Kataib Hezbollah stronghold in over a decade. Barrack stated that the United States respects Iraq's sovereignty and has no desire to dictate policies, adding that recent weapon seizures by Iraqi counter-terrorism units align with the government's disarmament objectives.",
+    "Al-Zaidi's roadmap seeks to bring all arms under government control by June 2027 and facilitate the return of displaced families to Jurf al-Sakhar. Barrack emphasized that the prime minister is offering a lawful transition for individuals to leave armed factions, describing the policy as applying a single standard under the law to all Iraqi citizens."
+   ],
+   "title_fa": "پرسش و پاسخ: گفت‌وگوی تام باراک، فرستاده آمریکا، با الجزیره درباره طرح خلع سلاح در عراق",
+   "summary_fa": "تام باراک، فرستاده ویژه ایالات متحده، از اقدامات علی الزیدی، نخست‌وزیر عراق، برای خلع سلاح گروه‌های مسلح و قرار دادن تمامی سلاح‌ها تحت حاکمیت دولت حمایت کرد.",
+   "body_fa": [
+    "باراک در گفت‌وگو با الجزیره از شجاعت الزیدی در سفر به جرف الصخر تجلیل کرد و گفت او نخستین نخست‌وزیر عراق پس از بیش از یک دهه است که از این پایگاه پیشین گردان‌های حزب‌الله بازدید می‌کند. این دیپلمات آمریکایی تصریح کرد که واشنگتن به حاکمیت عراق احترام می‌گذارد و در پی دیکته کردن سیاست‌ها نیست، و توقیف اخیر تسلیحات توسط نیروهای ضدتروریسم عراق را منطبق با اهداف دولت دانست.",
+    "طرح الزیدی به دنبال آن است که تا ژوئن ۲۰۲۷ تمامی سلاح‌ها را تحت کنترل دولت درآورده و بازگشت آوارگان به جرف الصخر را ممکن سازد. باراک تأکید کرد که نخست‌وزیر عراق مسیری قانونی برای خروج افراد از گروه‌های مسلح پیش‌روی آنان گذاشته و این تدابیر را بر پایه اعمال معیاری یکسان ذیل قانون برای همه شهروندان عراقی توصیف کرد."
+   ],
+   "title_ar": "سؤال وجواب: المبعوث الأمريكي توم باراك يناقش خطة نزع السلاح في العراق مع الجزيرة",
+   "summary_ar": "أعرب المبعوث الأمريكي توم باراك عن دعمه لمساعي رئيس الوزراء العراقي علي الزيدي الرامية إلى نزع سلاح الفصائل المسلحة وبسط سلطة الدولة على جميع الأسلحة.",
+   "body_ar": [
+    "أشاد باراك في مقابلة مع الجزيرة بزيارة الزيدي إلى جرف الصخر، مشيراً إلى أنه أول رئيس وزراء عراقي يزور هذا المعقل السابق لكتائب حزب الله منذ أكثر من عقد. وأكد الدبلوماسي الأمريكي أن واشنطن تحترم سيادة العراق ولا تتدخل في قراراته، مشدداً على أن مصادرة الأسلحة مؤخراً من قبل جهاز مكافحة الإرهاب تتماشى مع خطة نزع السلاح الحكومية.",
+    "تهدف خطة الزيدي إلى حصر جميع الأسلحة بيد الدولة بحلول يونيو 2027 وتسهيل عودة العائلات النازحة إلى جرف الصخر. وأوضح باراك أن رئيس الوزراء يوفر مساراً قانونياً للأفراد لمغادرة الفصائل المسلحة والاندماج تحت مظلة القانون، مؤكداً أن هذه الإجراءات تطبق معياراً موحداً على جميع العراقيين."
+   ]
+  },
+  {
+   "id": "95e3e9b94f1f",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+   "date": "2026-12-18T18:23:18Z",
    "countries": [
     "ISR",
     "PSE"
    ],
-   "score": 5,
-   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "title_en": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
-   "summary_en": "Former Israeli captive Rom Braslavski has announced he has left Israel permanently, blaming deep societal divisions and what he described as an ongoing civil war.",
+   "score": 7,
+   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "title_en": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "summary_en": "Israeli Prime Minister Gadi Eisenkot said that Israeli forces will remain deployed in Gaza for a very long time because the war objectives of eliminating Hamas and Palestinian Islamic Jihad have not yet been accomplished.",
    "body_en": [
-    "Braslavski, who was freed in October 2025 after being held in Gaza for two years following the October 7, 2023 attacks, stated on social media that rampant hatred had destroyed his soul and forced him to leave for good. Although he did not specify his new destination, he had recently shared a photo of a German passport after obtaining citizenship.",
-    "Prior to his departure, Braslavski hosted a podcast featuring then-National Security Minister Itamar Ben-Gvir, during which the former captive expressed a desire to personally execute Palestinian detainees, a sentiment Ben-Gvir pledged to support."
+    "Speaking near the Gaza border, Eisenkot affirmed that he does not foresee an end to the military deployment anytime soon and reiterated his commitment to destroy Hamas's governing and military capabilities within 18 months. He insisted that he holds no illusions regarding the group and maintained that solely the Israeli military, rather than international forces or police contingents, will be responsible for eliminating it.",
+    "The newly appointed leader's statements come despite the change in government and a US-brokered ceasefire signed in October 2025. Israel has continued its strikes across the enclave, where the vast majority of the population remains displaced, including a recent strike that killed two children in Gaza City."
    ],
-   "title_fa": "اسیر آزادشده با اشاره به «جنگ داخلی» و «نفرت»، اسرائیل را ترک کرد",
-   "summary_fa": "روم براسلاوسکی، اسیر سابق اسرائیلی، اعلام کرد که به دلیل شکاف‌های عمیق اجتماعی و آنچه «جنگ داخلی» توصیف کرده، برای همیشه اسرائیل را ترک کرده است.",
+   "title_fa": "ارتش اسرائیل «مدت بسیار طولانی» در غزه باقی خواهد ماند: آیزنکوت",
+   "summary_fa": "گادی آیزنکوت، نخست‌وزیر اسرائیل، اعلام کرد که نیروهای اسرائیلی به دلیل محقق نشدن اهداف جنگ مبنی بر نابودی حماس و جهاد اسلامی، برای مدت بسیار طولانی در غزه باقی خواهند ماند.",
    "body_fa": [
-    "براسلاوسکی که در اکتبر ۲۰۲۵ پس از دو سال اسارت در غزه در پی حملات ۷ اکتبر ۲۰۲۳ آزاد شد، در شبکه‌های اجتماعی اعلام کرد که نفرت فزاینده روح او را نابود کرده و باعث شده کشور را برای همیشه ترک کند. اگرچه او مقصد خود را مشخص نکرد، اما پس از دریافت تابعیت آلمان، تصویری از گذرنامه آلمانی خود را به اشتراک گذاشته بود.",
-    "پیش از خروج، براسلاوسکی پادکستی را با حضور ایتمار بن‌گویر، وزیر وقت امنیت ملی، اجرا کرد که در آن این اسیر سابق تمایل خود را برای اعدام شخصی بازداشت‌شدگان فلسطینی ابراز کرده بود و بن‌گویر نیز متعهد به حمایت از آن شد."
+    "آیزنکوت طی بازدیدی در نزدیکی مرز غزه تأکید کرد که پایانی برای این استقرار نظامی در آینده نزدیک متصور نیست و بر هدف خود برای نابودی توانمندی‌های نظامی و حاکمیتی حماس ظرف ۱۸ ماه پافشاری کرد. او بیان داشت که هیچ توهمی درباره این گروه ندارد و نابودی آن تنها بر عهده ارتش اسرائیل خواهد بود، نه نیروهای بین‌المللی یا یگان‌های پلیس.",
+    "سخنان این رهبر تازه به قدرت رسیده در حالی مطرح می‌شود که با وجود تغییر کابینه و امضای توافق آتش‌بس با میانجی‌گری آمریکا در اکتبر ۲۰۲۵، حملات اسرائیل در سراسر نوار غزه ادامه دارد. اکثر جمعیت غزه همچنان آواره هستند و در تازه‌ترین مورد، یک حمله هوایی منجر به کشته شدن دو کودک در شهر غزه شد."
    ],
-   "title_ar": "أسير مفرج عنه يغادر إسرائيل متحدثاً عن \"حرب أهلية\" و\"كراهية\"",
-   "summary_ar": "أعلن الأسير الإسرائيلي السابق روم براسلافسكي مغادرته إسرائيل نهائياً، مرجعاً ذلك إلى الانقسامات المجتمعية العميقة وما وصفه بـ \"حرب أهلية\".",
+   "title_ar": "الجيش الإسرائيلي سيبقى في غزة «لفترة طويلة جداً»: آيزنكوت",
+   "summary_ar": "صرح رئيس الوزراء الإسرائيلي غادي آيزنكوت بأن القوات الإسرائيلية ستظل منتشرة في غزة لفترة طويلة جداً لأن أهداف الحرب المتمثلة في القضاء على حماس وحركة الجهاد الإسلامي لم تتحقق بعد.",
    "body_ar": [
-    "وذكر براسلافسكي، الذي أُطلق سراحه في أكتوبر 2025 بعد عامين من الأسر في غزة عقب هجمات 7 أكتوبر 2023، عبر وسائل التواصل الاجتماعي أن الكراهية المتفشية دمرت روحه ودفعته إلى المغادرة بلا عودة. ورغم أنه لم يكشف عن وجهته الجديدة، إلا أنه كان قد نشر مؤخراً صورة لجواز سفر ألماني بعد حصوله على الجنسية.",
-    "وقبل مغادرته، قدم براسلافسكي بودكاست استضاف فيه وزير الأمن القومي آنذاك إيتمار بن غفير، حيث أعرب الأسير السابق عن رغبته في إعدام المعتقلين الفلسطينيين بنفسه، وهو ما تعهد بن غفير بدعمه."
+    "خلال جولة بالقرب من حدود غزة، أكد آيزنكوت أنه لا يرى نهاية للانتشار العسكري في المستقبل المنظور، مجدداً هدفه بالقضاء على القدرات العسكرية والحكومية لحماس في غضون 18 شهراً. وأوضح أنه ليس لديه أي أوهام بشأن الحركة، مشدداً على أن الجيش الإسرائيلي وحده هو من سيتولى مهمة القضاء عليها وليس القوات الدولية أو وحدات الشرطة.",
+    "وتأتي تصريحات رئيس الوزراء الجديد على الرغم من التغيير الحكومي وتوقيع وقف لإطلاق النار برعاية أمريكية في أكتوبر 2025. وتواصل إسرائيل هجماتها في جميع أنحاء القطاع الذي يعاني معظم سكانه من النزوح، حيث أسفرت غارة أخيرة عن مقتل طفلين في مدينة غزة."
+   ]
+  },
+  {
+   "id": "4cbfe7b063bc",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+   "date": "2026-12-18T17:51:44Z",
+   "countries": [
+    "EGY",
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+   "title_en": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+   "summary_en": "Amal Rifi, a 60-year-old Palestinian woman with terminal cancer, has been detained by Israel for two months without treatment after soldiers found headphones in her possession at the Rafah crossing.",
+   "body_en": [
+    "According to Physicians for Human Rights Israel (PHRI), Rifi was returning to Gaza with her daughter from Egypt, where she had been undergoing chemotherapy, when both were arrested on 20 October due to an Israeli ban on bringing headphones into the enclave. PHRI reported that Rifi received no oncological care while in detention, and the Israeli prison service mistakenly referred her to a lung cancer specialist rather than the appropriate clinic.",
+    "Although authorities decided to release Rifi this week, she was moved to Givon prison, where she faces up to 14 more days awaiting deportation to Gaza. The Israeli prison service dismissed the claims as part of a campaign to discredit Israel and declined to comment on individual medical files."
+   ],
+   "title_fa": "زن فلسطینی مبتلا به سرطان پیشرفته به دلیل همراه داشتن هدفون، دو ماه در بازداشت اسرائیل نگه داشته شد",
+   "summary_fa": "امل ریفی، زن ۶۰ ساله فلسطینی مبتلا به سرطان پیشرفته، پس از کشف یک هدفون همراه وی توسط نظامیان اسرائیلی در گذرگاه رفح، به مدت دو ماه بدون دریافت درمان در بازداشت اسرائیل نگهداری شده است.",
+   "body_fa": [
+    "بر اساس اعلام انجمن پزشکان حامی حقوق بشر اسرائیل، خانم ریفی پس از گذراندن مراحل شیمی‌درمانی در مصر همراه با دخترش در حال بازگشت به غزه بود که در ۲۰ اکتبر به دلیل ممنوعیت ورود هدفون به این منطقه توسط اسرائیل بازداشت شد. به گفته این نهاد، او در مدت بازداشت هیچ مراقبت سرطانی دریافت نکرده و سازمان زندان‌های اسرائیل نیز او را به اشتباه به متخصص سرطان ریه ارجاع داده است.",
+    "اگرچه مقامات تصمیم به آزادی خانم ریفی گرفته‌اند، اما او به زندان گیوون منتقل شده و ممکن است تا ۱۴ روز دیگر نیز در انتظار اخراج به غزه در حبس بماند. سازمان زندان‌های اسرائیل این اتهامات را تلاشی برای بدنام کردن این کشور خواند و از ارائه جزئیات پزشکی پرونده خودداری کرد."
+   ],
+   "title_ar": "إسرائيل تحتجز امرأة فلسطينية مصابة بسرطان في مرحلة متأخرة لشهرين بسبب حيازتها سماعات رأس",
+   "summary_ar": "تحتجز إسرائيل أمل الريفي، وهي فلسطينية تبلغ من العمر 60 عاماً ومصابة بسرطان في مرحلة متأخرة، منذ شهرين دون علاج بعد العثور على سماعات رأس بحوزتها عند معبر رفح.",
+   "body_ar": [
+    "أفادت منظمة «أطباء من أجل حقوق الإنسان - إسرائيل» بأن الريفي كانت عائدة إلى قطاع غزة مع ابنتها بعد تلقي العلاج الكيميائي في مصر، حين اعتُقلتا في 20 أكتوبر بسبب حظر إسرائيل إدخال سماعات الرأس. وذكرت المنظمة أن المعتقلة لم تتلق أي رعاية للأورام أثناء احتجازها، كما ارتكبت مصلحة السجون الإسرائيلية خطأ بإحالتها إلى طبيب أورام رئة بدلاً من العيادة المناسبة لحالتها.",
+    "ورغم صدور قرار بالإفراج عنها هذا الأسبوع، نُقلت الريفي إلى سجن غيفون، حيث قد تبقى قيد الاحتجاز لما يصل إلى 14 يوماً إضافياً في انتظار ترحيلها إلى غزة. من جانبها، وصفت مصلحة السجون الإسرائيلية هذه الاتهامات بأنها جزء من حملة لتشويه سمعة الدولة، ورفضت التعليق على الملفات الطبية الفردية."
+   ]
+  },
+  {
+   "id": "7ff74f888ea2",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+   "date": "2026-12-18T17:17:44Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "Miliband warns US against renewing hostilities against Iran",
+   "title_en": "Miliband warns US against renewing hostilities against Iran",
+   "summary_en": "British Foreign Secretary Ed Miliband has warned the United States against restarting military hostilities with Iran, arguing that the conflict must be resolved through diplomacy to ease global economic pressure.",
+   "body_en": [
+    "Speaking in Berlin alongside foreign ministers from Europe and the Middle East, Miliband said ongoing hostilities are driving up energy bills for people in Britain and worldwide. He also stressed that Iran must not obtain a nuclear weapon and that maritime navigation in the Strait of Hormuz must be restored, while Italian Foreign Minister Antonio Tajani stated that the gathering aimed to convey a message of peace.",
+    "The Berlin talks brought together officials from eight nations seeking a diplomatic resolution amid escalating regional tensions. Iranian Foreign Minister Abbas Araghchi, who did not attend, remarked that no serious negotiations were taking place and warned that Tehran would expand its conditions if further economic sanctions are imposed."
+   ],
+   "title_fa": "میلیبند به آمریکا درباره ازسرگیری درگیری‌ها علیه ایران هشدار داد",
+   "summary_fa": "اد میلیبند، وزیر امور خارجه بریتانیا، به ایالات متحده در مورد ازسرگیری درگیری‌های نظامی با ایران هشدار داد و تأکید کرد برای کاهش فشارهای اقتصادی جهانی، این بحران باید از راه دیپلماسی پایان یابد.",
+   "body_fa": [
+    "میلیبند در نشستی با حضور وزیران امور خارجه کشورهای اروپایی و خاورمیانه در برلین گفت که تداوم درگیری‌ها هزینه‌های انرژی را برای مردم بریتانیا و سراسر جهان افزایش داده است. او همچنین تأکید کرد که ایران نباید به سلاح هسته‌ای دست یابد و آزادی دریانوردی در تنگه هرمز باید برقرار شود؛ در همین حال، آنتونیو تاجانی، وزیر امور خارجه ایتالیا، هدف این نشست را ابلاغ پیام صلح عنوان کرد.",
+    "این مذاکرات در برلین با حضور نمایندگان هشت کشور برای دستیابی به راه‌حلی دیپلماتیک هم‌زمان با تشدید تنش‌های منطقه‌ای برگزار شد. عباس عراقچی، وزیر امور خارجه ایران، که در این نشست غایب بود، اعلام کرد مذاکرات جدی در جریان نیست و هشدار داد که در صورت اعمال تحریم‌های بیشتر، تهران شروط تازه‌ای وضع خواهد کرد."
+   ],
+   "title_ar": "ميليباند يحذر الولايات المتحدة من تجديد الأعمال العدائية ضد إيران",
+   "summary_ar": "حذر وزير الخارجية البريطاني إد ميليباند الولايات المتحدة من استئناف العمليات العسكرية ضد إيران، مؤكداً ضرورة إنهاء النزاع عبر الدبلوماسية لتخفيف الضغوط الاقتصادية العالمية.",
+   "body_ar": [
+    "خلال اجتماع في برلين ضم وزراء خارجية من أوروبا والشرق الأوسط، أوضح ميليباند أن النزاع المستمر يتسبب في رفع فواتير الطاقة للمواطنين في بريطانيا وحول العالم. وشدد على ضرورة منع إيران من حيازة سلاح نووي واستعادة حرية الملاحة في مضيق هرمز، فيما أكد وزير الخارجية الإيطالي أنطونيو تاجاني أن رسالة الاجتماع هي السلام.",
+    "وشارك في محادثات برلين ممثلون عن ثماني دول سعياً للتوصل إلى تسوية دبلوماسية وسط تصاعد التوترات الإقليمية. من جهته، صرح وزير الخارجية الإيراني عباس عراقجي، الذي لم يحضر اللقاء، بأنه لا توجد مفاوضات جادة جارية حالياً، محذراً من أن طهران ستزيد من شروطها كلما فرضت المزيد من العقوبات الاقتصادية."
+   ]
+  },
+  {
+   "id": "acb3a3cfc35b",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+   "date": "2026-12-18T16:52:18Z",
+   "countries": [
+    "IND",
+    "ISR"
+   ],
+   "score": 7,
+   "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+   "title_en": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+   "summary_en": "Indian Prime Minister Narendra Modi spoke with newly appointed Israeli Prime Minister Gadi Eisenkot, with both leaders committing to strengthening their countries' strategic partnership and bilateral cooperation.",
+   "body_en": [
+    "According to statements from both offices, Modi congratulated Eisenkot on taking office and discussed enhancing cooperation across trade, defence, security, agriculture, and technology. Eisenkot highlighted India's central position in Israeli foreign policy and conveyed appreciation for New Delhi's contributions to Israel's national security, also indicating plans to pursue a bilateral free trade agreement.",
+    "The leaders additionally addressed regional developments in West Asia, with Eisenkot stressing that preventing Iran from obtaining nuclear weapons remains Israel's top priority, alongside expanding the Abraham Accords. Modi's office noted that the Indian leader reiterated his country's support for durable peace and stability in the region."
+   ],
+   "title_fa": "مودی با نخست‌وزیر جدید اسرائیل گفتگو کرد و به تقویت روابط دوجانبه متعهد شد",
+   "summary_fa": "نارندرا مودی، نخست‌وزیر هند، با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل گفتگو کرد و هر دو رهبر متعهد به تقویت شراکت راهبردی و همکاری‌های دوجانبه شدند.",
+   "body_fa": [
+    "بر اساس بیانیه‌های دفاتر دو نخست‌وزیر، مودی آغاز به کار آیزنکوت را تبریک گفت و راه‌های گسترش همکاری‌ها در زمینه‌های تجارت، دفاع، امنیت، کشاورزی و فناوری را به بحث گذاشت. آیزنکوت نیز با تأکید بر نقش محوری هند در سیاست خارجی اسرائیل، از کمک‌های دهلی نو به امنیت ملی اسرائیل قدردانی کرد و از تلاش برای پیشبرد توافق تجارت آزاد میان دو کشور خبر داد.",
+    "دو طرف همچنین درباره تحولات منطقه تبادل نظر کردند؛ آیزنکوت تأکید کرد که جلوگیری از دستیابی ایران به سلاح هسته‌ای و گسترش توافقات ابراهیم در صدر اولویت‌های اسرائیل قرار دارد. دفتر نخست‌وزیر هند نیز اعلام کرد که مودی بر حمایت کشورش از صلح پایدار و ثبات در منطقه تأکید کرده است."
+   ],
+   "title_ar": "مودي يتحدث إلى رئيس وزراء إسرائيل الجديد ويتعهد بتعزيز العلاقات الثنائية",
+   "summary_ar": "أجرى رئيس الوزراء الهندي ناريندرا مودي اتصالاً هاتفياً مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت، حيث تعهد الزعيمان بتعزيز الشراكة الاستراتيجية والتعاون الثنائي بين بلديهما.",
+   "body_ar": [
+    "وفقاً لبيانين صادرين عن مكتبي الزعيمين، هنأ مودي آيزنكوت بمناسبة توليه منصبه، وبحثا سبل تعزيز التعاون في مجالات التجارة والدفاع والأمن والزراعة والتكنولوجيا. وأكد آيزنكوت على الدور المحوري للهند في السياسة الخارجية لإسرائيل معرباً عن تقديره لمساهمتها في أمن بلاده، ومشيراً إلى عزمه العمل على دفع اتفاقية التجارة الحرة بين الجانبين.",
+    "كما ناقش الجانبان تطورات الأوضاع في المنطقة؛ حيث شدد آيزنكوت على أن منع إيران من حيازة أسلحة نووية يمثل الأولوية القصوى لإسرائيل إلى جانب توسيع الاتفاقيات الإبراهيمية. وأشار مكتب رئيس الوزراء الهندي إلى أن مودي جدد دعم بلاده لتحقيق سلام واستقرار دائمين في المنطقة."
+   ]
+  },
+  {
+   "id": "00fb800999bd",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "date": "2026-12-18T16:35:11Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "title_en": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "summary_en": "Palestinian families in the occupied West Bank have buried two teenagers after Israeli authorities returned their bodies, which had been held for months following their deaths.",
+   "body_en": [],
+   "title_fa": "اسرائیل پیکر دو نوجوان فلسطینی را پس از ماه‌ها توقیف تحویل داد",
+   "summary_fa": "خانواده‌های فلسطینی در کرانه باختری اشغالی پیکر دو نوجوان را پس از آنکه اسرائیل ماه‌ها پس از مرگشان از تحویل آن‌ها خودداری کرده بود، به خاک سپردند.",
+   "body_fa": [],
+   "title_ar": "إسرائيل تسلم جثماني فتيين فلسطينيين بعد احتجازهما لعدة أشهر",
+   "summary_ar": "شيعت عائلات فلسطينية في الضفة الغربية المحتلة فتيين بعد أن سلّمت السلطات الإسرائيلية جثمانيهما إثر احتجازهما لأشهر بعد وفاتهما.",
+   "body_ar": []
+  },
+  {
+   "id": "b63e790979f1",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+   "date": "2026-12-18T16:33:45Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "score": 7,
+   "title": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+   "title_en": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+   "summary_en": "Pakistan's Foreign Office has urged the international community to take concrete and coordinated action over the Afghan Taliban's failure to curb cross-border terrorism emanating from its territory.",
+   "body_en": [
+    "Spokesperson Sajjad Haider Khan cited a UN Security Council Monitoring Team report confirming terrorist persistence and Taliban support for Tehreek-i-Taliban Pakistan (TTP), asserting it validates Pakistan's concerns. While remaining open to diplomacy, Khan stated Islamabad cannot wait indefinitely and reserves the right to self-defence to protect its sovereignty and citizens.",
+    "Khan pointed to a recent deadly attack on the Reko Diq mining project as evidence of the threat, but affirmed that the incident would not derail foreign investment or the mineral sector's fundamentals. He added that Islamabad has gathered intelligence linking the perpetrators to Indian intelligence operatives and will share official dossiers with foreign missions."
+   ],
+   "title_fa": "وزارت امور خارجه پاکستان از جهان خواست تا در برابر تهدید تروریستی افغانستان از ابراز نگرانی به «اقدام عملی» روی آورد",
+   "summary_fa": "وزارت امور خارجه پاکستان از جامعه جهانی خواست تا در واکنش به ناکامی طالبان افغانستان در مهار تروریسم فرامرزی از خاک خود، دست به اقداماتی عملی و هماهنگ بزند.",
+   "body_fa": [
+    "سجاد حیدر خان، سخنگوی وزارت امور خارجه، با استناد به گزارش تیم نظارت شورای امنیت سازمان ملل درباره حضور گروه‌های تروریستی و حمایت طالبان از تحریک طالبان پاکستان (TTP)، اعلام کرد که این گزارش مؤید نگرانی‌های پاکستان است. او افزود هرچند اسلام‌آباد به دیپلماسی متعهد است، اما نمی‌تواند تا ابد پیامدهای ناکامی طالبان را تحمل کند و حق دفاع از خود را برای حفاظت از حاکمیت و مردمش محفوظ می‌داند.",
+    "خان به حمله مرگبار اخیر به پروژه معدن ریکودیک به عنوان نمونه‌ای از این تهدیدها اشاره کرد، اما تأکید نمود که این حمله به ظرفیت‌های سرمایه‌گذاری خارجی یا این بخش آسیبی نمی‌زند. وی همچنین گفت که اسلام‌آباد مدارک اطلاعاتی مبنی بر ارتباط عاملان این حمله با عوامل اطلاعاتی هند جمع‌آوری کرده و پرونده‌های آن را در اختیار نمایندگی‌های خارجی قرار خواهد داد."
+   ],
+   "title_ar": "الخارجية الباكستانية تدعو العالم إلى الانتقال من القلق إلى «إجراءات ملموسة» لمواجهة التهديد الإرهابي الأفغاني",
+   "summary_ar": "دعت وزارة الخارجية الباكستانية المجتمع الدولي إلى اتخاذ إجراءات ملموسة ومنسقة إزاء إخفاق حركة طالبان الأفغانية في وقف الإرهاب العابر للحدود والمنطلق من أراضيها.",
+   "body_ar": [
+    "واستشهد المتحدث باسم الوزارة، سجاد حيدر خان، بتقرير فريق المراقبة التابع لمجلس الأمن الدولي الذي أكد استمرار وجود الجماعات الإرهابية ودعم طالبان لحركة طالبان باكستان، معتبراً أنه يثبت صحة مخاوف بلاده. وبينما أبدى التزام باكستان بالدبلوماسية، أكد أن إسلام آباد لا يمكنها تحمل العواقب إلى ما لا نهاية وتحتفظ بحقها في الدفاع عن النفس لحماية سيادتها ومواطنيها.",
+    "وأشار خان إلى الهجوم الدامي الأخير على مشروع منجم ريكو ديك كدليل على تفاقم الخطر، مؤكداً في الوقت ذاته أن الحادث لن يؤثر على الاستثمارات الأجنبية أو الإمكانات الأساسية لقطاع التعدين. وأضاف أن إسلام آباد جمعت معلومات استخباراتية تربط المهاجمين بجهات استخباراتية هندية، وسيتم مشاركة هذه الملفات مع البعثات الدبلوماسية الأجنبية."
+   ]
+  },
+  {
+   "id": "8760d7e9a126",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "date": "2026-12-18T13:38:16Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "title_en": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "summary_en": "Iran has demanded financial compensation from five Arab nations for allegedly aiding US-Israeli military strikes against its territory, warning it will also take action against any country assisting the US naval blockade.",
+   "body_en": [
+    "Foreign Ministry spokesperson Esmaeil Baghaei stated that Iran will pursue compensation from five regional states following US statements citing their participation in attacks. Baghaei rejected the characterization of the situation as \"neither war nor peace\", arguing that the ongoing US blockade constitutes an act of war under international law and that any Iranian response represents legitimate self-defence.",
+    "While Baghaei did not specify the nations, an earlier letter to the UN from Iran's ambassador identified Bahrain, Saudi Arabia, Qatar, the United Arab Emirates, and Jordan as having permitted the use of their infrastructure for US actions. Observers note that Tehran's demand serves as legal and political leverage ahead of potential future negotiations, as Gulf states previously lodged their own damage claims against Iran at the UN."
+   ],
+   "title_fa": "چرا ایران خواستار دریافت غرامت از پنج کشور عربی در پی جنگ ایران شده است",
+   "summary_fa": "ایران خواستار دریافت غرامت مالی از پنج کشور عربی به دلیل ادعای مشارکت در حملات نظامی آمریکا و اسرائیل علیه خاک خود شد و هشدار داد با هر کشوری که در محاصره دریایی آمریکا مشارکت کند برخورد خواهد کرد.",
+   "body_fa": [
+    "اسماعیل بقایی، سخنگوی وزارت امور خارجه، اعلام کرد که بر اساس دست‌کم ۱۴ بار اشاره مقامات آمریکایی به نقش این کشورها در حملات علیه ایران، تهران پرونده غرامت را رها نخواهد کرد. بقایی وضعیت فعلی را فراتر از حالت «نه جنگ، نه صلح» دانست و تأکید کرد که محاصره دریایی کنونی آمریکا طبق قوانین بین‌المللی مصداق تجاوز نظامی است و پاسخ ایران در چارچوب دفاع مشروع قرار می‌گیرد.",
+    "اگرچه بقایی نام این کشورها را ذکر نکرد، اما سفیر ایران در سازمان ملل پیش‌تر در نامه‌ای از بحرین، عربستان سعودی، قطر، امارات متحده عربی و اردن به دلیل در اختیار گذاشتن زیرساخت‌هایشان برای حملات آمریکا نام برده بود. کارشناسان معتقدند که درخواست غرامت تهران با هدف ایجاد اهرم فشاری سیاسی و حقوقی در مذاکرات احتمالی نهایی مطرح شده است، به ویژه که کشورهای حوزه خلیج فارس نیز پیشتر پرونده مطالبات خود را به شورای امنیت برده بودند."
+   ],
+   "title_ar": "لماذا تطالب إيران بتعويضات من خمس دول عربية بسبب حرب إيران",
+   "summary_ar": "طالبت إيران بتعويضات مالية من خمس دول عربية بزعم مشاركتها في الهجمات العسكرية الأمريكية والإسرائيلية على أراضيها، محذرة من أنها ستتخذ إجراءات ضد أي دولة تدعم الحصار البحري الأمريكي.",
+   "body_ar": [
+    "صرح المتحدث باسم وزارة الخارجية إسماعيل بقائي بأن إيران لن تتنازل عن الحصول على تعويضات بناءً على تصريحات أمريكية أشارت إلى مشاركة تلك الدول في الهجمات. ورفض بقائي وصف الوضع الحالي بأنه «لا حرب ولا سلم»، مؤكداً أن الحصار البحري الأمريكي المفروض يُعد عملاً حربياً وعدواناً عسكرياً بموجب القانون الدولي، وأن أي رد إيراني يدخل في إطار الدفاع الشرعي عن النفس.",
+    "ورغم أن بقائي لم يُسمِّ الدول الخمس، إلا أن سفير إيران لدى الأمم المتحدة كان قد حدد سابقاً كلاً من البحرين والسعودية وقطر والإمارات والأردن بأنها سمحت باستخدام بنيتها التحتية لشن ضربات أمريكية. ويرى مراقبون أن مطالبة طهران تمثل ورقة ضغط قانونية وسياسية تحسباً لأي تسوية مستقبلية، ولا سيما بعد أن قدمت دول الخليج في وقت سابق مطالب تعويض ضد طهران إلى مجلس الأمن."
+   ]
+  },
+  {
+   "id": "c74b5d574fc0",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+   "date": "2026-12-18T12:07:17Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "score": 8,
+   "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "title_en": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "summary_en": "The United Nations Security Council is scheduled to vote on a French-drafted resolution establishing limited responsibilities for UNIFIL peacekeepers as they begin withdrawing from Lebanon.",
+   "body_en": [
+    "The proposed measure maintains the December 31 expiration of UNIFIL's mandate, following an August 2025 council decision to draw down the force over the coming year. While 7,500 peacekeepers will not leave immediately, the revised text outlines a gradual withdrawal during 2027 in consultation with Beirut.",
+    "Under the altered mandate, peacekeepers would retain restricted tasks such as escorting aid convoys, aiding the Lebanese army with demining and ordnance disposal, and assisting the navy. However, their monitoring mandate would be reduced solely to reporting major developments, eliminating their earlier responsibility to monitor the cessation of hostilities."
+   ],
+   "title_fa": "رأی‌گیری سازمان ملل درباره شرایط خروج نیروهای حافظ صلح؛ پیامدهای آن برای لبنان",
+   "summary_fa": "شورای امنیت سازمان ملل متحد قرار است درباره پیش‌نویس قطعنامه‌ای به پیشنهاد فرانسه رأی‌گیری کند که وظایف محدودی را برای نیروهای حافظ صلح یونیفل در جریان آغاز خروج آنها از لبنان تعیین می‌کند.",
+   "body_fa": [
+    "این پیش‌نویس تاریخ انقضای مأموریت یونیفل را در ۳۱ دسامبر حفظ می‌کند؛ تصمیمی که در اوت ۲۰۲۵ برای کاهش تدریجی این نیروها طی سال بعد اتخاذ شده بود. با وجود این، ۷۵۰۰ نیروی حافظ صلح فوراً لبنان را ترک نخواهند کرد، بلکه بر اساس متن بازنگری‌شده، خروج آنها به صورت تدریجی در سال ۲۰۲۷ و با هماهنگی دولت لبنان انجام خواهد شد.",
+    "بر اساس این مأموریت تعدیل‌شده، نیروهای سازمان ملل وظایف محدودی از جمله همراهی کاروان‌های امدادی، کمک به ارتش لبنان در مین‌روبی و پاکسازی مواد منفجره و نیز پشتیبانی از نیروی دریایی را بر عهده خواهند داشت. با این حال، نقش نظارتی آنها تنها به گزارش تحولات عمده کاهش یافته و وظیفه پیشین مبنی بر نظارت بر توقف مخاصمات حذف شده است."
+   ],
+   "title_ar": "الأمم المتحدة تصوت على شروط انسحاب قوات حفظ السلام: ماذا يعني ذلك للبنان",
+   "summary_ar": "من المقرر أن يصوت مجلس الأمن الدولي على مشروع قرار فرنسي يحدد مهاماً محدودة لقوات \"اليونيفيل\" تزامناً مع بدء انسحابها من لبنان.",
+   "body_ar": [
+    "يبقي مشروع القرار المقترح على موعد انتهاء تفويض قوة \"اليونيفيل\" في 31 ديسمبر، تنفيذاً لقرار مجلس الأمن الصادر في أغسطس 2025 ببدء سحب القوات على مدى العام التالي. ولن يغادر الجنود البالغ عددهم 7500 عنصر فوراً، بل تنص المسودة المعدلة على انسحاب تدريجي يجري خلال عام 2027 بالتشاور مع بيروت.",
+    "وبموجب المهام الجديدة، سيقتصر عمل القوات الدولية على دعم قوافل الإغاثة، ومساعدة الجيش اللبناني في إزالة الألغام والذخائر غير المنفجرة، ومساندة البحرية اللبنانية. في المقابل، ستتقلص مهام المراقبة لتقتصر فقط على إبلاغ مجلس الأمن بالتطورات الرئيسية، مع إلغاء دورها السابق في مراقبة وقف الأعمال العدائية."
+   ]
+  },
+  {
+   "id": "9183d30d9456",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-araghchi-says-will-never-forgive-nor-forget-us-israeli-attack",
+   "date": "2026-12-18T12:06:53Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "score": 7,
+   "title": "Iran's Araghchi says 'will never forgive nor forget' US-Israeli attack on Minab school",
+   "title_en": "Iran's Araghchi says 'will never forgive nor forget' US-Israeli attack on Minab school",
+   "summary_en": "Iranian Foreign Minister Abbas Araghchi stated that an attack by the United States and Israel on a girls' school in Minab will never be forgiven or forgotten.",
+   "body_en": [
+    "In a post on X, Araghchi condemned the strike on the Shajareh Tayyebeh school, which occurred in late February. The attack resulted in the deaths of approximately 156 people, most of whom were children."
+   ],
+   "title_fa": "عراقچی می‌گوید حمله آمریکا و اسرائیل به مدرسه میناب «هرگز بخشیده و فراموش نخواهد شد»",
+   "summary_fa": "عباس عراقچی، وزیر امور خارجه ایران، اعلام کرد که حمله آمریکا و اسرائیل به یک مدرسه دخترانه در میناب هرگز بخشیده و فراموش نخواهد شد.",
+   "body_fa": [
+    "عراقچی در مطلبی در شبکه اجتماعی ایکس، حمله اواخر فوریه به مدرسه «شجره طیبه» را محکوم کرد. در این حمله حدود ۱۵۶ نفر که بیشتر آنها کودک بودند، کشته شدند."
+   ],
+   "title_ar": "عراقجي: لن نغفر ولن ننسى الهجوم الأمريكي الإسرائيلي على مدرسة ميناب",
+   "summary_ar": "أكد وزير الخارجية الإيراني عباس عراقجي أن الهجوم الأمريكي الإسرائيلي الذي استهدف مدرسة للبنات في ميناب لن يُغتفر ولن يُنسى أبدًا.",
+   "body_ar": [
+    "وندد عراقجي في منشور على منصة إكس بالهجوم الذي استهدف مدرسة «شجرة طيبة» في أواخر فبراير الماضي، وأسفر عن مقتل نحو 156 شخصاً، كان معظمهم من الأطفال."
    ]
   },
   {
@@ -58,6 +324,67 @@
    "summary_ar": "أقر الأمين العام للأمم المتحدة أنطونيو غوتيريش بعجز المنظمة عن حماية المدنيين في مناطق الصراع مثل غزة وأوكرانيا وميانمار والسودان. وأكد أنه سيحمل معه معاناة هؤلاء الذين لم تتمكن المنظمة من حمايتهم مع اقتراب انتهاء ولايته.",
    "body_ar": [
     "ومع اقتراب انتهاء ولايته في 31 ديسمبر، أشاد غوتيريش بموظفي الأمم المتحدة الذين فقدوا أرواحهم أثناء أداء مهامهم."
+   ]
+  },
+  {
+   "id": "0b0feb42e54e",
+   "lang": "en",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+   "date": "2026-12-18T12:00:00Z",
+   "countries": [
+    "AFG"
+   ],
+   "score": 7,
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "title_en": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "summary_en": "UNICEF warned that rising numbers of Afghan children will die as funding shortages force health centres and nutrition sites to shut down across the country.",
+   "body_en": [
+    "Speaking in Geneva following a visit to Bamiyan province, UNICEF spokesperson James Elder projected that acute hunger could affect 3.7 million children next year. More than 300 nutrition facilities closed between late December 2025 and August, leaving over 150,000 children at risk of missing vital treatment for severe acute malnutrition if cutbacks persist. By the end of October, the agency's $180 million nutrition appeal had received only 30 percent of its target.",
+    "Frontline healthcare in the country is heavily reliant on community health workers, more than half of whom are women, many operating without essential medical supplies. Elder noted that the de facto authorities' secondary education ban on more than 2.5 million girls threatens the future healthcare system, as cultural rules require women and girls to be treated by female professionals."
+   ],
+   "title_fa": "افغانستان: با تعطیلی درمانگاه‌ها «کودکان بیشتری جان خود را از دست خواهند داد»",
+   "summary_fa": "یونیسف هشدار داد که به دلیل کمبود بودجه و تعطیلی مراکز بهداشتی و تغذیه در سراسر افغانستان، شمار بیشتری از کودکان در این کشور جان خود را از دست خواهند داد.",
+   "body_fa": [
+    "جیمز الدر، سخنگوی یونیسف، پس از سفر به ولایت بامیان در ژنو اعلام کرد پیش‌بینی می‌شود سال آینده ۳٫۷ میلیون کودک دچار گرسنگی حاد شوند. بین اواخر دسامبر ۲۰۲۵ تا اوت سال جاری، بیش از ۳۰۰ مرکز تغذیه تعطیل شده‌اند و در صورت تداوم این وضعیت، بیش از ۱۵۰ هزار کودک ممکن است از درمان سوءتغذیه حاد شدید محروم بمانند. تا پایان اکتبر، تنها ۳۰ درصد از بودجه درخواستی ۱۸۰ میلیون دلاری یونیسف برای تغذیه تأمین شده بود.",
+    "بخش عمده خدمات درمانی خط مقدم بر عهده کارکنان بهداشتی جامعه است که بیش از نیمی از آنها زن هستند و بسیاری از آنها بدون تجهیزات اولیه پزشکی فعالیت می‌کنند. الدر همچنین تأکید کرد که ممنوعیت تحصیلات متوسطه برای بیش از ۲٫۵ میلیون دختر از سوی مقامات حاکم، نظام سلامت را نیز تهدید می‌کند؛ زیرا زنان و دختران افغان باید توسط پزشکان زن درمان شوند و این محرومیت بحران کمبود پزشک و پرستار زن ایجاد خواهد کرد."
+   ],
+   "title_ar": "أفغانستان: «المزيد من الأطفال سيموتون» مع إغلاق العيادات الصحية",
+   "summary_ar": "حذرت منظمة اليونيسف من أن المزيد من الأطفال في أفغانستان سيلقون حتفهم مع اضطرار المراكز الصحية ومواقع التغذية إلى الإغلاق بسبب نقص التمويل.",
+   "body_ar": [
+    "وفي حديثه بجنيف عقب زيارة لولاية باميان، قال المتحدث باسم اليونيسف جيمس إلدر إنه من المتوقع أن يعاني 3.7 مليون طفل من الجوع الحاد العام المقبل. وأُغلق أكثر من 300 موقع للتغذية بين أواخر ديسمبر 2025 وأغسطس من هذا العام، مما يهدد بحرمان أكثر من 150 ألف طفل من علاج سوء التغذية الحاد الوخيم إذا استمرت الإغلاقات. وحتى نهاية أكتوبر، لم يتم تمويل سوى 30 بالمئة من نداء اليونيسف البالغ 180 مليون دولار لمكافحة سوء التغذية.",
+    "وتعتمد الرعاية الصحية الأولية بشكل كبير على العاملين الصحيين المجتمعيين الذين تشكل النساء أكثر من نصفهم، ويعمل كثير منهم دون مستلزمات طبية أساسية. وأشار إلدر إلى أن حظر التعليم الثانوي المفروض من السلطات الفعلية على أكثر من 2.5 مليون فتاة يهدد قطاع الرعاية الصحية، حيث يُشترط علاج النساء والفتيات على أيدي كوادر طبية نسائية، مما ينذر بنقص حاد في الطبيبات والممرضات."
+   ]
+  },
+  {
+   "id": "45d2eb5da96f",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+   "date": "2026-12-18T11:31:50Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "title_en": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "summary_en": "Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar on Friday, declaring that there is no place for armed groups in the country after federal security forces took control of the former Kataib Hezbollah stronghold.",
+   "body_en": [
+    "The visit followed the deployment of federal forces to reassert state authority over the town, which had been held by Kataib Hezbollah since 2014. A potential confrontation was avoided when al-Zaidi accepted an arrangement proposed by Popular Mobilisation Forces head Falih al-Fayyadh for a joint deployment, following orders for the group to vacate after the area was identified as an oil smuggling hub. Al-Zaidi confirmed that all fighters would fall under the authority of the PMF, which will take orders directly from him as commander in chief.",
+    "The shift in control has raised hopes among thousands of predominantly Sunni residents who were displaced when ISIL seized the district in 2014 and were subsequently barred from returning. Al-Zaidi reiterated his commitment to ensuring their safe return, calling the effort a religious, national, and moral duty."
+   ],
+   "title_fa": "نخست‌وزیر عراق از جرف الصخر، پایگاه سابق کتائب حزب‌الله، بازدید می‌کند",
+   "summary_fa": "علی الزیدی، نخست‌وزیر عراق، روز جمعه از جرف الصخر بازدید کرد و پس از به دست گرفتن کنترل این پایگاه سابق کتائب حزب‌الله توسط نیروهای امنیتی فدرال، اعلام کرد که دیگر جایی برای گروه‌های مسلح در کشور وجود ندارد.",
+   "body_fa": [
+    "این بازدید پس از استقرار نیروهای فدرال برای بازگرداندن حاکمیت دولت به این منطقه صورت گرفت؛ شهری که از سال ۲۰۱۴ در کنترل کتائب حزب‌الله بود. پس از آنکه این منطقه به عنوان مرکزی برای قاچاق نفت شناخته شد، ضرب‌الاجلی برای خروج تعیین گردید، اما در نهایت با پذیرش پیشنهاد فالح الفیاض، رئیس حشد شعبی، مبنی بر استقرار مشترک نیروهای فدرال و حشد شعبی، از درگیری جلوگیری شد. الزیدی تأکید کرد همه نیروها تحت فرماندهی حشد شعبی قرار خواهند گرفت و دستورات را مستقیماً از او به عنوان فرمانده کل قوا دریافت خواهند کرد.",
+    "این تحولات امیدها را برای بازگشت هزاران تن از ساکنان عمدتاً سنی‌مذهب این منطقه که پس از ورود داعش در سال ۲۰۱۴ آواره شده و بعداً از بازگشتشان ممانعت شده بود، افزایش داده است. نخست‌وزیر عراق بار دیگر بر تعهد خود برای تضمین بازگشت امن آوارگان تأکید کرد و پایان دادن به رنج آنان را وظیفه‌ای دینی، ملی و اخلاقی خواند."
+   ],
+   "title_ar": "رئيس الوزراء العراقي يزور جرف الصخر المعقل السابق لكتائب حزب الله",
+   "summary_ar": "زار رئيس الوزراء العراقي علي الزيدي يوم الجمعة ناحية جرف الصخر، معلناً أنه «لا مكان للجماعات المسلحة» في العراق بعد أن بسطت قوات الأمن الاتحادية سيطرتها على المعقل السابق لكتائب حزب الله.",
+   "body_ar": [
+    "وجاءت الزيارة في أعقاب انتشار القوات الاتحادية لبسط سلطة الدولة في الناحية التي سيطرت عليها كتائب حزب الله منذ عام 2014. وتفادت الأطراف المواجهة بعد قبول الزيدي مقترحاً من رئيس هيئة الحشد الشعبي فالح الفياض للانتشار المشترك، وذلك عقب مهلة مُنحت للجماعة للانسحاب إثر تصنيف المنطقة مركزاً لتهريب النفط. وأوضح الزيدي أن جميع المقاتلين سيخضعون لسلطة الحشد الشعبي ويتلقون الأوامر منه بصفته القائد العام للقوات المسلحة.",
+    "وأحيا هذا التطور آمال آلاف النازحين، ومعظمهم من السنة، الذين هُجروا عقب سيطرة تنظيم داعش على المنطقة عام 2014 ومُنعوا لاحقاً من العودة. وجدد رئيس الوزراء تعهده بضمان عودتهم الآمنة، معتبراً إنهاء معاناة النازحين واجباً دينياً ووطنياً وأخلاقياً."
    ]
   },
   {
@@ -91,36 +418,6 @@
    ]
   },
   {
-   "id": "93ac700bda47",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2052127/cdf-munir-commends-readiness-coordination-among-armed-forces-law-enforcement-agencies-during-karachi-visit",
-   "date": "2026-12-18T11:14:50Z",
-   "countries": [
-    "PAK"
-   ],
-   "score": 5,
-   "title": "CDF Munir commends readiness, coordination among armed forces, law enforcement agencies during Karachi visit",
-   "title_en": "CDF Munir commends readiness, coordination among armed forces, law enforcement agencies during Karachi visit",
-   "summary_en": "Field Marshal Asim Munir praised the high operational readiness and cooperation between Pakistan's armed forces, police, and law enforcement agencies during visits to Karachi and Hyderabad.",
-   "body_en": [
-    "According to the military's media wing, Munir visited the Karachi Corps Headquarters on December 17, where he was briefed on security conditions, and addressed troops at the Hyderabad Garrison, commending their morale, professionalism, and combat discipline.",
-    "The military leadership emphasised that strong synergy among law enforcement branches, domestic defence production, and technological progress are vital to safeguarding Pakistan's sovereignty and countering security threats effectively."
-   ],
-   "title_fa": "فرمانده نیروهای دفاعی منیر در جریان سفر به کراچی، آمادگی و هماهنگی میان نیروهای مسلح و نهادهای مجری قانون را ستود",
-   "summary_fa": "فیلد مارشال عاصم منیر در جریان بازدید از کراچی و حیدرآباد، از سطح بالای آمادگی عملیاتی و همکاری میان نیروهای مسلح، پلیس و نهادهای مجری قانون پاکستان تمجید کرد.",
-   "body_fa": [
-    "به گزارش شاخه رسانه‌ای ارتش پاکستان، عاصم منیر در ۱۷ دسامبر از مقر سپاه کراچی بازدید کرد و در جریان وضعیت امنیتی قرار گرفت، و سپس با نیروها در پادگان حیدرآباد دیدار نمود و روحیه، حرفه‌ای‌گری و انضباط رزمی آنان را ستود.",
-    "فرماندهی ارتش تأکید کرد که هماهنگی نزدیک میان نهادهای مجری قانون، تولیدات دفاعی بومی و پیشرفت فناوری برای حفظ حاکمیت پاکستان و مقابله مؤثر با تهدیدات امنیتی حیاتی است."
-   ],
-   "title_ar": "قائد قوات الدفاع منير يشيد بالجاهزية والتنسيق بين القوات المسلحة وأجهزة إنفاذ القانون خلال زيارته لكراتشي",
-   "summary_ar": "أشاد المشير عاصم منير بالمستوى العالي للجاهزية العملياتية والتنسيق بين القوات المسلحة والشرطة وأجهزة إنفاذ القانون الباكستانية خلال زيارته إلى كراتشي وحيدر آباد.",
-   "body_ar": [
-    "ووفقاً للجناح الإعلامي للجيش، زار عاصم منير مقر فيلق كراتشي في 17 ديسمبر حيث تلقى إيجازاً حول الأوضاع الأمنية، كما التقى بالضباط والجنود في حامية حيدر آباد مشيداً بمعنوياتهم واحترافيتهم وانضباطهم القتالي.",
-    "وشددت قيادة الجيش على أن التنسيق الوثيق بين أجهزة إنفاذ القانون والإنتاج الدفاعي المحلي والتقدم التكنولوجي أمور بالغة الأهمية لحماية سيادة باكستان ومواجهة التهديدات الأمنية بفعالية."
-   ]
-  },
-  {
    "id": "b1dc3069e2ee",
    "lang": "en",
    "source": "Al Jazeera",
@@ -142,34 +439,33 @@
    "body_ar": []
   },
   {
-   "id": "c70410c8dbaf",
+   "id": "d14ee1d2d08d",
    "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-palestinians-gaza-take-shelter-damaged-buildings-could-collapse",
-   "date": "2026-12-18T10:56:56Z",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "date": "2026-12-18T10:35:35Z",
    "countries": [
-    "ISR",
-    "PSE"
+    "IRN"
    ],
-   "score": 5,
-   "title": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
-   "title_en": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
-   "summary_en": "Palestinians in the Gaza Strip are sheltering from winter weather in buildings damaged by Israeli bombardments despite severe risks of imminent collapse.",
+   "score": 7,
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "title_en": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "summary_en": "Iran has intensified attacks on maritime shipping in and around the Strait of Hormuz in a declared effort to break a months-long United States naval blockade of its ports.",
    "body_en": [
-    "According to local authorities, more than 2,000 structures are currently at risk of collapse amid winter storms, flooding, and strong winds. The crisis is worsened by the flooding or damage of over 160,000 displacement tents.",
-    "The Civil Defence warned that rescue operations are severely limited due to critical shortages of equipment caused by the ongoing Israeli blockade, alongside deteriorating weather conditions."
+    "Iran’s Islamic Revolutionary Guard Corps reported striking a record eight oil tankers in a single day, while UKMTO and independent analysts documented a sharp spike in maritime incidents across the Gulf, the Arabian Sea, and the Red Sea. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, stated that forces were ordered to dismantle the blockade in stages, even as US President Donald Trump praised the blockade as highly effective and dismissed pursuit of a negotiated settlement.",
+    "Analysts noted that Iran has also expanded the geographic reach of its strikes to include vessels off the UAE port of Fujairah, targeting critical offshore ship-to-ship oil transfer hubs outside the strait itself. The IRGC navy announced a new framework intended to regulate transit, demanding ships follow authorised routes and coordinate with Iranian authorities."
    ],
-   "title_fa": "ببینید: پناه گرفتن فلسطینی‌ها در ساختمان‌های آسیب‌دیده غزه که هر لحظه ممکن است فرو بریزند",
-   "summary_fa": "فلسطینیان در نوار غزه با وجود خطرات شدید ریزش ناگهانی، برای فرار از سرمای زمستان به ساختمان‌های آسیب‌دیده از بمباران‌های اسرائیل پناه برده‌اند.",
+   "title_fa": "آمریکا تا چه زمانی می‌تواند در برابر تلاش ایران برای شکستن محاصره در هرمز دوام بیاورد؟",
+   "summary_fa": "ایران در اقدامی اعلام‌شده برای شکستن محاصره دریایی چندماهه بنادر خود توسط ایالات متحده، حملات به کشتی‌رانی در تنگه هرمز و اطراف آن را شدت بخشیده است.",
    "body_fa": [
-    "به گفته مقام‌های محلی، هم‌زمان با طوفان‌های زمستانی، سیلاب و وزش بادهای شدید، بیش از ۲ هزار ساختمان در معرض خطر فروریختن قرار دارند. این بحران به دلیل آب‌گرفتگی یا خسارت دیدن بیش از ۱۶۰ هزار چادر آوارگان تشدید شده است.",
-    "دفاع شهری هشدار داده است که توانایی این نهاد برای پاسخ‌گویی به حوادث اضطراری به دلیل کمبود شدید تجهیزات امدادی ناشی از محاصره اسرائیل و نیز شرایط نامساعد جوی به شدت محدود شده است."
+    "سپاه پاسداران انقلاب اسلامی اعلام کرد که در یک روز هشت نفتکش را هدف قرار داده است؛ در حالی که نهاد «عملیات تجارت دریایی بریتانیا» (UKMTO) و تحلیلگران مستقل نیز از افزایش چشمگیر حوادث دریایی در خلیج فارس، دریای عرب و دریای سرخ خبر داده‌اند. محسن رضایی، دبیر شورای عالی امنیت ملی، اعلام کرد که نیروهای مسلح دستور دارند این محاصره را طبق یک برنامه زمان‌بندی‌شده بشکنند، هرچند دونالد ترامپ، رئیس‌جمهور آمریکا، این محاصره را بسیار مؤثر خوانده و اعلام کرده است دیگر به دنبال توافق نیست.",
+    "تحلیلگران اشاره کردند که ایران دامنه جغرافیایی حملات خود را به آب‌های مقابل بندر فجیره امارات نیز گسترش داده و مراکز انتقال کشتی‌به‌کشتی نفت را در خارج از تنگه هرمز هدف قرار داده است. نیروی دریایی سپاه نیز مرحله جدیدی از کنترل بر این آبراهه را اعلام کرده و تأکید دارد تردد کشتی‌ها باید با هماهنگی مراجع ایرانی و از مسیرهای تعیین‌شده صورت گیرد."
    ],
-   "title_ar": "شاهد: فلسطينيون في غزة يلجأون إلى مبانٍ متضررة معرضة للانهيار في أي لحظة",
-   "summary_ar": "يلجأ الفلسطينيون في قطاع غزة للاحتماء من برد الشتاء داخل مبانٍ متضررة من القصف الإسرائيلي على الرغم من التحذيرات من خطر انهيارها الوشيك.",
+   "title_ar": "إلى متى يمكن للولايات المتحدة الصمود في هرمز مع تصدي إيران للحصار؟",
+   "summary_ar": "كثفت إيران هجماتها على حركة الشحن البحري في مضيق هرمز ومحيطه، في مسعى معلن لكسر الحصار البحري الأمريكي المفروض على موانئها منذ أشهر.",
    "body_ar": [
-    "وبحسب السلطات المحلية، فإن أكثر من ألفي مبنى مهددة بالانهيار حالياً وسط العواصف الشتوية والفيضانات والرياح القوية، وتتفاقم هذه الأزمة بعد غرق أو تضرر أكثر من 160 ألف خيمة للنازحين.",
-    "وحذر الدفاع المدني من أن قدرته على الاستجابة لبلاغات الطوارئ تواجه عوائق كبيرة نتيجة النقص الحاد في معدات الإنقاذ بسبب الحصار الإسرائيلي وسوء الأحوال الجوية."
+    "وأعلن الحرس الثوري الإيراني استهداف ثماني ناقلات نفط في يوم واحد، في حين رصدت هيئة عمليات التجارة البحرية البريطانية ومحللون مستقلون تصاعداً حاداً في الحوادث البحرية عبر الخليج وبحر العرب والبحر الأحمر. وذكر محسن رضائي، أمين المجلس الأعلى للأمن القومي، أن القوات المسلحة تلقت أوامر بكسر الحصار على مراحل، بينما وصف الرئيس الأمريكي دونالد ترامب الحصار بأنه الأكثر فاعلية وأكد أنه لم يعد يسعى لاتفاق.",
+    "وأشار محللون إلى أن الهجمات الإيرانية اتسعت جغرافياً لتطال سفناً قبالة ميناء الفجيرة الإماراتي ومواقع نقل النفط من سفينة إلى أخرى خارج المضيق. كما أعلنت بحرية الحرس الثوري عن مرحلة جديدة لإدارة الممر المائي، مشترطة التنسيق مع السلطات الإيرانية والالتزام بالمسارات المحددة للعبور."
    ]
   },
   {
@@ -202,6 +498,98 @@
    "body_ar": [
     "وأوضح حيدر شاه أمام المجلس أن عنف المستوطنين ومصادرة الأراضي تصاعدا بشكل غير مسبوق بعد عقد من صدور القرار 2334. وشدد على أن الاستيلاء على الأراضي يعزز الضم الفعلي للضفة، داعياً إلى اتخاذ إجراءات فعالة لحماية المدنيين الفلسطينيين وضمان المساءلة.",
     "وفيما يخص غزة، أشار المندوب إلى أن وقف إطلاق النار لم يحقق إغاثة ملموسة، خاصة مع تفاقم الظروف الإنسانية وغرق الملاجئ بمياه الأمطار. ودعت باكستان إلى التطبيق الكامل للقرار 2803 وخطة دونالد ترامب واتفاق شرم الشيخ، مجددة تأييدها لإقامة دولة فلسطينية مستقلة على حدود عام 1967 وعاصمتها القدس الشريف."
+   ]
+  },
+  {
+   "id": "3b82aae325c1",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cqj9mmkvnzk4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:51:04Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "«۶۵ تن» شمش طلا؛ سلاح پنهان ایران در برابر «محاصره مالی» ترامپ",
+   "title_en": "\"65 tonnes\" of gold bullion; Iran's covert weapon against Trump's \"financial blockade\"",
+   "summary_en": "An investigative report by The New York Times revealed that Iran imported roughly 65 tonnes of gold bars worth over $5.8 billion between January 2025 and August 2026 to counter US sanctions and maritime blockade.",
+   "body_en": [
+    "Iranian customs documents examined by the newspaper show that gold became a crucial financial lifeline in the months surrounding the conflict. The Central Bank of Iran received over $1 billion of the gold alone, while entities linked to foundations overseen by Ali Khamenei imported approximately $90 million. Additionally, companies tied to Iranian businessman Babak Zanjani imported about $32 million worth.",
+    "The documents also indicate that three-quarters of these gold imports originated from Turkey during the first six months of the war between Iran, the US, and Israel. US security officials had previously considered targeting Iranian gold reserves during the initial months of the war, though the idea was never carried out."
+   ],
+   "title_fa": "«۶۵ تن» شمش طلا؛ سلاح پنهان ایران در برابر «محاصره مالی» ترامپ",
+   "summary_fa": "بر اساس گزارش تحقیقی نیویورک تایمز، ایران بین ژانویه ۲۰۲۵ تا اوت ۲۰۲۶ حدود ۶۵ تن شمش طلا به ارزش بیش از ۵٫۸ میلیارد دلار وارد کرده است تا با تحریم‌ها و محاصره دریایی آمریکا مقابله کند.",
+   "body_fa": [
+    "بررسی اسناد گمرکی ایران توسط این روزنامه نشان می‌دهد که طلا در ماه‌های منتهی به جنگ و ماه‌های نخست آن به یکی از مهم‌ترین منابع مالی تبدیل شده است. بانک مرکزی ایران به‌تنهایی بیش از یک میلیارد دلار طلا دریافت کرده و شرکت‌های وابسته به نهادهای تحت نظارت علی خامنه‌ای نیز حدود ۹۰ میلیون دلار طلا وارد کرده‌اند. همچنین شرکت‌های مرتبط با بابک زنجانی وارداتی حدود ۳۲ میلیون دلار داشته‌اند.",
+    "اسناد مذکور همچنین نشان می‌دهند که در شش ماه نخست جنگ، سه‌چهارم طلای وارداتی ایران از مبدأ ترکیه تأمین شده است. به نوشته این روزنامه به نقل از مقام‌های آمریکایی، مقامات امنیتی واشنگتن در ماه‌های اولیه جنگ حتی احتمال حمله به ذخایر طلای ایران را نیز بررسی کرده بودند، اما این طرح اجرایی نشد."
+   ],
+   "title_ar": "\"65 طناً\" من سبائك الذهب؛ سلاح إيران الخفي في مواجهة \"الحصار المالي\" لترامب",
+   "summary_ar": "كشف تقرير استقصائي لصحيفة نيويورك تايمز أن إيران استوردت نحو 65 طناً من سبائك الذهب بقيمة تتجاوز 5.8 مليار دولار بين يناير 2025 وأغسطس 2026 لمواجهة العقوبات والحصار البحري الأمريكي.",
+   "body_ar": [
+    "أظهرت وثائق جمركية إيرانية فحصتها الصحيفة أن الذهب بات شريان حياة مالي رئيسي خلال الأشهر المحيطة بالحرب. وتلقى البنك المركزي الإيراني وحده أكثر من مليار دولار من الذهب، بينما استوردت كيانات تابعة لهيئات خاضعة لإشراف علي خامنئي ما يقارب 90 مليون دولار، فضلاً عن استيراد شركات مرتبطة برجل الأعمال بابك زنجاني ما قيمته نحو 32 مليون دولار.",
+    "وتشير الوثائق أيضاً إلى أن ثلاثة أرباع واردات الذهب هذه جاءت من تركيا خلال الأشهر الستة الأولى من الحرب بين إيران والولايات المتحدة وإسرائيل. وأفادت الصحيفة نقلاً عن مسؤولين أمريكيين بأن مسؤولي الأمن في واشنطن بحثوا خلال الأشهر الأولى للنزاع إمكانية استهداف احتياطيات الذهب الإيرانية، لكن هذا الاقتراح لم يُنفذ."
+   ]
+  },
+  {
+   "id": "3cc25eb2fff8",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "date": "2026-12-18T07:57:35Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "score": 8,
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "title_en": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "summary_en": "Qatari Prime Minister Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani stated that Doha is maintaining its mediation between the United States and Iran to halt escalating conflict across the region.",
+   "body_en": [
+    "In an interview with Qatar News Agency, Sheikh Mohammed called for maximum restraint from all parties and stressed that dialogue is the only route to resolving international crises. He explained that Doha seeks a comprehensive agreement to resolve outstanding issues, safeguard energy supplies, and protect maritime freedom.",
+    "Qatar's ongoing mediation alongside Pakistan follows months of active diplomacy, which included delivering a message from US Vice President JD Vance to Tehran in October and hosting multiple rounds of discussions with Iranian and American leadership. Iranian Foreign Minister Abbas Araghchi separately stated that Tehran aims for an accord that safeguards its national interests and averts broader conflict."
+   ],
+   "title_fa": "نخست‌وزیر قطر: تلاش‌های میانجی‌گرانه میان آمریکا و ایران ادامه دارد",
+   "summary_fa": "شیخ محمد بن عبدالرحمن بن جاسم آل ثانی، نخست‌وزیر قطر، اعلام کرد که دوحه به تلاش‌های میانجی‌گرانه خود میان ایالات متحده و ایران برای متوقف ساختن تشدید درگیری‌ها در منطقه ادامه می‌دهد.",
+   "body_fa": [
+    "شیخ محمد در گفت‌وگو با خبرگزاری قنا خواستار حداکثر خویشتن‌داری طرف‌ها شد و تأکید کرد که گفت‌وگو تنها راه دستیابی به راه‌حل‌های پایدار برای بحران‌ها است. او توضیح داد که دوحه به دنبال توافقی جامع است تا مسائل مورد اختلاف را حل کرده و امنیت تأمین انرژی و دریانوردی را حفظ کند.",
+    "میانجی‌گری مداوم قطر در کنار پاکستان پس از ماه‌ها تحرکات دیپلماتیک صورت می‌گیرد؛ اقداماتی که شامل تحویل نامه جی‌دی ونس، معاون رئیس‌جمهور آمریکا، به تهران در ماه اکتبر و دیدارهای مکرر با مقامات ارشد ایرانی و آمریکایی بوده است. عباس عراقچی، وزیر امور خارجه ایران، نیز جداگانه اعلام کرده است که تهران خواهان توافقی است که منافع ملی کشور را حفظ کرده و از جنگ جلوگیری نماید."
+   ],
+   "title_ar": "رئيس الوزراء القطري: جهود الوساطة بين الولايات المتحدة وإيران مستمرة",
+   "summary_ar": "أعلن رئيس مجلس الوزراء وزير الخارجية القطري الشيخ محمد بن عبد الرحمن بن جاسم آل ثاني أن الدوحة تواصل مساعي الوساطة بين الولايات المتحدة وإيران لوقف التصعيد في المنطقة.",
+   "body_ar": [
+    "دعا الشيخ محمد في مقابلة مع وكالة الأنباء القطرية جميع الأطراف إلى ممارسة أقصى درجات ضبط النفس، مؤكداً أن الحوار يمثل السبيل الوحيد لحل الأزمات. وأوضح أن الدوحة تسعى للتوصل إلى اتفاق شامل يعالج القضايا العالقة بين الجانبين ويضمن أمن إمدادات الطاقة وحرية الملاحة البحرية.",
+    "وتأتي جهود الوساطة القطرية بالتعاون مع باكستان بعد مساعٍ دبلوماسية مكثفة شملت تسليم رسالة من نائب الرئيس الأمريكي جيه دي فانس إلى طهران في أكتوبر الماضي، بالإضافة إلى لقاءات مع قيادات إيرانية وأمريكية. وفي المقابل، صرح وزير الخارجية الإيراني عباس عراقجي بأن بلاده تسعى إلى اتفاق يضمن مصالحها الوطنية ويمنع مزيداً من الحروب."
+   ]
+  },
+  {
+   "id": "9ad70d0ba103",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "date": "2026-12-18T07:30:34Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "title_en": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "summary_en": "Israel's Defence Minister Avigdor Liberman is scheduled to meet on Friday with Nickolay Mladenov, the High Representative for Gaza from the US-led Board of Peace, to discuss Donald Trump's peace plan.",
+   "body_en": [
+    "The meeting takes place as the new Israeli government under Prime Minister Gadi Eisenkot attempts to expedite Trump's 20-point peace plan for Gaza. Eisenkot is also scheduled to visit Florida on Tuesday for an introductory meeting with Trump at his Mar-a-Lago resort.",
+    "The Board of Peace stated it intends to cooperate with Eisenkot's cabinet to implement the plan, which calls for disarming Hamas and transitioning administrative power to an international-supervised technocratic Palestinian body in exchange for an Israeli withdrawal. However, political analysts note that reconciling the conditions remains difficult amid divergent views within the Israeli coalition."
+   ],
+   "title_fa": "دیدار لیبرمن، وزیر دفاع اسرائیل، با هیئت صلح: روند امور چگونه پیش خواهد رفت؟",
+   "summary_fa": "آویگدور لیبرمن، وزیر دفاع اسرائیل، قرار است روز جمعه با نیکولای ملادینوف، نماینده عالی «هیئت صلح» به رهبری آمریکا در امور غزه، دیدار کند تا طرح صلح دونالد ترامپ را به بحث بگذارد.",
+   "body_fa": [
+    "این دیدار در شرایطی انجام می‌شود که دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت در پی تسریع اجرای طرح صلح ۲۰ ماده‌ای ترامپ برای غزه است. همچنین آیزنکوت قرار است روز سه‌شنبه برای دیداری کاری و مقدماتی با ترامپ، عازم اقامتگاه مار-ئه-لاگو در فلوریدا شود.",
+    "هیئت صلح اعلام کرده که قصد دارد برای پیشبرد این طرح همکاری سازنده‌ای با دولت آیزنکوت داشته باشد؛ طرحی که خواهان خلع سلاح حماس و انتقال اداره غزه به نهادی تکنوکراتیک تحت نظارت بین‌المللی در ازای خروج نیروهای اسرائیلی است. با این حال، کارشناسان اجرای این شرایط را به‌دلیل دیدگاه‌های گوناگون درون ائتلاف اسرائیل با چالش‌هایی همراه می‌دانند."
+   ],
+   "title_ar": "وزير الدفاع الإسرائيلي ليبرمان يلتقي مجلس السلام: كيف ستسير الأمور؟",
+   "summary_ar": "من المقرر أن يلتقي وزير الدفاع الإسرائيلي أفيغدور ليبرمان يوم الجمعة مع نيكولاي ملادينوف، الممثل السامي لمجلس السلام الذي تقوده الولايات المتحدة بشأن غزة، لبحث خطة دونالد ترامب للسلام.",
+   "body_ar": [
+    "يأتي هذا اللقاء في وقت تسعى فيه الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت إلى تسريع تنفيذ خطة ترامب للسلام المكونة من 20 نقطة لغزة. كما يُتوقع أن يلتقي آيزنكوت مع ترامب يوم الثلاثاء في منتجع مارالاغو بولاية فلوريدا في زيارة عمل تمهيدية.",
+    "وأعلن مجلس السلام عزمه العمل مع حكومة آيزنكوت لتطبيق الخطة، التي تدعو إلى نزع سلاح حماس ونقل الحكم إلى هيئة تكنوقراط فلسطينية بإشراف دولي مقابل انسحاب إسرائيلي. ورغم ذلك، يرى محللون أن تنفيذ هذه البنود يواجه صعوبات نظراً للرؤى المتباينة داخل الائتلاف الإسرائيلي."
    ]
   },
   {

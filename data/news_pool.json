@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:56:36Z",
+ "updated": "2026-12-18T19:58:48Z",
  "items": [
   {
    "id": "4f7505bf7711",
@@ -2838,6 +2838,545 @@
    "desc": "أعلن التحالف بقيادة السعودية اعتراض مسيّرتين وصاروخين باليستيين أطلقهما الحوثيون باتجاه المملكة، وسط تحذيرات أممية من كارثة إنسانية في تعز المحاصرة.",
    "score": 7,
    "dup_of": "efe52a3f4d4a"
+  },
+  {
+   "id": "eb137fd8d0cb",
+   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+   "date": "2026-12-18T18:46:43Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+   "score": 5
+  },
+  {
+   "id": "f6aed84f341b",
+   "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+   "date": "2026-12-18T18:45:27Z",
+   "countries": [
+    "IRQ",
+    "SYR"
+   ],
+   "desc": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
+   "score": 7
+  },
+  {
+   "id": "95e3e9b94f1f",
+   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+   "date": "2026-12-18T18:23:18Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
+   "score": 7
+  },
+  {
+   "id": "dcd71c5ab56a",
+   "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
+   "date": "2026-12-18T17:38:45Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
+   "score": 6,
+   "dup_of": "b1dc3069e2ee"
+  },
+  {
+   "id": "00fb800999bd",
+   "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+   "date": "2026-12-18T16:35:11Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+   "score": 6
+  },
+  {
+   "id": "b59af561baf4",
+   "title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+   "date": "2026-12-18T14:46:22Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
+   "score": 6
+  },
+  {
+   "id": "1bb6cba26660",
+   "title": "Garbage piles up in Beirut amid Hezbollah protests",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+   "date": "2026-12-18T14:22:23Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
+   "score": 6
+  },
+  {
+   "id": "3435dab6b60d",
+   "title": "IPL vs PSL: The battle for cricket’s biggest stars",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+   "date": "2026-12-18T14:18:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
+   "score": 2
+  },
+  {
+   "id": "889ef6d1b907",
+   "title": "Baby’s death in Gaza highlights Israel’s restrictions on essential supplies",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/babys-death-in-gaza-highlights-israels-restrictions-on-essential-supplies?traffic_source=rss",
+   "date": "2026-12-18T13:54:52Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "One-month-old Rajaa Abu Hatab is the third Palestinian child to die from extreme cold in Gaza this winter.",
+   "score": 6,
+   "dup_of": "b1dc3069e2ee"
+  },
+  {
+   "id": "03ef7c31ae7c",
+   "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+   "date": "2026-12-18T13:45:57Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "8760d7e9a126",
+   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "date": "2026-12-18T13:38:16Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+   "score": 7
+  },
+  {
+   "id": "a8237bf76dbb",
+   "title": "Israeli forces fire stun grenades at Al Jazeera crew",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+   "date": "2026-12-18T13:27:16Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli forces fire stun grenades at Al Jazeera crew",
+   "score": 5
+  },
+  {
+   "id": "4cbfe7b063bc",
+   "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+   "date": "2026-12-18T17:51:44Z",
+   "countries": [
+    "EGY",
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying headphones, which Israel bans from entering the territory. Amal Rifi, a mother of 12, was evacuated in early October for urgent care in Egypt, where doctors told her that her cancer was terminal. She decided to return to Gaza to spend the time ",
+   "score": 6
+  },
+  {
+   "id": "7ff74f888ea2",
+   "title": "Miliband warns US against renewing hostilities against Iran",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+   "date": "2026-12-18T17:17:44Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedo",
+   "score": 8
+  },
+  {
+   "id": "0952a6af727e",
+   "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+   "date": "2026-12-18T17:00:44Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
+   "score": 6,
+   "dup_of": "f48f8a6d72f9"
+  },
+  {
+   "id": "0b0feb42e54e",
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "lang": "en",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+   "date": "2026-12-18T12:00:00Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+   "score": 7
+  },
+  {
+   "id": "e6257dc8e43c",
+   "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+   "date": "2026-12-18T17:54:39Z",
+   "countries": [
+    "EGY",
+    "PAK",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "The R4 and E4 blocs said on Friday that disrupting sea lanes threatened the security and prosperity of all countries by blocking global supply chains and energy flows. The two blocs — the R4 consisting of Pakistan, Turkiye, Egypt and Saudi Arabia, and the E4 consisting of France, Italy, Germany and the United Kingdom — held a ministerial meeting in Berlin to discuss key regional issues and ongoing diplomatic efforts in the Gulf, according to a joint statement published by the Foreign Office (FO). The meeting was the second one after a previous one in Istanbul on Oct 23. During the meeting, the",
+   "score": 8,
+   "dup_of": "d35e9f8ca632"
+  },
+  {
+   "id": "cc29a43afd25",
+   "title": "Govt keeps petrol. diesel prices unchanged",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged",
+   "date": "2026-12-18T17:06:16Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 3
+  },
+  {
+   "id": "b63e790979f1",
+   "title": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+   "date": "2026-12-18T16:33:45Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Foreign Office spokesperson Sajjad Haider Khan on Friday called on the international community to move from concern towards “concrete action” against the Afghan Taliban’s continued failure to stop terrorism emanating from its borders. Pakistan has repeatedly accused the TTP of using Afghan territory to plan and carry out attacks inside Pakistan, a charge that Taliban authorities have rejected. Islamabad has also accused external actors of supporting terrorist groups operating against Pakistan. Answering questions during his weekly press briefing, the spokesperson addressed a recent report by t",
+   "score": 7
+  },
+  {
+   "id": "b0d103b1a576",
+   "title": "Eisenkot says Israel will not leave Gaza for 'foreseeable future'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future",
+   "date": "2026-12-18T17:31:43Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli troops will not withdraw from Gaza for a “very long time” as more than three years of war , in which thousands have died, has yet to defeat Hamas, new Prime Minister Gadi Eisenkot said on Friday. Eisenkot, a former military chief, has publicly taken a hard line on Hamas as he looks to engage further on a US-led peace plan, drawing criticism from his predecessor Benjamin Netanyahu. Touring the Gaza border, Eisenkot hailed the “impressive achievements” of the military he once led but said strategic goals had not been met. “This is a deployment that will last a very long time,” Eisenkot s",
+   "score": 7,
+   "dup_of": "95e3e9b94f1f"
+  },
+  {
+   "id": "51f60b4d2a95",
+   "title": "Minister says Islamabad will become an 'independent' administrative unit 'very soon'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon",
+   "date": "2026-12-18T14:39:20Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Minister for Parliamentary Affairs Tariq Fazal Chaudhry said on Friday that Islamabad would “very soon” become an “independent administrative unit” under a model by which it would have its own legislative assembly and a share of the National Finance Commission (NFC) award. He made the remarks during a conference in Islamabad, where the creation of new provinces was discussed. Chaudhry said there was “verbal consensus among all political parties” on making Islamabad an “independent, empowered administrative unit”. He added that he was certain that no one would have any objection to this, as con",
+   "score": 4
+  },
+  {
+   "id": "ddd4578e4bd3",
+   "title": "Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt",
+   "date": "2026-12-18T16:25:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Senate session on Friday turned into a protest over the alleged detention of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman, with party senators calling on the government to submit a report about the JUI-F chief’s “house arrest”. The party has consistently claimed that Fazl has remained detained at his residence in Multan since Nov 30, while government functionaries have denied the detention, with Parliamentary Affairs Minister Tariq Fazal Chaudhry maintaining earlier this month that the JUI-F chief was at his son’s residence of his own free will and was free to a",
+   "score": 6
+  },
+  {
+   "id": "d73b18ecfee4",
+   "title": "5 arrested in NCCIA raid of Karachi call centre allegedly involved in AI-based international financial fraud",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052163/5-arrested-in-nccia-raid-of-karachi-call-centre-allegedly-involved-in-ai-based-international-financial-fraud",
+   "date": "2026-12-18T15:10:02Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: The National Cyber Crime Investigation Agency (NCCIA) Karachi Zone on Friday conducted a raid on an alleged illegal call centre in Gulshan-i-Iqbal involved in “AI-based international financial fraud” and arrested five suspects. “In a successful operation against international cyber fraud networks, the agency raided an illegal call centre operating in Gulshan-i-Iqbal, Karachi, arrested five [suspects] and seized digital devices allegedly used to defraud foreign nationals through AI-generated fake medical bills,” the spokesperson said in a statement. He added that AI-generated fake medi",
+   "score": 3
+  },
+  {
+   "id": "45921a04e403",
+   "title": "Ordinances stripping KP Assembly speaker of privileges, including immunity from arrest, tabled in Senate",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052140/ordinances-stripping-kp-assembly-speaker-of-privileges-including-immunity-from-arrest-tabled-in-senate",
+   "date": "2026-12-18T14:03:56Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: An ordinance stripping the Khyber Pakhtunkhwa assembly speaker and deputy speaker of immunity from arrest was among three ordinances laid before the Senate on Friday amid an opposition outcry. Law Minister Azam Nazeer Tarar laid the Speaker and Deputy Speaker (Salaries, Allowances and Privileges) Ordinance, 2026, along with the KP Societies (Registration) (Amendment) Ordinance, 2026, and the KP Special Initiatives Ordinance, 2026. Meanwhile, members of the PTI rose from their seats, raised slogans and questioned the constitutional basis of the Centre legislating for province, which ",
+   "score": 5
+  },
+  {
+   "id": "f753307af9b1",
+   "title": "Pakistan, ADB sign two programme loan agreements worth $750 million",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million",
+   "date": "2026-12-18T14:13:09Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Friday signed two programme loan agreements worth $750 million for public sector pension reforms and public-private partnership (PPP). The loans are a combination of ordinary capital resources (OCR) and concessional OCR loans (COL). These include the Transforming Public Sector Pension Programme, amounting to $500m (OCR) and the Promoting Sustainable Public-Private Partnerships Programme, amounting to $250m , comprising $200m (OCR) and a $50m concessional OCR loan (COL). “The programmes aim to support the government’s reform agenda, en",
+   "score": 6
+  },
+  {
+   "id": "4b8076ffc2e7",
+   "title": "SC suggests setting up 'forward-thinking' cybercrime courts to ensure timely redress in harassment cases",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases",
+   "date": "2026-12-18T13:22:49Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Supreme Court (SC) on Friday suggested establishing specialised “forward-thinking” and fast-track cybercrime courts to ensure the timely redressal of complaints relating to the harassment of women, blackmailing, defamation, threats, extortion and sharing of explicit material. The court, hearing an appeal against a Lahore High Court (LHC) decision in a Prevention of Electronic Crimes Act (Peca) case, said such cases should not be left in the general backlog. Instead, it recommended special training courses and workshops, carried out in collaboration with the National Cyber Crime ",
+   "score": 4
+  },
+  {
+   "id": "98f492396779",
+   "title": "PSL's big-money raid on IPL stars raises questions over financial sustainability",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052155/psls-big-money-raid-on-ipl-stars-raises-questions-over-financial-sustainability",
+   "date": "2026-12-18T13:41:59Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "The Pakistan Super League (PSL) has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL). Still, questions are mounting over whether it ​can sustain its newfound financial muscle. For much of its 11-season history, the PSL operated in the shadow of the IPL, the world’s richest Twenty20 competition, largely recruiting ‌overseas players overlooked by its Indian rival. That dynamic changed dramatically when Australia’s Twenty20 captain Mitchell Marsh quit the IPL and joined Hyderabad Kingsmen on Monday. His three-year ",
+   "score": 2,
+   "dup_of": "3435dab6b60d"
+  },
+  {
+   "id": "1e49cbbee75f",
+   "title": "Petty behaviour",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052035/petty-behaviour",
+   "date": "2026-12-18T13:22:32Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "THE Indian Premier League is feeling the heat from the Pakistan Super League. And it’s more obvious than ever, with the Board of Control for Cricket in India threatening life bans for those withdrawing from the IPL in favour of the PSL. That shift, with stars like Australia’s Mitchell Marsh and England’s Liam Livingstone breaking away from IPL franchises Lucknow Super Giants and Chennai Super Kings in favour of PSL’s Hyderabad Kingsmen and Karachi Kings respectively, has irked the BCCI and IPL to no end. The PSL now appears to pose a serious threat to its Indian counterpart’s status as cricket",
+   "score": 2
+  },
+  {
+   "id": "d31ba0a26368",
+   "title": "“The world cannot silently accept” U.S. blockade against Cuba, says Cuban envoy to India Aguillera",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+   "date": "2026-12-18T18:03:33Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Ambassador Aguillera further said, ‘It is also part of the psychological war against the Cuban people’",
+   "score": 3
+  },
+  {
+   "id": "388ddb4389dc",
+   "title": "Indian Navy, Mauritius Coast Guard seize drugs worth ₹540 crore in joint operation",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/indian-navy-mauritius-coast-guard-seize-drugs-worth-540-crore-in-joint-operation/article71831855.ece",
+   "date": "2026-12-18T17:24:50Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Mauritius authorities described the operation, as the largest drug seizure ever made at sea by them",
+   "score": 4
+  },
+  {
+   "id": "b4062053e8b8",
+   "title": "Israel advances approval for more settler homes in the West Bank",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israel-advances-approval-for-more-settler-homes-in-the-west-bank/article71832529.ece",
+   "date": "2026-12-18T17:22:12Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel’s Defense Ministry has approved plans for thousands of settler homes in the West Bank",
+   "score": 7,
+   "dup_of": "22b03685735f"
+  },
+  {
+   "id": "acb3a3cfc35b",
+   "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+   "date": "2026-12-18T16:52:18Z",
+   "countries": [
+    "IND",
+    "ISR"
+   ],
+   "desc": "Eisenkot thanked PM Modi for the deep friendship he has shown toward the State of Israel and for his support of Israel during the war, says a post by the Israeli Prime Minister’s office",
+   "score": 7
+  },
+  {
+   "id": "466827e6371e",
+   "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/saudi-linked-oil-tanker-still-afloat-but-on-fire-off-djibouti-maritime-monitor-says/article71832453.ece",
+   "date": "2026-12-18T16:33:01Z",
+   "countries": [
+    "IND",
+    "SAU"
+   ],
+   "desc": "India's Ministry of External Affairs said on Thursday (December 17, 2026) that two of the 12 Indian nationals aboard were feared missing and that the Indian Navy was taking part in the search",
+   "score": 7,
+   "dup_of": "fab2d4342ea6"
+  },
+  {
+   "id": "d79582fe5efc",
+   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future/article71832249.ece",
+   "date": "2026-12-18T16:00:00Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Touring the Gaza border, Mr. Eisenkot hailed the \"impressive achievements\" of the army he once led but said strategic goals had not been met.",
+   "score": 7,
+   "dup_of": "95e3e9b94f1f"
+  },
+  {
+   "id": "477d4cf7793f",
+   "title": "China guarded on India's trade pacts with U.S., EU, Canada; state media sees supply-chain ambitions",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/china-guarded-on-indias-trade-pacts-with-us-eu-canada-state-media-sees-supply-chain-ambitions/article71831388.ece",
+   "date": "2026-12-18T13:17:49Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Although China has not explicitly commented on India's trade agreements with top economies, observers say Beijing may closely watch their potential impact on its economic interests, particularly if Indian manufacturers gradually diversify their supply chains and reduce dependence on Chinese imports",
+   "score": 6
+  },
+  {
+   "id": "a27b0659b0f0",
+   "title": "Japan’s new PM commits to higher defence spend, ties with India, Quad",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece",
+   "date": "2026-12-18T11:57:58Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Sanae Takaichi said she ‘looks forward’ to promoting the Japan-India Strategic and Global Partnership; ‘in order to promote the main pillar of Tokyo’s diplomacy, a Free and Open Indo-Pacific, India is a crucial partner,’ says an Assistant Minister",
+   "score": 5
+  },
+  {
+   "id": "626245a79d3a",
+   "title": "وزیر خارجه بریتانیا: جنگ با ایران باید در آغاز سال نو میلادی پایان یابد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/cq98xxkp71z5t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T19:45:55Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "اد میلیبند، وزیر خارجه بریتانیا، امروز در نشست برلین گفت جنگ با ایران باید در آغاز سال ۲۰۲۷ پایان یابد. او با اشاره به پیامدهای اقتصادی این جنگ برای مردم بریتانیا و دیگر نقاط جهان گفت که تنها راه‌حل این بحران دیپلماسی است و پایان دیپلماتیک جنگ به سود جهان و ایران است. آقای میلیبند تاکید کرد که تمامی متحدانی که امروز در نشست برلین گرد هم آمده‌اند، برای دستیابی به این هدف تلاش خواهند کرد. اجلاس برلین با شرکت وزیران خارجه چهار کشور اروپایی شامل بریتانیا، آلمان، فرانسه و ایتالیا و همچنین وزیران خارجه ترکیه، پاکستان، مصر و عربستان سعودی در حال برگزاری است.",
+   "score": 8,
+   "dup_of": "7ff74f888ea2"
+  },
+  {
+   "id": "b34b88f350f6",
+   "title": "دوورا شریفیان باخار: چیزی به نام ملت واحد ایرانی وجود ندارد؛ خیزش یکپارچه واقع‌بینانه نیست",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c5m2l23kg4d3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T17:09:29Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "دوورا (نازنین) شریفیان باخار، معاون وزیر خارجه جدید اسرائیل که متولد تهران است می‌گوید که چیزی به صورت ملت واحد ایرانی وجود ندارد و شکاف‌ها و اختلافات قومی مانع شکل‌گیری یک «خیزش مدنی یکپارچه» در ایران می‌شود.",
+   "score": 4
+  },
+  {
+   "id": "7c861ddf5096",
+   "title": "با عقب نشینی نیروهای کتائب حزب‌الله، نخست وزیر عراق وارد جرف‌صخر شد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cmy494yydldlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T17:12:00Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "علی زیدی، نخست وزیر عراق همزمان با آغاز عقب نشینی نیروهای کتائب حزب‌الله، روز جمعه وارد شهر جرف‌صخر شد. این سفر نخستین حضور یک نخست‌وزیر عراق در این منطقه از سال ۲۰۱۴ تاکنون به شمار می‌رود.",
+   "score": 8,
+   "dup_of": "c9bdc5eadc82"
   }
  ]
 }
