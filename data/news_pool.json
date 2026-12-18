@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:32:35Z",
+ "updated": "2026-12-18T12:56:36Z",
  "items": [
   {
    "id": "4f7505bf7711",
@@ -2151,6 +2151,693 @@
    "desc": "اتفاق بين مصر ومجلس السلام لتدريب نحو 3 آلاف شرطي فلسطيني في غزة.",
    "score": 8,
    "dup_of": "d8dcf0a7e0e2"
+  },
+  {
+   "id": "f860cf4db07c",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T02:02:10Z",
+   "countries": [
+    "EGY",
+    "PSE"
+   ],
+   "desc": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "score": 8,
+   "dup_of": "d8dcf0a7e0e2"
+  },
+  {
+   "id": "c74b5d574fc0",
+   "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
+   "date": "2026-12-18T12:07:17Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
+   "score": 8
+  },
+  {
+   "id": "eee88a98d070",
+   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+   "date": "2026-12-18T12:06:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Rom Braslavski previously spoke of his desire to ‘hang’ Palestinian prisoners.",
+   "score": 5
+  },
+  {
+   "id": "901b5620e6ba",
+   "title": "Guterres admits UN failed to protect people in Gaza, Ukraine",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/guterres-admits-un-failed-to-protect-people-in-gaza-ukraine?traffic_source=rss",
+   "date": "2026-12-18T12:01:00Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "UN Secretary-General Antonio Guterres said he would carry the suffering of people the UN could not protect.",
+   "score": 6
+  },
+  {
+   "id": "45d2eb5da96f",
+   "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+   "date": "2026-12-18T11:31:50Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in a bid to assert Iraqi government control.",
+   "score": 7
+  },
+  {
+   "id": "dbe23461dc83",
+   "title": "Photos: Qatar marks National Day with patriotic pride and public events",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
+   "date": "2026-12-18T11:19:03Z",
+   "countries": [
+    "QAT"
+   ],
+   "desc": "Thousands flock to Doha's Corniche for a vibrant parade and a day of festivities to mark Qatar’s unification.",
+   "score": 2
+  },
+  {
+   "id": "b1dc3069e2ee",
+   "title": "1-month-old baby dies from extreme cold in Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+   "date": "2026-12-18T11:14:11Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "33-day-old Rajaa Abu Hatab has died from extreme cold in Gaza after six days in intensive care.",
+   "score": 6
+  },
+  {
+   "id": "64899ffa544b",
+   "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+   "date": "2026-12-18T10:56:28Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+   "score": 7,
+   "dup_of": "c9bdc5eadc82"
+  },
+  {
+   "id": "d14ee1d2d08d",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "date": "2026-12-18T10:35:35Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+   "score": 7
+  },
+  {
+   "id": "5b0080ee08eb",
+   "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss",
+   "date": "2026-12-18T10:32:27Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Families remain in an agonising vigil behind a security barricade, as the death toll rises to 42 after blast.",
+   "score": 3
+  },
+  {
+   "id": "1ce89ae9fbcb",
+   "title": "India mine blast exposes safety lapses as death toll climbs",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+   "date": "2026-12-18T09:45:03Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
+   "score": 3
+  },
+  {
+   "id": "51c024831352",
+   "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+   "date": "2026-12-18T09:12:12Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "The former PM bears responsibility for 'rampant' post-election violence, says the new government.",
+   "score": 6,
+   "dup_of": "0ab5dc825778"
+  },
+  {
+   "id": "3cc25eb2fff8",
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+   "date": "2026-12-18T07:57:35Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
+   "score": 8
+  },
+  {
+   "id": "956f94d92afe",
+   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "date": "2026-12-18T07:49:13Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "9ad70d0ba103",
+   "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+   "date": "2026-12-18T07:30:34Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+   "score": 7
+  },
+  {
+   "id": "e28e0b5905e2",
+   "title": "From a QR code to a counter-film: the backlash against NAZA",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+   "date": "2026-12-18T12:38:14Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The Israeli government and grassroots activists have used several tactics to distract from the documentary’s revelations about the mass killing of civilians in Gaza Watch NAZA for free on the Guardian’s website The woman who approached cinemagoers outside North Hollywood’s Laemmle theatre in October wore a sparkly headscarf and a Palestinian flag around her shoulders. With soft calls of “free Palestine”, she handed out flyers to people who had come to see NAZA, a documentary about Israel’s mass killing of civilians in Gaza. She urged people to scan a QR code that took them to nazadocumentary.c",
+   "score": 2
+  },
+  {
+   "id": "822163f4d75f",
+   "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+   "date": "2026-12-18T12:30:26Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "The Houthis have besieged Taiz since 2015, but supplies have long been entered Yemen’s third-biggest city via backroads in the mountains. Since September however, the Houthis have shut down these remaining routes, triggering severe shortages of food, water, fuel and medicine.",
+   "score": 7,
+   "dup_of": "efe52a3f4d4a"
+  },
+  {
+   "id": "933de1b306ce",
+   "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+   "date": "2026-12-18T10:11:35Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel’s new government on Friday vowed to protect journalists after several of them reported being attacked while covering right-wing protests called for by ousted prime minister Benjamin Netanyahu.",
+   "score": 5
+  },
+  {
+   "id": "39937b0473ee",
+   "title": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/uae-welcomes-israel-new-foreign-minister-palestinian-baby-freezes-death-gaza",
+   "date": "2026-12-18T12:44:49Z",
+   "countries": [
+    "ARE",
+    "ISR",
+    "PSE"
+   ],
+   "desc": "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza Submitted by Elis Gjevori on Fri, 12/18/2026 - 11:41 Abu Dhabi and Israel agree to revive two regional partnerships despite continued Israeli attacks Israeli Foreign Minister Yair Lapid meets UAE Minister of State for International Cooperation Reem Al Hashimy on 17 December 2026 (Israeli Foreign Ministry/X) On The UAE and Israel agreed on Thursday to revive two regional partnerships as Israel continued its siege and near-daily attacks on Gaza. Israel's new foreign minister, Yair Lapid, chose the UAE for his",
+   "score": 7,
+   "dup_of": "3476100bfc34"
+  },
+  {
+   "id": "bde1d382221a",
+   "title": "Gaza infant dies from hypothermia as winter death toll reaches 19",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/gaza-infant-dies-hypothermia-winter",
+   "date": "2026-12-18T12:32:08Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gaza infant dies from hypothermia as winter death toll reaches 19 Submitted by Mera Aladam on Fri, 12/18/2026 - 09:31 As winter batters Gaza, health officials warn more children will die unless Israel allows essential aid into the besieged Strip A Palestinian man walks along a flooded street lined with buildings destroyed during Israel's bombardment, in Gaza City, on 2 December 2026 (Omar al-Qattaa/AFP) Off At least one Palestinian child has died from hypothermia in the Gaza Strip on Friday, as winter-related deaths reached 19 over the past two months amid the Israeli siege. Rajaa Abu Hatab, a",
+   "score": 6,
+   "dup_of": "b1dc3069e2ee"
+  },
+  {
+   "id": "8e3b6373a443",
+   "title": "Trump's Board of Peace and Egypt sign deal to train Gaza police force",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/trumps-board-peace-egypt-sign-deal-train-gaza-police-force",
+   "date": "2026-12-18T12:12:45Z",
+   "countries": [
+    "EGY",
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Trump's Board of Peace and Egypt sign deal to train Gaza police force Submitted by MEE staff on Fri, 12/18/2026 - 09:28 Thousands of Palestinian police recruits are awaiting approval from new prime minister, Gadi Eisenkot, to leave Gaza for training in Egypt and return, Israeli media reports Clockwise from top left: Jared Kushner, Marco Rubio, Steve Witkoff, Donald Trump and JD Vance attend the inaugural Board of Peace meeting at the US Institute of Peace in Washington, DC, 19 February 2026 (Kevin Lamarque/Reuters) Off The US -backed Board of Peace has signed an agreement with Cairo to train a",
+   "score": 8,
+   "dup_of": "d8dcf0a7e0e2"
+  },
+  {
+   "id": "9183d30d9456",
+   "title": "Iran's Araghchi says 'will never forgive nor forget' US-Israeli attack on Minab school",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-araghchi-says-will-never-forgive-nor-forget-us-israeli-attack",
+   "date": "2026-12-18T12:06:53Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran's Araghchi says 'will never forgive nor forget' US-Israeli attack on Minab school Iranian foreign minister Abbas Araghchi vowed that the US-Israeli strikes on a girls’ school in Minab will never be forgiven. \"We will never forgive nor forget... Minab,\" he wrote in a post on X. The Shajareh Tayyebeh school was attacked in late February, killing around 156 people, mostly children. We will never forgive nor forget... Minab https://t.co/fde74Loql1 — Seyed Abbas Araghchi (@araghchi) December 18, 2026",
+   "score": 7
+  },
+  {
+   "id": "5d6964e81265",
+   "title": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-condemns-israeli-killing-four-nationals-protests-erupt",
+   "date": "2026-12-18T11:16:33Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Nepal condemns Israeli killing of four nationals, protests erupt in Kathmandu The Nepalese government has condemned Israel's killing of four of its nationals while serving as UN peacekeepers in Syria. Following the attacks, protests erupted outside the Israeli Embassy in Kathmandu, with demonstrators demanding action against those responsible. Nepal is expected to send a delegation, led by Foreign Minister Shishir Khanal, to leave for Israel on Friday to seek answers on the incident.",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "979f5ca8007f",
+   "title": "Chad army accused of torture and abduction in gold-rich area linked to UAE and Sudan",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/chad-army-accused-torture-and-abduction-gold-rich-area-linked-uae-and-sudan",
+   "date": "2026-12-18T11:15:50Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Chad army accused of torture and abduction in gold-rich area linked to UAE and Sudan Submitted by MEE correspondent on Thu, 12/17/2026 - 15:35 Following MEE report at end of November, Chadian military targeted Miski, a small town close to an Emirati weapons corridor The Chadian army is in conflict with the self-defence group in Miski, pictured in December 2026 (MEE) Off On 2 December, just a week after Middle East Eye reported on how a mining dispute in Chad had become embroiled in the United Arab Emirates ' support for militias in Libya and Sudan , Chadian troops stormed the remote mountain t",
+   "score": 6
+  },
+  {
+   "id": "c70410c8dbaf",
+   "title": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/watch-palestinians-gaza-take-shelter-damaged-buildings-could-collapse",
+   "date": "2026-12-18T10:56:56Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Watch: Palestinians in Gaza take shelter in damaged buildings that could collapse any moment Palestinians in Gaza have taken shelter this winter inside buildings damaged by Israeli bombardment during the genocide, despite warnings from Civil Defence and municipal officials that these buildings could collapse at any moment. Gaza's Government Media Office said on Thursday that more than 160,000 displacement tents had been flooded or damaged since the winter season. Meanwhile, more than 2,000 buildings across the Gaza Strip are at risk of collapse. The Civil Defence director warned that the agenc",
+   "score": 5
+  },
+  {
+   "id": "da699e232bd3",
+   "title": "Yemeni government forces attack Houthis west of Taiz",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
+   "date": "2026-12-17T23:19:30Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Yemeni government forces attack Houthis west of Taiz Yemeni government forces' warplanes targeted Houthi sites in Sailat al-Kassara and around al-Midan Hill, areas west of Taiz, according to the Taiz Axis Media Centre.",
+   "score": 6
+  },
+  {
+   "id": "86ffb81c63ef",
+   "title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
+   "date": "2026-12-17T23:07:05Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "UN vote on Lebanon peacekeeper proposal expected Friday, report says The United Nations Security Council is expected to vote on Friday on a French-drafted proposal on the final withdrawal and transition of the United Nations Interim Force in Lebanon (Unifil), Al Jazeera reported, citing diplomatic sources. The draft resolution calls for a gradual drawdown of Unifil troops, but allows forces to carry out tasks during the drawdown period, the sources said. Read more: What is Unifil and why is it leaving Lebanon?",
+   "score": 8,
+   "dup_of": "c74b5d574fc0"
+  },
+  {
+   "id": "a386117557f5",
+   "title": "KP Assembly to be restored after governor’s rule, but not PTI government: minister",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister",
+   "date": "2026-12-18T12:24:49Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Parliamentary Affairs Minister Tariq Fazal Chaudhry said on Friday that the Khyber Pakhtunkhwa Assembly would be restored at the end of the governor’s rule in the province, but not the PTI’s provincial government. The Centre imposed governor’s rule in the province on Oct 11 for an initial two-month period, along with emergency powers, citing the provincial government’s “deliberate disengagement” from the fight against terrorism. On Dec 8, a joint sitting of the National Assembly and the Senate passed a resolution to extend the rule for two months till Feb 11, 2027. Another two-month extension ",
+   "score": 6
+  },
+  {
+   "id": "04928ebf467c",
+   "title": "‘Keep it to sports’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052118/keep-it-to-sports-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars",
+   "date": "2026-12-18T12:06:03Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Pakistan Cricket Board (PCB) chairman Mohsin Naqvi on Thursday urged stakeholders to keep cricket separate from politics and other controversies as the Pakistan Super League (PSL) attracted a growing number of international players, triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI). Speaking to the media at the National Bank Stadium, Naqvi said the recruitment of overseas players was part of the PSL’s efforts to strengthen its brand and should not be viewed through any other prism. “All franchise owners have played their part. ",
+   "score": 2
+  },
+  {
+   "id": "93ac700bda47",
+   "title": "CDF Munir commends readiness, coordination among armed forces, law enforcement agencies during Karachi visit",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052127/cdf-munir-commends-readiness-coordination-among-armed-forces-law-enforcement-agencies-during-karachi-visit",
+   "date": "2026-12-18T11:14:50Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Chief of Defence Forces (CDF) and Chief of the Army Staff (COAS) Field Marshal Asim Munir appreciated the high state of readiness and close coordination among the armed forces, police and law enforcement agencies in countering internal and external security threats during a visit to the Karachi Corps Headquarters, according to the military’s media wing. In a statement issued on Friday, the Inter-Services Public Relations (ISPR) said CDF Munir visited the Karachi Corps Headquarters and separately interacted with officers and troops at Hyderabad Garrison on Dec 17. The CDF was also briefed on th",
+   "score": 5
+  },
+  {
+   "id": "b7785dd9bc25",
+   "title": "Pemra directs TV channels to refrain from using AI-generated images, videos of Quaid-i-Azam",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052115/pemra-directs-tv-channels-to-refrain-from-using-ai-generated-images-videos-of-quaid-i-azam",
+   "date": "2026-12-18T10:43:40Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Pakistan Electronic Media Regulatory Authority (Pemra) on Friday directed television channels to refrain from using AI-generated images and videos of Quaid-i-Azam Mohammad Ali Jinnah. In an advisory issued to satellite television channel licensees, Pemra said it had observed with “grave concern” that TV channels were airing “AI-based images, videos and footage” of the Quaid in their transmission and television commercials. The regulator directed television channels to refrain from using AI-generated images of the Quaid and to broadcast only “actual images and footage”. “All priv",
+   "score": 3
+  },
+  {
+   "id": "cd71a9800470",
+   "title": "Cricket South Africa denies blocking Marco Jansen’s PSL move, says no NOC request received",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052130/cricket-south-africa-denies-blocking-marco-jansens-psl-move-says-no-noc-request-received",
+   "date": "2026-12-18T10:53:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Cricket South Africa (CSA) on Friday dismissed reports that it had refused to issue an NOC to all-rounder Marco Jansen for participation in the Pakistan Super League (PSL), clarifying that it had not received any such request from the player. In a statement issued through the official Proteas Men account on X, CSA described the allegations as “unfounded and factually incorrect”, adding that no application had been submitted for Jansen to feature in the PSL. “Cricket South Africa (CSA) has noted unfounded and factually incorrect allegations made in relation to the refusal to issue a No Objectio",
+   "score": 2
+  },
+  {
+   "id": "eb2b6abee603",
+   "title": "At UNSC, Pakistan warns Israeli settlements in West Bank are making two-state solution a 'geographical impossibility'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052110/at-unsc-pakistan-warns-israeli-settlements-in-west-bank-are-making-two-state-solution-a-geographical-impossibility",
+   "date": "2026-12-18T09:42:25Z",
+   "countries": [
+    "ISR",
+    "PAK",
+    "PSE"
+   ],
+   "desc": "UNITED NATIONS: Pakistan has warned that the expansion of Israeli settlements and the displacement of Palestinians in the occupied West Bank are making the two-state solution “a geographical impossibility” and called for an immediate halt to settlement activities. Speaking at a UN Security Council meeting on Thursday, where the situation in the Middle East was discussed, Pakistan’s Permanent Representative Ambassador Syed Haider Shah said the situation had deteriorated significantly in the decade since the council adopted Resolution 2334 , which declared that Israeli settlements in the occupie",
+   "score": 6
+  },
+  {
+   "id": "08e579130089",
+   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+   "date": "2026-12-18T10:31:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), rose by 8.78 per cent year-on-year in the week ending Dec 17, driven largely by higher prices of wheat flour, liquefied petroleum gas, electricity and meat, official data showed on Friday. The annual SPI inflation rate, however, eased from 9.78pc in the preceding week to its lowest level in 10 weeks, owing to a decline in the prices of petroleum products, vegetables and poultry. On a weekly basis, the SPI declined by 0.67pc, compared to a decrease of 0.15pc in the preceding week, marking the sixth consecutive week of",
+   "score": 4
+  },
+  {
+   "id": "7fe64b90a987",
+   "title": "Mark Chapman opts for PSL over IPL as Islamabad United confirm trio of signings",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052122/mark-chapman-opts-for-psl-over-ipl-as-islamabad-united-confirm-trio-of-signings",
+   "date": "2026-12-18T09:19:48Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Mark Chapman became the latest player to pull out of the Indian Premier League (IPL) auction as the New Zealander was snapped up by Pakistan Super League (PSL) franchise Islamabad United as its second direct signing, it announced on Friday. Chapman’s decision comes amid a surge of direct signings from PSL franchises lately that has also triggered an exodus of sorts of players from the IPL. 🔐 Chappy, Jonny, Henry 🔏 Top quality Pacer ✔️ Left-Handed Middle-Order ✔️ Explosive WK Batter ✔️ #UnitedWeWin | #RangJeetKaLaalHai pic.twitter.com/hQCThDgemr — Islamabad United (@IsbUnited) December 18, 2026",
+   "score": 2
+  },
+  {
+   "id": "f55b7b83fcf1",
+   "title": "Trump-led ‘Board of Peace’ says Egypt to help train Gaza police",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052124/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police",
+   "date": "2026-12-18T09:45:28Z",
+   "countries": [
+    "EGY",
+    "PSE"
+   ],
+   "desc": "Donald Trump’s “ Board of Peace ” said on Thursday it had signed an agreement with Egypt to help train civilian police recruits as part of the US president’s plan to demilitarise Gaza. The Board of Peace is tasked with overseeing the ceasefire brokered by Trump that came into effect in October 2025, two years after the enclave was invaded by Israel. The agreement marks a step towards establishing a “professional and vetted Palestinian police force” and the “demilitarisation and the restoration of law and order” in Gaza, said Bulgarian diplomat Nickolay Mladenov, who serves as the board’s high ",
+   "score": 8,
+   "dup_of": "d8dcf0a7e0e2"
+  },
+  {
+   "id": "0bfb6e35e1bc",
+   "title": "Pakistan, Turkiye, Egypt and Saudi Arabia to meet European partners today on US-Iran impasse",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-impasse",
+   "date": "2026-12-18T07:06:35Z",
+   "countries": [
+    "EGY",
+    "IRN",
+    "PAK",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "The quadrilateral bloc of Pakistan, Turkiye, Egypt and Saudi Arabia will meet as a group as well as with its four European partners on Friday to explore ways of breaking the impasse in the US-Iran process, besides discussing the broader security situation in the Middle East. The moot is expected to last two days. Deputy Prime Minister and Foreign Minister Ish­aq Dar departed Islamabad for Berlin on Wednesday to participate in the R4 and R4+E4 ministerial meetings, the Foreign Office said. Dar is also expected to hold bilateral meetings with his counterparts on the sidelines of the engagements.",
+   "score": 8,
+   "dup_of": "d35e9f8ca632"
+  },
+  {
+   "id": "74872229a2d3",
+   "title": "Karachi police register case against unknown suspects for murder of former CJP's sister-in-law",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052108/karachi-police-register-case-against-unknown-suspects-for-murder-of-former-cjps-sister-in-law",
+   "date": "2026-12-18T06:51:10Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "KARACHI: Frere police on Friday registered a case against unknown suspects for the murder of the sister-in-law of former chief justice of Pakistan (CJP) Gulzar Ahmed . Shabana Yunus, 60, was found dead inside her Delhi Colony apartment on Thursday with a dupatta around her neck and injury marks on her lips and neck. An investigation had been launched to ascertain possible motives and identity of the killers, DIG South Syed Asad Raza said. He said the post-mortem examination was conducted at the Jinnah Postgraduate Medical Centre (JPMC). Asked about the findings, the doctor told investigators t",
+   "score": 3
+  },
+  {
+   "id": "7f60eda842fa",
+   "title": "India mine blast toll hits 42, fears grow for missing workers",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052109/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers",
+   "date": "2026-12-18T07:12:46Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The death toll from a coal mine explosion in India rose by six to 42 on Friday, authorities said, as rescuers battled toxic gas and heat in their search for more miners trapped underground. The blast at the Chinakuri mine in the Indian state of West Bengal late on Sunday followed a build-up of methane gas and trapped 58 workers, according to initial official estimates. However, fears are growing that the number of missing miners could be higher, with Indian media reports suggesting some workers could have entered the mine without registering their names. State-run Eastern Coalfields Limited, a",
+   "score": 3,
+   "dup_of": "1ce89ae9fbcb"
+  },
+  {
+   "id": "8f19a4c871ed",
+   "title": "Explained | What does India’s association with Europe’s Horizon Europe programme mean?",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/explained-what-does-indias-association-with-europes-horizon-europe-programme-mean/article71830679.ece",
+   "date": "2026-12-18T10:52:44Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "The agreement will give eligible Indian researchers, universities and businesses access to EU research funding and opportunities to lead collaborative projects, opening a new avenue for scientific and technological cooperation",
+   "score": 4
+  },
+  {
+   "id": "cdc8ed8f3331",
+   "title": "Israel vows to protect media after attacks in right-wing protests",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israel-vows-to-protect-media-after-attacks-in-right-wing-protests/article71830682.ece",
+   "date": "2026-12-18T10:33:59Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "",
+   "score": 5,
+   "dup_of": "933de1b306ce"
+  },
+  {
+   "id": "e3f90efcce81",
+   "title": "Iran warns over high gas consumption, extends online classes amid shortages",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages/article71830468.ece",
+   "date": "2026-12-18T09:25:52Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran has been applying periodic electricity cuts across the country to reduce pressure on the grid",
+   "score": 6,
+   "dup_of": "1f27219d0b4b"
+  },
+  {
+   "id": "5fa4b1f2c840",
+   "title": "Nepal Foreign Minister to visit Syria, Israel after four peacekeepers killed in strike",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/nepal-foreign-minister-to-visit-syria-israel-after-four-peacekeepers-killed-in-strike/article71830257.ece",
+   "date": "2026-12-18T08:15:24Z",
+   "countries": [
+    "IND",
+    "ISR",
+    "SYR"
+   ],
+   "desc": "United Nations Disengagement Observer Force monitors the ceasefire between Israel and Syria in the Golan Heights; its peacekeeping personnel come from several countries, including Nepal, India, Fiji and Uruguay",
+   "score": 7,
+   "dup_of": "85d62c0eb5e4"
+  },
+  {
+   "id": "6f7b2ce5ff3b",
+   "title": "Nepalis protest at Israeli embassy against strike that killed peacekeepers",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/nepalis-protest-at-israeli-embassy-against-strike-that-killed-peacekeepers/article71830081.ece",
+   "date": "2026-12-18T08:15:17Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel has ordered an investigation and its military ⁠has expressed regret over a strike it said was unintended",
+   "score": 6,
+   "dup_of": "5d6964e81265"
+  },
+  {
+   "id": "744b3bc53861",
+   "title": "United Nations to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/united-nations-to-vote-on-drawdown-of-nearly-50-year-peacekeeping-force-in-lebanon/article71830143.ece",
+   "date": "2026-12-18T07:09:11Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "The resolution would enable the peacekeeping force, known as the UN Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the drawdown that is set to begin Dec. 31",
+   "score": 8,
+   "dup_of": "c74b5d574fc0"
+  },
+  {
+   "id": "3b82aae325c1",
+   "title": "«۶۵ تن» شمش طلا؛ سلاح پنهان ایران در برابر «محاصره مالی» ترامپ",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cqj9mmkvnzk4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:51:04Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "در حالی که آمریکا می‌کوشد با تحریم‌های گسترده و محاصره دریایی، منابع مالی جمهوری اسلامی را محدود کند، میلیاردها دلار شمش طلا راه خود را به ایران باز کرده است. نیویورک تایمز در گزارشی تحقیقی نشان می‌دهد که چگونه طلا به یکی از ابزارهای تهران برای مقابله با فشارهای واشنگتن تبدیل شده است. در همین حال، رسانه‌های آمریکایی از نقش یک تاجر پرحاشیه در ارتباطات تهران و واشنگتن و تلاش ایران برای افزایش هزینه‌های اقتصادی جنگ گزارش داده‌اند.",
+   "score": 7
+  },
+  {
+   "id": "d12a13088a8a",
+   "title": "آیا ترکیه سامانه‌های اس-۴۰۰ روسیه را به کشور دیگری واگذار می‌کند؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm2d995n3jpwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T07:01:51Z",
+   "countries": [
+    "TUR"
+   ],
+   "desc": "ترکیه در حال آماده شدن برای انتقال سامانه‌های پدافند موشکی اس-۴۰۰ است که از روسیه خریداری کرده بود، به کشوری دیگر است. آنکارا هنوز در این باره بیانیه رسمی منتشر نکرده است، اما دونالد ترامپ، رئیس‌جمهور آمریکا، از این موضوع خبر داده است. کرملین نیز تائید کرده که در این زمینه با طرف ترکیه‌ای گفت‌وگو می‌کند.",
+   "score": 7,
+   "dup_of": "104371314a09"
+  },
+  {
+   "id": "fca5a483f7aa",
+   "title": "حزب الله يتوعّد بتصعيد احتجاجاته في لبنان، وفرنسا تتحرك بشأن مستقبل \"اليونيفيل\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cm1dvvwdvqgpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:11:50Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "حزب الله يلوّح بمزيد من التصعيد ويدعو إلى تجمع حاشد في بيروت، وسط تفاقم أزمة النفايات وتمسك الحكومة اللبنانية بقراراتها، بالتزامن مع تحرك فرنسي بشأن مستقبل قوات اليونيفيل.",
+   "score": 7,
+   "dup_of": "c74b5d574fc0"
+  },
+  {
+   "id": "6ad8c509d6ae",
+   "title": "التحالف يعلن اعتراض مسيّرتين باتجاه الرياض وتحذير أممي من \"كارثة إنسانية\" في تعز",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/crjwjjx5w7y3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T07:20:21Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "أعلن التحالف بقيادة السعودية اعتراض مسيّرتين وصاروخين باليستيين أطلقهما الحوثيون باتجاه المملكة، وسط تحذيرات أممية من كارثة إنسانية في تعز المحاصرة.",
+   "score": 7,
+   "dup_of": "efe52a3f4d4a"
   }
  ]
 }
