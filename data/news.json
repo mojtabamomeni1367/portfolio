@@ -1,7 +1,96 @@
 {
- "updated": "2026-12-19T15:06:45Z",
- "count": 365,
+ "updated": "2026-12-19T19:12:17Z",
+ "count": 368,
  "items": [
+  {
+   "id": "8e45feb25b81",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh",
+   "date": "2026-12-19T16:49:23Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 7,
+   "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+   "title_en": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+   "summary_en": "At least four people were killed and dozens injured on Saturday during clashes between security forces and supporters of ousted Bangladeshi Prime Minister Sheikh Hasina's party.",
+   "body_en": [
+    "The violence erupted after Awami League activists called for blockades and set up barricades in several areas, including Hasina's home district of Gopalganj. Health officials confirmed two deaths with gunshot wounds to the head in Gopalganj and two additional fatalities in the neighbouring Madaripur district.",
+    "Tensions have escalated following Hasina's pledge to return to Bangladesh by late December from India, where she fled after an August 2024 uprising. Demonstrators have demanded an end to the ban on the party, while Bangladesh's current leadership warned against attempts to block roads and called for unity against her party."
+   ],
+   "title_fa": "درگیری میان هواداران شیخ حسینه نخست‌وزیر سابق و پلیس در بنگلادش ۴ کشته برجای گذاشت",
+   "summary_fa": "در پی درگیری‌های روز شنبه میان نیروهای امنیتی و هواداران حزب عوامی لیگ وابسته به شیخ حسینه، نخست‌وزیر برکنارشده بنگلادش، دست‌کم چهار نفر کشته و ده‌ها تن زخمی شدند.",
+   "body_fa": [
+    "این خشونت‌ها پس از آن رخ داد که فعالان حزب خواستار راه‌بندان شدند و در چندین نقطه از جمله گوپال‌گنج، پایگاه این حزب و زادگاه حسینه، موانعی ایجاد کردند. مقامات درمانی کشته شدن دو نفر را به دلیل اصابت گلوله به سر در گوپال‌گنج و جان باختن دو نفر دیگر را در منطقه مجاور مادری‌پور تأیید کردند.",
+    "ناآرامی‌ها پس از وعده حسینه مبنی بر بازگشت به بنگلادش تا پایان ماه دسامبر شدت یافته است؛ او در پی قیام اوت ۲۰۲۴ به هند گریخته بود و اکنون در کشور با حکم اعدام روبه‌رو است. معترضان خواستار لغو ممنوعیت فعالیت‌های سیاسی حزب عوامی لیگ هستند، در حالی که مقامات دولت کنونی نسبت به هرگونه مسدودسازی مسیرها هشدار داده‌اند."
+   ],
+   "title_ar": "مقتل 4 في اشتباكات بين أنصار رئيسة وزراء بنغلاديش السابقة شيخ حسينة والشرطة",
+   "summary_ar": "قُتل ما لا يقل عن أربعة أشخاص وأصيب العشرات يوم السبت في اشتباكات بين قوات الأمن وأنصار حزب رابطة عوامي التابع لرئيسة وزراء بنغلاديش المعزولة شيخ حسينة.",
+   "body_ar": [
+    "واندلعت أعمال العنف إثر دعوة نشطاء حزب رابطة عوامي إلى إغلاق الطرق وإقامة حواجز في عدة مناطق، من بينها مقاطعة غوبالغانج التي تُعد معقل الحزب ومسقط رأس حسينة. وأكد أطباء مقتل شخصين إثر إصابتهما بأعيرة نارية في الرأس في غوبالغانج، إلى جانب وفاة شخصين آخرين في مقاطعة ماداريبور المجاورة.",
+    "وتشهد البلاد تصاعداً في حدة التوتر منذ تعهدت حسينة بالعودة بحلول نهاية ديسمبر من الهند، التي فرت إليها عقب انتفاضة أغسطس 2024 وتواجه حكماً بالإعدام غيابياً. ويطالب المتظاهرون برفع الحظر المفروض على الأنشطة السياسية للحزب، في حين حذرت السلطات الحالية من قطع الطرق ودعت إلى التصدي لتحركات الحزب."
+   ]
+  },
+  {
+   "id": "2e60650162eb",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+   "date": "2026-12-19T16:46:55Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 5,
+   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "title_en": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+   "summary_en": "Demonstrators dressed as Palestinian prisoners gathered outside the Israeli embassy in London to protest an Israeli law mandating capital punishment for Palestinians convicted of killing Israelis in attacks.",
+   "body_en": [
+    "The protest took place as Qadri Samara faces the prospect of becoming the first person to be executed under the legislation."
+   ],
+   "title_fa": "اعتراض «زندانیان فلسطینی» مقابل سفارت به قانون مجازات اعدام اسرائیل",
+   "summary_fa": "معترضانی با لباس زندانیان فلسطینی در برابر سفارت اسرائیل در لندن تجمع کردند تا به قانون مجازات اعدام اسرائیل برای فلسطینی‌های محکوم به کشتن اسرائیلی‌ها در حملات اعتراض کنند.",
+   "body_fa": [
+    "این تظاهرات در حالی برگزار شد که قدری سماره ممکن است به نخستین فردی تبدیل شود که بر اساس این قانون اعدام می‌شود."
+   ],
+   "title_ar": "\"أسرى فلسطينيون\" يحتجون أمام السفارة تنديدا بقانون عقوبة الإعدام الإسرائيلي",
+   "summary_ar": "تظاهر محتجون يرتدون زي الأسرى الفلسطينيين أمام السفارة الإسرائيلية في لندن، احتجاجاً على قانون إسرائيلي يفرض عقوبة الإعدام على الفلسطينيين المدانين بقتل إسرائيليين في هجمات.",
+   "body_ar": [
+    "وجاءت هذه الوقفة الاحتجاجية في وقت يواجه فيه قدري سمارة احتمال أن يصبح أول شخص يُنفذ بحقه حكم الإعدام بموجب هذا التشريع."
+   ]
+  },
+  {
+   "id": "2216d25cb2c5",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "date": "2026-12-19T15:45:05Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "score": 8,
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "title_en": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "summary_en": "An Israeli drone strike killed two people in southern Lebanon on Friday, with the bodies recovered the following day, Lebanese state media reported.",
+   "body_en": [
+    "Lebanon's National News Agency reported that the victims were targeted while driving between Jarmaq and Aishiyeh. However, the Israeli military claimed the strike hit two Hezbollah members travelling on a motorcycle near an area under its military control. The agency also reported artillery shelling in Wadi Zibqin and drone activity over southern Beirut.",
+    "The strike occurred after the UN Security Council approved arrangements for the withdrawal of UNIFIL peacekeepers from southern Lebanon in 2027. Under a June agreement, Israel is set to gradually withdraw its troops as Hezbollah disarms, though it has so far vacated only one town."
+   ],
+   "title_fa": "کشته شدن دو نفر در حمله اسرائیل به جنوب لبنان هم‌زمان با برنامه خروج نیروهای حافظ صلح سازمان ملل",
+   "summary_fa": "رسانه‌های دولتی لبنان گزارش دادند که در پی حمله پهپادی اسرائیل به جنوب لبنان در روز جمعه، دو نفر کشته شدند و پیکرهای آنان روز شنبه پیدا شد.",
+   "body_fa": [
+    "خبرگزاری ملی لبنان گزارش داد که این دو نفر در جاده میان جرمق و عیشیه در حال تردد با خودرو بودند که هدف قرار گرفتند. با این حال، ارتش اسرائیل مدعی شد که دو تن از اعضای حزب‌الله را که با موتورسیکلت در نزدیکی منطقه‌ای تحت کنترل نظامی اسرائیل تردد می‌کردند، هدف قرار داده است. این خبرگزاری همچنین از گلوله‌باران توپخانه‌ای منطقه وادی زبقین و پرواز پهپادها بر فراز حومه جنوبی بیروت خبر داد.",
+    "این حمله پس از رأی‌گیری شورای امنیت سازمان ملل درباره ترتیبات خروج نیروهای حافظ صلح یونیفل در سال ۲۰۲۷ رخ داد. بر اساس توافقی که در ماه ژوئن با میانجی‌گری آمریکا حاصل شد، نیروهای اسرائیلی باید هم‌زمان با خلع سلاح حزب‌الله به صورت مرحله‌ای عقب‌نشینی کنند، اما به گزارش خبرگزاری فرانسه، اسرائیل تاکنون تنها از یک شهرک خارج شده است."
+   ],
+   "title_ar": "مقتل شخصين في غارة إسرائيلية على جنوب لبنان تزامنا مع ترتيبات انسحاب قوات حفظ السلام الأممية",
+   "summary_ar": "أفادت وسائل إعلام رسمية لبنانية بمقتل شخصين في غارة شنتها طائرة مسيرة إسرائيلية على جنوب لبنان يوم الجمعة، حيث جرى انتشال جثمانيهما في اليوم التالي.",
+   "body_ar": [
+    "وذكرت الوكالة الوطنية للإعلام اللبنانية أن المستهدفين كانا يستقلان سيارة على الطريق بين الجرمق والعيشية. وفي المقابل، أعلن الجيش الإسرائيلي أنه استهدف عنصرين من حزب الله كانا على متن دراجة نارية قرب منطقة خاضعة لسيطرته العسكرية. كما أفادت الوكالة بتعرض منطقة وادي زبقين لقصف مدفعي وتحليق طائرات مسيرة فوق الضاحية الجنوبية لبيروت.",
+    "وجاءت الغارة عقب تصويت مجلس الأمن الدولي على ترتيبات انسحاب قوات حفظ السلام (اليونيفيل) من جنوب لبنان بحلول عام 2027. ووفقاً لاتفاق جرى التوصل إليه في يونيو برعاية أمريكية، من المقرر أن تسحب إسرائيل قواتها تدريجياً بالتزامن مع نزع سلاح حزب الله، غير أنها لم تنسحب حتى الآن سوى من بلدة واحدة وفق وكالة فرانس برس."
+   ]
+  },
   {
    "id": "6d0070b6c48f",
    "lang": "en",
