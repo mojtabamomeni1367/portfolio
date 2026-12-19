@@ -1,7 +1,359 @@
 {
- "updated": "2026-12-19T09:18:20Z",
- "count": 353,
+ "updated": "2026-12-19T15:06:45Z",
+ "count": 365,
  "items": [
+  {
+   "id": "6d0070b6c48f",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza",
+   "date": "2026-12-19T14:03:30Z",
+   "countries": [
+    "PSE"
+   ],
+   "score": 6,
+   "title": "War in Gaza: Displaced families face flooding and risk of disease",
+   "title_en": "War in Gaza: Displaced families face flooding and risk of disease",
+   "summary_en": "Heavy rains persisting for several weeks have caused flooding across the Gaza Strip, threatening more than one million displaced Palestinians who are sheltering in tents.",
+   "body_en": [
+    "The dire weather conditions have worsened the already critical humanitarian situation, leaving displaced populations highly vulnerable to health risks and infrastructure damage."
+   ],
+   "title_fa": "جنگ در غزه: خانواده‌های آواره با سیلاب و خطر بیماری روبه‌رو هستند",
+   "summary_fa": "بارندگی‌های شدید طی چندین هفته گذشته منجر به وقوع سیلاب در سراسر نوار غزه شده و جان بیش از یک میلیون فلسطینی آواره را که در چادرها زندگی می‌کنند با خطر مواجه کرده است.",
+   "body_fa": [
+    "شرایط دشوار آب‌وهوایی وضعیت بحرانی انسانی را تشدید کرده و آوارگان را در برابر خطرات سلامت و تخریب زیرساخت‌ها به‌شدت آسیب‌پذیر ساخته است."
+   ],
+   "title_ar": "حرب غزة: العائلات النازحة تواجه الفيضانات وخطر انتشار الأمراض",
+   "summary_ar": "تسببت الأمطار الغزيرة المستمرة منذ أسابيع بفيضانات واسعة في قطاع غزة، ما يهدد أكثر من مليون نازح فلسطيني يعيشون حالياً في الخيام.",
+   "body_ar": [
+    "وقد أدت الأحوال الجوية القاسية إلى تفاقم الوضع الإنساني المتردي بالفعل، تاركةً النازحين عرضة للمخاطر الصحية وتضرر البنية التحتية."
+   ]
+  },
+  {
+   "id": "8baa9d08fa41",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+   "date": "2026-12-19T13:41:45Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "score": 7,
+   "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "title_en": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+   "summary_en": "Nepal and Syria are demanding accountability from Israel following an Israeli strike in southern Syria that killed four Nepali peacekeepers. The two countries are also calling for an independent investigation into the incident led by the United Nations.",
+   "body_en": [],
+   "title_fa": "نپال و سوریه خواستار پاسخگویی اسرائیل در پی کشته‌شدن نیروهای حافظ صلح شدند",
+   "summary_fa": "نپال و سوریه در پی حمله اسرائیل در جنوب سوریه که به کشته شدن چهار نیروی حافظ صلح نپالی انجامید، خواستار پاسخگویی این رژیم شدند. این دو کشور همچنین خواستار انجام یک تحقیق مستقل تحت هدایت سازمان ملل متحد پیرامون این رویداد هستند.",
+   "body_fa": [],
+   "title_ar": "نيبال وسوريا تطالبان بمساءلة إسرائيل بشأن مقتل جنود من حفظة السلام",
+   "summary_ar": "طالبت نيبال وسوريا بمساءلة إسرائيل عقب غارة إسرائيلية استهدفت جنوب سوريا وأسفرت عن مقتل أربعة من جنود حفظ السلام النيباليين. كما دعت الدولتان إلى إجراء تحقيق مستقل في الحادثة بقيادة الأمم المتحدة.",
+   "body_ar": []
+  },
+  {
+   "id": "216b8a7700e7",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+   "date": "2026-12-19T13:33:31Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "title_en": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+   "summary_en": "A Reuters investigation revealed that Israel is arming, financing, and coordinating with five Palestinian armed groups in Gaza to combat Hamas, despite allegations that they have committed war crimes. Legal experts indicated that Israel could face responsibility for abuses carried out by these factions.",
+   "body_en": [
+    "The groups, comprising an estimated 700 to 1,000 fighters mostly led by former Palestinian Authority security personnel, reportedly receive hundreds of thousands of dollars monthly alongside intelligence and drone support from Israel. They have been implicated in lethal violence, beatings, and aiding the displacement of civilians beyond the demarcated \"Yellow Line\", with monitors linking them to dozens of incidents and more than 100 deaths since late 2025.",
+    "While Israeli commanders and local militia leaders acknowledge direct coordination during military raids, questions remain regarding their future role. A US-backed roadmap connects the dissolution of these factions with a broader regional plan, but members have resisted disbanding, and new Israeli Prime Minister Gadi Eisenkot has not made public remarks on the matter."
+   ],
+   "title_fa": "آیا اسرائیل پنج گروه مسلح فلسطینی متهم به جنایات جنگی در غزه را تأمین مالی می‌کند؟",
+   "summary_fa": "تحقیقات خبرگزاری رویترز فاش کرده است که اسرائیل برای مقابله با حماس، پنج گروه مسلح فلسطینی را در غزه تسلیح، تأمین مالی و هدایت می‌کند، در حالی که این گروه‌ها متهم به ارتکاب جنایات جنگی هستند. کارشناسان حقوقی اشاره کرده‌اند که اسرائیل ممکن است در قبال اقدامات ناقض قانون این گروه‌ها مسئول شناخته شود.",
+   "body_fa": [
+    "این گروه‌ها که بین ۷۰۰ تا ۱۰۰۰ نیرو دارند و عمدتاً توسط افسران امنیتی سابق تشکیلات خودگردان هدایت می‌شوند، ماهانه صدها هزار دلار پول و همچنین حمایت‌های اطلاعاتی و پهپادی از اسرائیل دریافت می‌کنند. این نیروها به قتل، ضرب‌وجرح بازداشت‌شدگان و کوچاندن غیرنظامیان فراتر از «خط زرد» متهم شده‌اند و دیده‌بان‌های درگیری انتساب ده‌ها حادثه مرگبار و بیش از ۱۰۰ کشته را به این گروه‌ها از اواخر ۲۰۲۵ ثبت کرده‌اند.",
+    "اگرچه فرماندهان این گروه‌ها به هماهنگی مستقیم با ارتش اسرائیل در عملیات‌ها اذعان دارند، ابهاماتی درباره آینده آنها وجود دارد. طرح صلحی با حمایت ایالات متحده انحلال این گروه‌ها را پیش‌بینی کرده است، ولی فرماندهان محلی تمایلی به خلع سلاح ندارند و گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، هنوز موضعی علنی در این باره نگرفته است."
+   ],
+   "title_ar": "هل تمول إسرائيل خمس جماعات فلسطينية مسلحة متهمة بجرائم حرب في غزة؟",
+   "summary_ar": "كشف تحقيق لوكالة رويترز أن إسرائيل تقدم التمويل والسلاح وتنسق مع خمس جماعات فلسطينية مسلحة في غزة لقتال حماس، رغم اتهام تلك المجموعات بارتكاب جرائم حرب. وأوضح خبراء في القانون الدولي أن إسرائيل قد تتحمل المسؤولية القانونية عن الانتهاكات التي ترتكبها هذه الفصائل.",
+   "body_ar": [
+    "وتتلقى هذه الجماعات، التي تضم ما بين 700 و1000 مقاتل ويقود معظمها ضباط سابقون في أجهزة أمن السلطة الفلسطينية، مئات الآلاف من الدولارات شهرياً إضافة إلى دعم استخباراتي ومسيرات من إسرائيل. ونُسبت إليها أعمال عنف مميتة وضرب للمعتقلين وتهجير مدنيين خارج ما يسمى \"الخط الأصفر\"، حيث رصدت الهيئات الحقوقية تورطها في عشرات الحوادث التي راح ضحيتها أكثر من 100 قتيل منذ أواخر 2025.",
+    "ورغم إقرار قادة تلك الفصائل بالتنسيق الميداني المباشر مع القوات الإسرائيلية خلال العمليات العسكرية، فإن مستقبل وجودها لا يزال محط تساؤل. وتنص خطة تسوية تدعمها الولايات المتحدة على حل هذه المجموعات، إلا أن مسؤوليها يرفضون التفكيك، في حين لم يصدر رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت أي تصريحات علنية حول القضية."
+   ]
+  },
+  {
+   "id": "18572cb425c5",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+   "date": "2026-12-19T13:29:43Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "title_en": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+   "summary_en": "Iran’s Islamic Revolutionary Guard Corps announced heightened measures against unauthorised ship-to-ship crude oil transfers used by Gulf exporters to navigate the Strait of Hormuz. The warning follows several explosions and fires affecting tankers in the eastern strait and off the UAE coast.",
+   "body_en": [
+    "The IRGC stated that tankers conducting unauthorised ship-to-ship transfers had struck naval mines after turning off tracking systems and operating under US military cover. It asserted that intelligence monitoring would intensify without limitation. These statements come amid an uptick in maritime incidents, with Iranian military sources claiming around 30 tankers have been hit by blasts and fires since early December, reaching anchorages near Fujairah.",
+    "Exporters have relied on smaller shuttle ships to move oil through the strait to commercial vessels stationed in the Gulf of Oman. Although ship-to-ship transfer volumes previously dropped following earlier attacks, analysts and tracking firms report that activity has recently rebounded despite the ongoing hazards."
+   ],
+   "title_fa": "ایران انتقال کشتی‌به‌کشتی را هدف قرار می‌دهد؛ آیا می‌تواند کشتیرانی در هرمز را کاهش دهد؟",
+   "summary_fa": "سپاه پاسداران انقلاب اسلامی اعلام کرد تدابیر شدیدتری را علیه عملیات غیرمجاز انتقال کشتی‌به‌کشتی نفت خام به کار می‌گیرد؛ روشی که صادرکنندگان خلیج فارس برای دور زدن محدودیت‌های تنگه هرمز استفاده می‌کنند. این هشدار پس از وقوع انفجارها و آتش‌سوزی‌هایی در چند نفتکش در شرق تنگه و آب‌های امارات صادر شده است.",
+   "body_fa": [
+    "نیروی دریایی سپاه پاسداران اعلام کرد نفتکش‌هایی که به انتقال غیرمجاز کشتی‌به‌کشتی نفت دست می‌زدند، پس از خاموش کردن سیستم‌های رهگیری و حرکت با پوشش جنگنده‌های آمریکایی، با مین‌های دریایی برخورد کرده‌اند. سپاه تأکید کرد که نظارت‌های اطلاعاتی بدون محدودیت تشدید خواهد شد. به گفته منابع نظامی ایرانی، از ابتدای ماه دسامبر حدود ۳۰ نفتکش هدف انفجار و آتش‌سوزی قرار گرفته‌اند و این حملات به لنگرگاه‌های نزدیک بندر فجیره نیز کشیده شده است.",
+    "صادرکنندگان منطقه برای انتقال نفت از کشتی‌های ترابری کوچک‌تر برای عبور از تنگه و رساندن محموله‌ها به نفتکش‌های بزرگ‌تر در دریای عمان استفاده کرده‌اند. با وجود اینکه حجم این مبادلات پس از حملات ابتدای دسامبر کاهش یافته بود، داده‌های تحلیلگران و شرکت‌های رهگیری نشان می‌دهد که این فعالیت‌ها با وجود خطرات همچنان احیا شده است."
+   ],
+   "title_ar": "إيران تستهدف عمليات النقل من سفينة إلى أخرى - هل يمكنها تقليص الشحن في هرمز؟",
+   "summary_ar": "أعلن الحرس الثوري الإيراني اتخاذ إجراءات أكثر صرامة ضد عمليات النقل غير المصرح بها للنفط الخام من سفينة إلى أخرى، وهي وسيلة تلجأ إليها جهات التصدير في الخليج لتسيير الشحنات عبر مضيق هرمز. ويأتي هذا التحذير في أعقاب سلسلة انفجارات وحرائق طالت ناقلات نفط في الجزء الشرقي من المضيق وقبالة سواحل الإمارات.",
+   "body_ar": [
+    "ذكرت بحرية الحرس الثوري أن ناقلات كانت تنفذ عمليات نقل غير مصرح بها تعرضت لانفجارات نتيجة اصطدامها بألغام بحرية، بعدما أغلقت أجهزة التتبع وسارت تحت غطاء من المقاتلات الأمريكية، مؤكدة تشديد الرقابة الاستخباراتية دون قيود. وتفيد مصادر عسكرية إيرانية بأن نحو 30 ناقلة تعرضت لانفجارات وحرائق منذ مطلع ديسمبر، ووصلت بعض الاستهدافات إلى مناطق الانتظار قبالة الفجيرة.",
+    "ويعتمد المصدرون على سفن نقل صغيرة لنقل الخام عبر المضيق وتسليمه لناقلات تجارية تنتظر في خليج عمان. ورغم تراجع أحجام هذه العمليات عقب هجمات سابقة، تشير بيانات شركات التتبع والمحللين إلى تعافي نشاط النقل من سفينة إلى أخرى على الرغم من المخاطر المستمرة."
+   ]
+  },
+  {
+   "id": "3050a938639f",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+   "date": "2026-12-19T13:03:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "title_en": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+   "summary_en": "A senior Hamas official said Israel breached its ceasefire obligations after Israeli Prime Minister Gadi Eisenkot stated that troops would stay in the Gaza Strip for a very long time.",
+   "body_en": [
+    "Under the October 2025 ceasefire agreement, Hamas is required to disarm in tandem with a gradual withdrawal of the Israeli military from Palestinian territory."
+   ],
+   "title_fa": "حماس آیزنکوت را به «بی‌اعتنایی آشکار» به آتش‌بس غزه متهم کرد",
+   "summary_fa": "یک مقام ارشد حماس اعلام کرد که اسرائیل پس از اظهارات گادی آیزنکوت، نخست‌وزیر این کشور، مبنی بر حضور طولانی‌مدت نیروهای اسرائیلی در نوار غزه، تعهدات آتش‌بس خود را نقض کرده است.",
+   "body_fa": [
+    "بر اساس توافق آتش‌بس اکتبر ۲۰۲۵، خلع سلاح حماس باید همگام با خروج تدریجی ارتش اسرائیل از سرزمین‌های فلسطینی صورت گیرد."
+   ],
+   "title_ar": "حماس تتهم آيزنكوت بـ«التجاهل الصارخ» لوقف إطلاق النار في غزة",
+   "summary_ar": "قال مسؤول رفيع في حركة حماس إن إسرائيل خرقت التزاماتها لوقف إطلاق النار، وذلك بعد تصريح رئيس الوزراء الإسرائيلي غادي آيزنكوت بأن القوات الإسرائيلية ستبقى في قطاع غزة لفترة طويلة جداً.",
+   "body_ar": [
+    "ينص اتفاق وقف إطلاق النار المبرم في أكتوبر 2025 على نزع سلاح حركة حماس بالتزامن مع انسحاب تدريجي للجيش الإسرائيلي من الأراضي الفلسطينية."
+   ]
+  },
+  {
+   "id": "0a1d7c21adfe",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+   "date": "2026-12-19T12:35:33Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "score": 7,
+   "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+   "title_en": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+   "summary_en": "Senior Iranian cleric Mohsen Araki has condemned Iraqi Prime Minister Ali al-Zaidi, stating he lacks legitimacy and is obeying the United States by attacking and attempting to disarm Islamic Resistance groups.",
+   "body_en": [
+    "In a statement on his website, Araki, a member of Iran’s Assembly of Experts, called on the Iraqi military to disobey al-Zaidi and warned Shia politicians in the Coordination Framework that the prime minister could turn into a ruler more ferocious than Saddam Hussein. His remarks follow al-Zaidi's recent declaration during a visit to Jurf al-Sakhar that there is no place for armed groups in Iraq.",
+    "Al-Zaidi's government has been taking steps to bring armed factions under state control and halt oil smuggling, leading to raids in Jurf al-Sakhar, the seizure of weapons belonging to Kataib Hezbollah, and the disbanding of three affiliated Popular Mobilisation Forces brigades after the group missed a withdrawal deadline."
+   ],
+   "title_fa": "روحانی ارشد ایرانی می‌گوید نخست‌وزیر عراق «مشروعیت ندارد» و «از آمریکا اطاعت می‌کند»",
+   "summary_fa": "محسن اراکی، روحانی ارشد ایرانی، علی الزیدی نخست‌وزیر عراق را محکوم کرده و گفته است او فاقد هرگونه مشروعیت است و با حمله به گروه‌های مقاومت اسلامی و خلع سلاح آن‌ها از ایالات متحده اطاعت می‌کند.",
+   "body_fa": [
+    "محسن اراکی، عضو مجلس خبرگان رهبری، در بیانیه‌ای در وب‌سایت خود از ارتش عراق خواست از الزیدی اطاعت نکند و به سیاستمداران شیعه در چارچوب هماهنگی هشدار داد که نخست‌وزیر ممکن است به حاکمی خشن‌تر از صدام تبدیل شود. این اظهارات در پی سفر الزیدی به جرف الصخر و اعلام او مبنی بر اینکه هیچ جایی برای گروه‌های مسلح در عراق وجود ندارد، مطرح شد.",
+    "دولت الزیدی اقداماتی را برای کنترل گروه‌های مسلح و مقابله با قاچاق نفت آغاز کرده است؛ اقداماتی که به بازرسی‌ها در جرف الصخر، کشف و ضبط تجهیزات و تسلیحات متعلق به کتائب حزب‌الله و انحلال سه تیپ حشد شعبی وابسته به این گروه پس از عدم پایبندی به مهلت خروج انجامیده است."
+   ],
+   "title_ar": "عالم دين إيراني بارز يقول إن رئيس وزراء العراق «لا شرعية له» و«ينفذ أوامر» أمريكا",
+   "summary_ar": "دان رجل الدين الإيراني البارز محسن أراكي رئيس الوزراء العراقي علي الزيدي، معتبراً أنه «لا شرعية له على الإطلاق» وأنه يطيع الولايات المتحدة عبر مهاجمة فصائل المقاومة الإسلامية ومحاولة نزع سلاحها.",
+   "body_ar": [
+    "دعا أراكي، عضو مجلس خبراء القيادة في إيران، في بيان عبر موقعه الإلكتروني الجيش العراقي إلى عدم الانصياع للزيدي، محذراً السياسيين الشيعة في الإطار التنسيقي من أن رئيس الوزراء قد يتحول إلى حاكم أشد فتكاً من صدام حسين. وجاءت هذه التصريحات عقب زيارة قام بها الزيدي إلى جرف الصخر أعلن خلالها أنه «لا مكان للفصائل المسلحة» في العراق.",
+    "وتواصل حكومة الزيدي اتخاذ إجراءات لحصر السلاح بيد الدولة ومكافحة تهريب النفط، حيث نفذت القوات العراقية مداهمات في جرف الصخر وصادرت أسلحة تابعة لكتائب حزب الله، فضلاً عن حل ثلاثة ألوية تابعة للحشد الشعبي ومرتبطة بالفصيل إثر تخلفه عن مهلة الانسحاب."
+   ]
+  },
+  {
+   "id": "4b2a87261479",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+   "date": "2026-12-19T12:10:09Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+   "title_en": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+   "summary_en": "According to the Iraqi government, fighters from Kataib Hezbollah have pulled out of their stronghold in Jurf al-Nasr in central Iraq as part of an initiative to bring armed groups under state control.",
+   "body_en": [
+    "The withdrawal of the Iran-backed group has allowed displaced residents to return to their homes after more than ten years."
+   ],
+   "title_fa": "با عقب‌نشینی کتائب حزب‌الله، آوارگان عراقی به خانه‌های خود بازمی‌گردند",
+   "summary_fa": "به گفته دولت عراق، نیروهای کتائب حزب‌الله در چارچوب تلاش‌ها برای تحت کنترل درآوردن گروه‌های مسلح از سوی دولت، از پایگاه خود در جرف النصر در مرکز عراق عقب‌نشینی کرده‌اند.",
+   "body_fa": [
+    "عقب‌نشینی این گروه مورد حمایت ایران شرایط بازگشت ساکنان آواره را پس از بیش از یک دهه فراهم کرده است."
+   ],
+   "title_ar": "النازحون العراقيون يعودون إلى ديارهم مع انسحاب كتائب حزب الله",
+   "summary_ar": "أعلنت الحكومة العراقية انسحاب مسلحي كتائب حزب الله من معقلهم في جرف النصر بوسط العراق، وذلك ضمن مساعي الدولة لفرض السيطرة على الفصائل المسلحة.",
+   "body_ar": [
+    "وأتاح انسحاب هذا الفصيل المدعوم من إيران عودة السكان النازحين إلى منازلهم بعد أكثر من عقد من الزمان."
+   ]
+  },
+  {
+   "id": "8dfac25a43b8",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-in-berlin-meeting-dar-also-meets-foreign-ministers-of-uk-france-italy",
+   "date": "2026-12-19T11:53:50Z",
+   "countries": [
+    "PAK",
+    "SAU"
+   ],
+   "score": 6,
+   "title": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+   "title_en": "Islamabad, Riyadh hail ‘special bond’ in Berlin meeting; Dar also meets foreign ministers of UK, France, Italy",
+   "summary_en": "Pakistani Deputy Prime Minister and Foreign Minister Ishaq Dar met with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on the sidelines of the R4+E4 ministerial gathering in Berlin, where both underscored the special bond between their nations. Dar also held separate bilateral meetings with the foreign ministers of the United Kingdom, France, and Italy.",
+   "body_en": [
+    "According to Pakistan's Foreign Office, Dar and Prince Faisal reaffirmed their commitment to strengthening bilateral strategic cooperation, with Dar reiterating Islamabad's support for Saudi sovereignty and territorial integrity. In his subsequent meetings, Dar discussed sustaining ties with British Foreign Secretary Ed Miliband, reviewed cooperation and diplomatic conflict resolution with French Foreign Minister Jean-Noël Barrot, and addressed economic and community matters with Italian Foreign Minister Antonio Tajani.",
+    "The R4+E4 ministerial meeting brought together Pakistan, Turkiye, Egypt, and Saudi Arabia alongside the UK, France, Germany, and Italy. In a joint statement, the group stressed the importance of unimpeded navigation through the Bab al-Mandab and the Strait of Hormuz, called for an end to attacks on commercial shipping, and expressed concern regarding the US-Iran conflict while advocating diplomatic efforts in the Gulf, Gaza, Yemen, and Ukraine."
+   ],
+   "title_fa": "اسلام‌آباد و ریاض در دیدار برلین «پیوند ویژه» دو کشور را ستودند؛ دار همچنین با وزیران خارجه بریتانیا، فرانسه و ایتالیا دیدار کرد",
+   "summary_fa": "اسحاق دار، معاون نخست‌وزیر و وزیر امور خارجه پاکستان، در حاشیه نشست وزیران آر۴+ای۴ در برلین با شاهزاده فیصل بن فرحان آل سعود، وزیر خارجه عربستان سعودی دیدار و بر پیوند ویژه میان دو کشور تأکید کرد. دار همچنین دیدارهای دوجانبه جداگانه‌ای با وزیران خارجه بریتانیا، فرانسه و ایتالیا داشت.",
+   "body_fa": [
+    "به گزارش وزارت امور خارجه پاکستان، دار و شاهزاده فیصل بر تعهد خود برای تقویت همکاری‌های راهبردی دوجانبه تأکید کردند و دار بار دیگر بر حمایت اسلام‌آباد از حاکمیت و تمامیت ارضی عربستان تأکید نمود. در دیدارهای بعدی، دار با اد میلیبند، وزیر خارجه بریتانیا درباره تداوم روابط گفت‌وگو کرد، با ژان-نوئل بارو، وزیر خارجه فرانسه همکاری‌ها و حل دیپلماتیک مناقشات را بررسی نمود و با آنتونیو تاجانی، وزیر خارجه ایتالیا مسائل اقتصادی و امور اتباع پاکستانی را به بحث گذاشت.",
+    "نشست وزیران آر۴+ای۴ کشورهای پاکستان، ترکیه، مصر و عربستان سعودی را در کنار بریتانیا، فرانسه، آلمان و ایتالیا گرد هم آورد. این گروه در بیانیه‌ای مشترک بر اهمیت دریانوردی آزاد در باب‌المندب و تنگه هرمز تأکید کرد، خواستار توقف حملات به کشتی‌های تجاری شد و ضمن ابراز نگرانی از مناقشه ایالات متحده و ایران، بر تلاش‌های دیپلماتیک در خلیج فارس، غزه، یمن و اوکراین تأکید ورزید."
+   ],
+   "title_ar": "إسلام آباد والرياض تشيدان بـ«الروابط الخاصة» في اجتماع برلين؛ ودار يلتقي أيضاً وزراء خارجية بريطانيا وفرنسا وإيطاليا",
+   "summary_ar": "أكد نائب رئيس الوزراء ووزير الخارجية الباكستاني إسحاق دار ووزير الخارجية السعودي الأمير فيصل بن فرحان آل سعود على الروابط الخاصة بين بلديهما خلال لقائهما على هامش اجتماع مجموعة R4+E4 الوزاري في برلين. كما عقد دار اجتماعات ثنائية منفصلة مع وزراء خارجية بريطانيا وفرنسا وإيطاليا.",
+   "body_ar": [
+    "بحسب وزارة الخارجية الباكستانية، أكد دار والأمير فيصل التزامهما بتعزيز التعاون الاستراتيجي الثنائي، حيث جدد دار دعم بلاده لسيادة المملكة ووحدة أراضيها. وفي اجتماعاته اللاحقة، بحث دار مواصلة تطوير العلاقات مع وزير الخارجية البريطاني إد ميليباند، واستعرض التعاون والحلول الدبلوماسية للنزاعات مع وزير الخارجية الفرنسي جان-نويل بارو، وناقش القضايا الاقتصادية وأحوال الجالية مع وزير الخارجية الإيطالي أنطونيو تاجاني.",
+    "وضم الاجتماع الوزاري لمجموعة R4+E4 كلاً من باكستان وتركيا ومصر والسعودية إلى جانب بريطانيا وفرنسا وألمانيا وإيطاليا. وشددت المجموعة في بيان مشترك على أهمية الملاحة الآمنة دون عوائق عبر باب المندب ومضيق هرمز، ودعت إلى وقف الهجمات على السفن التجارية، معربة عن قلقها إزاء الصراع بين الولايات المتحدة وإيران وداعية إلى بذل جهود دبلوماسية في الخليج وغزة واليمن وأوكرانيا."
+   ]
+  },
+  {
+   "id": "0a04a12aec95",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+   "date": "2026-12-19T11:17:13Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "LBN"
+   ],
+   "score": 8,
+   "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+   "title_en": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+   "summary_en": "Iraqi security forces have seized significant caches of drones and weapons following an order for Kataib Hezbollah fighters to withdraw and vacate their headquarters in Jurf al-Sakhar. Prime Minister Ali al-Zaidi visited the town and declared that all armed elements must operate solely under the Popular Mobilisation Forces.",
+   "body_en": [
+    "The withdrawal came after al-Zaidi ordered three PMF brigades staffed by Kataib Hezbollah to hand over their assets, concluding a standoff over allegations of oil smuggling through a local pipeline. Iraqi forces subsequently announced raids uncovering nearly 200 drones, including Iranian-made Hadid-110 models, alongside missiles, warheads, and launch equipment across Baghdad, Muthanna, and Wasit provinces.",
+    "While officials have not formally identified the owners of all the seized weapons, security sources linked the raided facilities to Kataib Hezbollah. Observers note that the group vacated its long-held stronghold in Jurf al-Sakhar without its weapons, signaling the start of a concrete government-led disarmament push."
+   ],
+   "title_fa": "توقیف سلاح‌های کتائب حزب‌الله توسط عراق؛ جزئیات تلاش برای خلع سلاح گروه‌ها",
+   "summary_fa": "نیروهای امنیتی عراق در پی صدور دستور تخلیه پایگاه‌ها و عقب‌نشینی نیروهای کتائب حزب‌الله از جرف الصخر، مقادیر زیادی پهپاد و جنگ‌افزار را توقیف کردند. علی الزیدی، نخست‌وزیر عراق، با سفر به این شهر اعلام کرد همه عناصر مسلح باید تنها زیر چتر حشد شعبی فعالیت کنند.",
+   "body_fa": [
+    "عقب‌نشینی این نیروها پس از آن صورت گرفت که نخست‌وزیر به سه تیپ حشد شعبی متشکل از نیروهای کتائب حزب‌الله دستور داد پایگاه‌ها و تسلیحات خود را تحویل دهند؛ اقدامی که به رویارویی یک‌ماهه بر سر اتهام قاچاق نفت از خطوط لوله این شهر پایان داد. نیروهای امنیتی عراق پس از آن از کشف و ضبط نزدیک به ۲۰۰ پهپاد از جمله مدل‌های حدید-۱۱۰ ساخت ایران، به همراه موشک، کلاهک جنگی و پرتابگر در حومه بغداد، المثنی و واسط خبر دادند.",
+    "هرچند مقامات نامی از مالکان این تسلیحات نبرده‌اند، اما منابع امنیتی این انبارها را متعلق به کتائب حزب‌الله دانسته‌اند. به گفته ناظران، خروج جنگجویان این گروه از جرف الصخر بدون حمل تسلیحاتشان، نشان‌دهنده آغاز عملی روند خلع سلاح از سوی دولت است."
+   ],
+   "title_ar": "العراق يصادر أسلحة لكتائب حزب الله: داخل مساعي نزع سلاح الفصائل",
+   "summary_ar": "صادرت قوات الأمن العراقية كميات كبيرة من الطائرات المسيرة والأسلحة عقب صدور أوامر لمقاتلي كتائب حزب الله بالانسحاب وتسليم مقارهم في جرف الصخر. وأكد رئيس الوزراء علي الزيدي خلال زيارته للمدينة أن العمل المسلح سيكون حصراً تحت مظلة الحشد الشعبي.",
+   "body_ar": [
+    "جاء هذا الانسحاب بعدما أمر الزيدي ثلاثة ألوية تابعة للحشد الشعبي وتضم مقاتلي كتائب حزب الله بتسليم مقراتها وعتادها، منهياً توتراً استمر شهراً على خلفية اتهامات بتهريب النفط من أنبوب يمر بالبلدة. وأعلنت الأجهزة الأمنية لاحقاً عن مداهمات أسفرت عن ضبط نحو 200 طائرة مسيرة، منها طرازات حديد-110 إيرانية الصنع، إلى جانب صواريخ ورؤوس حربية ومنصات إطلاق في بغداد والمثنى وواسط.",
+    "ورغم عدم تصريح المسؤولين بتبعية الأسلحة المصادرة، أفادت مصادر أمنية بأن المخازن تابعة لكتائب حزب الله. وأشار مراقبون إلى أن مغادرة المقاتلين لجرف الصخر من دون عتادهم تمثل بداية فعلية لإجراءات نزع السلاح التي تقودها الحكومة."
+   ]
+  },
+  {
+   "id": "f92e148e7f9d",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cq5y1yj57r6zo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T10:50:25Z",
+   "countries": [
+    "AFG"
+   ],
+   "score": 7,
+   "title": "دانمارک می‌گوید با نمایندگان حکومت طالبان درباره «اخراج» مهاجران افغان گفتگو کرده است",
+   "title_en": "Denmark says it held talks with Taliban government representatives on 'deportation' of Afghan migrants",
+   "summary_en": "وزارت مهاجرت دانمارک اعلام کرده است که به‌منظور پیشبرد طرح‌های بازگرداندن اجباری مهاجران افغان، مذاکراتی فنی را با نمایندگان حکومت طالبان در خارج از افغانستان آغاز کرده است.",
+   "body_en": [
+    "Denmark's Ministry of Immigration and Integration confirmed to Agence France-Presse that it has entered technical discussions with Afghanistan’s de facto authorities to enable deportations under legal reform plans, stressing that this does not constitute official recognition of the Taliban. A delegation from the Afghan embassy in Oslo visited Denmark to conduct interviews with Afghans facing deportation orders, most of whom were ordered to leave after criminal convictions.",
+    "Other European nations, including Germany, France, and Sweden, have also engaged in technical talks with Taliban officials to facilitate deportations, despite criticism from human rights groups and European lawmakers over the worsening human rights situation and restrictions on women in Afghanistan. Danish immigration records show six Afghan citizens were deported to Afghanistan in 2026 up to November 30."
+   ],
+   "title_fa": "دانمارک می‌گوید با نمایندگان حکومت طالبان درباره «اخراج» مهاجران افغان گفتگو کرده است",
+   "summary_fa": "وزارت مهاجرت دانمارک اعلام کرده است که به‌منظور پیشبرد طرح‌های بازگرداندن اجباری مهاجران افغان، مذاکراتی فنی را با نمایندگان حکومت طالبان در خارج از افغانستان آغاز کرده است.",
+   "body_fa": [
+    "وزارت مهاجرت و ادغام دانمارک در گفت‌وگو با خبرگزاری فرانسه تأیید کرد که برای اجرای اصلاحات قوانین اخراج و فراهم‌سازی بازگرداندن اجباری افراد، گفتگوهایی فنی با حاکمان بالفعل افغانستان آغاز شده، هرچند این اقدام به معنای به رسمیت شناختن طالبان نیست. در همین راستا، هیئتی از سفارت افغانستان در اسلو برای مصاحبه با افغان‌های مشمول حکم اخراج—که بیشترشان در پی محکومیت‌های کیفری دستور ترک خاک دریافت کرده‌اند—به دانمارک آمده است.",
+    "کشورهای دیگری نظیر آلمان، فرانسه و سوئد نیز گفتگوهای فنی مشابهی را با طالبان آغاز کرده‌اند؛ اقدامی که اعتراض سازمان‌های حقوق بشری را با توجه به محدودیت‌های شدید طالبان بر زنان و دختران به دنبال داشته است. طبق آمارهای اداره مهاجرت دانمارک، تا ۳۰ نوامبر، شش شهروند افغان در سال ۲۰۲۶ از این کشور اخراج شده‌اند."
+   ],
+   "title_ar": "الدنمارك تعلن إجراء محادثات مع ممثلي حكومة طالبان بشأن «ترحيل» المهاجرين الأفغان",
+   "summary_ar": "أعلنت وزارة الهجرة الدنماركية بدء محادثات فنية مع ممثلين عن حكومة طالبان خارج أفغانستان، بهدف تسهيل تنفيذ عمليات الترحيل القسري للمهاجرين وطالبي اللجوء الأفغان.",
+   "body_ar": [
+    "أكدت وزارة الهجرة والاندماج الدنماركية لوكالة فرانس برس أنها بدأت حواراً فنياً مع السلطات الفعلية في أفغانستان لتنفيذ إصلاحات قوانين الترحيل وتسهيل الإعادة القسرية، مع التأكيد على أن هذا الإجراء لا يعد اعترافاً بحكومة طالبان. وقد أجرى وفد من السفارة الأفغانية في أوسلو مقابلات داخل الدنمارك مع أفغان صدرت بحقهم أوامر مغادرة، غالبيتهم على خلفية إدانات جنائية.",
+    "وتأتي هذه الخطوة في ظل مباحثات مماثلة تجريها دول أوروبية مثل ألمانيا وفرنسا والسويد مع حركة طالبان لتسريع وتيرة الترحيل، وسط انتقادات واسعة من منظمات حقوقية ومشرعين أوروبيين بسبب سجل الحركة المتشدد والقيود الصارمة المفروضة على النساء. وتظهر بيانات إدارة الهجرة الدنماركية ترحيل ستة مواطنين أفغان حتى 30 نوفمبر لعام 2026."
+   ]
+  },
+  {
+   "id": "dd4a372d43b9",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052343/balochistan-cm-bugti-reviews-security-situation-during-pasni-visit",
+   "date": "2026-12-19T10:40:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 5,
+   "title": "Balochistan CM Bugti reviews security situation during Pasni visit",
+   "title_en": "Balochistan CM Bugti reviews security situation during Pasni visit",
+   "summary_en": "Balochistan Chief Minister Sarfraz Bugti visited Pasni to assess the region's security situation and inspect a Pakistan Coast Guards facility recently targeted in a militant attack.",
+   "body_en": [
+    "During his visit to the Pakistan Coast Guards 4th Battalion headquarters, Bugti was briefed on the recent assault, inspected the site and seized weapons, and commended the security forces for their prompt response. Officials also informed him about ongoing counterterrorism operations and 38 local welfare initiatives managed by the force.",
+    "Bugti also approved multiple infrastructure and community projects in the area, ordering the construction of a 5-kilometre bypass road within a month and the immediate dredging of the local harbour. In addition, he directed authorities to upgrade the Sethi Football Ground to international standards and develop a nearby family park."
+   ],
+   "title_fa": "بررسی وضعیت امنیتی توسط بوگتی سرپست بلوچستان در سفر به پسنی",
+   "summary_fa": "سرفراز بوگتی، سرپست ایالت بلوچستان، برای ارزیابی وضعیت امنیتی منطقه و بازدید از یکی از مقرهای گارد ساحلی پاکستان که اخیراً هدف حمله تروریستی قرار گرفته بود، به پسنی سفر کرد.",
+   "body_fa": [
+    "بوگتی در جریان بازدید از مقر گردان ۴ گارد ساحلی پاکستان، در جریان جزئیات حمله اخیر قرار گرفت، محل حادثه و سلاح‌های ضبط‌شده را بررسی کرد و از پاسخ به‌موقع نیروهای امنیتی قدردانی نمود. مقامات همچنین او را در جریان عملیات‌های جاری مبارزه با تروریسم و ۳۸ پروژه رفاهی محلی توسط این نهاد قرار دادند.",
+    "سرپست بلوچستان همچنین چند پروژه توسعه‌ای و زیرساختی را در این منطقه تصویب کرد که شامل دستور احداث یک جاده کمربندی ۵ کیلومتری ظرف یک ماه و لایروبی فوری اسکله فعلی بود. او علاوه بر این دستور داد زمین فوتبال «ستی» به استانداردهای بین‌المللی ارتقا یابد و یک پارک خانوادگی در کنار آن احداث شود."
+   ],
+   "title_ar": "رئيس وزراء بلوشستان بوغتي يراجع الوضع الأمني خلال زيارته إلى بسني",
+   "summary_ar": "زار رئيس وزراء إقليم بلوشستان، سرفراز بوغتي، مشارف مدينة بسني لتقييم الوضع الأمني وتفقد منشأة تابعة لخفر السواحل الباكستاني تعرضت مؤخراً لهجوم إرهابي.",
+   "body_ar": [
+    "وخلال زيارته لمقر الكتيبة الرابعة لخفر السواحل الباكستاني، تلقى بوغتي إيجازاً حول الهجوم الأخير وعاين الموقع والأسلحة المصادرة، مشيداً بسرعة استجابة القوات الأمنية. كما أطلعه المسؤولون على عمليات مكافحة الإرهاب الجارية و38 مشروعاً تنموياً تنفذها القوة لدعم السكان المحليين.",
+    "إلى جانب ذلك، وافق رئيس وزراء الإقليم على عدة مشاريع تنموية في المنطقة، موجهاً بإنشاء طريق دائري بطول 5 كيلومترات خلال شهر، والبدء الفوري في تجريف الميناء الحالي. كما أمر بتطوير ملعب سيتي لكرة القدم ليطابق المعايير الدولية وإنشاء حديقة عائلية مجاورة له."
+   ]
+  },
+  {
+   "id": "b9ede1a99412",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+   "date": "2026-12-19T10:35:14Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "title_en": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+   "summary_en": "An Israeli airstrike on a home in Maghazi camp in central Gaza killed a mother and her 14-year-old daughter before dawn on Saturday, according to medical and local sources. The casualties were taken to Al-Aqsa Martyrs Hospital in Deir el-Balah alongside several wounded individuals.",
+   "body_en": [
+    "Palestinian news agency Wafa identified the deceased as 43-year-old Suha Abu Shawarib and Alma Ismail. The strike hit an apartment where the family was sleeping hours after celebrating a wedding.",
+    "According to health officials, nearly 1,800 Palestinians have been killed since the ceasefire was agreed in October, including 39 since the government of Prime Minister Gadi Eisenkot took office. Separately, health authorities reported that an infant died from severe cold in Khan Younis, while aid groups stated that strict restrictions on humanitarian supplies continue."
+   ],
+   "title_fa": "حمله هوایی اسرائیل به مرکز غزه یک مادر و دختر نوجوانش را کشت",
+   "summary_fa": "به گفته منابع پزشکی و محلی، در جریان حمله هوایی سحرگاه شنبه اسرائیل به خانه‌ای در اردوگاه مغازی در مرکز غزه، یک مادر و دختر ۱۴ ساله‌اش کشته شدند. پیکر جان‌باختگان به همراه چند مجروح به بیمارستان شهدای الاقصی در دیرالبلح منتقل شد.",
+   "body_fa": [
+    "خبرگزاری فلسطینی وفا قربانیان را سها ابوشوارب ۴۳ ساله و آلما اسماعیل معرفی کرد. این حمله ساختمانی را هدف قرار داد که اعضای خانواده تنها ساعاتی پس از برگزاری جشن عروسی در آن خوابیده بودند.",
+    "به گفته مقامات بهداشتی، از زمان توافق آتش‌بس در ماه اکتبر نزدیک به ۱۸۰۰ فلسطینی کشته شده‌اند که ۳۹ تن از آنان مربوط به دوران پس از آغاز به کار دولت نخست‌وزیر گادی آیزنکوت است. به طور جداگانه، مقامات بهداشتی از جان باختن یک نوزاد بر اثر سرمای شدید در خان‌یونس خبر دادند و نهادهای امدادی نیز اعلام کردند محدودیت‌های شدید بر ورود کمک‌ها همچنان ادامه دارد."
+   ],
+   "title_ar": "غارة جوية إسرائيلية على وسط غزة تسفر عن مقتل أم وابنتها المراهقة",
+   "summary_ar": "قُتلت أم وابنتها البالغة من العمر 14 عاماً في غارة جوية إسرائيلية استهدفت منزلاً في مخيم المغازي بوسط غزة فجر السبت، بحسب مصادر طبية ومحلية. ونُقل جثمانا الضحيتين برفقة عدد من الجرحى إلى مستشفى شهداء الأقصى في دير البلح.",
+   "body_ar": [
+    "وأفادت وكالة الأنباء الفلسطينية (وفا) بأن الضحيتين هما سهى أبو شوارب (43 عاماً) وآلما إسماعيل. واستهدفت الغارة شقة كانت العائلة تنام فيها بعد ساعات قليلة من الاحتفال بحفل زفاف.",
+    "ووفقاً لمسؤولين صحيين، قُتل نحو 1800 فلسطيني منذ إعلان وقف إطلاق النار في أكتوبر الماضي، من بينهم 39 شخصاً منذ تولي حكومة رئيس الوزراء غادي آيزنكوت مهامها. ومن جانب آخر، أفادت السلطات الصحية بوفاة رضيعة جراء البرد القارس في خان يونس، في حين أكدت منظمات إغاثية استمرار القيود الصارمة على دخول الإمدادات الإنسانية."
+   ]
+  },
   {
    "id": "daec24ee5a6a",
    "lang": "en",
