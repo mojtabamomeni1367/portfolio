@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:56:16Z",
+ "updated": "2026-12-20T05:11:48Z",
  "items": [
   {
    "id": "58c32d1bb870",
@@ -1514,6 +1514,314 @@
     "JOR"
    ],
    "desc": "بعد سنوات من هجمات أوقعت قتلى في الأردن، تنفذ السلطات أحكام الإعدام بحق تسعة مدانين بـ\"قضايا إرهابية\"",
+   "score": 7
+  },
+  {
+   "id": "7c15a53a025a",
+   "title": "5.7 magnitude earthquake hits eastern Turkiye",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+   "date": "2026-12-20T03:32:09Z",
+   "countries": [
+    "TUR"
+   ],
+   "desc": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+   "score": 4
+  },
+  {
+   "id": "b805ec3b8a55",
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "date": "2026-12-20T02:13:56Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+   "score": 6,
+   "dup_of": "0ab5dc825778"
+  },
+  {
+   "id": "5ade198b30db",
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "date": "2026-12-20T01:41:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+   "score": 1
+  },
+  {
+   "id": "a3d901e6b0e4",
+   "title": "Why are US servicemen leaving the military?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "date": "2026-12-20T01:12:41Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+   "score": 2
+  },
+  {
+   "id": "36b9dab00ff9",
+   "title": "Iraqi militias protest government disarmament order",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "date": "2026-12-20T01:00:05Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+   "score": 7
+  },
+  {
+   "id": "deb6eab46287",
+   "title": "Jordan to execute three men for deadly church attack, state media say",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "date": "2026-12-20T00:54:42Z",
+   "countries": [
+    "JOR"
+   ],
+   "desc": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+   "score": 5
+  },
+  {
+   "id": "0730e3cb5d33",
+   "title": "Anti-govt protests erupt in Israel",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "date": "2026-12-20T00:04:24Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+   "score": 6,
+   "dup_of": "b805ec3b8a55"
+  },
+  {
+   "id": "6f60e5742801",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "date": "2026-12-20T00:00:26Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+   "score": 4
+  },
+  {
+   "id": "358158ca0366",
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "date": "2026-12-19T23:46:30Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+   "score": 7,
+   "dup_of": "8e45feb25b81"
+  },
+  {
+   "id": "0a44da014c10",
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "date": "2026-12-19T23:44:32Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+   "score": 6
+  },
+  {
+   "id": "f13f9677829b",
+   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+   "date": "2026-12-19T14:15:42Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
+   "score": 7,
+   "dup_of": "95e3e9b94f1f"
+  },
+  {
+   "id": "008a4c076203",
+   "title": "Pakistan eyes stronger trade ties with Russia, Tatarstan",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan",
+   "date": "2026-12-20T02:58:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Prime Minister Shehbaz Sharif on Saturday said Pakistan was keen to expand trade and business relations with Russia and the Republic of Tatarstan, expressing confidence that an upcoming visit of a Pakistani business delegation to Kazan would further strengthen bilateral commercial ties. Chairing a meeting to review arrangements for the delegation’s visit from Dec 22 to 24, the prime minister said the Pakistan-Tatarstan Business Roundtable would provide an important opportunity for Pakistani companies to boost exports and explore new markets. He directed the relevant authorities to exte",
+   "score": 5
+  },
+  {
+   "id": "fdc221f6df7b",
+   "title": "Fuel subsidy ends today; funds held for future shocks",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks",
+   "date": "2026-12-20T03:05:52Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Decision taken at Dec 14 meeting as global oil markets ‘stabilise’ • Official denies IMF pressure behind rollback • Rs80bn relief provided to 20m families, ministry says ISLAMABAD: The prime minister’s fuel relief scheme , launched to cushion the impact of rising petroleum prices amid the Middle East crisis, will end today (Sunday), the Ministry of Information Technology and Telecommunication announced on Saturday. A government official told Dawn that the decision was taken at a meeting chaired by Prime Minister Shehbaz Sharif on Dec 14, where it was noted that international oil markets had ",
+   "score": 3
+  },
+  {
+   "id": "9dfabb35e2c1",
+   "title": "Medical colleges told not to discriminate against Afghan students",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052453/medical-colleges-told-not-to-discriminate-against-afghan-students",
+   "date": "2026-12-19T23:54:42Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "LAHORE: The Lahore High Court has directed the Pakistan Medical & Dental Council (PMDC) to instruct all public and private medical colleges not to treat Afghan students differently from others in exam registration or other academic matters. “The University of Health Sciences must ensure equal treatment. The College of Physicians and Surgeons Pakistan must give similar instructions to postgraduate training institutions,” Justice Asim Hafeez said in a detailed order issued on petitions of Afghan medical students against their expulsion and deportation. The order declared the Prime Minister Offic",
+   "score": 5
+  },
+  {
+   "id": "7c72be365175",
+   "title": "Four Paws expert’s visit brings Madhubala’s health back into focus",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052406/four-paws-experts-visit-brings-madhubalas-health-back-into-focus",
+   "date": "2026-12-20T04:25:08Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Ailing Safari elephant Madhubala is back in the spotlight following her detailed examination by Dr Amir Khalil of the international animal welfare organisation Four Paws (FP) on Saturday. Sources said Madhubala was still struggling with her health issues and seemed to have lost more muscle and weight over the past two months, prompting the local authorities to seek FP’s assistance. An official of the Karachi Metropolitan Corporation (KMC), however, rejected these concerns. “Everything is fine. The only issue is her weak bones,” KMC spokesperson Daniyal Alishan Siyal said in his brief ",
+   "score": 1
+  },
+  {
+   "id": "7077040305f0",
+   "title": "State writ more important than political power: Tariq",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052502/state-writ-more-important-than-political-power-tariq",
+   "date": "2026-12-20T02:53:34Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Parliamentary Aff­airs Minister Tariq Fazal Chaudhry on Saturday said that maintaining the writ of the state in Khyber-Pak­htunkhwa was more important than the political interests or continued rule of any party, urging PTI Chairman Barrister Gohar Ali Khan to focus on protecting the lives and property of the people rather than politicising the issue of governor’s rule. In a statement posted on X, Mr Chaudhry said, “KP needs peace, stability and freedom from terrorism. For us, upholding the writ of the state in KP is far more important than allowing any political party to remain in p",
+   "score": 3
+  },
+  {
+   "id": "941d40d68625",
+   "title": "Food exports surge 23.96pc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052501/food-exports-surge-2396pc",
+   "date": "2026-12-20T02:20:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakistan’s sugar exports more than tripled to 37,893 metric tonnes in November from 10,346 tonnes in October, while wheat imports surged more than six-fold as the country sought to bridge domestic supply shortages and contain rising wheat prices. Overall food exports rose 23.96pc to $2.42bn in 5MFY27 from $1.95bn in the corresponding period last year. In November alone, food exports increased 28.64pc to $536.25m from $416.87m in the same month last year. Wheat imports surged to 336,299 tonnes in November from 51,000 tonnes in October. In value terms, wheat imports increased to $118.",
+   "score": 2
+  },
+  {
+   "id": "492697e2960d",
+   "title": "Rice proceeds cross $1bn",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052499/rice-proceeds-cross-1bn",
+   "date": "2026-12-19T23:51:39Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Pakistan’s rice exports crossed $1 billion mark in the first five months of FY27, thanks to a remarkable 62.2 per cent year-on-year surge in Basmati earnings, official data released by the Pakistan Bureau of Statistics (PBS) showed. Between July and November, total rice shipments climbed 24.8pc in volume to 1,779,486 tonnes — an increase of more than 353,000 tonnes compared to the 1,426,008 tonnes exported in the corresponding period last year. In value terms, earnings jumped 35.2pc to $1,040.2 million, up from $769.3m in 5MFY26, adding $270.9m to the national exchequer. Basmati emerge",
+   "score": 2
+  },
+  {
+   "id": "80a912b368c7",
+   "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052412/standoff-ends-after-sindh-govt-cuts-cane-price-to-rs425-per-40kg",
+   "date": "2026-12-20T03:47:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Chief Minister Syed Murad Ali Shah on Saturday announced that sugarcane growers and mill owners had agreed on a uniform minimum price of Rs425 per 40kg across the country, ending the standoff that had halted crushing across Sindh. Previously, the Sindh government had announced Rs500 per maund as the minimum price. The millers had refused to lift sugarcane from growers at this rate, causing a crisis-like situation. On Saturday, the Sindh government agreed to a reduction of Rs75 per 40kg to bring the price down to Rs425 per 40kg. Addressing representatives of growers and sugar mill owne",
+   "score": 2
+  },
+  {
+   "id": "9cd808b19c50",
+   "title": "Delhi court orders case against Sonia Gandhi over voter roll",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052476/delhi-court-orders-case-against-sonia-gandhi-over-voter-roll",
+   "date": "2026-12-20T03:13:10Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "NEW DELHI: An Indian court on Saturday ordered police to register a criminal case over allegations that opposition leader Sonia Gandhi’s name was included in electoral rolls in 1980, three years before she acquired Indian citizenship, legal news website Bar & Bench reported. A Delhi court directed police to register a criminal case following a complaint alleging that Gandhi’s name was included in electoral rolls using forged documents in 1980. Gandhi, former president of India’s main opposition Congress party, acq­uired citizenship on April 30, 1983, the website reported. The complaint, filed ",
+   "score": 3
+  },
+  {
+   "id": "b7061b9ae01d",
+   "title": "Saving industrial Pakistan",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052469/saving-industrial-pakistan",
+   "date": "2026-12-20T04:00:06Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ALEXANDER Hamilton, one of America’s founding fathers, observed that not only wealth but also the independence and security of a country are tied to the prosperity of its ‘manufactures’. His observation has stood the test of time well. Countries with the highest per capita income, where opportunities thrive, and those that have the most dynamic, largest economies, are known as ‘industrialised’ countries. Industrial performance in Pakistan, unfortunately, now resembles its overall economic trajectory, ie, disappointing, as reflected in various indicators. Here, I argue that the decline can be h",
+   "score": 3
+  },
+  {
+   "id": "ebaf6235e850",
+   "title": "SITUATIONER: BANKS LOSE SWIFT REMEDY AGAINST DEFAULTERS",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052507/situationer-banks-lose-swift-remedy-against-defaulters",
+   "date": "2026-12-20T02:32:40Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PAKISTAN’S banks are sitting on a mountain of bad loans just as their quickest remedies are being taken away. With no effective fo­­reclosure law to repossess and sell mortgaged pro­­perty, lenders must spend years in clogged courts to win a recovery decree against a defaulter, then wait just as long for it to be executed. In the meantime, defaulters continue to benefit from the delays. Against this backdrop, the wilful default offence under the Financial Insti­tutions (Recovery of Fina­n­ces) Ordinance (FIO) 2001 had served as a strong det­errent against deliberate non-payment, diversion of f",
+   "score": 2
+  },
+  {
+   "id": "2d9c50ec3015",
+   "title": "واشنگتن‌پست: ایران دامنه و شدت حملات خود به کشتی‌ها را گسترش داده است",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c52e8elyv4y9t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T05:01:31Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "پس از آن که در چند روز اخیر تعداد گزارش‌ها از سوانح دریایی برای کشتی‌های تجاری در تنگه هرمز و خلیج فارس افزایش نشان داد، روزنامه واشنگتن‌پست نوشته تهران پس از ناکامی در شکستن محاصره دریایی، بر دامنه و شدت حملات خود در تنگه هرمز افزوده است. دولت دونالد ترامپ با وجود مخالفت‌های جدی در کنگره آمریکا، با ارسال تسلیحات نظامی به اسرائیل به ارزش ۶ میلیارد دلار موافقت کرده است. در تل‌آویو،‌ برای دومین هفته دهها هزار نفر از حامیان بنیامین نتانیاهو علیه دولت گادی آیزنکوت تظاهرات کردند.",
    "score": 7
   }
  ]
