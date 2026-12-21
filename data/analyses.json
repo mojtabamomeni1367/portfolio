@@ -1,6 +1,42 @@
 {
- "count": 27,
+ "count": 28,
  "items": [
+  {
+   "id": "iran-pakistan-border-security-sistan",
+   "date": "2026-12-21",
+   "countries": [
+    "IRN",
+    "PAK"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Iran–Pakistan Border Security: The Sistan and Baluchestan Test",
+     "summary": "Four Pakistani citizens were killed and two injured in Sistan and Baluchestan. Three indicators can help assess Iran–Pakistan cooperation, case follow-up and civilian protection.",
+     "focus_keyword": "Iran–Pakistan border security",
+     "image": "/assets/uploads/iran-pakistan-border-security-sistan.jpg",
+     "url": "analysis/iran-pakistan-border-security-sistan-en.html"
+    },
+    "fa": {
+     "title": "امنیت مرز ایران و پاکستان؛ آزمون همکاری در سیستان و بلوچستان",
+     "summary": "کشته شدن چهار شهروند پاکستانی و مجروح شدن دو نفر در سیستان و بلوچستان، همکاری تهران و اسلام آباد را می آزماید. سه نشانه برای سنجش پیگیری پرونده و حفاظت از غیرنظامیان.",
+     "focus_keyword": "امنیت مرز ایران و پاکستان",
+     "image": "/assets/uploads/iran-pakistan-border-security-sistan.jpg",
+     "url": "analysis/iran-pakistan-border-security-sistan-fa.html"
+    },
+    "ar": {
+     "title": "أمن الحدود بين إيران وباكستان: اختبار سيستان وبلوشستان",
+     "summary": "يختبر مقتل أربعة مواطنين باكستانيين وإصابة اثنين في سيستان وبلوشستان التعاون بين طهران وإسلام آباد، وثمة مؤشرات لقياس متابعة القضية وحماية المدنيين.",
+     "focus_keyword": "أمن الحدود بين إيران وباكستان",
+     "image": "/assets/uploads/iran-pakistan-border-security-sistan.jpg",
+     "url": "analysis/iran-pakistan-border-security-sistan-ar.html"
+    }
+   },
+   "added": "2026-12-21T10:53:18Z"
+  },
   {
    "id": "eisenkot-iran-policy-coalition-2026",
    "date": "2026-11-26",
