@@ -4,7 +4,7 @@ lang: en
 title: Iran–Pakistan Border Security: The Sistan and Baluchestan Test
 date: 2026-12-21
 countries: IRN, PAK
-topics: border-security, iran-pakistan-relations
+topics: security, mena-sa
 summary: Four Pakistani citizens were killed and two injured in Sistan and Baluchestan. Three indicators can help assess Iran–Pakistan cooperation, case follow-up and civilian protection.
 image: /assets/uploads/iran-pakistan-border-security-sistan.jpg
 image_alt: The Iranian and Pakistani flags, illustrating bilateral relations and border security
@@ -12,7 +12,6 @@ focus_keyword: Iran–Pakistan border security
 meta_description: Four Pakistani citizens were killed and two injured in Sistan and Baluchestan. Three indicators can help assess Iran–Pakistan cooperation, case follow-up and civilian protection.
 ---
 
-![The Iranian and Pakistani flags, illustrating bilateral relations and border security](/assets/uploads/iran-pakistan-border-security-sistan.jpg)
 
 # Iran–Pakistan Border Security: The Sistan and Baluchestan Test
 
