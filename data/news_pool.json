@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:52:40Z",
+ "updated": "2026-12-21T21:07:21Z",
  "items": [
   {
    "id": "edd9c559bac1",
@@ -2030,7 +2030,8 @@
     "JOR"
    ],
    "desc": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
-   "score": 6
+   "score": 6,
+   "skip": true
   },
   {
    "id": "8d48a80bc4a6",
@@ -2544,6 +2545,606 @@
    "desc": "توفي صباح اليوم الاثنين الفنان المصري محمد منير في مستشفى بالعاصمة القاهرة عن سن ناهز 72 سنة.",
    "score": 3,
    "dup_of": "092d7f7349c9"
+  },
+  {
+   "id": "7f0886fbf020",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T19:58:49Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "score": 8
+  },
+  {
+   "id": "c6f867a01400",
+   "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T17:38:19Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+   "score": 7,
+   "dup_of": "12b18e407758"
+  },
+  {
+   "id": "a012aa2fb151",
+   "title": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T17:52:08Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
+   "score": 2
+  },
+  {
+   "id": "0dba65d184cc",
+   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T10:43:28Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "score": 3
+  },
+  {
+   "id": "f69438145939",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+   "date": "2026-12-21T20:00:50Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+   "score": 5
+  },
+  {
+   "id": "b66a96a31d17",
+   "title": "Will Benjamin Netanyahu be able to make a comeback?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+   "date": "2026-12-21T18:41:17Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel’s former prime minister calls on supporters to demonstrate.",
+   "score": 6,
+   "skip": true
+  },
+  {
+   "id": "0231cf20f03a",
+   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+   "date": "2026-12-21T18:26:21Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+   "score": 7
+  },
+  {
+   "id": "00c7544eba17",
+   "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+   "date": "2026-12-21T16:51:09Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+   "score": 5
+  },
+  {
+   "id": "f51073870390",
+   "title": "France’s foreign minister briefly visits Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+   "date": "2026-12-21T16:47:53Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+   "score": 8
+  },
+  {
+   "id": "15fa4e7ee4b9",
+   "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+   "date": "2026-12-21T16:08:03Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+   "score": 8
+  },
+  {
+   "id": "668a290e7559",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+   "date": "2026-12-21T16:01:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+   "score": 8
+  },
+  {
+   "id": "e269e36c6de8",
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "date": "2026-12-21T13:40:58Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "score": 7
+  },
+  {
+   "id": "0c4c0ab91386",
+   "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
+   "date": "2026-12-21T13:13:56Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Observers label Eisenkot's visit a photo op, but the stakes are high amid falling US support for Israel.",
+   "score": 8
+  },
+  {
+   "id": "fad45fea1151",
+   "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
+   "date": "2026-12-21T12:49:40Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
+   "score": 1
+  },
+  {
+   "id": "09dc7d4505e2",
+   "title": "French FM enters Gaza, calls on Israel to lift blockade",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+   "date": "2026-12-21T12:12:28Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+   "score": 8,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "861824077c32",
+   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+   "date": "2026-12-21T16:50:44Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin Netanyahu is attempting a violent insurrection in an attempt to return to power. Crowds thousands strong have blocked roads, hunted down Palestinian drivers while shouting “death to Arabs” and destroyed their cars, attacked journalists and police, injuring dozens, and threatened the ne",
+   "score": 7
+  },
+  {
+   "id": "9a910e48c615",
+   "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+   "date": "2026-12-21T16:37:32Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72. In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations. Continue reading...",
+   "score": 2
+  },
+  {
+   "id": "b61202da7aa7",
+   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "date": "2026-12-21T14:31:15Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after being admitted to al-Rantisi children’s hospital in Gaza City’s Nassr neighbourhood, the Palestinian health ministry spokesperson Zaher al-Wahidi said. Continue reading...",
+   "score": 8,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "ad8cde063f48",
+   "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+   "date": "2026-12-21T13:47:40Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "French Foreign Minister Jean-Noël Barrot on Monday said the door to Gaza \"has opened a crack – and it must never close again, not to humanitarian aid, not to journalists and not to diplomats\", as he became the first foreign minister since the start of the war to briefly enter the ravaged territory to deliver aid.",
+   "score": 8,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "2ecccf2756c8",
+   "title": "Iranian teen becomes symbol of defiance after pitch invasion",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+   "date": "2026-12-21T13:31:00Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "A 13-year-old Iranian girl has been hailed as a symbol of women's rights after running onto a football pitch to hug her favourite player. Arefeh Azimi stormed onto the pitch without wearing a headscarf during Friday's match between Tehran-based Esteghlal and Fajr Sepasi, from the southern city of Shiraz. Despite Iran's rules making the headscarf compulsory for women, Azimi ran straight towards Albanian international Jasir Asani, who plays for Esteghlal.",
+   "score": 4
+  },
+  {
+   "id": "9496bb545203",
+   "title": "French foreign minister Barrot briefly enters Gaza",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza",
+   "date": "2026-12-21T13:29:45Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "French Foreign Minister Jean-Noël Barrot has briefly entered the Gaza Strip in a visit he acknowledged was largely symbolic. It marked the first time in three years that the blockade imposed by the Israeli government has been lifted, a measure France has repeatedly condemned. Speaking at the Kerem Shalom crossing between Israel and Gaza, Barrot also criticised the continued expansion of Israeli settlements in the occupied West Bank during an earlier stop in Jerusalem. His visit comes as France seeks to maintain diplomatic pressure on Israel, despite tensions over Paris's recognition of a Pales",
+   "score": 8,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "c1450955a7c6",
+   "title": "Israel names first-ever ambassador to Morocco, reciprocating kingdom's move",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+   "date": "2026-12-21T12:45:40Z",
+   "countries": [
+    "ARE",
+    "BHR",
+    "ISR"
+   ],
+   "desc": "Israel on Monday named Meir Cohen, 71, as its first-ever ambassador to Morocco on Monday, one week after the kingdom appointed its first ambassador to Israel, Zineb Bentahila. Morocco had normalised relations with Israel in 2020, in a landmark step alongside the United Arab Emirates and Bahrain, but had previously kept representation at the level of a liaison office without a full ambassador.",
+   "score": 7
+  },
+  {
+   "id": "50127d2083a8",
+   "title": "France's Barrot first FM to enter Gaza since war",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war",
+   "date": "2026-12-21T11:18:34Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "🇵🇸 🇫🇷 #France's top diplomat Jean-Noël #Barrot briefly entered #Gaza on Monday to deliver aid. This marked the first such visit by a foreign minister since the war, following a new government in #Israel.",
+   "score": 8,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "ff9643d4c4a0",
+   "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
+   "date": "2026-12-21T19:03:24Z",
+   "countries": [
+    "AFG",
+    "IND"
+   ],
+   "desc": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry on Monday presented evidence of Indian and Afghan involvement in the Reko Diq attack, describing it as “cold-blooded, premeditated murder” and an act of transnational terrorism. Earlier this month, eight people — five Pakistanis, one Australian and two South African nationals — were killed after terrorists attacked the copper-and-gold mining project camp in Balochistan’s Chagai and took about 23 hostages . In the ensuing day-long clearance operation , all seven terrorists were eliminated, while a s",
+   "score": 7,
+   "dup_of": "77155326bd14"
+  },
+  {
+   "id": "e879c189e15c",
+   "title": "Govt cuts diesel price by Re1, keeps petrol rate unchanged",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052830/govt-cuts-diesel-price-by-re1-keeps-petrol-rate-unchanged",
+   "date": "2026-12-21T17:07:27Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 3
+  },
+  {
+   "id": "11c44fd71721",
+   "title": "Israeli shells hit UN aid centre sheltering displaced people in Gaza, killing 3",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052840/israeli-shells-hit-un-aid-centre-sheltering-displaced-people-in-gaza-killing-3",
+   "date": "2026-12-21T20:09:32Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Three people, including a child, were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel’s new leader meets US President Donald Trump. Gaza’s Civil Defence said it recovered the bodies of a man, a woman and a child from a warehouse belonging to UNRWA, the UN Palestinian refugee agency. The out-of-service building was sheltering displaced Palestinians when it was hit by Israeli artillery fire . UNRWA said that two shells hit one of its distribution centres in e",
+   "score": 8,
+   "dup_of": "668a290e7559"
+  },
+  {
+   "id": "639383043cbb",
+   "title": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
+   "date": "2026-12-21T15:13:20Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: With nearly 1.87 million professionals leaving Pakistan in just three years, the Senate on Monday raised the alarm over an exodus it warned was hollowing out the country’s hospitals, universities, public administration and technology sector. The House adopted a resolution moved by PTI Senator Mohsin Aziz, which said official figures from the Bureau of Emigration and Overseas Employment (BE&OE) showed the scale of human capital flight. The resolution warned that the persistent departure of highly qualified, skilled and educated youth now “poses a structural challenge to Pakistan’s he",
+   "score": 5
+  },
+  {
+   "id": "a0bb66a6e2b1",
+   "title": "Bilawal, Achakzai call for political dialogue, stress greater engagement essential to steer country out of crises",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052834/bilawal-achakzai-call-for-political-dialogue-stress-greater-engagement-essential-to-steer-country-out-of-crises",
+   "date": "2026-12-21T18:15:17Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: PPP Chairman Bilawal Bhutto-Zardari and Opposition Leader in the National Assembly Mahmood Khan Achakzai on Monday called for renewed political dialogue among parliamentary parties, stressing that greater engagement and consultation were essential to steer the country out of its crises. Akhunzada Hussain, spokesperson for the opposition alliance Tehreek-i-Tahafuz Ayin-i-Pakistan (TTAP), told Dawn that the two sides had agreed during the meeting on the need for a national dialogue. “As the country is grappling with terrorism, Achakzai sahib said there was a need for a third National ",
+   "score": 5
+  },
+  {
+   "id": "581ffc080315",
+   "title": "Govt extends austerity measures until March 2027",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027",
+   "date": "2026-12-21T13:58:15Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The federal government on Monday extended the austerity measures it reintroduced in September for another three months. The measures, mainly about market closing timings and fuel provision for official vehicles, had been reimposed on Sept 17 as the government dealt with rising global oil prices amid the Middle East crises . According to a notification issued by the Cabinet Division on Monday, seen by Dawn , the austerity measures include a reduction of fuel provision by 50 per cent for official vehicles. The measure excludes operational vehicles of the armed forces, civil armed forc",
+   "score": 3
+  },
+  {
+   "id": "1ede609fadd1",
+   "title": "IHC warns of cases against educational administrations over drugs, vapes on campuses",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052812/ihc-warns-of-cases-against-educational-administrations-over-drugs-vapes-on-campuses",
+   "date": "2026-12-21T14:35:03Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Islamabad High Court (IHC) on Monday warned that cases could be registered against the administrations of educational institutions if drugs or vapes were found on their premises, expressing serious concern over the growing menace of narcotics among students. Justice Raja Inaam Ameen Minhas, while hearing a petition seeking measures to eradicate drug use in educational institutions in Islamabad, observed that their administrations would have to ensure that the premises remained free of drugs and vapes. The court also directed strict monitoring of shops selling vapes near private ",
+   "score": 3
+  },
+  {
+   "id": "27969ce4dc20",
+   "title": "Bus-truck crash kills 12, injures 31 in UAE's Sharjah: police",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uaes-sharjah-police",
+   "date": "2026-12-21T14:24:26Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said. “The accident killed 12 people and wounded 31 others, 11 of them seriously,” police said in a statement, adding that they had been alerted that a crash had taken place on a highway to Dubai in the early hours of Monday. “Our first findings show that a truck had veered off course and hit a bus, causing it to overturn,” the statement added. It was the third notable road accident in the UAE in little over a month. Eleven people were killed when a bus and a truck collided in R",
+   "score": 3,
+   "dup_of": "0dba65d184cc"
+  },
+  {
+   "id": "9e0b68633782",
+   "title": "Broken record: Quaid’s message of strength, shifting GHQ to Karachi, and Ike’s victory foretold",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052843/broken-record-quaids-message-of-strength-shifting-ghq-to-karachi-and-ikes-victory-foretold",
+   "date": "2026-12-21T18:45:21Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "In the issues of Oct 20-26, 1947, Quaid-i-Azam Mohammad Ali Jinnah lifted the spirits of his fellow citizens with rousing words, while delivering a solemn message on the first Eidul Azha Pakistan experienced as a newborn nation. In other news, the Quaid’s wish to have the armed forces headquarters situated in Karachi was highlighted, while a senior American politician forecast that Dwight D. Eisenhower would move into the White House five years before Ike won the election. ‘Pakistan has come to stay’ Great men and women lead from the front in the darkest of times. This nation was exceptionally",
+   "score": 2
+  },
+  {
+   "id": "7420b2eb558a",
+   "title": "Desperate families clash with Indian police as mine rescue drags into 9th day",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052814/desperate-families-clash-with-indian-police-as-mine-rescue-drags-into-9th-day",
+   "date": "2026-12-21T14:29:30Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Desperate families of miners missing after an explosion at an Indian coal mine broke through barriers keeping them from the rescue site and clashed with police on Monday, in protest at stalled search efforts, hampered by flooding . Rescuers have located 50 bodies and recovered 36 of them after an explosion in the mine on Dec 13 in the state of West Bengal left about 60 workers trapped. Authorities have told families that the explosion may have been caused by a buildup of toxic gases, including carbon monoxide and methane, underground and that there was no chance of finding survivors. Flooding ",
+   "score": 4
+  },
+  {
+   "id": "2bc512b53cdc",
+   "title": "Turkiye lobbies hard to join 'Made in Europe' to protect its automotive industry",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052839/turkiye-lobbies-hard-to-join-made-in-europe-to-protect-its-automotive-industry",
+   "date": "2026-12-21T18:46:54Z",
+   "countries": [
+    "TUR"
+   ],
+   "desc": "Turkiye is ramping up pressure on the European Union (EU) to avoid being shut out of its “ Made in Europe ” rules, which could deal a blow to the Turkish automotive industry. Ankara is also angrily warning the EU that it is ready to pursue alternatives if negotiations fail. The rules, proposed in March, are designed to bolster Europe’s industrial competitiveness in the face of fierce Chinese competition, particularly in the automotive and clean-energy sectors. In the automotive sector, the rules would apply only to the EU and a handful of other countries, but not to Turkiye, which hosts facili",
+   "score": 5
+  },
+  {
+   "id": "fd882e774b89",
+   "title": "AGP Awan says AI blurs lines between truth and lies but can help counter misinformation",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052796/agp-awan-says-ai-blurs-lines-between-truth-and-lies-but-can-help-counter-misinformation",
+   "date": "2026-12-21T12:59:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Attorney General for Pakistan (AGP) Mansoor Usman Awan on Monday warned about generative artificial intelligence creating “fabricated news and fictitious experts”, which make it difficult to tell apart what is genuine and what is not. Addressing a seminar at Bahria University in Islamabad, AGP Awan remarked that in today’s age, every individual acted as a publisher and a broadcaster, but without the editorial checks that a newspaper or a media house or a public institution was subject to. “AI has made this problem more difficult and harder. By now we have experienced this, false content spread",
+   "score": 3
+  },
+  {
+   "id": "ce39d20e2304",
+   "title": "M-10 Karachi-Hyderabad Motorway a top priority to resolve Karachi’s traffic congestion, minister says",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052798/m-10-karachi-hyderabad-motorway-a-top-priority-to-resolve-karachis-traffic-congestion-minister-says",
+   "date": "2026-12-21T10:55:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Communications Minister Abdul Aleem Khan on Monday said the construction of the M-10 Motorway from Karachi port to Hyderabad was one of the government’s top priorities, adding that the project will permanently resolve Karachi’s traffic congestion and significantly reduce road accidents. He expressed these views while chairing a high-level meeting of the National Highway Authority (NHA), in which he was briefed on ongoing highway and motorway projects across the country. Officials have said the M-10 project is a mega initiative that involves upgrading the Northern Bypass and construc",
+   "score": 2
+  },
+  {
+   "id": "d5a222db46e2",
+   "title": "Petition seeking high-powered commission on creation of new provinces filed in FCC",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052801/petition-seeking-high-powered-commission-on-creation-of-new-provinces-filed-in-fcc",
+   "date": "2026-12-21T11:34:30Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Another petition was filed before the Federal Constitutional Court (FCC) on Monday, seeking the formation of a high-powered national commission to examine the feasibility, necessity and constitutional requirements of establishing additional provinces in Pakistan, amid a series of petitions seeking directions for provincial administrative restructuring. The petition, moved by Advocate Rana Ashfaq Ahmed Shafi, who previously served as a special public prosecutor in cases relating to the May 9 and 10 incidents , asks the federal government to constitute the commission. It calls for a c",
+   "score": 4
+  },
+  {
+   "id": "ba95a5ab95c3",
+   "title": "Tussle for UNSG take a new turn with interim chief, experts blame U.S., Russia for logjam | Analysis",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/tussle-for-unsg-take-a-new-turn-with-interim-chief-experts-blame-us-russia-for-logjam-analysis/article71841625.ece",
+   "date": "2026-12-21T19:53:45Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment",
+   "score": 5,
+   "dup_of": "4e5d031632cf"
+  },
+  {
+   "id": "39d0a9ab9607",
+   "title": "India, Egypt explore joint defence production and supply chain integration",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-egypt-explore-joint-defence-production-and-supply-chain-integration/article71842230.ece",
+   "date": "2026-12-21T16:10:44Z",
+   "countries": [
+    "EGY",
+    "IND"
+   ],
+   "desc": "Defence Minister Rajnath Singh held bilateral talks with his Egyptian counterpart, Lieutenant General Ashraf Salem Zaher, in New Delhi on Monday",
+   "score": 6
+  },
+  {
+   "id": "cbff04026411",
+   "title": "Lebanon arrests ex-army chief, senior officers over 2020 Beirut port blast",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/lebanon-arrests-ex-army-chief-senior-officers-over-2020-beirut-port-blast/article71842405.ece",
+   "date": "2026-12-21T16:09:18Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "No one has yet been punished for the disaster, which authorities say was sparked by a fire in a warehouse where tonnes of ammonium nitrate fertiliser had been stored haphazardly for years, despite warnings to senior official",
+   "score": 7,
+   "dup_of": "12b18e407758"
+  },
+  {
+   "id": "95919b90a969",
+   "title": "Israeli President meets Eisenkot, Netanyahu to condemn protest violence",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-president-meets-eisenkot-netanyahu-to-condemn-protest-violence/article71841118.ece",
+   "date": "2026-12-21T13:16:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "",
+   "score": 6
+  },
+  {
+   "id": "97002e0f51b4",
+   "title": "انفجار سال ۲۰۲۰ بیروت؛ فرمانده پیشین ارتش لبنان و سه نظامی سابق بازداشت شدند",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cv9884224j0lo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T15:43:43Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "با حکم قاضی تحقیق پرونده انفجار بزرگ در بندر بیروت در سال ۲۰۲۰، ماموران امنیتی ۹ متهم این پرونده را بازداشت کردند. جان قهوجی، فرمانده وقت ارتش لبنان، و عباس ابراهیم، مدیرکل پیشین امنیت و اطلاعات، از جمله بازداشت‌شدگان هستند. امروز دادگاه ۳۰ نفر، از جمله حسان دیاب، نخست‌‌وزیر پیشین لبنان، را برای ادای توضیح احضار کرد. بیش از ۲۲۰ نفر در این انفجار کشته شدند.",
+   "score": 7,
+   "dup_of": "12b18e407758"
+  },
+  {
+   "id": "0ece8ac00b8b",
+   "title": "لماذا دُفن آخر سلاطين الدولة العثمانية، وحيد الدين، في دمشق؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwlyyn5d94elo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T18:39:46Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "\"في كل ركن من أركان الفيلا، كانت إحدى نساء السلطان وحيد الدين تنتحب بحرقة. أما خدم القصر القدامى، فقد بلغ بهم الذهول حد أنهم أخذوا يهرعون في كل اتجاه، يمسحون دموعهم بأكمامهم ويحدقون في جثمان سيدهم بلا استيعاب\".",
+   "score": 2
+  },
+  {
+   "id": "22c4bba23213",
+   "title": "وزير الخارجية الفرنسي يدخل غزة في أول زيارة من نوعها منذ اندلاع الحرب",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c51kk3r2ryw3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T11:50:14Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "زار وزير الخارجية الفرنسي جان نويل بارو قطاع غزة لإيصال مساعدات إنسانية، في أول زيارة من نوعها منذ اندلاع الحرب، داعياً إلى عدم إغلاق القطاع مجدداً أمام المساعدات والصحافيين والدبلوماسيين، فيما تتواصل الغارات الإسرائيلية على القطاع.",
+   "score": 8,
+   "dup_of": "f51073870390"
   }
  ]
 }
