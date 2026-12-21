@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:29:23Z",
+ "updated": "2026-12-21T10:52:40Z",
  "items": [
   {
    "id": "edd9c559bac1",
@@ -1854,6 +1854,696 @@
    ],
    "desc": "الفنان اللبناني جوزيف عازار يرحل عن 84 عاماً بعد مسيرة امتدت ستة عقود بين الغناء والمسرح الرحباني، تاركاً إرثاً مميزاً شمل أغنية \"بكتب اسمك يا بلادي\" وشخصية \"راجح\"",
    "score": 2
+  },
+  {
+   "id": "1275fdb72441",
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T09:28:34Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "score": 6
+  },
+  {
+   "id": "c6f2289b9040",
+   "title": "Jordan executes three men over deadly church shooting",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-20T11:32:25Z",
+   "countries": [
+    "JOR"
+   ],
+   "desc": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+   "score": 6
+  },
+  {
+   "id": "c9413b14385b",
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T00:12:22Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+   "score": 5
+  },
+  {
+   "id": "0107b59a0597",
+   "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+   "date": "2026-12-21T10:14:05Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
+   "score": 4
+  },
+  {
+   "id": "2e344a4e2500",
+   "title": "Road crash in UAE’s Sharjah kills 12",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+   "date": "2026-12-21T10:11:01Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+   "score": 3
+  },
+  {
+   "id": "092d7f7349c9",
+   "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
+   "date": "2026-12-21T10:09:12Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "This is a breaking news story.",
+   "score": 3
+  },
+  {
+   "id": "8c41755982a7",
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+   "date": "2026-12-21T09:47:43Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+   "score": 7,
+   "dup_of": "dc943bb425ef"
+  },
+  {
+   "id": "97f97a141f8d",
+   "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival?traffic_source=rss",
+   "date": "2026-12-21T09:02:05Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Gaza looks to 2027 as people suffer in the winter rain without shelter, while Israel's new leaders offer little hope.",
+   "score": 6,
+   "skip": true
+  },
+  {
+   "id": "4a3aba6ab6e0",
+   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+   "date": "2026-12-21T08:37:50Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Foreign Minister Abbas Araghchi says Iran won't 'kneel before the enemy' despite US pressure.",
+   "score": 8,
+   "dup_of": "77eaa66e073d"
+  },
+  {
+   "id": "12b18e407758",
+   "title": "Probe into Beirut blast arrests former military officials",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+   "date": "2026-12-21T08:28:59Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Judge leading highly-sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+   "score": 7
+  },
+  {
+   "id": "dd5969e2b027",
+   "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "date": "2026-12-21T08:24:17Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+   "score": 8,
+   "dup_of": "2745da3036b4"
+  },
+  {
+   "id": "b04fe13db57b",
+   "title": "Iran’s security establishment is taking over rationing and losing cover",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+   "date": "2026-12-21T08:03:43Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
+   "score": 7
+  },
+  {
+   "id": "bd0107b9e9d8",
+   "title": "How Israel turned Jordan’s water scarcity into political dependency",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+   "date": "2026-12-21T07:58:14Z",
+   "countries": [
+    "ISR",
+    "JOR"
+   ],
+   "desc": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
+   "score": 6
+  },
+  {
+   "id": "8d48a80bc4a6",
+   "title": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
+   "date": "2026-12-21T06:15:49Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
+   "score": 3
+  },
+  {
+   "id": "ae8127bc765a",
+   "title": "Israel suspected in Iranian scientist assassination",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "date": "2026-12-21T04:47:03Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+   "score": 7,
+   "dup_of": "dc943bb425ef"
+  },
+  {
+   "id": "86084e36f129",
+   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
+   "date": "2026-12-21T03:41:30Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
+   "score": 7
+  },
+  {
+   "id": "3ba53455b5c2",
+   "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+   "date": "2026-12-21T10:34:37Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Rightwing press accuse Ed Miliband of harming Britain’s global influence by blocking candidacy of Lana Nusseibeh UK politics live – latest updates The UN security council will be forced to appoint a caretaker secretary general for an initial two months on Monday as the British decision to block Lana Nusseibeh, the candidate from the United Arab Emirates, starts to create serious tensions between Abu Dhabi and London. It is expected Catherine Pollard, the undersecretary general for budget, compliance and management, will be appointed on an interim basis after the UN security council (UNSC) reac",
+   "score": 7,
+   "dup_of": "4e5d031632cf"
+  },
+  {
+   "id": "49b302d60236",
+   "title": "Power cuts and skyrocketing prices: Iranians reel from energy and inflation crises",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+   "date": "2026-12-21T10:32:31Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Households face soaring food and medicine prices as damage from war with US and Israel worsens fuel shortages From inadequate heating as winter temperatures fall, to soaring food and medicine prices and disruptions to education, Iranians have been struggling to cope with the impacts of the country’s desperate energy crisis and persistently high inflation. “Throughout the week, the power goes out for at least two hours a day,” one Tehran resident said. “In some cities, power outages can last as long as four hours a day. It’s getting colder by the day, and I fear how many will survive this winte",
+   "score": 7
+  },
+  {
+   "id": "e3717d4d025b",
+   "title": "Alicia Kaur wants to bring her Iranian partner to Australia for Christmas. But the government refused his tourist visa",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/21/iran-india-tourist-visa-australia-refused-home-affairs-department-war-ntwnfb",
+   "date": "2026-12-21T07:03:51Z",
+   "countries": [
+    "IND",
+    "IRN"
+   ],
+   "desc": "The couple, who live in India, is among a growing number to have tourist visas rejected, despite a ban on visitors from Iran being lifted months ago This was meant to be the Christmas when he met her family. Alicia Kaur, an Australian-born model based in Mumbai, was elated at the prospect of having her partner come to her home city of Melbourne for the first time. Continue reading...",
+   "score": 2
+  },
+  {
+   "id": "2dbd624394b6",
+   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+   "date": "2026-12-21T02:00:16Z",
+   "countries": [
+    "IRN",
+    "LBN"
+   ],
+   "desc": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person. Continue reading...",
+   "score": 8,
+   "dup_of": "4f50e7b151bd"
+  },
+  {
+   "id": "dfed6c786a17",
+   "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+   "date": "2026-12-21T09:50:55Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion. Nobody has yet been punished over the massive blast on August 4, 2020 that killed more than 220 people, injured more than 6,500 and disfigured swathes of the capital.",
+   "score": 7,
+   "dup_of": "12b18e407758"
+  },
+  {
+   "id": "b634b7fc6823",
+   "title": "French school pupils volunteering on Israeli military bases, investigation finds",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/french-school-pupils-volunteering-on-israeli-military-bases-investigation-finds",
+   "date": "2026-12-21T09:23:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "A new investigation by French investigative website DISCLOSE has revealed that more than 150 pupils from private Jewish schools under contract with the French Education Ministry have volunteered on Israeli military bases, helping repair tanks and prepare military supplies. The report raises questions about the involvement of French schoolchildren in activities supporting the Israeli army. Nick Rushworth reports.",
+   "score": 6
+  },
+  {
+   "id": "8b8ecb735bb5",
+   "title": "Jordan executes nine convicted of terrorism offences",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+   "date": "2026-12-21T07:41:45Z",
+   "countries": [
+    "JOR"
+   ],
+   "desc": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and wounded 25 others. It was the country's largest mass execution in nearly a decade.",
+   "score": 7,
+   "dup_of": "e819dd0bbfcf"
+  },
+  {
+   "id": "c27182f6a123",
+   "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat",
+   "date": "2026-12-21T10:32:55Z",
+   "countries": [
+    "OMN"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif and Oman’s Sultan Haitham bin Tariq held a delegation-level meeting at the Qasr Al Barakah presidential palace in Muscat on Monday during the premier’s two-day official visit. Several bilateral memorandums of understanding (MoUs) are expected to be signed during the visit in areas including trade, investment, agriculture, textiles and information technology. وزیرِ اعظم محمد شہباز شریف کا مسقط میں صدارتی محل قصر البرکہ میں آمد https://t.co/4vKFbIWva4 — Government of Pakistan (@GovtofPakistan) December 21, 2026 Upon his arrival in Muscat, the prime minister was rece",
+   "score": 6
+  },
+  {
+   "id": "77155326bd14",
+   "title": "DG ISPR, foreign secretary brief diplomats, defence attachés on Reko Diq attack: state media",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052793/dg-ispr-foreign-secretary-brief-diplomats-defence-attaches-on-reko-diq-attack-state-media",
+   "date": "2026-12-21T09:37:06Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry and Foreign Secretary Asim Iftikhar briefed diplomats and defence attachés on the Reko Diq terrorist attack on Monday, state media reported. According to state-run Pakistan TV , the two officials briefed the diplomats in an in-camera session at the Foreign Office. Foreign Secretary Asim Iftikhar and DG ISPR Lieutenant General Ahmed Sharif Chaudhry brief diplomats and defence attaches on the Reko Diq terrorist attack during an important in-camera session at the Foreign Office. #RekoDiq #PakistanSecu",
+   "score": 6
+  },
+  {
+   "id": "61849735b2c8",
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "date": "2026-12-21T04:40:56Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir Dost scheme falls short of revenue targets, says IMF ISLAMABAD: Noting the failure of the recent Tajir Dost scheme to meet its revenue targets, the International Monetary Fund (IMF) has urged Pakistan to undertake broad-based tax reforms to unlock its full revenue potential through a fair and efficient tax system. These include phasing out distortions and tax exemptions, including those benefiting",
+   "score": 4
+  },
+  {
+   "id": "94805f6ee717",
+   "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052782/bangladesh-tightens-security-ahead-of-ex-pm-hasinas-possible-return",
+   "date": "2026-12-21T08:02:04Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Bangladesh has expanded the policing powers of army officers serving in its border force, as authorities tighten security after deadly clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from India. The move comes after clashes on Saturday between supporters of Hasina’s Awami League and security forces in the districts of Gopalganj — her political stronghold — and neighbouring Madaripur killed at least nine people and injured nearly 100, many with gunshot wounds, according to police and hospital officials. The Ministry of ​Public Administration on S",
+   "score": 7
+  },
+  {
+   "id": "166eb6979135",
+   "title": "Hafeez questions PSL’s overseas spending, says local players being undervalued",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052768/hafeez-questions-psls-overseas-spending-says-local-players-being-undervalued",
+   "date": "2026-12-21T05:52:26Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Former Pakistan captain Mohammad Hafeez has questioned the Pakistan Super League’s (PSL) direct-signing policy , arguing that franchises are placing greater financial value on overseas players while undervaluing local cricketers. Speaking to Geo News on Sunday night, Hafeez said the growing number of lucrative overseas deals had raised questions about the treatment of local players and the priorities of franchise owners. “Having sat outside and observed things, I get the feeling that Pakistan players are being underrated. Our own players and homegrown talent are being undervalued. So how is it",
+   "score": 1
+  },
+  {
+   "id": "ccd0549ee0d7",
+   "title": "Bus-truck crash kills 12, injures 31 in UAE: police",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052791/bus-truck-crash-kills-12-injures-31-in-uae-police",
+   "date": "2026-12-21T09:52:24Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "A bus and a truck crashed in the United Arab Emirates, killing 12 people on Monday, police in the emirate of Sharjah said. “The accident killed 12 people and wounded 31 others, 11 of them seriously,” police said in a statement, adding that they had been alerted that a crash had taken place on a highway to Dubai in the early hours of Monday. “Our first findings show that a truck had veered off course and hit a bus, causing it to overturn,” the statement added. It was the third notable road accident in the UAE in little over a month. Eleven people were killed when a bus and a truck collided in R",
+   "score": 3,
+   "dup_of": "2e344a4e2500"
+  },
+  {
+   "id": "c7e9cb05a7b4",
+   "title": "Karachi traffic police say roads surrounding Mazar-i-Quaid to remain closed today",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052779/karachi-traffic-police-say-roads-surrounding-mazar-i-quaid-to-remain-closed-today",
+   "date": "2026-12-21T07:42:25Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Roads surrounding Karachi’s Mazar-i-Quaid will remain closed for all traffic for security reasons on Monday due to a ceremony at the site, traffic police said. In an advisory, the traffic police said that a ceremony was being held at the mausoleum to mark Quaid-i-Azam Muhammad Ali Jinnah’s 150th birthday. Jinnah was born on December 25, 1876, in Karachi. His birth anniversary is a public holiday in Pakistan. Due to the ceremony, the following roads will remain closed: Muhammad Ali Jinnah Road from Guru Mandir to Numaish Chowrangi will be closed, but traffic will continue to operate in the othe",
+   "score": 2
+  },
+  {
+   "id": "9548704cb930",
+   "title": "Growers, millers reject Punjab cane price",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052708/growers-millers-reject-punjab-cane-price",
+   "date": "2026-12-21T02:46:59Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: The sugar industry and farmers’ representatives have rejected the Punjab government’s notified sugarcane support price of Rs425 per 40 kilograms (maund), with mill owners calling the rate financially unviable and growers declaring that the “poor farmer has lost again” while the “sugar mafia has won”. The Pakistan Sugar Mills Association (PSMA) North Zone on Sunday described the Rs425 per 40kg rate as “impracticable” and demanded its immediate withdrawal, war­ning that procuring sugarcane at this price would impose an additional burden of Rs100 billion on the industry. Millers argue tha",
+   "score": 3
+  },
+  {
+   "id": "2c52eea11662",
+   "title": "Overseas Pakistani looted by ‘men in police uniform’ in Karachi",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052610/overseas-pakistani-looted-by-men-in-police-uniform-in-karachi",
+   "date": "2026-12-21T04:47:01Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: An overseas Pakistani was looted by three armed robbers wearing “police-like uniforms” in Liaquatabad, it emerged on Sunday. Police said Syed Murtaza Husain Tirmizi had arrived at Jinnah International Airport on Dec 19 and was heading home in a car with his cousin and his wife when three occupants of a car intercepted their vehicle near the Gharibabad bus stop at around 6:15am. One of the suspects pulled out a pistol as they posed as policemen. They snatched $2,500, two credit cards, a US identity document, an American medical card and a cell phone from them before fleeing. Published ",
+   "score": 2
+  },
+  {
+   "id": "3ead9417a81e",
+   "title": "Unauthorised peace bodies in KP cost 36 more cops their jobs",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052700/unauthorised-peace-bodies-in-kp-cost-36-more-cops-their-jobs",
+   "date": "2026-12-21T04:09:32Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PESHAWAR: The Khyber Pakhtunkhwa police department has dismissed another 36 personnel from service, raising the total number of sacked officers to 49. Of those dismissed, 27 have been added to the Fourth Schedule under the Anti-Terrorism Act, 1997. The Fourth Schedule is maintained under Section 11EE of the law. Individuals placed on the list are declared proscribed and face restrictions on their movement and residence. Their activities are also monitored by the authorities. According to a list available with Dawn , the 27 officials include a sub-inspector, an assistant sub-inspector, five hea",
+   "score": 5
+  },
+  {
+   "id": "baeb0056297b",
+   "title": "Multan Sultans coach Tim Paine says reported $15m offer for Travis Head is 'staggering'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052762/multan-sultans-coach-tim-paine-says-reported-15m-offer-for-travis-head-is-staggering",
+   "date": "2026-12-21T05:19:43Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Multan Sultans coach Tim Paine said a reported $15 million Pakistan Super League offer to Travis Head from his club was “mind blowing and staggering”. The 32-year-old Australian opener Head has been offered a three-year deal to play in the PSL with Multan Sultans from 2028, broadcaster Channel Seven reported. It followed an $8.4 million deal signed by Australia white-ball captain Mitchell Marsh last week to play for the Hyderabad Kingsmen, after he retired from the Indian Premier League. “The money that has been thrown around in the last couple of months has been mind blowing and staggering,” ",
+   "score": 1
+  },
+  {
+   "id": "59bb62eba527",
+   "title": "Hundreds of Punjab women missing as Jan deadline looms",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052703/hundreds-of-punjab-women-missing-as-jan-deadline-looms",
+   "date": "2026-12-21T04:05:47Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Judicial scrutiny punctures modern policing image • Punjab police penalise juniors while 315 women stay untraced •Police say experienced female officers included in dedicated investigation teams LAHORE: While Punjab police for over a year have projected an image of unm­a­tched institutional strength across forums, citing a claimed 50 per cent drop in heinous crimes as proof of modern policing, the narrative fractured when Lahore High Court (LHC) Chief Justice Aalia Neelum, taking notice of a petitioner’s missing daughter, summoned provi­n­ce-wide data on missing women — placing the force und",
+   "score": 4
+  },
+  {
+   "id": "2f25379a9e89",
+   "title": "Key project linked to Karachi water lifeline awaits funding nod",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052687/key-project-linked-to-karachi-water-lifeline-awaits-funding-nod",
+   "date": "2026-12-21T03:12:53Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• KB Feeder of Kotri barrage closes till mid-Jan for lining work • Revised cost awaits govt’s approval as 79pc project complete HYDERABAD: While Kotri barrage authorities have announced early closure of Kalri Baghar (KB) Feeder of the barrage from Dec 20 for its lining purposes, the federal government is yet to approve revised project cost that now stands at Rs50.985bn. The project that has entered its final year remains critical to Karachi’s water future. The KB Feeder’s lining is a vital part of K-IV or Greater Karachi Bulk Water Supply scheme. KB Feeder, a right bank perennial canal of the ",
+   "score": 2
+  },
+  {
+   "id": "e4d736e93565",
+   "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
+   "date": "2026-12-21T04:23:20Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during right-wing protests in Tel Aviv, where dozens of police officers were injured. According to the police, 43 of their officers were hurt in the violence, including 13 who were taken to hospital. Magen David Adom, Israel’s Red Cross equivalent, said its staff evacuated 34 injured, including nine police. Among those injured, according to MDA, were",
+   "score": 7,
+   "dup_of": "63c25053adba"
+  },
+  {
+   "id": "0de6523d17b6",
+   "title": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+   "date": "2026-12-21T06:36:57Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growing divisions among world powers. Pakistan joined the UNSC on Jan 1, 2025. During its term, it faced continuing wars in Ukraine and the Middle East, renewed tensions with India and growing doubts about the UN’s ability to maintain international peace and security. In a year-end interview on Sunday with Pakistani journalists based in the United States, Pakistan’s Permanent Representative to the UN, A",
+   "score": 5
+  },
+  {
+   "id": "b4ba674fc5e4",
+   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+   "date": "2026-12-21T03:15:51Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "GAZA CITY: Israeli air strikes, tank shelling and gunfire killed at least 11 Pales­tinians in Gaza over the weekend, as a senior Hamas official accused Israel’s new Prime Minister Gadi Eisenkot of disregarding the ceasefire by signalling an ongoing military deployment in the territory. The Israeli military confir­med the strikes in central Gaza, saying it had “struck Hamas”. Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old niece were killed by an Israeli strike targeting the Al-Maghazi refugee camp, Al-Aqsa hospital in Deir el-Balah reported, adding that four people",
+   "score": 8
+  },
+  {
+   "id": "14a8fc21268d",
+   "title": "India coal mine disaster puts spotlight on worker safety",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052769/india-coal-mine-disaster-puts-spotlight-on-worker-safety",
+   "date": "2026-12-21T05:50:38Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India has ordered a nationwide audit after a mine explosion killed more than 40 workers, raising questions over whether safety standards are keeping pace with the country’s record coal production. The December 13 blast at the Chinakuri mine in West Bengal state, one of India’s deadliest mining disasters in three decades, has also renewed criticism of the industry’s growing reliance on private operators. India, the world’s second-largest coal producer after China, is mining more fuel than ever to power its expanding economy and reduce dependence on imports, but labour unions warn that the drive",
+   "score": 3
+  },
+  {
+   "id": "cc31929ddd20",
+   "title": "Punjab CM Maryam gives zero-crime rate target to police",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052706/punjab-cm-maryam-gives-zero-crime-rate-target-to-police",
+   "date": "2026-12-21T02:53:23Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: The Punjab government claims to have recorded a 47 per cent decline in crime, with Chief Minister Maryam Nawaz Sharif directing the police to intensify efforts to achieve the target of zero crime in the province. Chairing a meeting on law and order, the chief minister was briefed by the inspector general of Punjab on the overall crime situation and police performance in different regions. The chief minister directed the police to ensure effective control over murder, theft, burglary and robbery cases. She also called for restoring the confidence of the business community across the pro",
+   "score": 3
+  },
+  {
+   "id": "8ce3d6ce5887",
+   "title": "CORPORATE WINDOW: Measuring the returns on public money",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052740/corporate-window-measuring-the-returns-on-public-money",
+   "date": "2026-12-21T04:45:08Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan keeps careful account of what it spends on its people, and far too little of what that spending achieves. This year the centre and provinces budgeted trillions of rupees for health and education. Yet at last count most of our children could not read a simple text by age 10, and millions are out of school. Nearly half the trainees in two national skills programmes were not in work when surveyed. Almost all who need mental health care go without, by the World Health Organisation’s estimate. My Welfare-GDP measure adjusts headline growth for population, disposable income and how it is sh",
+   "score": 2
+  },
+  {
+   "id": "94cde33a13e0",
+   "title": "How can Pakistan turn olive oil into an industry",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+   "date": "2026-12-21T04:38:11Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan’s emerging olive oil industry is entering a new phase. After years of government-backed plantation programmes and growing private investment, the challenge is to turn the expanding plantation base into a commercially viable industry capable of reducing import dependence and competing in international markets. The country has made important institutional advances. The launch of the National Olive Value Chain Policy, Pakistan’s membership of the International Olive Council (IOC) and technical cooperation with international institutions have provided a foundation for developing the secto",
+   "score": 2
+  },
+  {
+   "id": "a9ebf6f4e6b2",
+   "title": "Earthquake of magnitude 3.9 strikes Afghanistan",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-39-strikes-afghanistan/article71840366.ece",
+   "date": "2026-12-21T07:52:20Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "",
+   "score": 2
+  },
+  {
+   "id": "801ec130cb71",
+   "title": "Bangladesh unrest: Army officers serving with paramilitary BGB granted sweeping magistracy powers",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-unrest-army-officers-serving-with-paramilitary-bgb-granted-sweeping-magistracy-powers/article71840034.ece",
+   "date": "2026-12-21T04:24:56Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Commissioned army officers of captain rank and above serving on deputation with the Border Guard Bangladesh (BGB) would be able to exercise these powers, says order issued by the Ministry of Public Administration",
+   "score": 7
+  },
+  {
+   "id": "c9fec307ad5b",
+   "title": "Centre says 21 Indian seafarers safe after drone attack on tanker off Iraq",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+   "date": "2026-12-21T03:17:58Z",
+   "countries": [
+    "IND",
+    "IRQ"
+   ],
+   "desc": "Shipping Ministry said it is in regular contact with the ship management company and the concerned authorities to ensure the ongoing security and well-being of the seafarers",
+   "score": 7
+  },
+  {
+   "id": "dc28a99741a9",
+   "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+   "date": "2026-12-20T07:04:54Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Hamas political bureau member Bassem Naim called the premier’s comments the day before ‘a blatant disregard for everything agreed upon with the Board of Peace’",
+   "score": 7,
+   "dup_of": "3050a938639f"
+  },
+  {
+   "id": "668b5972ea76",
+   "title": "جنگ ۴۰ روزه؛ ایران خواستار پاسخ‌گویی دولت امارات درباره اظهارات مشاورش شد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c6177gnzgnq9t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T10:35:48Z",
+   "countries": [
+    "ARE",
+    "IRN"
+   ],
+   "desc": "سخنگوی وزارت خارجه ایران خواستار پاسخگویی دولت امارات درباره اظهارات اخیر فرمانده پیشین نیروی هوایی‌اش درباره حملات هوایی به ایران شد. اسماعیل بقایی این اظهرات را «اغراق‌گویی» و «اعترافی به مداخله در یک عمل تجاوزکارانه غیرقانونی» توصیف کرد. خالد بوعینین مزروعی در مصاحبه‌ای گفته بود در جنگ چهل روزه، امارات پس از یک ضرب‌الاجل سه روزه، نقاطی را در عمق خاک ایران تا پایان جنگ هدف قرار داده است.",
+   "score": 7
+  },
+  {
+   "id": "5ebfe2b5e094",
+   "title": "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c5n447834vngo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T08:23:02Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "اختلاف بر سر ادامه عملیات نظامی آمریکا علیه ایران، تصویب لایحه سالانه دفاعی این کشور را که در ۶۵ سال گذشته بی‌وقفه به تصویب کنگره رسیده، به بن‌بست کشانده است. همزمان، مارکو روبیو، وزیر خارجه آمریکا، می‌گوید هیچ پیشرفتی در تلاش‌ها برای یافتن راهی به منظور پایان دادن به جنگ با ایران حاصل نشده است.",
+   "score": 7
+  },
+  {
+   "id": "9e1f5f026900",
+   "title": "بريطانيا تحذّر السعودية بعد تقارير عن فرار دبلوماسيين اثنين",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6wyy781gmkpo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T08:24:39Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "ذكرت صحيفة \"ذا صن أون صنداي\" يوم الأحد أن الدبلوماسيين الاثنين فرا من المملكة المتحدة بعد اتهامهما بالاغتصاب في لندن.",
+   "score": 6,
+   "dup_of": "1275fdb72441"
+  },
+  {
+   "id": "0a443f16601b",
+   "title": "وداعاً محمد منير.. حكاية صوت غيّر وجه الأغنية المصرية",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/watch/c65yypl7rg4ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-21T09:54:02Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "توفي صباح اليوم الاثنين الفنان المصري محمد منير في مستشفى بالعاصمة القاهرة عن سن ناهز 72 سنة.",
+   "score": 3,
+   "dup_of": "092d7f7349c9"
   }
  ]
 }
