@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:25:04Z",
+ "updated": "2026-12-22T19:32:11Z",
  "items": [
   {
    "id": "31721115eaa4",
@@ -2427,6 +2427,607 @@
    "desc": "أعلنت هيئة عمليات التجارة البحرية البريطانية تعرّض سفينتين للاستهداف بمقذوفين مجهولين أثناء عبورهما مضيق هرمز، ما أدى إلى اندلاع حرائق على متنيهما، في حين ارتفعت أسعار النفط العالمية وسط مخاوف من اضطراب الإمدادات جرّاء تصاعد الهجمات على السفن ومنشآت الطاقة في الشرق الأوسط.",
    "score": 9,
    "dup_of": "494cc7c28dad"
+  },
+  {
+   "id": "0b7ef7424e66",
+   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T14:07:48Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "score": 8,
+   "dup_of": "0c4c0ab91386"
+  },
+  {
+   "id": "f66ae70404a6",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T17:11:51Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+   "score": 7
+  },
+  {
+   "id": "ac09f95f0680",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T12:47:13Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "score": 8,
+   "dup_of": "80937f14d4a8"
+  },
+  {
+   "id": "08029fd81aaa",
+   "title": "France’s Macron proposes new multinational force in Lebanon",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+   "date": "2026-12-22T18:29:48Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+   "score": 8
+  },
+  {
+   "id": "acd75ab61661",
+   "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+   "date": "2026-12-22T17:50:37Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+   "score": 4
+  },
+  {
+   "id": "466b1d704b9a",
+   "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+   "date": "2026-12-22T17:30:41Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+   "score": 1
+  },
+  {
+   "id": "84768ddb1053",
+   "title": "Israeli attacks kill five Palestinians across Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+   "date": "2026-12-22T17:15:14Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+   "score": 7
+  },
+  {
+   "id": "8b6144b4a26b",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "date": "2026-12-22T16:35:18Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
+   "score": 3,
+   "dup_of": "80937f14d4a8"
+  },
+  {
+   "id": "7023e763f701",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "date": "2026-12-22T15:55:13Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
+   "score": 4
+  },
+  {
+   "id": "57112982db93",
+   "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
+   "date": "2026-12-22T15:50:33Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
+   "score": 7
+  },
+  {
+   "id": "27d47c3bffa9",
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+   "date": "2026-12-22T15:06:08Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+   "score": 8
+  },
+  {
+   "id": "8fb7f1b5d0ab",
+   "title": "Grieving families receive bodies of miners killed in India blast",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "date": "2026-12-22T14:58:17Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+   "score": 4,
+   "dup_of": "7023e763f701"
+  },
+  {
+   "id": "f470d0da8646",
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "date": "2026-12-22T14:37:56Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "score": 4
+  },
+  {
+   "id": "0e6d01856225",
+   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+   "date": "2026-12-22T13:45:41Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+   "score": 7,
+   "dup_of": "49b302d60236"
+  },
+  {
+   "id": "71d2580d943d",
+   "title": "Israeli students shave heads in solidarity with detained Palestinian",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
+   "date": "2026-12-22T13:36:17Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
+   "score": 4
+  },
+  {
+   "id": "ff1048009acc",
+   "title": "Israeli drone strike kills three in central Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+   "date": "2026-12-22T13:36:01Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
+   "score": 6
+  },
+  {
+   "id": "7b6fdb0306be",
+   "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
+   "date": "2026-12-22T13:31:45Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
+   "score": 5,
+   "dup_of": "f51073870390"
+  },
+  {
+   "id": "c2f5d7cac87b",
+   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "date": "2026-12-22T13:00:55Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+   "score": 7
+  },
+  {
+   "id": "a19f99876d46",
+   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "date": "2026-12-22T18:01:51Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "New government had appeared to soften Israel’s stance on supplies but top humanitarian envoy says nothing has changed The cold has killed a 12-day-old boy in Gaza, the fifth child to die from hypothermia there this winter, as a top UN official said Israel’s new government had not eased a blockade on desperately needed aid supplies. Ali al-Bahtiti died at the Patient’s Friends Benevolent Society hospital in Gaza City on Monday. His parents tried to place him in a hospital nursery at the weekend but it was already full and they could not protect their newborn from the bitter cold. “There’s no wa",
+   "score": 7,
+   "dup_of": "57112982db93"
+  },
+  {
+   "id": "11ca93a65acc",
+   "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+   "date": "2026-12-22T13:27:25Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "An Iraqi militant also died in the attack, which Iraq’s prime minister called a ‘blatant violation of international law’ Iran has vowed “a painful revenge” and accused the US of terrorism and violating Iraqi sovereignty after America’s assassination on Monday of three Iranians and one Iraqi militant driving along the Basra-Baghdad highway. Iran also struck Ali Al Salem, a US airbase in Kuwait, on Tuesday using surface-to-surface missiles, but said the attack was in response to a separate US violation of airspace in the Jask region close to the strait of Hormuz. A near-daily naval battle is und",
+   "score": 8,
+   "dup_of": "80937f14d4a8"
+  },
+  {
+   "id": "e7364bc5f19a",
+   "title": "Lebanon: French president has vowed to support government",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+   "date": "2026-12-22T17:12:37Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is set to expire at the end of the year.",
+   "score": 6
+  },
+  {
+   "id": "36e9c5073fff",
+   "title": "Macron pledges support for Lebanese reconstruction",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/video/20261222-macron-pledges-support-for-lebanese-reconstruction",
+   "date": "2026-12-22T16:46:12Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "🇱🇧 🇫🇷 #French President Emmanuel #Macron affirmed his support for Lebanese sovereignty and reconstruction on Tuesday. It came as he wrapped up a two-day trip to #Lebanon that included a visit to French peacekeepers serving with #UNIFIL, whose mandate is set to expire in 2027.",
+   "score": 6,
+   "dup_of": "e7364bc5f19a"
+  },
+  {
+   "id": "4e883e5ef72a",
+   "title": "Knesset to probe claims of Iran strike",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+   "date": "2026-12-22T16:10:32Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran shortly before the new government was sworn in. The move comes just a day after Netanyahu claimed that it was Eisenkot himself who called off the planned attack. Ophelie Jacobson has the latest.",
+   "score": 6
+  },
+  {
+   "id": "aa1da4cbcadd",
+   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "lang": "en",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+   "date": "2026-12-22T12:00:00Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+   "score": 6
+  },
+  {
+   "id": "4a1b0505fd9c",
+   "title": "Govt raises petrol price by Re1 per litre as diesel rate remains unchanged",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053052/govt-raises-petrol-price-by-re1-per-litre-as-diesel-rate-remains-unchanged",
+   "date": "2026-12-22T17:00:17Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 3
+  },
+  {
+   "id": "42e7254eb2ec",
+   "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
+   "date": "2026-12-22T18:57:06Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "The Foreign Office (FO) on Tuesday “categorically rejected” recent legislation enacted by New Delhi concerning delimitation and legislative representation in India-occupied Kashmir. India’s president had assented to the 132nd constitutional amendment, the Delimitation Bill 2026 and the Union Territories Laws Amendment 2026 on Dec 12, following their passage by the lower and upper houses of the parliament on Dec 1 and Dec 3, respectively. The contentious three-bill package is to increase the size of the lower house for the first time in more than 50 years, redraw constituencies ​for the first t",
+   "score": 6
+  },
+  {
+   "id": "73978eab04d3",
+   "title": "Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+   "date": "2026-12-22T16:16:58Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Defence Minister Khawaja Asif on Tuesday said Pakistan reserved the right to respond to the terrorist attack on Reko Diq, adding that it had the option of taking either military or diplomatic action. Asserting that the country was in a “strong position”, the defence minister said the attack had exposed the India-Afghanistan nexus behind terrorism in Pakistan. Speaking to the media outside Parliament, Asif said the terror nexus had been exposed through evidence presented to the media. He was referring to Tuesday’s press conference by the military spokesperson and the foreign secretary, during w",
+   "score": 7,
+   "dup_of": "77155326bd14"
+  },
+  {
+   "id": "5535debd3a7c",
+   "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+   "date": "2026-12-22T15:33:34Z",
+   "countries": [
+    "OMN",
+    "PAK"
+   ],
+   "desc": "Pakistan and Oman on Tuesday expressed deep concern over the ongoing conflicts in the region and reaffirmed their commitment to continuing efforts towards the peaceful settlement of disputes. The two countries issued a joint statement as Prime Minister Shehbaz Sharif concluded his two-day official visit to the Gulf state, undertaken at the invitation of Oman’s Sultan Haitham bin Tariq. The statement, issued by the two countries’ foreign ministries, mentioned Monday’s meeting between PM Shehbaz and the sultan, which was followed by wider official consultations involving the two sides’ high-leve",
+   "score": 6,
+   "dup_of": "c27182f6a123"
+  },
+  {
+   "id": "8f9587da078a",
+   "title": "PSL 2027: Steve Smith signs three-year deal with Multan Sultans",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053035/psl-2027-steve-smith-signs-three-year-deal-with-multan-sultans",
+   "date": "2026-12-22T13:17:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Former Australia captain Steve Smith has agreed to a three-year contract with Multan Sultans for the 2027, 2028 and 2029 seasons of the HBL Pakistan Super League (PSL), Australian media reported on Tuesday. The deal is reportedly worth $2.93 million in total, with Smith set to earn approximately $975,000 per season. Smith represented the Sultans in the PSL 11, emerging as one of the franchise’s leading run-scorers with 380 runs, including a century and several half-centuries. The 37-year-old opened the innings alongside Sahibzada Farhan and developed a productive partnership with the Pakistan ",
+   "score": 1
+  },
+  {
+   "id": "2b00eafc96c2",
+   "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+   "date": "2026-12-22T14:53:49Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israel’s new prime minister, Gadi Eisenkot, on Tuesday opened a quick visit to the United States in hopes of reversing dwindling support and earning the friendship of President Donald Trump, a close partner of his divisive predecessor. Eisenkot, who took office this month after ousting Benjamin Netanyahu following an October election , is the first Israeli prime minister Trump has worked with other than Netanyahu. He arrived in Florida on his first foreign trip, during which he will see Trump at his Mar-a-Lago estate before returning to Israel later in the day. Their meeting is scheduled for 5",
+   "score": 8,
+   "dup_of": "0c4c0ab91386"
+  },
+  {
+   "id": "d8a7dc9bfdeb",
+   "title": "FIR over deadly Pims fire not filed despite September reminder to interior ministry: health ministry",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053054/fir-over-deadly-pims-fire-not-filed-despite-september-reminder-to-interior-ministry-health-ministry",
+   "date": "2026-12-22T17:04:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The health ministry on Tuesday informed the National Assembly that a first information report (FIR) over the deaths of 15 newborns in a fire at the Pakistan Institute of Medical Sciences (Pims) could not be registered even after a reminder to the interior ministry. On Aug 26, a devastating fire occurred in a nursery at the Mother and Child Health Centre at Pims. The fire initially claimed the lives of 14 newborn babies, with a 15th baby — the sole survivor of the incident — also passing away later. The blaze raised concerns over fire safety measures and sparked calls for accountabil",
+   "score": 2
+  },
+  {
+   "id": "c752905e12de",
+   "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053047/israeli-forces-arrest-dozens-in-raid-at-west-bank-refugee-camp-dismantle-settler-outpost",
+   "date": "2026-12-22T14:35:43Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli forces on Tuesday launched a major raid on a Palestinian refugee camp in the West Bank, arresting dozens, and also dismantled an outpost set up by Israeli settlers, officials said. The twin operations come days into the government of Prime Minister Gadi Eisenkot , who has vowed no let-up against Palestinian fighters but also pledged to crack down on extremist settlers whose rampant violence against Palestinian civilians has galvanised global opinion against Israel. In a pre-dawn operation, Israeli troops raided the Balata refugee camp near the northern city of Nablus. Palestinian blind",
+   "score": 6
+  },
+  {
+   "id": "bdfad5cf24bc",
+   "title": "Pakistan, Brunei agree to deepen cooperation in fight against drug trafficking",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053029/pakistan-brunei-agree-to-deepen-cooperation-in-fight-against-drug-trafficking",
+   "date": "2026-12-22T13:45:16Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Pakistan and Brunei Darussalam on Tuesday agreed to expand cooperation in security, cybercrime, organised and transnational crime, counterterrorism, police training and mutual legal assistance. The understanding was reached during a meeting in Islamabad between Interior Minister Mohsin Naqvi and Brunei’s Minister for Security and Law Haji Sufian bin Haji Sabtu. Delegation-level talks were also held between the two sides. Pakistan and Brunei agreed on a memorandum of understanding (MoU) to promote cooperation against drug smuggling. The two countries also agreed to exchange informati",
+   "score": 4
+  },
+  {
+   "id": "cf729336b520",
+   "title": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
+   "date": "2026-12-22T18:30:43Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Appointment follows pattern of sending senior level officers to neighbouring capitals, including Dhaka and Nepal",
+   "score": 4
+  },
+  {
+   "id": "b28e3d13ff42",
+   "title": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia, no injuries reported",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
+   "date": "2026-12-22T17:28:33Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Govt. is continuously monitoring the situations to ensure safety of Indian seafarers, Shipping Minister says",
+   "score": 7
+  },
+  {
+   "id": "bdc82e23592f",
+   "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece",
+   "date": "2026-12-22T17:07:00Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The twin operations come days into the government of Prime Minister Gadi Eisenkot, who has vowed no let-up against Palestinian militants but also pledged to crack down on extremist settlers",
+   "score": 6,
+   "dup_of": "c752905e12de"
+  },
+  {
+   "id": "696ae221c945",
+   "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi/article71846462.ece",
+   "date": "2026-12-22T16:58:40Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "The U.S. has not claimed responsibility for the strike, which hit a car on Monday in southern Iraq's Dhi Qar province on the highway linking the southern city of Basra with Baghdad",
+   "score": 8,
+   "dup_of": "80937f14d4a8"
+  },
+  {
+   "id": "4dcbbe1014b0",
+   "title": "U.S. approves possible defence package sale to Saudi Arabia",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-approves-possible-defence-package-sale-to-saudi-arabia/article71846142.ece",
+   "date": "2026-12-22T15:42:31Z",
+   "countries": [
+    "IRN",
+    "SAU",
+    "YEM"
+   ],
+   "desc": "The move comes as tensions with Iran rise, and the Arabian Peninsula sees a surge in fighting between the kingdom of Crown Prince Mohammed bin Salman and Iran-allied Houthis, who control vast swaths of Yemen",
+   "score": 8,
+   "dup_of": "27d47c3bffa9"
+  },
+  {
+   "id": "83be7acc1732",
+   "title": "Loss of lives in Bangladesh’s Madaripur and Gopalganj unfortunate: MEA spokesperson",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/loss-of-lives-in-bangladeshs-madaripur-and-gopalganj-unfortunate-mea-spokesperson/article71845678.ece",
+   "date": "2026-12-22T14:41:31Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "The recent violence has indicated the strengthening street presence of ousted former Prime Minister Sheikh Hasina’s Awami League in its stronghold",
+   "score": 5
+  },
+  {
+   "id": "64cbac14e5ce",
+   "title": "آيزنكوت يلتقي \"أعظم أصدقاء إسرائيل\" دونالد ترامب اليوم",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cw333v1k4187o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T16:13:32Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "يرجح مراقبون أن يسعى آيزنكوت إلى تدشين علاقة قوية مع ترامب، في محاولة لطمأنة الإسرائيليين بأن رحيل نتنياهو عن السلطة لم يضرّ بعلاقة دولتهم بأهم شركائها الاستراتيجيين.",
+   "score": 8,
+   "dup_of": "0c4c0ab91386"
+  },
+  {
+   "id": "bc92a5857cd0",
+   "title": "ماكرون يبحث في بيروت مرحلة ما بعد اليونيفيل ويحذر من \"فراغ أمني\" في الجنوب",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cmeww1dz8l71o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T17:45:35Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "مع اقتراب انتهاء ولاية اليونيفيل، ماكرون يبحث في بيروت مستقبل الترتيبات الأمنية في جنوبي لبنان، ويطرح إمكانية نشر بعثة متعددة الجنسيات وفق ثلاثة شروط، في ظل تصاعد التوتر بين الحكومة اللبنانية وحزب الله.",
+   "score": 8,
+   "dup_of": "08029fd81aaa"
+  },
+  {
+   "id": "7c68bf111b20",
+   "title": "\"أدوار خالدة في الأعمال البدوية\": رحيل الفنانة الأردنية ناريمان عبد الكريم بعد صراع مع المرض",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/ckn99djv21rqo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T13:05:31Z",
+   "countries": [
+    "JOR"
+   ],
+   "desc": "بعد صراع مع مرض السرطان، توفيت الفنانة الأردنية ناريمان عبد الكريم، الاثنين، عن عمر ناهز 56 عاماً، وفقاً لما أعلنه نقيب الفنانين الأردنيين، المخرج هاني الجراح.",
+   "score": 1
+  },
+  {
+   "id": "3115105a4847",
+   "title": "السعودية والإمارات في سباق الذكاء الاصطناعي.. هل تدفع المياه والطاقة ثمن أحلام المستقبل؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cr3wgy4178p6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-22T06:12:01Z",
+   "countries": [
+    "SAU"
+   ],
+   "desc": "تتوسع دول الخليج في استثمارات الذكاء الاصطناعي وبناء مراكز البيانات، لكن طموحاتها الرقمية تطرح تحديات متزايدة بخصوص المياه والطاقة. فكيف يمكن تحقيق التوازن بين التوسع التقني وحماية الموارد الطبيعية المحدودة في المنطقة؟",
+   "score": 5
   }
  ]
 }
