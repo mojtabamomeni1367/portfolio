@@ -1,35 +1,205 @@
 {
- "updated": "2026-12-21T21:07:21Z",
- "count": 375,
+ "updated": "2026-12-22T02:50:40Z",
+ "count": 354,
  "items": [
   {
-   "id": "f69438145939",
+   "id": "3e68eda9b635",
    "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-   "date": "2026-12-21T20:00:50Z",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly",
+   "date": "2026-12-22T02:34:32Z",
    "countries": [
-    "PSE"
+    "PAK"
    ],
    "score": 5,
-   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-   "title_en": "US issues travel restrictions on four members of UK-based Palestine Action",
-   "summary_en": "The United States has imposed visa restrictions on four members of the UK-based antiwar group Palestine Action over their alleged role in damaging an Elbit Systems factory in 2024. The measure follows previous sanctions by the administration of Donald Trump, which had designated the group as a terrorist organisation.",
+   "title": "PPP, JUI-F oppose defence production authority bill in National Assembly",
+   "title_en": "PPP, JUI-F oppose defence production authority bill in National Assembly",
+   "summary_en": "The Pakistan Peoples Party and Jamiat Ulema-i-Islam-Fazl successfully blocked a bill in the National Assembly seeking to establish a new authority for defence industrial production.",
    "body_en": [
-    "A US State Department spokesperson stated that the restrictions were aimed at protecting the US homeland, accusing far-left groups like Palestine Action of relying on organised violence for intimidation. While the spokesperson did not name the targeted individuals, four members of the group had previously been sentenced to prison in the UK in June for an August 2024 incident at a facility operated by Israel's largest private arms contractor.",
-    "Palestine Action co-founder Huda Ammori rejected the move, describing it as an effort to influence the members' ongoing appeal against their convictions. The UK banned the organisation as a terrorist group in July 2025, which led to thousands of arrests for showing support."
+    "During a session in Islamabad, Law Minister Azam Nazeer Tarar moved the Defence Industrial Production and Regulatory Authority of Pakistan Bill, 2026, which aimed to manage administrative and financial matters of defence production. However, lawmakers from the PPP and JUI-F resisted the move, arguing that a broader consensus was necessary before passing the legislation.",
+    "Following the opposition, Deputy Speaker Syed Ghulam Mustafa Shah deferred the consideration of the bill until Wednesday. A second bill concerning the Ministry of Science and Technology was also halted during the proceedings."
    ],
-   "title_fa": "آمریکتا برای چهار عضو گروه بریتانیایی «اقدام برای فلسطین» محدودیت سفر وضع کرد",
-   "summary_fa": "ایالات متحده چهار عضو گروه ضد جنگ بریتانیایی «اقدام برای فلسطین» را به دلیل نقش آنها در آسیب رساندن به کارخانه شرکت البیت سیستمز در سال ۲۰۲۴ تحت محدودیت ویزا قرار داد. این اقدام پس از تحریم‌های پیشین دولت دونالد ترامپ صورت می‌گیرد که این تشکل را تروریستی اعلام کرده بود.",
+   "title_fa": "حزب مردم‌پیکر و جمعیت علمای اسلام لایحه سازمان تولید دفاعی را در مجلس ملی رد کردند",
+   "summary_fa": "حزب مردم‌پیکر پاکستان و جمعیت علمای اسلام-فضل در مجلس ملی مانع از تصویب لایحه‌ای شدند که به دنبال ایجاد یک سازمان جدید برای تولیدات صنعتی دفاعی بود.",
    "body_fa": [
-    "سخنگوی وزارت امور خارجه آمریکتا اعلام کرد که این محدودیت‌ها با هدف حفاظت از امنیت داخلی ایالات متحده اعمال شده و گروه‌های چپ افراطی نظیر «اقدام برای فلسطین» را به استفاده از خشونت سازمان‌یافته برای ارعاب متهم کرد. اگرچه این سخنگو نامی از افراد مذکور نبرد، چهار عضو این تشکل پیش‌تر در ژوئن به دلیل آسیب زدن به تاسیسات بزرگ‌ترین پیمانکار نظامی خصوصی اسرائیل در اوت ۲۰۲۴، در بریتانیا به زندان محکوم شده بودند.",
-    "هدی عموری، از بنیان‌گذاران این گروه، تصمیم واشینگتن را تلاشی برای تاثیرگذاری بر روند فرجام‌خواهی این چهار نفر دانست. دولت بریتانیا در ژوئیه ۲۰۲۵ فعالیت «اقدام برای فلسطین» را ممنوع و آن را تروریستی اعلام کرده بود، که این امر به بازداشت هزاران نفر به دلیل حمایت از آن انجامید."
+    "در جریان نشستی در اسلام‌آباد، اعظم نذیر ترار، وزیر حقوق، لایحه سازمان تولید صنعتی و تنظیم مقررات دفاعی پاکستان ۲۰۲۶ را ارائه کرد که هدف آن مدیریت امور اداری و مالی تولیدات دفاعی بود. با این حال، قانون‌گذاران حزب مردم‌پیکر و جمعیت علمای اسلام در برابر این اقدام مقاومت کرده و استدلال کردند که پیش از تصویب این قانون، دستیابی به یک اجماع گسترده‌تر ضروری است.",
+    "به دنبال این مخالفت، سید غلام مصطفی شاه، معاون رئیس مجلس، بررسی این لایحه را به روز چهارشنبه موکول کرد. لایحه دوم مربوط به وزارت علم و فناوری نیز در جریان این جلسات متوقف شد."
    ],
-   "title_ar": "الولايات المتحدة تفرض قيود سفر على أربعة أعضاء في حركة «بالستاين أكشن» البريطانية",
-   "summary_ar": "فرضت الولايات المتحدة قيود تأشيرات على أربعة أعضاء في حركة «بالستاين أكشن» المناهضة للحرب والمتخذة من بريطانيا مقراً لها، وذلك على خلفية التسبب في أضرار بمصنع تابع لشركة «إلبيت سيستمز» عام 2024. وتأتي هذه الخطوت بعد عقوبات سابقة فرضتها إدارة دونالد ترامب، صنفت خلالها المنظمة كجماعة إرهابية.",
+   "title_ar": "حزب الشعب وجمعية علماء الإسلام يعارضان مشروع قانون هيئة الإنتاج الدفاعي في الجمعية الوطنية",
+   "summary_ar": "نجح حزب الشعب الباكستاني وجمعية علماء الإسلام-فضل في تعطيل مشروع قانون بالجمعية الوطنية يسعى لإنشاء هيئة جديدة لتنظيم الإنتاج الصناعي الدفاعي.",
    "body_ar": [
-    "صرح متحدث باسم وزارة الخارجية الأمريكية بأن القيود تهدف إلى حماية الأمن الداخلي، متهماً جماعات اليسار المتطرف مثل «بالستاين أكشن» باستخدام شبكات منظمة لممارسة العنف والترهيب. ورغم عدم ذكره لأسماء الأشخاص، فقد صدرت أحكام بالسجن في بريطانيا في يونيو بحق أربعة من أعضاء الحركة لإلحاقهم أضراراً بمنشأة تابعة لأكبر شركة أسلحة إسرائيلية خاصة في أغسطس 2024.",
-    "من جهتها، اعتبرت هدى عموري، المؤسسة المشاركة للحركة، أن الخطوت محاولة للتأثير على استئناف الأعضاء ضد أحكام الإدانة. وكانت الحكومة البريطانية قد حظرت الحركة وصنفتها «منظمة إرهابية» في يوليو 2025، ما أسفر عن توقيف الآلاف بتهمة دعمها."
+    "خلال جلسة عقدت في إسلام آباد، قدم وزير القانون أعظم نذير تارار مشروع قانون هيئة الإنتاج والتنظيم الصناعي الدفاعي الباكستاني لعام 2026، والذي يهدف إلى إدارة الشؤون الإدارية والمالية المتعلقة بالإنتاج الدفاعي. ومع ذلك، أبدى نواب حزب الشعب وجمعية علماء الإسلام معارضتهم، مؤكدين على ضرورة التوصل إلى توافق واسع النطاق قبل تمرير التشريع.",
+    "وعلى إثر هذه المعارضة، قام نائب رئيس المجلس سيد غلام مصطفى شاه بتأجيل النظر في مشروع قانون حتى يوم الأربعاء. كما تعثر تمرير مشروع قانون ثانٍ يتعلق بوزارة العلوم والتكنولوجيا خلال الجلسة."
+   ]
+  },
+  {
+   "id": "494cc7c28dad",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+   "date": "2026-12-22T00:20:07Z",
+   "countries": [
+    "IRN",
+    "KWT"
+   ],
+   "score": 9,
+   "title": "Sirens sound as Kuwait comes under Iranian attack",
+   "title_en": "Sirens sound as Kuwait comes under Iranian attack",
+   "summary_en": "Sirens were activated across Kuwait City as the military confronted incoming missiles and drones, which Iran's Revolutionary Guard said targeted US positions at a Kuwaiti military base.",
+   "body_en": [
+    "The Islamic Revolutionary Guard Corps stated that the operation targeted a base hosting American troops as well as US Patriot missile sites. According to the force, the strike was carried out in retaliation for claimed breaches of Iranian airspace."
+   ],
+   "title_fa": "به صدا درآمدن آژیرهای خطر همزمان با حمله ایران به کویت",
+   "summary_fa": "در پی واکنش ارتش کویت به تهدیدهای موشکی و پهپادی، آژیرهای خطر در سراسر شهر کویت به صدا درآمدند؛ این در حالی است که سپاه پاسداران اعلام کرد مواضع نیروهای آمریکایی را در یک پایگاه کویتی هدف قرار داده است.",
+   "body_fa": [
+    "سپاه پاسداران انقلاب اسلامی اعلام کرد پایگاهی را که نیروهای آمریکایی در آن مستقر هستند و همچنین مواضع موشک‌های پاتریوت ایالات متحده را هدف قرار داده است. این نیرو دلیل این اقدام را پاسخ به ادعای نقض حریم هوایی ایران عنوان کرد."
+   ],
+   "title_ar": "دوي صفارات الإنذار مع تعرض الكويت لهجوم إيراني",
+   "summary_ar": "دوت صفارات الإنذار في أرجاء مدينة الكويت تزامناً مع تصدي الجيش لتهديدات صاروخية وبطائرات مسيرة، فيما أعلن الحرس الثوري الإيراني استهداف مواقع أمريكية في قاعدة كويتية.",
+   "body_ar": [
+    "وذكر الحرس الثوري الإيراني أنه استهدف قاعدة كويتية يتمركز فيها جنود أمريكيون بالإضافة إلى مواقع لمنظومة صواريخ باتريوت الأمريكية. وأوضح أن هذا الهجوم جاء رداً على ما وصفه بانتهاكات للأجواء الإيرانية."
+   ]
+  },
+  {
+   "id": "bd9e0ccb5ddb",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "date": "2026-12-22T00:00:00Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "KWT"
+   ],
+   "score": 9,
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "title_en": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "summary_en": "The Islamic Revolutionary Guard Corps said it struck Patriot missile sites at an airbase in Kuwait, while the Iraqi government condemned a fatal drone attack south of Baghdad.",
+   "body_en": [],
+   "title_fa": "پوشش زنده تحولات جنگ ایران: ادعای سپاه پاسداران درباره حمله به کویت؛ کشته شدن ۳ ایرانی در حمله به عراق",
+   "summary_fa": "سپاه پاسداران انقلاب اسلامی اعلام کرد سامانه‌های موشکی پاتریوت را در یک پایگاه هوایی در کویت هدف قرار داده است، در حالی که عراق یک حمله پهپادی مرگبار را در جنوب بغداد محکوم کرد.",
+   "body_fa": [],
+   "title_ar": "متابعة حية للحرب مع إيران: الحرس الثوري يتبنى هجوم الكويت، ومقتل 3 إيرانيين في ضربة بالعراق",
+   "summary_ar": "أعلن الحرس الثوري الإيراني استهداف منظومات صواريخ باتريوت في قاعدة جوية كويتية، في حين أدانت بغداد هجوماً مميتاً بطائرة مسيرة وقع جنوب العاصمة العراقية.",
+   "body_ar": []
+  },
+  {
+   "id": "8f4881db3f27",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-drones-targeting-riyadh",
+   "date": "2026-12-21T22:49:16Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+   "title_en": "Saudi-led coalition says it intercepted drones targeting Riyadh",
+   "summary_en": "The Saudi-led coalition announced early Tuesday that it intercepted and destroyed two Houthi drones directed at the Riyadh region.",
+   "body_en": [
+    "The Saudi-led coalition reported early on Tuesday the successful interception and destruction of two drones launched by the Houthis.",
+    "The unmanned aerial vehicles were aimed at targets in the Riyadh region."
+   ],
+   "title_fa": "ائتلاف به رهبری عربستان از رهگیری پهپادهای هدف قرار دهنده ریاض خبر داد",
+   "summary_fa": "ائتلاف تحت رهبری عربستان سعودی بامداد سه‌شنبه اعلام کرد که دو پهپاد متعلق به حوثی‌ها را که منطقه ریاض را هدف قرار داده بودند، رهگیری و منهدم کرده است.",
+   "body_fa": [
+    "ائتلاف نظامی به رهبری عربستان سعودی اوایل روز سه‌شنبه از انهدام دو فروند پهپاد خبر داد.",
+    "این پهپادها که توسط حوثی‌ها به پرواز درآمده بودند، منطقه ریاض را هدف گرفته بودند."
+   ],
+   "title_ar": "التحالف الذي تقوده السعودية يعلن اعتراض مسيرات تهدف الرياض",
+   "summary_ar": "أعلن التحالف الذي تقوده السعودية في وقت مبكر من يوم الثلاثاء أنه اعترض ودمر طائرتين مسيرتين تابعتين للحوثيين استهدفتا منطقة الرياض.",
+   "body_ar": [
+    "أفاد التحالف الذي تقوده السعودية فجر الثلاثاء بنجاحه في اعتراض وتدمير طائرتين مسيرتين أُطلقتا نحو العاصمة السعودية.",
+    "وكانت الطائرتان الموجهتان تستهدفان منطقة الرياض."
+   ]
+  },
+  {
+   "id": "6bb10426f039",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
+   "date": "2026-12-21T22:24:55Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "Two tankers explode in Hormuz, Iran says",
+   "title_en": "Two tankers explode in Hormuz, Iran says",
+   "summary_en": "Iran's Islamic Revolutionary Guard Corps announced that two oil tankers exploded early Tuesday after striking mines in the Strait of Hormuz.",
+   "body_en": [
+    "According to the force, the incidents took place in both the eastern and western sections of the waterway."
+   ],
+   "title_fa": "ایران از انفجار دو نفتکش در تنگه هرمز خبر داد",
+   "summary_fa": "سپاه پاسداران انقلاب اسلامی اعلام کرد بامداد روز سه‌شنبه دو نفتکش پس از برخورد با مین در تنگه هرمز منفجر شده‌اند.",
+   "body_fa": [
+    "به گفته سپاه پاسداران، این حوادث در بخش‌های شرقی و غربی این آبراه روی داده است."
+   ],
+   "title_ar": "إيران تعلن انفجار ناقلتي نفط في مضيق هرمز",
+   "summary_ar": "أعلن الحرس الثوري الإيراني في الساعات الأولى من صباح يوم الثلاثاء أن ناقلتي نفط تعرضتا لانفجارين جراء اصطدامهما بألغام في مضيق هرمز.",
+   "body_ar": [
+    "وبحسب الحرس الثوري، وقعت الحادثتان في الجزأين الشرقي والغربي من الممر المائي."
+   ]
+  },
+  {
+   "id": "8d1eabf7f464",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
+   "date": "2026-12-21T20:39:38Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+   "title_en": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+   "summary_en": "According to a Bloomberg report, a company linked to Djibouti's ruling family has supplied Yemen's Houthis with over a million detonators and other weapon-making materials.",
+   "body_en": [
+    "A Bloomberg report revealed that 77 Logistics International SARL, a company operating out of Djibouti's port and owned by the nephew of President Ismail Omar Guelleh, has supplied the Houthis with explosive precursors, detonating cord, and over a million detonators since 2024.",
+    "The revelations coincide with questions over political succession in Djibouti, a strategic nation hosting military bases for several major powers including the US, France, China, Italy, and Japan."
+   ],
+   "title_fa": "گزارش: شبکه تسلیحاتی حوثی‌ها از جیبوتی، کشور حاشیه دریای سرخ دارای پایگاه دریایی آمریکا، می‌گذرد",
+   "summary_fa": "بر اساس گزارش بلومبرگ، یک شرکت مرتبط با خانواده حاکم جیبوتی بیش از یک میلیون چکانک و تجهیزات ساخت تسلیحات را به حوثی‌های یمن ارسال کرده است.",
+   "body_fa": [
+    "گزارش بلومبرگ نشان می‌دهد که شرکت «۷۷ لجستیک بین‌الملل» مستقر در بندر جیبوتی که متعلق به برادرزاده رئیس‌جمهور اسماعیل عمر گله است، در ارسال محموله‌های تسلیحاتی از جمله بیش از یک میلیون چکانک به حوثی‌ها نقش داشته است.",
+    "این افشاگری در حالی منتشر شده است که ابهاماتی درباره آینده قدرت در این کشور استراتژیک میزبان پایگاه‌های نظامی قدرت‌های بزرگ وجود دارد."
+   ],
+   "title_ar": "تقرير: شبكة أسلحة الحوثيين تمر عبر جيبوتي الواقعة على البحر الأحمر والتي تضم قاعدة بحرية أمريكية",
+   "summary_ar": "وفقاً لتقرير وكالة بلومبرغ، ساهمت شركة مرتبطة بعائلة حاكم جيبوتي في تزويد الحوثيين في اليمن بأكثر من مليون صواعق ومواد مستخدمة في صناعة الأسلحة.",
+   "body_ar": [
+    "كشف تقرير لوكالة بلومبرغ أن شركة «77 لوجستيكس إنترناشيونال» التي تعمل من ميناء جيبوتي وتعود ملكيتها لابن شقيق الرئيس إسماعيل عمر جيله، ساهمت في إرسال مواد متفجرة وأكثر من مليون صواعق للحوثيين.",
+    "تأتي هذه الاتزامات في وقت تثار فيه تساؤلات حول مستقبل الخلافة في الدولة الواقعة على باب المندب والتي تستضيف قواعد عسكرية لقوى كبرى."
+   ]
+  },
+  {
+   "id": "12ebc9dda4fb",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
+   "date": "2026-12-21T20:09:30Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+   "title_en": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+   "summary_en": "Hamas stated on Monday that ceasefire violations and casualties have risen under the new Israeli government led by Prime Minister Gadi Eisenkot, urging mediators to intervene.",
+   "body_en": [
+    "In a statement, Hamas reported significant increases in daily ceasefire violations, casualties, and home demolitions under Prime Minister Gadi Eisenkot's government compared to the previous administration led by Benjamin Netanyahu.",
+    "The group also noted a drop in humanitarian aid entries and called on US President Donald Trump, along with Turkey, Qatar, and Egypt, to act as mediators."
+   ],
+   "title_fa": "حماس با اشاره به افزایش نقض آتش‌بس تحت دولت آیزنکوت از میانجی‌ها خواست اقدام کنند",
+   "summary_fa": "گروه حماس روز دوشنبه اعلام کرد که با روی کار آمدن دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت، موارد نقض آتش‌بس و تلفات افزایش یافته است و از میانجی‌ها خواست به مسئولیت خود عمل کنند.",
+   "body_fa": [
+    "حماس در بیانیه‌ای اعلام کرد که میزان نقض آتش‌بس، تلفات و تخریب خانه‌ها تحت دولت به رهبری گادی آیزنکوت در مقایسه با دوره دولت بنیامین نتانیاهو به طور چشمگیری افزایش یافته است.",
+    "این گروه همچنین به کاهش ورود کمک‌های بشردوستانه اشاره کرد و از دونالد ترامپ و کشورهای ترکیه، قطر و مصر خواست به عنوان میانجی دخالت کنند."
+   ],
+   "title_ar": "حماس تدعو الوسطاء للتحرك مع زيادة خروقات وقف اطلاق النار في ظل حكومة آيزنكوت",
+   "summary_ar": "قالت حركة حماس يوم الإثنين إن الانتهاكات وزيادة الضحايا تصاعدت في ظل الحكومة الإسرائيلية الجديدة برئاسة غادي آيزنكوت، داعية الوسطاء إلى تحمل مسؤولياتهم.",
+   "body_ar": [
+    "أفادت حركة حماس في بيان لها بزيادة ملحوظة في خروقات وقف إطلاق النار والشهداء والجرحى وهدم المنازل تحت حكومة غادي آيزنكوت مقارنة بفترة حكومة بنيامين نتنياهو.",
+    "ودعت الحركة الرئيس الأمريكي دونالد ترامب وكل من تركيا وقطر ومصر بصفتهم وسطاء للتدخل وتحمل مسؤولياتهم."
    ]
   },
   {
@@ -94,6 +264,34 @@
    ]
   },
   {
+   "id": "80937f14d4a8",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-kills-iranian-officials-iraq-axios-reports",
+   "date": "2026-12-21T17:54:47Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "score": 9,
+   "title": "US kills Iranian officials in Iraq, Axios reports",
+   "title_en": "US kills Iranian officials in Iraq, Axios reports",
+   "summary_en": "A US air strike on a vehicle in Iraq has killed four people, including at least two Iranian officials, according to an unnamed US official cited by Axios.",
+   "body_en": [
+    "The explosion occurred on Monday along the road connecting Baghdad and Basra. In addition to the two Iranian officials, reports indicated that the casualties included two members of Iraqi militias aligned with Iran, though the identities of the deceased were not released."
+   ],
+   "title_fa": "اکسیوس گزارش داد: آمریکا مقام‌های ایرانی را در عراق کشت",
+   "summary_fa": "به گزارش اکسیوس به نقل از یک مقام ناشناس آمریکایی، در پی حمله هوایی ایالات متحده به یک خودرو در عراق، چهار نفر از جمله دست‌کم دو مقام ایرانی کشته شدند.",
+   "body_fa": [
+    "این انفجار روز دوشنبه در جاده بغداد به بصره رخ داد. بر اساس گزارش‌ها، علاوه بر دو مقام ایرانی، دو نفر از نیروهای شبه‌نظامی عراقی هم‌پیمان با ایران نیز در این حادثه کشته شده‌اند، هرچند نام قربانیان منتشر نشده است."
+   ],
+   "title_ar": "أكسيوس: مقتل مسؤولين إيرانيين في العراق بضربة أمريكية",
+   "summary_ar": "أفاد موقع أكسيوس نقلاً عن مسؤول أمريكي لم يُسمَّ بأن ضربة جوية أمريكية استهدفت مركبة في العراق، ما أسفر عن مقتل أربعة أشخاص من بينهم مسؤولان إيرانيان على الأقل.",
+   "body_ar": [
+    "ووقع الانفجار يوم الإثنين على الطريق الرابط بين بغداد والبصرة. وأشارت تقارير إلى أن القتلى شملوا، إلى جانب المسؤولين الإيرانيين، عراقيين اثنين ينتميان إلى فصائل مسلحة عراقية موالية لإيران، دون الكشف عن هويات الضحايا."
+   ]
+  },
+  {
    "id": "861824077c32",
    "lang": "en",
    "source": "The Guardian",
@@ -148,6 +346,37 @@
    "summary_ar": "أجرى وزير الخارجية الفرنسي جان نويل بارو زيارة وجيزة إلى قطاع غزة برفقة قافلة تحمل مساعدات للعائلات الفلسطينية. وصرح بارو خلال الزيارة بأن باب غزة قد فُتح ويجب ألا يُغلق مجدداً.",
    "body_ar": [
     "وجاءت زيارة بارو بمرافقة قافلة تضم سبع شاحنات تنقل المساعدات للأسر الفلسطينية في القطاع."
+   ]
+  },
+  {
+   "id": "dc899bda9417",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-we-will-not-allow-iran-have-nuclear-weapon",
+   "date": "2026-12-21T16:39:46Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Eisenkot: We will not allow Iran to have nuclear weapon",
+   "title_en": "Eisenkot: We will not allow Iran to have nuclear weapon",
+   "summary_en": "Israeli Prime Minister Gadi Eisenkot stated on Monday that his government will take all necessary, uncompromising measures to prevent Iran from acquiring nuclear weapons.",
+   "body_en": [
+    "Israeli Prime Minister Gadi Eisenkot stated on Monday that his administration remains firm on stopping Iran from obtaining any nuclear or unconventional capabilities.",
+    "According to Eisenkot, the government is committed to doing everything possible and uncompromising to counter this threat."
+   ],
+   "title_fa": "آیزنکوت: اجازه نخواهیم داد ایران سلاح هسته‌ای داشته باشد",
+   "summary_fa": "گادی آیزنکوت، نخست‌وزیر اسرائیل، روز دوشنبه اعلام کرد که دولت او تمامی اقدامات بی‌محابای لازم را برای جلوگیری از دستیابی ایران به سلاح‌های هسته‌ای انجام خواهد داد.",
+   "body_fa": [
+    "گادی آیزنکوت، نخست‌وزیر اسرائیل، روز دوشنبه تأکید کرد که دولت او مصمم است مانع از دستیابی ایران به هرگونه تسلیحات هسته‌ای یا غیرمتعارف شود.",
+    "به گفته آیزنکوت، اسرائیل بدون هیچ‌گونه سازشی تمام تلاش خود را برای جلوگیری از این امر به کار خواهد بست."
+   ],
+   "title_ar": "آيزنكوت: لن نسمح لإيران بامتلاك سلاح نووي",
+   "summary_ar": "صرح رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الإثنين أن حكومته لن تسمح لإيران بامتلاك أسلحة نووية، مؤكداً اتخاذ كافة التدابير الصارمة لمنع ذلك.",
+   "body_ar": [
+    "أكد رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الإثنين أن حكومته لن تسمح لإیران بحيازة أسلحة نووية أو غير تقليدية.",
+    "وقال آيزنكوت إن إسرائيل ستفعل كل ما بوسعها وبدون أي تنازلات لمنع إيران من الحصول على مثل هذه الأسلحة."
    ]
   },
   {
@@ -806,37 +1035,6 @@
    "body_ar": [
     "وصف جان نويل بارو، إلى جانب يائير لابيد، هجمات المستوطنين ضد المدنيين الفلسطينيين بأنها أعمال إرهابية، داعياً إلى وقف القصف وانسحاب القوات الإسرائيلية من جنوب لبنان. كما طالب بتعزيز مؤسسات الدولة اللبنانية، واستعادة احتكار الدولة للسلاح، وتقليص النفوذ الإيراني. وفي المقابل، أيد لابيد زيادة المساعدات لغزة، معتبراً في الوقت نفسه أن اعتراف فرنسا بدولة فلسطينية كان خطأً.",
     "وشمل برنامج زيارة وزير الخارجية الفرنسي لقاءً مع وزير الأمن الداخلي يائير غولان، وزيارة لرجال دين مسيحيين في بيت لحم بعد هجمات المستوطنين الأخيرة، ومحادثات ليلية مع نائب رئيس السلطة الفلسطينية حسين الشيخ في رام الله."
-   ]
-  },
-  {
-   "id": "fdbc521d7f75",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/news/jewish-settlers-wound-five-palestinians-including-11-year-old-boy-latest-west-bank-attack",
-   "date": "2026-12-20T22:39:29Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "score": 6,
-   "title": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
-   "title_en": "Jewish settlers wound five Palestinians, including 11-year-old boy, in latest West Bank attack",
-   "summary_en": "Israeli settlers attacked the village of Burin in the occupied West Bank, injuring at least five Palestinians, including an 11-year-old boy. The assailants set fire to a home and three cars during the assault south of Nablus.",
-   "body_en": [
-    "According to the Palestinian Red Crescent, the victims in Burin included the child alongside a 55-year-old woman and two men aged 53 and 60 who were beaten. Local witnesses reported that dozens of masked assailants threw stones and targeted property, while the Israeli military acknowledged receiving reports of arson and the entry of Israeli civilians into the area.",
-    "The assault occurred on the same day settlers blocked the entrance and stoned vehicles in the village of Haris. The violence comes amid international pressure on Prime Minister Gadi Eisenkot's government to rein in settler attacks, which have surged in the territory over recent years."
-   ],
-   "title_fa": "حمله شهرک‌نشینان یهودی در کرانه باختری و زخمی شدن پنج فلسطینی از جمله یک پسربچه ۱۱ ساله",
-   "summary_fa": "شهرک‌نشینان اسرائیلی با حمله به روستای بورین در کرانه باختری اشغالی، دست‌کم پنج فلسطینی از جمله یک پسربچه ۱۱ ساله را مجروح کردند. مهاجمان در این یورش در جنوب نابلس، یک خانه و سه خودرو را به آتش کشیدند.",
-   "body_fa": [
-    "به گزارش هلال احمر فلسطین، مجروحان روستای بورین علاوه بر این کودک، شامل یک زن ۵۵ ساله و دو مرد ۵۳ و ۶۰ ساله بودند که مورد ضرب‌وجرح قرار گرفتند. شاهدان محلی گزارش دادند که ده‌ها فرد نقابدار با پرتاب سنگ به اموال مردم آسیب زدند، در حالی که ارتش اسرائیل اعلام کرد گزارش‌هایی درباره آتش‌سوزی عمدی و ورود غیرنظامیان اسرائیلی به منطقه دریافت کرده است.",
-    "این حمله هم‌زمان با اقدام شهرک‌نشینان در مسدود کردن ورودی روستای حارس و سنگ‌پرانی به خودروهای عبوری رخ داد. این خشونت‌ها در بحبوحه فشارهای بین‌المللی بر دولت گادی آیزنکوت، نخست‌وزیر اسرائیل، برای مهار حملات شهرک‌نشینان صورت می‌گیرد که در سال‌های اخیر در منطقه افزایش یافته است."
-   ],
-   "title_ar": "مستوطنون يهود يصيبون خمسة فلسطينيين، بينهم فتى في الحادية عشرة، في أحدث هجوم بالضفة الغربية",
-   "summary_ar": "هاجم مستوطنون إسرائيليون قرية بورين في الضفة الغربية المحتلة، مما أسفر عن إصابة خمسة فلسطينيين على الأقل، من بينهم فتى يبلغ من العمر 11 عاماً. وأضرم المهاجمون النار في منزل وثلاث سيارات خلال الاعتداء الواقع جنوب نابلس.",
-   "body_ar": [
-    "وفقاً لجمعية الهلال الأحمر الفلسطيني، شمل المصابون في بورين الطفل بالإضافة إلى امرأة تبلغ من العمر 55 عاماً ورجلين في سن 53 و60 عاماً إثر تعرضهم للضرب. وأفاد شهود عيان بأن العشرات من الملثمين رشقوا الحجارة واستهدفوا الممتلكات، في حين أقر الجيش الإسرائيلي بتلقي تقارير عن أعمال حرق ودخول مدنيين إسرائيليين إلى المنطقة.",
-    "تزامن هذا الاعتداء مع قيام مستوطنين بإغلاق مدخل قرية حارس ورشق المركبات بالحجارة. وتأتي هذه الأحداث في ظل ضغوط دولية على حكومة رئيس الوزراء غادي آيزنكوت للحد من هجمات المستوطنين، والتي تصاعدت وتيرتها في الضفة الغربية خلال السنوات الأخيرة."
    ]
   },
   {
@@ -10323,830 +10521,6 @@
    "summary_ar": "عقّدت المطالب الرامية إلى الحفاظ على الإعفاءات من الخدمة العسكرية لليهود الحريديم مساعي غادي آيزنكوت لخلافة بنيامين نتنياهو. ورغم إعلان آيزنكوت امتلاكه دعماً كافياً لإسقاط رئيس الوزراء عبر حكومة أقلية، فإنه ما زال يتطلع لتشكيل ائتلاف أوسع قد يضم أطرافاً من الحريديم.",
    "body_ar": [
     "كانت المطالب المثيرة للجدل بشأن استمرار إعفاء المجتمع الحريدي المتنامي من الخدمة العسكرية قد أرهقت حكومة نتنياهو لسنوات. والآن يجد آيزنكوت نفسه أمام مداولات حاخامات مسنين ينصب جل اهتمامهم على الحفاظ على الوضع الاستثنائي لطلاب المدارس الدينية أثناء محاولته بناء ائتلافه."
-   ]
-  },
-  {
-   "id": "ecae778e2971",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
-   "date": "2026-12-07T20:07:33Z",
-   "countries": [
-    "PAK"
-   ],
-   "score": 6,
-   "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-   "title_en": "Is Pakistan able to stem rising security threats in Balochistan?",
-   "summary_en": "A separatist assault on a major Canadian-operated mining project in Balochistan has renewed scrutiny of Pakistan's ability to contain regional violence. The security operation to regain control of the site and free hundreds of people lasted nearly 48 hours and resulted in casualties, including among foreign nationals.",
-   "body_en": [
-    "Balochistan holds some of the globe's largest undeveloped gold and copper reserves, and the targeted facility had been expected to generate billions of dollars to bolster Pakistan's struggling economy. However, the deadly weekend attack has disrupted those prospects and heightened concerns about future security in the province."
-   ],
-   "title_fa": "آیا پاکستان قادر به مهار تهدیدهای امنیتی فزاینده در بلوچستان است؟",
-   "summary_fa": "حمله شبه‌نظامیان جدایی‌طلب به یک پروژه معدنی بزرگ تحت مدیریت کانادا در بلوچستان، توانایی پاکستان در مهار خشونت‌های این منطقه را با تردید روبه‌رو کرده است. عملیات نیروهای امنیتی برای بازپس‌گیری این مرکز و نجات صدها نفر نزدیک به ۴۸ ساعت طول کشید و تلفاتی از جمله در میان اتباع خارجی به جا گذاشت.",
-   "body_fa": [
-    "ولایت بلوچستان دارای برخی از بزرگ‌ترین ذخایر مس و طلای توسعه‌نیافته جهان است و پیش‌بینی می‌شد این پروژه معدنی با درآمد میلیارد دلاری خود اقتصاد بحران‌زده پاکستان را متحول کند. با این حال، حمله مرگبار اخیر این چشم‌انداز را متزلزل کرده و نگرانی‌ها پیرامون ثبات منطقه را افزایش داده است."
-   ],
-   "title_ar": "هل تستطيع باكستان كبح التهديدات الأمنية المتصاعدة في بلوشستان؟",
-   "summary_ar": "أثار هجوم شنه مقاتلون انفصاليون على مشروع تعدين رئيسي تديره شركة كندية في إقليم بلوشستان تساؤلات حول قدرة باكستان على احتواء العنف هناك. واستغرقت العملية الأمنية لاستعادة السيطرة على الموقع وإنقاذ مئات الأشخاص قرابة 48 ساعة، مخلفة قتلى من بينهم أجانب.",
-   "body_ar": [
-    "يضم إقليم بلوشستان بعضاً من كبرى احتياطيات النحاس والذهب غير المستغلة في العالم، وكان يُتوقع لمشروع التعدين المستهدف أن يدر مليارات الدولارات لإنعاش الاقتصاد الباكستاني المتعثر. غير أن الهجوم الدامي خلال عطلة نهاية الأسبوع ألقى بظلال من الشك على هذه الآمال وعزز المخاوف الأمنية في الإقليم."
-   ]
-  },
-  {
-   "id": "5ef227d4ae1e",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/sudans-army-chief-demands-rsf-disarm-and-uae-end-its-support?traffic_source=rss",
-   "date": "2026-12-07T19:08:29Z",
-   "countries": [
-    "ARE"
-   ],
-   "score": 7,
-   "title": "Sudan’s army chief demands RSF disarm and UAE end its support",
-   "title_en": "Sudan’s army chief demands RSF disarm and UAE end its support",
-   "summary_en": "Sudan's army chief Abdel Fattah al-Burhan stated that the Rapid Support Forces must lay down their arms or be defeated militarily. He also accused the United Arab Emirates of backing the paramilitary group, asserting the war would conclude if external support ceased.",
-   "body_en": [
-    "According to al-Burhan, the ongoing conflict would draw to a close if foreign sponsors withdrew their backing from the Rapid Support Forces. The UAE has denied providing support to either side in the fighting."
-   ],
-   "title_fa": "فرمانده ارتش سودان خواستار خلع سلاح نیروهای پشتیبانی سریع و توقف حمایت‌های امارات شد",
-   "summary_fa": "عبدالفتاح البرهان، فرمانده ارتش سودان، اعلام کرد که نیروهای پشتیبانی سریع باید خلع سلاح شوند، در غیر این صورت با شکست نظامی مواجه خواهند شد. او همچنین امارات متحده عربی را به پشتیبانی از این نیروها متهم کرد و گفت در صورت پایان حمایت‌های خارجی، جنگ پایان خواهد یافت.",
-   "body_fa": [
-    "به گفته البرهان، در صورتی که حامیان خارجی از پشتیبانی نیروهای پشتیبانی سریع دست بکشند، درگیری‌های جاری متوقف خواهد شد. این در حالی است که امارات متحده عربی هرگونه حمایت از طرف‌های درگیر را رد کرده است."
-   ],
-   "title_ar": "قائد الجيش السوداني يطالب الدعم السريع بإلقاء السلاح والإمارات بوقف دعمها",
-   "summary_ar": "قال قائد الجيش السوداني عبد الفتاح البرهان إن قوات الدعم السريع يجب أن تلقي سلاحها أو تواجه الهزيمة العسكرية. كما اتهم الإمارات بدعم هذه القوات شبه العسكرية، معتبراً أن الحرب ستنتهي إذا أوقف الداعمون الخارجيون دعمهم لها.",
-   "body_ar": [
-    "ووفقاً للبرهان، فإن الصراع المستمر سينتهي إذا سحب الداعمون الأجانب دعمهم لقوات الدعم السريع. في المقابل، تنفي الإمارات تقديم الدعم لأي من طرفي القتال."
-   ]
-  },
-  {
-   "id": "61c330b7f441",
-   "lang": "en",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-   "date": "2026-12-07T18:07:21Z",
-   "countries": [
-    "PSE"
-   ],
-   "score": 7,
-   "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-   "title_en": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-   "summary_en": "Severe winter weather featuring heavy rain and strong winds has flooded or damaged more than 103,600 tents sheltering displaced Palestinians across the Gaza Strip. Local authorities have declared over 1,000 displacement encampments to be disaster areas.",
-   "body_en": [
-    "Coastal regions, particularly the densely packed encampments in al-Mawasi, have suffered the worst impact, alongside multiple inland locations. In Gaza City, municipal workers have been attempting to shore up a stormwater basin at risk of overflowing into surrounding roads and camps.",
-    "Displaced residents reported that extreme rainfall rapidly overwhelmed protective barriers and inundated their living quarters, soaking personal possessions. Humanitarian officials and aid workers emphasized the urgent need for shelter supplies and warned of critical shortages, including fuel deficits that have forced medical staff to work using mobile phone lights."
-   ],
-   "title_fa": "آب‌وهوای نامساعد در غزه به بیش از ۱۰۰ هزار چادر آوارگان فلسطینی خسارت زد",
-   "summary_fa": "آب‌وهوای شدید زمستانی همراه با بارندگی شدید و بادهای تند موجب آب‌گرفتگی و آسیب دیدن بیش از ۱۰۳ هزار و ۶۰۰ چادر آوارگان فلسطینی در نوار غزه شده است. مقامات محلی بیش از هزار اردوگاه اسکان آوارگان را مناطق فاجعه‌زده اعلام کرده‌اند.",
-   "body_fa": [
-    "مناطق ساحلی، به‌ویژه سکونتگاه‌های متراکم در المواصی، بیشترین آسیب را دیده‌اند، هرچند بخش‌های داخلی نوار غزه نیز خسارت دیده‌اند. در شهر غزه، کارگران برای جلوگیری از سرریز شدن حوضچه مهار سیلاب که خطر جاری شدن آب در خیابان‌ها و اردوگاه‌ها را دارد، دست به اقدامات اضطراری زده‌اند.",
-    "آوارگان گزارش داده‌اند که حجم زیاد آب موانع حفاظتی را در هم شکسته، چادرها را به زیر آب برده و وسایل شخصی آن‌ها را غیرقابل استفاده کرده است. نهادهای امدادرسان نیز با اشاره به سرمای هوا، بر لزوم انتقال فوری اقلام اسکان تأکید کرده و هشدار دادند که کمبود سوخت حتی کادر درمان را ناچار به استفاده از نور تلفن همراه کرده است."
-   ],
-   "title_ar": "الأحوال الجوية القاسية في غزة تلحق أضراراً بأكثر من 100 ألف خيمة تؤوي نازحين فلسطينيين",
-   "summary_ar": "أدت أحوال جوية شتوية قاسية مصحوبة بأمطار غزيرة ورياح قوية إلى غمر وتضرر أكثر من 103,600 خيمة تؤوي نازحين فلسطينيين في قطاع غزة. وأعلنت السلطات المحلية أكثر من ألف موقع نزوح مناطق منكوبة.",
-   "body_ar": [
-    "وتعرضت المناطق الساحلية، لا سيما المخيمات المكتظة في المواصي، للأضرار الأكبر إلى جانب مواقع عديدة في الداخل. وفي مدينة غزة، يسابق العمال الوقت لتدعيم حوض لتجميع مياه الأمطار خشية فيضانه وغمره للشوارع ومخيمات النازحين.",
-    "وأفاد نازحون بأن مياه الأمطار الغزيرة اجتاحت خيامهم وتجاوزت السواتر الوقائية، ما أدى إلى غرق معظم مقتنياتهم. وأكد مسؤولو إغاثة الحاجة الماسة لمستلزمات الإيواء، محذرين من نقص الإمدادات الحيوية كزيوت المحركات، وهو ما اضطر طواقم طبية للعمل على أضواء الهواتف المحمولة."
-   ]
-  },
-  {
-   "id": "c9f9d4866c6e",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/adopt-path-of-dialogue-address-legitimate-demands-mirwaiz-on-pok-protests/article71788418.ece",
-   "date": "2026-12-07T17:59:35Z",
-   "countries": [
-    "PAK"
-   ],
-   "score": 5,
-   "title": "Adopt path of dialogue, address legitimate demands: Mirwaiz on PoK protests",
-   "title_en": "Adopt path of dialogue, address legitimate demands: Mirwaiz on PoK protests",
-   "summary_en": "Kashmir chief cleric Mirwaiz Umar Farooq welcomed the decision by a civil society group in Pakistan-administered Kashmir to end its sit-in and called for peaceful dialogue to resolve the public's legitimate demands. He urged authorities to honor their commitments and appealed to protesters to maintain patience and peace.",
-   "body_en": [
-    "The cleric described mutual trust and peaceful engagement as the best path forward, adding prayers for long-term stability and the well-being of residents on both sides of the Line of Control. Demonstrations over various demands have shaken the region since June, with numerous protesters reported killed during clashes with security forces in Rawalakot and Poonch."
-   ],
-   "title_fa": "پیش گرفتن راه گفت‌وگو و رسیدگی به خواسته‌های مشروع: موضع میرواعظ درباره اعتراضات در کشمیر تحت کنترل پاکستان",
-   "summary_fa": "میرواعظ عمر فاروق، روحانی ارشد کشمیر، از پایان تحصن یک گروه جامعه مدنی در کشمیر تحت کنترل پاکستان استقبال کرد و خواستار گفت‌وگوی مسالمت‌آمیز برای رسیدگی به خواسته‌های مشروع مردم شد. او از مقامات خواست به تعهدات خود پایبند بمانند و از معترضان نیز دعوت کرد شکیبایی و آرامش را حفظ کنند.",
-   "body_fa": [
-    "این روحانی اعتماد متقابل و تعامل مسالمت‌آمیز را بهترین راهکار پیش‌رو دانست و برای صلح، ثبات و رفاه مردم در دو سوی خط کنترل دعا کرد. تظاهرات خیابانی در اعتراض به موضوعات مختلف از ژوئن امسال این منطقه را ناآرام کرده و در پی اقدام نیروهای امنیتی در راولاکوت و پونچ، گزارش‌هایی از کشته شدن ده‌ها معترض منتشر شده است."
-   ],
-   "title_ar": "تبني مسار الحوار والاستجابة للمطالب المشروعة: ميرواعظ يعلق على احتجاجات كشمير الخاضعة لباكستان",
-   "summary_ar": "رحب كبير رجال الدين في كشمير ميرواعظ عمر فاروق بقرار هيئة للمجتمع المدني في كشمير الخاضعة لإدارة باكستان إنهاء اعتصامها، داعياً إلى تبني الحوار السلمي لمعالجة مطالب المواطنين المشروعة. وحث السلطات على الوفاء بتعهداتها، مطالباً المتظاهرين بالتحلي بالصبر والحفاظ على الهدوء.",
-   "body_ar": [
-    "ووصف ميرواعظ الثقة المتبادلة والمسار السلمي بأنهما السبيل الأمثل للمضي قدماً، معرباً عن أمله في إرساء السلام الدائم وسلامة المواطنين على جانبي خط المراقبة. وتشهد المنطقة احتجاجات شعبية مستمرة منذ يونيو على خلفية مطالب عدة، وسط تقارير عن سقوط عشرات القتلى خلال تصدي قوات الأمن للمحتجين في روالاكوت وبونش."
-   ]
-  },
-  {
-   "id": "97e775bbf9b5",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/irans-supreme-leader-has-not-given-any-permission-for-nuclear-talks-nuclear-chief-says/article71788639.ece",
-   "date": "2026-12-07T17:39:27Z",
-   "countries": [
-    "IRN"
-   ],
-   "score": 9,
-   "title": "Iran's supreme leader has not given any permission for nuclear talks, nuclear chief says",
-   "title_en": "Iran's supreme leader has not given any permission for nuclear talks, nuclear chief says",
-   "summary_en": "Iranian nuclear chief Mohammad Eslami stated that Iran's supreme leader has not authorized any negotiations with the United States regarding the country's nuclear programme.",
-   "body_en": [
-    "Speaking to Iranian media, the head of the Atomic Energy Organisation of Iran noted that the United States is primarily pushing to hold talks on the nuclear matter, but no permission has been granted by the leadership up to this point."
-   ],
-   "title_fa": "رئیس سازمان انرژی اتمی: رهبر معظم ایران مجوزی برای مذاکرات هسته‌ای نداده است",
-   "summary_fa": "محمد اسلامی، رئیس سازمان انرژی اتمی ایران، اعلام کرد که رهبر معظم ایران مجوزی برای مذاکره با ایالات متحده بر سر برنامه هسته‌ای این کشور صادر نکرده است.",
-   "body_fa": [
-    "رئیس سازمان انرژی اتمی ایران در گفتگو با رسانه‌های داخلی خاطرنشان کرد که طرف آمریکایی اصولاً بر مذاکره در خصوص پرونده هسته‌ای اصرار دارد، اما تاکنون هیچ مجوزی از سوی رهبری در این زمینه صادر نشده است."
-   ],
-   "title_ar": "رئيس منظمة الطاقة الذرية: المرشد الأعلى الإيراني لم يصدر أي إذن لإجراء محادثات نووية",
-   "summary_ar": "أعلن رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي أن المرشد الأعلى لم يصدر أي ترخيص للتفاوض مع الولايات المتحدة بشأن البرنامج النووي للبلاد.",
-   "body_ar": [
-    "وفي تصريحات لوسائل إعلام إيرانية، أشار رئيس منظمة الطاقة الذرية إلى أن الجانب الأميركي يصر بشكل أساسي على إجراء مفاوضات حول الملف النووي، إلا أن القيادة لم تصدر أي إذن بذلك حتى الآن."
-   ]
-  },
-  {
-   "id": "cdab1ff3fdcf",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T15:21:07Z",
-   "countries": [
-    "ISR"
-   ],
-   "score": 8,
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "title_en": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "summary_en": "Israeli opposition leader Gadi Eisenkot is seeking to expand his coalition before a parliamentary confidence vote scheduled by 14 December that could end Benjamin Netanyahu's tenure as prime minister.",
-   "body_en": [
-    "Eisenkot announced the formation of an emergency minority government shortly before his deadline expired, though his bloc holds only 47 of the 120 seats in the Knesset. To secure approval, he is pursuing backing from Arab-led factions or ultra-Orthodox parties, while Benjamin Netanyahu's Likud party has urged lawmakers to reject the cabinet.",
-    "President Isaac Herzog has called on political factions to unite and form a stable government. The vote must take place within seven days of the speaker informing parliament, with media reports suggesting Avigdor Liberman may return as defence minister and Yair Golan could head the national security ministry."
-   ],
-   "title_fa": "آیزنکوت در آستانه رای اعتماد برای برکناری نتانیاهو، در حال مذاکره جهت گسترش ائتلاف است",
-   "summary_fa": "گادی آیزنکوت، رهبر اپوزیسیون اسرائیل، در تلاش است تا پیش از رای اعتماد پارلمان تا تاریخ ۱۴ دسامبر، ائتلاف خود را گسترش دهد؛ اقدامی که می‌تواند به دوران نخست‌وزیری بنیامین نتانیاهو پایان دهد.",
-   "body_fa": [
-    "گادی آیزنکوت اندکی پیش از پایان مهلت قانونی، از تشکیل یک دولت اقلیت «اضطراری» خبر داد، هرچند فراکسیون او تنها ۴۷ کرسی از ۱۲۰ کرسی کنست را در اختیار دارد. او برای جلب رای اعتماد ناگزیر است به احزاب عرب یا احزاب حریدی تکیه کند، در حالی که حزب لیکود متعلق به بنیامین نتانیاهو از نمایندگان خواسته به این کابینه رای ندهند.",
-    "اسحاق هرتزوگ، رئیس‌جمهور، از احزاب سیاسی خواسته است برای تشکیل دولتی باثبات و گسترده متحد شوند. بر اساس گزارش رسانه‌ها، آویگدور لیبرمن ممکن است به سمت وزارت دفاع بازگردد و یائیر گولان برای تصدی وزارت امنیت ملی در نظر گرفته شده است."
-   ],
-   "title_ar": "آيزنكوت يجري محادثات لتوسيع ائتلافه قبل تصويت من شأنه الإطاحة بنتنياهو من رئاسة الحكومة",
-   "summary_ar": "يسعى زعيم المعارضة الإسرائيلية غادي آيزنكوت إلى توسيع ائتلافه قبل تصويت الكنيست على منح الثقة بحلول 14 ديسمبر، وهو ما قد ينهي حكم بنيامين نتنياهو كرئيس للوزراء.",
-   "body_ar": [
-    "أعلن غادي آيزنكوت تشكيل حكومة أقلية «طوارئ» قبيل انتهاء مهلته، رغم أن معسكره يمتلك 47 مقعداً فقط من أصل 120 مقعداً في الكنيست. وبات بحاجة إلى تأييد الأحزاب العربية أو الأحزاب المتشددة لنيل الثقة، في حين دعا حزب الليكود بزعامة بنيامين نتنياهو النواب إلى رفض هذه الحكومة.",
-    "ودعا الرئيس يتسحاق هرتسوغ القوى السياسية إلى التوحد وتشكيل حكومة واسعة ومستقرة. وتفيد تقارير إعلامية إسرائيلية باحتمال عودة أفيغدور ليبرمان إلى وزارة الدفاع، وتولي يائير غولان منصب وزير الأمن القومي."
-   ]
-  },
-  {
-   "id": "3e99a6ebed6a",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049656/lhc-extends-stay-against-deportation-of-afghan-medical-students",
-   "date": "2026-12-07T12:43:54Z",
-   "countries": [
-    "AFG",
-    "PAK"
-   ],
-   "score": 5,
-   "title": "LHC extends stay against deportation of Afghan medical students",
-   "title_en": "LHC extends stay against deportation of Afghan medical students",
-   "summary_en": "The Lahore High Court has extended an interim order halting the deportation of Afghan medical students and suspending regulatory notifications that ordered them to return to Afghanistan.",
-   "body_en": [
-    "Justice Asim Hafeez extended the relief during a hearing on petitions submitted by more than 30 Afghan medical students, directing a federal law officer to seek instructions and submit a report on the cabinet's policy regarding Afghanistan by December 14. Counsel for the petitioners argued that no lawful orders existed under the Foreigners Act 1946 to revoke their stay, and the judge expressed concern over visas granted to three students while the matter remained pending.",
-    "The federal government previously defended its policy on Afghan students' admissions, residence, and education, maintaining that foreign nationals hold no unconditional right to remain in Pakistan. Meanwhile, the Pakistan Medical and Dental Council had barred colleges from enrolling Afghan students for the current session and instructed those already enrolled to leave."
-   ],
-   "title_fa": "تمدید توقف اخراج دانشجویان پزشکی افغان توسط دادگاه عالی لاهور",
-   "summary_fa": "دادگاه عالی لاهور دستور موقت خود را برای جلوگیری از اخراج دانشجویان پزشکی افغان و تعلیق بخشنامه‌هایی که آن‌ها را ملزم به بازگشت به افغانستان می‌کرد، تمدید کرد.",
-   "body_fa": [
-    "قاضی عاصم حفیظ در جریان رسیدگی به دادخواست‌های بیش از ۳۰ دانشجوی پزشکی افغان، این دستور حمایتی را تمدید کرد و به نماینده حقوقی دولت فدرال دستور داد تا دستورالعمل‌های لازم را دریافت کرده و گزارشی از سیاست مصوب هیئت دولت درباره افغانستان تا ۱۴ دسامبر ارائه دهد. وکیل شاکیان اظهار داشت که هیچ حکم قانونی مشخصی ذیل قانون اتباع خارجی ۱۹۴۶ برای لغو اقامت دانشجویان صادر نشده است، در حالی که قاضی نیز از صدور ویزا برای سه دانشجو در زمان پیگیری این پرونده در دادگاه ابراز نارضایتی کرد.",
-    "دولت فدرال پیش‌تر از سیاست خود در خصوص تنظیم مقررات پذیرش، اقامت و آموزش دانشجویان افغان دفاع کرده و اعلام کرده بود اتباع خارجی حق نامحدودی برای ماندن در پاکستان ندارند. در همین حال، شورای پزشکی و دندانپزشکی پاکستان دانشکده‌ها را از پذیرش دانشجویان افغان در سال تحصیلی جاری منع کرده و خواستار بازگشت دانشجویان مشغول به تحصیل به افغانستان شده بود."
-   ],
-   "title_ar": "محكمة لاهور العليا تمدد وقف ترحيل طلاب الطب الأفغان",
-   "summary_ar": "مددت محكمة لاهور العليا أمرها المؤقت الذي يمنع ترحيل طلاب الطب الأفغان ويعلق إخطارات تطالبهم بالعودة إلى أفغانستان.",
-   "body_ar": [
-    "مدد القاضي عاصم حفيظ هذا الإجراء المؤقت خلال جلسة استماع لنظر التماسات قدمها أكثر من 30 طالباً أفغانياً في مجال الطب، ووجه المسؤول القانوني للحكومة الاتحادية بالحصول على تعليمات وتقديم تقرير بشأن سياسة مجلس الوزراء حول أفغانستان بحلول 14 ديسمبر. ودفع محامي مقدمي الالتماسات بعدم وجود أوامر محددة بموجب قانون الأجانب لعام 1946 لإلغاء إقامتهم، بينما أبدى القاضي استياءه من إصدار تأشيرات لثلاثة طلاب في أثناء نظر القضية أمام المحكمة.",
-    "وكانت الحكومة الاتحادية قد دافعت سابقاً عن سياستها المنظمة لقبول الطلاب الأفغان وإقامتهم وتعليمهم، مؤكدة أن الرعايا الأجانب لا يملكون حقاً غير مشروط في البقاء داخل باكستان. من جانبه، حظر المجلس الطبي وطب الأسنان الباكستاني على الكليات قبول طلاب أفغان للدورة الأكاديمية الحالية، وطالب المسجلين بالفعل في هذه البرامج بالعودة إلى بلادهم."
-   ]
-  },
-  {
-   "id": "e88beaca0959",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049654/israeli-prime-ministerial-hopeful-eisenkot-open-to-attacking-iran-party-says",
-   "date": "2026-12-07T12:05:35Z",
-   "countries": [
-    "IRN",
-    "ISR"
-   ],
-   "score": 8,
-   "title": "Israeli prime ministerial hopeful Eisenkot open to attacking Iran, party says",
-   "title_en": "Israeli prime ministerial hopeful Eisenkot open to attacking Iran, party says",
-   "summary_en": "Gadi Eisenkot's Yashar party affirmed that he is willing to support a joint military operation against Iran, refuting claims by the defence minister that he announced a new government to obstruct such an attack.",
-   "body_en": [
-    "Caretaker Defence Minister Israel Katz accused Eisenkot of rushing to declare a government to prevent a joint US-Israeli attack on Iran, arguing he feared losing the support of Arab lawmakers in the Knesset. Yashar dismissed Katz's comments as false, stating that Eisenkot had already informed Benjamin Netanyahu of his backing for an operation and had discussed the issue with US President Donald Trump.",
-    "Eisenkot had previously voiced scepticism about an immediate strike on Iran following post-election briefings, accusing Netanyahu of exploiting security threats for political gain. The party noted that Eisenkot shares the assessment of the Israeli security establishment, while Donald Trump has publicly suggested any military action could wait until a new government is established."
-   ],
-   "title_fa": "حزب آیزنکوت: نامزد نخست‌وزیری اسرائیل با حمله به ایران مخالفتی ندارد",
-   "summary_fa": "حزب یاشار اعلام کرد که گادی آیزنکوت آماده پشتیبانی از عملیات نظامی مشترک علیه ایران است و ادعای وزیر دفاع مبنی بر تسریع در اعلام تشکیل دولت با هدف جلوگیری از حمله را رد کرد.",
-   "body_fa": [
-    "اسرائیل کاتس، سرپرست وزارت دفاع، گادی آیزنکوت را متهم کرد که برای ممانعت از حمله مشترک آمریکا و اسرائیل به ایران و به دلیل ترس از انصراف نمایندگان عرب کنست از حمایت از دولتش، در اعلام تشکیل کابینه شتاب کرده است. حزب یاشار با دروغ دانستن این ادعا گفت که آیزنکوت به بنیامین نتانیاهو و دونالد ترامپ، رئیس‌جمهور آمریکا، اعلام کرده که از این اقدام نظامی پشتیبانی می‌کند.",
-    "آیزنکوت پیش‌تر اعلام کرده بود که دلیلی برای حمله فوری به ایران نمی‌بیند و نتانیاهو را به سوءاستفاده سیاسی از مسائل امنیتی متهم ساخت. با این حال، حزب او تأکید کرده که دیدگاه‌های وی همسو با نهادهای امنیتی اسرائیل است و ترامپ نیز علناً گفته است که هرگونه اقدامی می‌تواند تا تشکیل دولت جدید منتظر بماند."
-   ],
-   "title_ar": "حزب آيزنكوت: المرشح لرئاسة الوزراء الإسرائيلية مستعد لشن هجوم على إيران",
-   "summary_ar": "أعلن حزب يشار أن غادي آيزنكوت منفتح على دعم هجوم عسكري مشترك ضد إيران، نافياً اتهامات وزير الدفاع بأنه استعجل إعلان حكومته لمنع هذه الضربة.",
-   "body_ar": [
-    "اتهم وزير الدفاع المكلف يسرائيل كاتس غادي آيزنكوت بالتسرع في إعلان تشكيل الحكومة لمنع هجوم أميركي إسرائيلي مشترك على إيران، خشية أن يتراجع النواب العرب في الكنيست عن دعمه. ورد حزب يشار بنفي ذلك ووصف تصريحات كاتس بالأكاذيب، مؤكداً أن آيزنكوت أبلغ بنيامين نتنياهو بتأييده للعملية وناقش المسألة هاتفياً مع الرئيس الأميركي دونالد ترامب.",
-    "وكان آيزنكوت قد رأى سابقاً أنه لا مبرر لشن ضربة فورية على إيران متهماً نتنياهو باستغلال الملف الأمني لمصالحه السياسية. وأكد حزبه أنه يشارك المؤسسة الأمنية رؤيتها، في حين صرح ترامب علناً بأن أي تحرك عسكري يمكن أن ينتظر حتى تتشكل حكومة جديدة."
-   ]
-  },
-  {
-   "id": "760a891d1d48",
-   "lang": "en",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-   "date": "2026-12-07T12:00:00Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "score": 7,
-   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-   "title_en": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-   "summary_en": "The UN General Assembly passed a resolution reaffirming support for UNRWA, demanding that Israel remove restrictions on the agency's work and urging states to resolve its funding shortages. The measure was approved by a vote of 148 to 11, with 20 abstentions.",
-   "body_en": [
-    "The resolution welcomed the extension of UNRWA's mandate to June 2029 and highlighted its irreplaceable role in serving over six million Palestinian refugees, as well as its contribution to post-ceasefire rebuilding in Gaza. It deplored Israeli measures, including school closures, the departure of international staff, and the demolition of the agency's Sheikh Jarrah compound, while noting that nearly 400 agency personnel have been killed in Gaza since October 2023.",
-    "The text also called on Israel to respect the agency's privileges and allow unhindered aid delivery across the Occupied Palestinian Territory. Acknowledging UNRWA's implementation of 41 of the 50 neutrality recommendations from an independent review led by Catherine Colonna, the Assembly appealed to donors for increased and predictable multi-year contributions."
-   ],
-   "title_fa": "مجمع عمومی سازمان ملل حمایت خود را از آنروا اعلام کرد و نسبت به برچیدن این نهاد هشدار داد",
-   "summary_fa": "مجمع عمومی سازمان ملل متحد با تصویب قطعنامه‌ای حمایت خود را از آنروا اعلام کرد و از اسرائیل خواست محدودیت‌های اعمال‌شده بر این آژانس را لغو کند و از کشورها نیز خواستار حل بحران مالی آن شد. این قطعنامه با ۱۴۸ رأی موافق در برابر ۱۱ رأی مخالف و ۲۰ رأی ممتنع به تصویب رسید.",
-   "body_fa": [
-    "این قطعنامه با استقبال از تمدید مأموریت آنروا تا ژوئن ۲۰۲۹، نقش غیرقابل جایگزین آن را در خدمات‌رسانی به بیش از شش میلیون پناهجوی فلسطینی و بازسازی غزه پس از آتش‌بس برجسته کرد. مجمع عمومی همچنین از اقدامات اسرائیل از جمله تعطیلی مدارس، خروج کارکنان بین‌المللی و تخریب مجتمع این سازمان در شیخ جراح ابراز تأسف کرد و یادآور شد که از اکتبر ۲۰۲۳ نزدیک به ۴۰۰ نفر از کارکنان آنروا در غزه کشته شده‌اند.",
-    "این سند از اسرائیل خواست تا مصونیت‌ها و مأموریت این آژانس را رعایت کرده و امکان ورود بدون مانع کمک‌ها به اراضی اشغالی فلسطین را فراهم سازد. مجمع عمومی ضمن تمجید از اجرای ۴۱ توصیه از ۵۰ توصیه گزارش مستقل بی‌طرفی به ریاست کاترین کولونا، از کشورها خواست با تعهدات مالی چندساله از این نهاد حمایت کنند."
-   ],
-   "title_ar": "الجمعية العامة تؤكد دعمها للأونروا وتحذر من تفكيك الوكالة",
-   "summary_ar": "اعتمدت الجمعية العامة للأمم المتحدة قراراً يؤكد دعمها لوكالة الأونروا، ويطالب إسرائيل برفع القيود المفروضة على عملياتها، ويحث الدول الأعضاء على معالجة أزمتها التمويلية. وتم تبني القرار بأغلبية 148 صوتاً مقابل 11 صوتاً معارضاً وامتناع 20 دولة عن التصويت.",
-   "body_ar": [
-    "ورحب القرار بتمديد ولاية الأونروا حتى يونيو 2029، مؤكداً على دورها الذي لا غنى عنه في رعاية أكثر من ستة ملايين لاجئ فلسطيني ودعم إعادة الإعمار في غزة. واستنكرت الجمعية العامة الإجراءات الإسرائيلية التي شملت إغلاق المدارس ومغادرة الموظفين الدوليين وهدم مجمع الوكالة في الشيخ جراح، مشيرةً إلى مقتل ما يقارب 400 من موظفي الوكالة في غزة منذ أكتوبر 2023.",
-    "كما طالب القرار إسرائيل باحترام ولاية الأونروا وحصاناتها والسماح بمرور المساعدات الإنسانية دون عوائق في الأراضي الفلسطينية المحتلة. وأشادت الجمعية العامة بإحراز تقدم في تنفيذ 41 من أصل 50 توصية لتحقيق الحياد قدمتها لجنة مراجعة مستقلة برئاسة كاترين كولونا، داعية المانحين لتقديم تمويل متعدد السنوات لتجاوز العجز المالي."
-   ]
-  },
-  {
-   "id": "9d59e7162490",
-   "lang": "en",
-   "source": "UN News",
-   "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-   "date": "2026-12-07T12:00:00Z",
-   "countries": [
-    "ISR",
-    "LBN"
-   ],
-   "score": 5,
-   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-   "title_en": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-   "summary_en": "A senior United Nations official highlighted that despite the return of hundreds of thousands of displaced residents following a fragile ceasefire in southern Lebanon, destroyed infrastructure and ruined services mean return does not equal recovery.",
-   "body_en": [
-    "Following a visit to the southern village of Zawtar al-Gharbiyeh, UN Deputy Special Coordinator Imran Riza stated that while around 900,000 of the 1.2 million displaced people have returned, returnees face severe shortages of electricity, water, healthcare, and schooling infrastructure. He noted that damaged hospitals, casualties among medical personnel, and the devastation of local economies remain major obstacles to stabilizing communities.",
-    "The situation is particularly acute for farming communities along the Blue Line, where an estimated 200,000 people remain barred from returning to areas currently controlled by the Israeli military. Riza warned that a lack of security prevents residents from investing in rebuilding, compounding broader challenges that could leave as many as 1.15 million people in Lebanon acutely food insecure by mid-2027."
-   ],
-   "title_fa": "لبنان: دو سال پس از درگیری، بازگشت خانواده‌های آواره به معنای بهبود شرایط نیست",
-   "summary_fa": "یک مقام ارشد سازمان ملل متحد تأکید کرد با وجود بازگشت صدها هزار تن از ساکنان آواره پس از برقراری یک آتش‌بس شکننده در جنوب لبنان، زیرساخت‌های ویران‌شده و خدمات آسیب‌دیده موجب شده است که این بازگشت به معنای بهبود وضعیت نباشد.",
-   "body_fa": [
-    "عمران رضا، معاون هماهنگ‌کننده ویژه سازمان ملل، پس از بازدید از روستای «زوطر الغربیه» در جنوب لبنان اعلام کرد اگرچه حدود ۹۰۰ هزار نفر از مجموع ۱.۲ میلیون آواره به خانه‌های خود بازگشته‌اند، اما با کمبود شدید برق، آب، خدمات درمانی و زیرساخت‌های آموزشی روبه‌رو هستند. وی خاطرنشان کرد که بیمارستان‌های آسیب‌دیده، تلفات کادر درمان و نابودی اقتصاد محلی موانع بزرگی بر سر راه ثبات این جوامع به‌شمار می‌روند.",
-    "این وضعیت به ویژه برای جوامع کشاورز در امتداد خط آبی بحرانی است، جایی که تخمین زده می‌شود ۲۰۰ هزار نفر همچنان امکان بازگشت به روستاهای نزدیک به مناطق تحت کنترل ارتش اسرائیل را ندارند. رضا هشدار داد که نبود امنیت مانع از سرمایه‌گذاری مردم برای بازسازی می‌شود؛ شرایطی که در کنار سایر چالش‌ها می‌تواند تا اواسط سال ۲۰۲۷ حدود ۱.۱۵ میلیون نفر را در لبنان با ناامنی شدید غذایی مواجه کند."
-   ],
-   "title_ar": "لبنان: بعد عامين من النزاع، العودة لا تعني التعافي للعائلات النازحة",
-   "summary_ar": "أكد مسؤول بارز في الأمم المتحدة أنه على الرغم من عودة مئات الآلاف من النازحين في أعقاب وقف هش لإطلاق النار في جنوب لبنان، فإن تدمير البنية التحتية وغياب الخدمات يعنيان أن العودة لا تمثل تعافياً.",
-   "body_ar": [
-    "وعقب زيارة لقرية زوطر الغربية في الجنوب، أوضح عمران ريزا، نائب المنسق الخاص للأمم المتحدة، أنه رغم عودة نحو 900 ألف شخص من بين 1.2 مليون نازح، فإن العائدين يواجهون نقصاً حاداً في الكهرباء والمياه والرعاية الصحية والبنية التحتية التعليمية. وأشار إلى أن تضرر المستشفيات وسقوط ضحايا بين العاملين في القطاع الصحي ودمار الاقتصادات المحلية تمثل عقبات رئيسية أمام استقرار السكان.",
-    "ويعد الوضع شديد القسوة بالنسبة للمجتمعات الزراعية على طول الخط الأزرق، حيث لا يزال نحو 200 ألف شخص عاجزين عن العودة إلى قرى مجاورة لمناطق تسيطر عليها القوات الإسرائيلية. وحذر ريزا من أن غياب الأمان يثني العائلات عن الاستثمار في إعادة الإعمار، مما يفاقم أزمات قد تؤدي إلى مواجهة ما يصل إلى 1.15 مليون شخص في لبنان لانعدام حاد في الأمن الغذائي بحلول منتصف عام 2027."
-   ]
-  },
-  {
-   "id": "35648cb7fa9e",
-   "lang": "en",
-   "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/international/iran-responsible-for-killing-of-indian-seafarers-in-hormuz-us-envoy-to-un/article71786375.ece",
-   "date": "2026-12-07T09:37:47Z",
-   "countries": [
-    "IND",
-    "IRN"
-   ],
-   "score": 8,
-   "title": "Iran responsible for killing of Indian seafarers in Hormuz: U.S. Envoy to UN",
-   "title_en": "Iran responsible for killing of Indian seafarers in Hormuz: U.S. Envoy to UN",
-   "summary_en": "US Ambassador to the United Nations Mike Waltz claimed that Iran is targeting Indian mariners in the Strait of Hormuz, a crucial corridor for international petroleum shipments.",
-   "body_en": [
-    "Speaking at the Reagan National Defence Forum, Waltz stated that China is increasingly urging Iran to halt attacks on commercial maritime traffic, highlighting that most victims have been of Indian origin and that Southeast Asia is heavily impacted.",
-    "According to Indian authorities, 20 Indian mariners have died in attacks on shipping this year across West Asia and the Black Sea. Separately, the International Maritime Organisation documented 151 maritime incidents and 26 seafarer deaths in the Strait of Hormuz since the regional crisis escalated on 28 February."
-   ],
-   "title_fa": "نماینده آمریکا در سازمان ملل: ایران مسئول کشته‌شدن دریانوردان هندی در تنگه هرمز است",
-   "summary_fa": "مایک والتز، نماینده ایالات متحده در سازمان ملل، مدعی شد که ایران دریانوردان هندی را در تنگه هرمز که یک آبراهه حیاتی برای ترانزیت نفت جهان است هدف قرار می‌دهد.",
-   "body_fa": [
-    "مایک والتز در همایش دفاع ملی ریگان اظهار داشت چین فشارها بر ایران را برای پایان دادن به حملات علیه کشتیرانی افزایش داده است و افزود که بیشتر دریانوردان هدف قرار گرفته تبعه هند بوده‌اند و منطقه جنوب شرق آسیا بیشترین آسیب را دیده است.",
-    "به گفته نمایندگی هند در سازمان ملل، ۲۰ دریانورد هندی طی سال جاری در جریان حمله به کشتی‌های تجاری در منطقه غرب آسیا و دریای سیاه جان باخته‌اند. سازمان بین‌المللی دریانوردی نیز از تاریخ ۲۸ فوریه تاکنون ۱۵۱ حادثه دریایی و مرگ ۲۶ دریانورد را در تنگه هرمز به ثبت رسانده است."
-   ],
-   "title_ar": "مندوب أميركا لدى الأمم المتحدة: إيران مسؤولة عن مقتل بحارة هنود في مضيق هرمز",
-   "summary_ar": "زعم مندوب الولايات المتحدة لدى الأمم المتحدة مايك والتز أن إيران تستهدف البحارة الهنود في مضيق هرمز، الذي يعد ممراً استراتيجياً لإمدادات النفط العالمية.",
-   "body_ar": [
-    "وفي حديثه خلال منتدى ريغان للدفاع الوطني، صرح مايك والتز بأن الصين تمارس ضغوطاً متزايدة على إيران لوقف استهداف سفن الشحن، مشيراً إلى أن معظم الضحايا هم من أصول هندية وأن جنوب شرق آسيا هو الأكثر تضرراً.",
-    "ووفقاً للمندوب الهندي لدى الأمم المتحدة، قُتل 20 بحاراً هندياً في هجمات طالت الملاحة التجارية هذا العام في غرب آسيا والبحر الأسود. كما رصدت المنظمة البحرية الدولية 151 حادثاً بحرياً أسفرت عن مقتل 26 بحاراً في مضيق هرمز منذ 28 فبراير."
-   ]
-  },
-  {
-   "id": "57fe9512a61a",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-visit-iraq-us-pressure-mounts-baghdad-curb-ties",
-   "date": "2026-12-07T07:53:46Z",
-   "countries": [
-    "IRN",
-    "IRQ"
-   ],
-   "score": 7,
-   "title": "Araghchi to visit Iraq as US pressure mounts on Baghdad to curb ties",
-   "title_en": "Araghchi to visit Iraq as US pressure mounts on Baghdad to curb ties",
-   "summary_en": "Iranian Foreign Minister Abbas Araghchi will visit Iraq on Tuesday to meet senior officials in Baghdad and the Kurdistan region amid growing US diplomatic pressure on Iraq to restrict trade with Tehran.",
-   "body_en": [
-    "The visit follows statements by Iranian President Masoud Pezeshkian, who expressed expectations that Iraq would maintain economic ties despite Washington's campaign to exert economic pressure on Iran.",
-    "The Iranian president's comments came after the Iraqi government took action to gain control over oil fields and border crossings in the Kurdistan region as part of measures targeting oil smuggling."
-   ],
-   "title_fa": "عراقچی همزمان با افزایش فشارهای آمریکا بر بغداد برای کاهش روابط، به عراق سفر می‌کند",
-   "summary_fa": "عباس عراقچی، وزیر امور خارجه ایران، روز سه‌شنبه در میان افزایش فشارهای دیپلماتیک آمریکا بر عراق برای محدود کردن تجارت با تهران، برای دیدار با مقامات ارشد در بغداد و اقلیم کردستان به عراق سفر خواهد کرد.",
-   "body_fa": [
-    "این سفر پس از اظهارات مسعود پزشکیان، رئیس‌جمهور ایران انجام می‌شود که تأکید کرد ایران انتظار دارد عراق با وجود کمپین واشنگتن برای اعمال فشار اقتصادی بر ایران، روابط اقتصادی خود را حفظ کند.",
-    "سخنان رئیس‌جمهور ایران پس از آن مطرح شد که دولت عراق اقداماتی را برای به دست گرفتن کنترل میدان‌های نفتی و گذرگاه‌های مرزی در اقلیم کردستان در راستای مقابله با قاچاق نفت انجام داد."
-   ],
-   "title_ar": "عراقجي يزور العراق مع تزايد الضغوط الأمريكية على بغداد للحد من العلاقات",
-   "summary_ar": "قوم وزير الخارجية الإيراني عباس عراقجي بزيارة إلى العراق يوم الثلاثاء للقاء كبار المسؤولين في بغداد وإقليم كردستان، وسط ضغوط دبلوماسية أمريكية متزايدة على العراق للحد من التجارة مع تهران.",
-   "body_ar": [
-    "تأتي الزيارة عقب تصريحات للرئيس الإيراني مسعود بزشكيان، أعرب فيها عن تطلع بلاده إلى أن تحافظ بغداد على العلاقات الاقتصادية رغم الحملة الأمريكية لممارسة ضغوط اقتصادية على طهران.",
-    "وجاءت تصريحات الرئيس الإيراني بعد تحرك الحكومة العراقية لفرض سيطرتها على حقول نفطية ومعابر حدودية في إقليم كردستان ضمن حملة لمكافحة تهريب النفط."
-   ]
-  },
-  {
-   "id": "0c556e0e6306",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
-   "date": "2026-12-07T07:47:59Z",
-   "countries": [
-    "ISR",
-    "PSE"
-   ],
-   "score": 5,
-   "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-   "title_en": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
-   "summary_en": "Gadi Eisenkot, leader of the Yashar party, has formed Israel's 38th government after notifying President Isaac Herzog, replacing Benjamin Netanyahu and his far-right allies Itamar Ben-Gvir and Bezalel Smotrich, though analysts expect little change for Palestinians.",
-   "body_en": [
-    "Eisenkot is assembling a minority emergency cabinet uniting his party Yashar with Yisrael Beiteinu under Avigdor Liberman, Yesh Atid led by Yair Lapid, and The Democrats led by Yair Golan, while relying on external support from Mansour Abbas's Ra'am and abstention from Yousef Jabareen's Arab Joint List. Liberman is expected to take the defence portfolio, Lapid foreign affairs, and Golan internal security.",
-    "Analysts note that while Eisenkot opposes Smotrich's settlement expansion and may unfreeze clearance funds for the Palestinian Authority, he rejects a Palestinian state and maintains a military doctrine advocating force in Gaza and Lebanon."
-   ],
-   "title_fa": "دولت اسرائیل به رهبری آیزنکوت امید چندانی برای تغییر وضعیت فلسطینی‌ها ایجاد نمی‌کند",
-   "summary_fa": "گادی آیزنکوت، رهبر حزب یاشار، پس از اطلاع به رئیس‌جمهور اسحاق هرتزوگ، ۳۸مین دولت اسرائیل را تشکیل داد و جانشین بنیامین نتانیاهو و متحدان راست‌گرای افراطی‌اش ایتمار بن‌گویر و بزالل اسموتریچ شد؛ هرچند تحلیلگران انتظار تغییر چندانی برای فلسطینی‌ها ندارند.",
-   "body_fa": [
-    "آیزنکوت در حال تشکیل یک کابینه اضطراری اقلیت است که حزب یاشار را با حزب اسرائیل خانه ما به رهبری آویگدور لیبرمن، یش عتید به رهبری یائیر لاپید و دمکرات‌ها به رهبری یائیر گولان متحد می‌کند، در حالی که به حمایت بیرونی راعم به رهبری منصور عباس و امتناع فهرست مشترک عربی به رهبری یوسف جبارین متکی است. انتظار می‌رود لیبرمن وزارت دفاع، لاپید وزارت امور خارجه و گولان امنیت داخلی را بر عهده بگیرند.",
-    "تحلیلگران اشاره می‌کنند در حالی که آیزنکوت با گسترش شهرک‌سازی‌های اسموتریچ مخالف است و ممکن است درآمد مالیاتی تشکیلات خودگردان فلسطین را از توقیف خارج کند، او با تشکیل کشور مستقل فلسطینی مخالف است و همچنان از دکترین نظامی متکی بر نیروی مفرط در غزه و لبنان حمایت می‌کند."
-   ],
-   "title_ar": "حكومة إسرائيلية برئاسة آيزنكوت لا تقدم أملًا يذكر بالتغيير للفلسطينيين",
-   "summary_ar": "شكل غادي آيزنكوت، زعيم حزب يشار، الحكومة الـ38 لإسرائيل بعد إبلاغ الرئيس يتسحاق هرتسوغ، ليحل محل بنيامين نتنياهو وحلفائه من اليمين المتطرف إيتمار بن غفير وبتسلئيل سموتريتش، رغم أن المحللين يتوقعون تغييرًا طفيفًا بالنسبة للفلسطينيين.",
-   "body_ar": [
-    "يعمل آيزنكوت على تشكيل حكومة طوارئ أقلية تجمع حزبه يشار مع حزب إسرائيل بيتنا بزعامة أفيغدور ليبرمان، وحزب يوجد مستقبل بزعامة يائير لابيد، والحزب الديمقراطي بزعامة يائير غولان، مع الاعتماد على دعم خارجي من القائمة العربية الموحدة بزعامة منصور عباس وامتناع القائمة المشتركة بزعامة يوسف جبارين عن التصويت. ومن المتوقع أن يتولى ليبرمان حقيبة الدفاع، ولابيد الخارجية، وغولان الأمن الداخلي.",
-    "ويرى محللون أنه رغم معارضة آيزنكوت للتوسع الاستيطاني لسموتريتش وإمكانية الإفراج عن أموال المقاصة للسلطة الفلسطينية، فإنه يرفض قيام دولة فلسطينية ويتمسك بالعقيدة العسكرية التي تدعو إلى استخدام القوة المفرطة في غزة ولبنان."
-   ]
-  },
-  {
-   "id": "4e856943017f",
-   "lang": "en",
-   "source": "BBC News",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T07:27:16Z",
-   "countries": [
-    "IND",
-    "PAK"
-   ],
-   "score": 7,
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "title_en": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "summary_en": "Pakistan has accused India's intelligence agency of orchestrating an attack on the Reko Diq copper and gold mine in Balochistan that killed eight people, an allegation that New Delhi has rejected as baseless.",
-   "body_en": [
-    "Pakistani Interior Minister Mohsin Naqvi stated that authorities have evidence demonstrating the involvement of India's Research & Analysis Wing in the Reko Diq attack, which involved an explosive-laden vehicle and a hostage-taking operation. All remaining hostages were rescued and seven attackers were killed, while the foreign-operated mining facility has suspended operations.",
-    "India's Ministry of External Affairs rejected the claims, urging Pakistan to focus on its domestic security challenges rather than blaming outside nations. While the Balochistan Liberation Front claimed responsibility for the assault, Pakistani officials maintained that the group acted under Indian sponsorship."
-   ],
-   "title_fa": "پاکستان آژانس جاسوسی هند را به طراحی حمله به معدن مس متهم کرد",
-   "summary_fa": "پاکستان آژانس اطلاعاتی هند را به طراحی حمله به معدن مس و طلا در ریکو دیک بلوچستان که منجر به کشته شدن هشت نفر شد متهم کرده است؛ ادعایی که دهلی نو آن را بی‌اساس خوانده و رد کرده است.",
-   "body_fa": [
-    "محسن نقوی، وزیر کشور پاکستان، اعلام کرد که مقامات شواهدی در دست دارند که نقش شاخه تحقیقات و تحلیل هند را در حمله به ریکو دیک، که شامل انفجار خودروی حامل مواد منفجره و گروگان‌گیری بود، اثبات می‌کند. تمامی گروگان‌های باقی‌مانده نجات یافته و هفت مهاجم کشته شدند، در حالی که این مجموعه معدنی فعالیت‌های خود را به حالت تعلیق درآورده است.",
-    "وزارت امور خارجه هند این ادعاها را رد کرد و از پاکستان خواست به جای متهم کردن کشورهای دیگر، بر چالش‌های امنیتی داخلی خود تمرکز کند. در حالی که جبهه آزادی‌بخش بلوچستان مسئولیت این حمله را بر عهده گرفته است، مقامات پاکستانی تأکید دارند که این گروه تحت حمایت هند عمل کرده است."
-   ],
-   "title_ar": "باكستان تتهم وكالة الاستخبارات الهندية بالتخطيط للهجوم على مناجم النحاس",
-   "summary_ar": "اتهمت باكستان وكالة الاستخبارات الهندية بالتخطيط لهجوم استهدف منجم ريكو ديك للنحاس والذهب في بلوشستان أسفر عن مقتل ثمانية أشخاص، وهو اتهام رفضته نيو دلهي واعتبرته لا أساس له من الصحة.",
-   "body_ar": [
-    "صرح وزير الداخلية الباكستاني محسن نقفي بأن السلطات تمتلك أدلة تظهر تورط جناح البحث والتحليل الهندي في هجوم ريكو ديك، والذي تضمن سيارة مفخخة وعملية احتجاز احتجاز رهن. وتم إنقاذ جميع الرهائن المتبقين ومقتل سبعة مهاجمين، بينما أعلنت الشركة المشغلة للمنجم تعليق عملياتها.",
-    "ورفضت وزارة الخارجية الهندية هذه المزاعم، داعية باكستان إلى التركيز على تحدياتها الأمنية المحلية بدلاً من إلقاء اللوم على الدول الأخرى. وبينما أعلنت جبهة تحرير بلوشستان مسؤوليتها عن الهجوم، واصل المسؤولون الباكستانيون تأكيدهم على أن الجماعة نفذت العملية برعاية هندية."
-   ]
-  },
-  {
-   "id": "00588daaecfc",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
-   "date": "2026-12-07T07:06:04Z",
-   "countries": [
-    "IND"
-   ],
-   "score": 5,
-   "title": "Nipah virus alert issued in southern India amid new infections",
-   "title_en": "Nipah virus alert issued in southern India amid new infections",
-   "summary_en": "Authorities in southern India have issued an alert over the deadly Nipah virus after several people fell ill in Telangana state from consuming contaminated palm toddy.",
-   "body_en": [
-    "A 10-member team from the federal Health Ministry has been sent to Telangana's capital, Hyderabad, to coordinate with the state government and oversee rapid testing. Government advisories warned residents against climbing fruit trees, entering abandoned wells, or drinking raw date palm juice that could be contaminated by fruit bats.",
-    "The Nipah virus is transmitted to humans from animals like bats, contaminated food, or person-to-person contact, causing symptoms such as fever, headache, confusion, and potential coma. According to the World Health Organization, there are currently no approved vaccines or treatments for the infection."
-   ],
-   "title_fa": "هشدار درباره ویروس نیپا در جنوب هند در پی ابتلاهای جدید",
-   "summary_fa": "مقامات در جنوب هند پس از بیمار شدن چند نفر در ایالت تلنگانا بر اثر مصرف مشروب خرما (تادی) آلوده، درباره ویروس کشنده نیپا هشدار دادند.",
-   "body_fa": [
-    "یک تیم ۱۰ نفره از وزارت بهداشت فدرال هند برای هماهنگی با دولت ایالتی و نظارت بر آزمایش‌های سریع به حیدرآباد، مرکز ایالت تلنگانا، اعزام شده است. هشدار رسمی حکومت به ساکنان توصیه کرده است از بالا رفتن از درختان میوه، ورود به چاه‌های متروکه و مصرف آب خرمای خام که ممکن است توسط خفاش‌های میوه‌خوار آلوده شده باشد، خودداری کنند.",
-    "ویروس نیپا از طریق حیواناتی مانند خفاش‌ها، غذای آلوده یا تماس فرد با فرد به انسان منتقل می‌شود و نشانه‌هایی مانند تب، سردرد، گیجی و اغما ایجاد می‌کند. به گفته سازمان جهانی بهداشت، در حال حاضر هیچ واکسن یا درمان تاییدشده‌ای برای این بیماری وجود ندارد."
-   ],
-   "title_ar": "تحذير من فيروس نيباه في جنوب الهند وسط إصابات جديدة",
-   "summary_ar": "أصدرت السلطات في جنوب الهند تحذيراً بشأن فيروس نيباه القاتل بعد إصابة عدة أشخاص بالمرض في ولاية تيلانغانا إثر تناول مشروب نبيذ النخيل الملوث.",
-   "body_ar": [
-    "تم إرسال فريق مكون من 10 أعضاء من وزارة الصحة الاتحادية إلى حيدر أباد، عاصمة ولاية تيلانغانا، للتنسيق مع حكومة الولاية والإشراف على الفحوصات السريعة. وحذرت التوجيهات الحكومية السكان من تسلق أشجار الفاكهة، أو دخول الآبار المهجورة، أو تناول عصير نخل التمر الخام الذي قد يكون ملوثاً بخفافيش الفاكهة.",
-    "ينتقل فيروس نيباه إلى البشر من حیوانات مثل الخفافيش، أو الأطعمة الملوثة، أو الاتصال المباشر بين الأشخاص، وتظهر أعراضه على شكل حمى وصداع وتبلبل ذهني وقد تصل إلى الغيبوبة. ووفقاً لمنظمة الصحة العالمية، لا يوجد حالياً أي لقاح أو علاج معتمد لهذا المرض."
-   ]
-  },
-  {
-   "id": "a69f4090ad34",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/schumer-says-new-israel-government-opportunity-us-readjust-ties-israel",
-   "date": "2026-12-07T07:01:40Z",
-   "countries": [
-    "ISR"
-   ],
-   "score": 6,
-   "title": "Schumer says new Israel government opportunity for US to readjust ties with Israel",
-   "title_en": "Schumer says new Israel government opportunity for US to readjust ties with Israel",
-   "summary_en": "Incoming US Senate majority leader Chuck Schumer stated that the formation of a new government in Israel to replace Benjamin Netanyahu presents an opportunity for the US and the Democratic Party to reset relations with Israel.",
-   "body_en": [
-    "According to a video shared by The National Desk, Schumer expressed hope that Netanyahu would no longer serve as prime minister, criticizing him for causing harm to Israel internally, in the Middle East, and in the United States."
-   ],
-   "title_fa": "شومر: دولت جدید اسرائیل فرصتی برای آمریکا جهت بازتنظیم روابط با اسرائیل است",
-   "summary_fa": "چاک شومر، رهبر آینده اکثریت سنای آمریکا، اعلام کرد که تشکیل دولت جدید در اسرائیل برای جایگزینی بنیامین نتانیاهو، فرصتی واقعی برای آمریکا و حزب دمکرات جهت بازتنظیم روابط با اسرائیل است.",
-   "body_fa": [
-    "بر اساس ویدئویی که توسط رسانه آمریکایی «نشنال دسک» منتشر شده، شومر ابراز امیدواری کرد که نتانیاهو دیگر نخست‌وزیر نباشد و انتقاد کرد که او به اسرائیل در داخل، در خاورمیانه و در آمریکا آسیب زده است."
-   ],
-   "title_ar": "شومر يقول إن الحكومة الإسرائيلية الجديدة فرصة للولايات المتحدة لإعادة ضبط العلاقات مع إسرائيل",
-   "summary_ar": "صرح تشاك شومر، زعيم الأغلبية القادم في مجلس الشيوخ الأمريكي، أن تشكيل حكومة جديدة في إسرائيل لبديل بنيامين نتنياهو يمثل فرصة حقيقية للولايات المتحدة والحزب الديمقراطي لإعادة ضبط العلاقات مع إسرائيل.",
-   "body_ar": [
-    "وفقًا لمقطع فيديو نشرته وسيلة الإعلام الأمريكية \"ذا ناشيونال ديسك\"، أعرب شومر عن أمله في ألا يظل نتنياهو رئيسًا للوزراء، موجهًا انتقادات له بأنه أضر بإسرائيل داخليًا وفي الشرق الأوسط وفي الولايات المتحدة."
-   ]
-  },
-  {
-   "id": "722fb23005a3",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-territories-top-uns-37-billion-aid-appeal-2027",
-   "date": "2026-12-07T05:35:29Z",
-   "countries": [
-    "PSE"
-   ],
-   "score": 6,
-   "title": "Palestinian territories top UN’s $37 billion aid appeal for 2027",
-   "title_en": "Palestinian territories top UN’s $37 billion aid appeal for 2027",
-   "summary_en": "The United Nations has launched a $37 billion humanitarian appeal for 2027 to assist 148 million people, with the occupied Palestinian territories requested to receive the largest portion at $4.6 billion.",
-   "body_en": [
-    "The appeal also requests $3.3 billion for Sudan, $2.9 billion for Syria, $2.7 billion for Ukraine, and an additional $2.7 billion for a plan targeting the return and resilience of Syrian refugees. UN aid chief Tom Fletcher noted that humanitarian operations over the last two years have suffered from funding cuts, rising costs, and access restrictions.",
-    "While an estimated 234 million people globally need emergency assistance, the UN plan targets the 148 million facing the most critical needs. Meanwhile, the UN's appeal for 2026 is currently only 45 percent funded."
-   ],
-   "title_fa": "سرزمین‌های فلسطینی در صدر درخواست کمک ۳۷ میلیارد دلاری سازمان ملل برای سال ۲۰۲۷ قرار گرفت",
-   "summary_fa": "سازمان ملل متحد برای ارائه کمک‌های حیاتی در سال ۲۰۲۷ به ۱۴۸ میلیون نفر، خواستار ۳۷ میلیارد دلار بودجه شد که سرزمین‌های اشغالی فلسطین با ۴.۶ میلیارد دلار بیشترین سهم را در این میان دارد.",
-   "body_fa": [
-    "در این درخواست همچنین ۳.۳ میلیارد دلار برای سودان، ۲.۹ میلیارد دلار برای سوریه، ۲.۷ میلیارد دلار برای اوکراین و ۲.۷ میلیارد دلار دیگر برای طرح بازگشت و تاب‌آوری آوارگان سوری در نظر گرفته شده است. تام فلچر، مسئول امدادرسانی سازمان ملل، اشاره کرد که عملیات‌های بشردوستانه طی دو سال گذشته از کاهش بودجه، افزایش هزینه‌ها و محدودیت‌های دسترسی آسیب دیده‌اند.",
-    "در حالی که برآورد می‌شود ۲۳۴ میلیون نفر در سطح جهان به کمک‌های اضطراری نیاز دارند، طرح سازمان ملل ۱۴۸ میلیون نفر از نیازمندترین افراد را هدف قرار داده است. در همین حال، بودجه درخواست‌شده سازمان ملل برای سال ۲۰۲۶ تاکنون تنها ۴۵ درصد تأمین شده است."
-   ],
-   "title_ar": "الأراضي الفلسطينية تتصدر نداء المساعدات الذي أطلقته الأمم المتحدة بقيمة 37 مليار دولار لعام 2027",
-   "summary_ar": "وجهت الأمم المتحدة نداءً لجمع 37 مليار دولار لتقديم مساعدات حيوية في عام 2027 لنحو 148 مليون شخص، حيث استحوذت الأراضي الفلسطينية المحتلة على الحصة الأكبر بمبلغ 4.6 مليار دولار.",
-   "body_ar": [
-    "ويتضمن النداء أيضًا طلب 3.3 مليار دولار للسودان، و2.9 مليار دولار لسوريا، و2.7 مليار دولار لأوكرانيا، بالإضافة إلى 2.7 مليار دولار أخرى لخطط عودة وصمود اللاجئين السوريين. وأشار توم فليتشر، منسق الشؤون الإنسانية بالأمم المتحدة، إلى أن العمليات الإنسانية خلال العامين الماضيين عانت من تقليص التمويل، وارتفاع التكاليف، وقيود الوصول.",
-    "وفي حين يُقدَّر أن 234 مليون شخص حول العالم بحاجة إلى مساعدات طارئة، تستهدف خطة الأمم المتحدة 148 مليون شخص من الأكثر احتياجًا. في الوقت نفسه، لم يتم تمويل سوى 45 بالمئة فقط من نداء الأمم المتحدة لعام 2026 حتى الآن."
-   ]
-  },
-  {
-   "id": "fec3a18eb478",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/canada-condemns-houthi-attack-riyadh-urges-protection-civilians",
-   "date": "2026-12-07T05:08:57Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "score": 5,
-   "title": "Canada condemns Houthi attack on Riyadh, urges protection of civilians",
-   "title_en": "Canada condemns Houthi attack on Riyadh, urges protection of civilians",
-   "summary_en": "Canada has strongly condemned a recent attack by the Houthis on Riyadh that targeted civilian infrastructure and financial sector buildings.",
-   "body_en": [
-    "Global Affairs Canada stated in social media posts that these actions endanger civilians and threaten regional security and stability, while calling on all parties to protect civilians and civilian infrastructure."
-   ],
-   "title_fa": "کانادا حمله حوثی‌ها به ریاض را محکوم کرد و خواستار حفاظت از غیرنظامیان شد",
-   "summary_fa": "کانادا حمله اخیر حوثی‌ها به ریاض را که زیرساخت‌های غیرنظامی و ساختمان‌های بخش مالی را هدف قرار داد، به شدت محکوم کرد.",
-   "body_fa": [
-    "وزارت امور خارجه کانادا در پیام‌هایی در شبکه‌های اجتماعی اعلام کرد این اقدامات بی‌پروا غیرنظامیان را به خطر می‌اندازد و امنیت و ثبات منطقه را تهدید می‌کند، و از همه طرف‌ها خواست از غیرنظامیان و زیرساخت‌های غیرنظامی محافظت کنند."
-   ],
-   "title_ar": "كندا تدين هجوم الحوثيين على الرياض وتحث على حماية المدنيين",
-   "summary_ar": "دانت كندا بشدة الهجوم الأخير الذي شنّه الحوثيون على الرياض والذي استهدف بنى تحتية مدنية ومباني في القطاع المالي.",
-   "body_ar": [
-    "وذكرت وزارة الخارجية الكندية في منشورات على وسائل التواصل الاجتماعي أن هذه التصرفات الطائشة تعرض المدنيين للخطر وتهدد الأمن والاستقرار الإقليميين، داعية جميع الأطراف إلى ضمان حماية المدنيين والبنية التحتية المدنية."
-   ]
-  },
-  {
-   "id": "2d873938d70b",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/npt-places-no-limit-uranium-enrichment-iran-reacts-un-chiefs-doha",
-   "date": "2026-12-07T04:14:02Z",
-   "countries": [
-    "IRN"
-   ],
-   "score": 8,
-   "title": "'NPT does not impose 3% limit on enrichment': Iran reacts to Guterres' remarks",
-   "title_en": "'NPT does not impose 3% limit on enrichment': Iran reacts to Guterres' remarks",
-   "summary_en": "Iran's Permanent Mission to the United Nations in Vienna has rejected statements by UN Secretary-General Antonio Guterres that countries are limited to enriching uranium to around three percent, stating that no such limit exists under the Nuclear Non-Proliferation Treaty.",
-   "body_en": [
-    "In a statement on social media platform X, the Iranian mission called for clarification from Guterres following his remarks at the Doha Forum. While acknowledging Guterres's support for the right to enrich uranium, Iran asserted that the statement did not accurately reflect the core principles or text of the NPT, emphasizing that peaceful enrichment rights are inalienable and not subject to outside consent.",
-    "Tehran highlighted that peaceful applications permit enrichment to higher levels, including 20 percent for radioisotopes or above 20 percent for naval propulsion. The mission added that no state or international organization has the authority to impose an arbitrary cap or threshold on enrichment."
-   ],
-   "title_fa": "واکنش ایران به سخنان گوترش: «ان‌پی‌تی محدودیتی ۳ درصدی برای غنی‌سازی اعمال نمی‌کند»",
-   "summary_fa": "نمایندگی دائم ایران نزد سازمان‌های بین‌المللی در وین سخنان آنتونیو گوترش، دبیرکل سازمان ملل، مبنی بر محدودیت غنی‌سازی اورانیوم تا حدود سه درصد را رد کرد و اعلام داشت که هیچ محدودیتی در معاهده منع گسترش سلاح‌های هسته‌ای وجود ندارد.",
-   "body_fa": [
-    "نمایندگی ایران در بیانیه‌ای در شبکه اجتماعی ایکس خواستار شفاف‌سازی گوترش درباره سخنانش در تالار دوحه شد. ایران ضمن استقبال از تأیید اصل حق غنی‌سازی توسط گوترش، تأکید کرد که اظهارات وی منعکس‌کننده اصول و متن ان‌پی‌تی نیست و حق غنی‌سازی صلح‌آمیز ذاتی بوده و مشروط به موافقت هیچ طرفی نیست.",
-    "تهران خاطرنشان کرد که استفاده‌های صلح‌آمیز شامل غنی‌سازی در سطوح بالاتر، مانند ۲۰ درصد برای رادیوایزوتوپ‌ها یا بالای ۲۰ درصد برای پیشران‌های دریایی می‌شود. این نمایندگی افزود هیچ کشور یا سازمانی نمی‌تواند سقف یا حد عددی من‌درآوردی برای غنی‌سازی تعیین کند."
-   ],
-   "title_ar": "إيران تراد على تصريحات غوتيريش: «معاهدة عدم انتشار الأسلحة النبوية لا تفرض حداً أقصى للتخصيب بنسبة 3%»",
-   "summary_ar": "نفت بعثة إيران الدائمة لدى الأمم المتحدة في فيينا تصريحات الأمين العام للأمم المتحدة أنطونيو غوتيريش التي ذكر فيها أن الدول يحق لها تخصيب اليورانيوم بنسبة تقارب 3 بالمئة، مؤكدة أن معاهدة عدم انتشار الأسلحة النووية لا تفرض أي حد من هذا القبيل.",
-   "body_ar": [
-    "ودعت البعثة الإيرانية في بيان على منصة إكس غوتيريش إلى تقديم إيضاحات بشأن تصريحاته في منتدى الدوحة. ورغم إشادتها بتأكيده على حق التخصيب، شددت إيران على أن تصريحه لا يعكس بصلة مبادئ أو نص معاهدة عدم انتشار الأسلحة النووية، مؤكدة أن ممارسة هذا الحق غير خاضعة لموافقة أي طرف.",
-    "وأشارت تهران إلى أن الاستخدامات السلمية تتضمن التخصيب لمستويات أعلى، مثل 20 بالمئة لإنتاج النظائر المشعة أو أكثر من 20 بالمئة للمحركات البحرية. وأضافت البعثة أنه لا يحق لأي دولة أو منظمة فرض سقف تحكمي أو حد عددي على التخصيب."
-   ]
-  },
-  {
-   "id": "f5bec5bcae8a",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/next-congress-will-work-immediately-end-trumps-iran-war-democrats-say",
-   "date": "2026-12-07T03:36:25Z",
-   "countries": [
-    "IRN"
-   ],
-   "score": 7,
-   "title": "Next Congress will work immediately to end Trump's Iran war, Democrats say",
-   "title_en": "Next Congress will work immediately to end Trump's Iran war, Democrats say",
-   "summary_en": "US House Foreign Affairs Committee Democrats announced that Representative Gregory Meeks will prioritize ending the war with Iran when the new Congress convenes next month.",
-   "body_en": [
-    "Representative Meeks stated that Democrats plan to utilize their congressional majorities to halt military operations, arguing that the conflict has imposed significant financial burdens on American families."
-   ],
-   "title_fa": "دموکرات‌ها می‌گویند کنگره بعدی فوراً برای پایان دادن به جنگ ترامپ با ایران تلاش خواهد کرد",
-   "summary_fa": "دموکرات‌های کمیته امور خارجی مجلس نمایندگان آمریکا اعلام کردند که گرگوری ميكس با آغاز به کار کنگره جدید در ماه آینده، پایان دادن به جنگ با ایران را در اولویت قرار خواهد داد.",
-   "body_fa": [
-    "نماینده گرگوری میکس اعلام کرد که دموکرات‌ها قصد دارند از اکثریت خود در کنگره برای توقف عملیات نظامی استفاده کنند و اظهار داشت که این مناقشه هزینه‌های مالی سنگینی را بر خانواده‌های آمریکایی تحمیل کرده است."
-   ],
-   "title_ar": "الديمقراطيون ينوون العمل فوراً لإنهء حرب ترامب على إيران في الكونغرس القادم",
-   "summary_ar": "أعلن الديمقراطيون في لجنة الشؤون الخارجية بمجلس النواب الأمريكي أن النائب غريغوري ميكس سيضع في مقدمة أولوياته إنهاء الحرب مع إيران عند انعقاد الكونغرس الجديد الشهر المقبل.",
-   "body_ar": [
-    "صرح النائب ميكس بأن الديمقراطيين يخططون لاستخدام أغلبيتهم في الكونغرس لإيقاف العمليات العسكرية، مشيراً إلى أن الصراع فرض أعباءً مالية كبيرة على العائلات الأمريكية."
-   ]
-  },
-  {
-   "id": "43b701daff03",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-carried-out-128-attacks-seven-governorates-houthis",
-   "date": "2026-12-07T03:01:13Z",
-   "countries": [
-    "SAU",
-    "YEM"
-   ],
-   "score": 7,
-   "title": "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
-   "title_en": "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
-   "summary_en": "A Houthi military spokesman stated that forces from the Saudi-led coalition launched 128 attacks across seven Yemeni governorates, causing civilian casualties.",
-   "body_en": [
-    "The reported strikes targeted several areas, including neighborhoods in Sanaa. Meanwhile, military officials aligned with Yemen's internationally recognized government reported conducting hundreds of operations against Houthi positions that resulted in casualties among Houthi fighters."
-   ],
-   "title_fa": "حوثی‌ها می‌گویند ائتلاف به رهبری عربستان ۱۲۸ حمله در هفت استان انجام داده است",
-   "summary_fa": "سخنگوی نظامی حوثی‌ها اعلام کرد که نیروهای ائتلاف به رهبری عربستان ۱۲۸ حمله را در هفت استان یمن انجام دادند که به تلفات غیرنظامی منجر شد.",
-   "body_fa": [
-    "حملات گزارش‌شده مناطق مختلفی از جمله محله‌هایی در صنعا را هدف قرار دادند. در همین حال، مقامات نظامی وابسته به دولت به رسمیت شناخته‌شده بین‌المللی یمن از انجام صدها عملیات علیه مواضع حوثی‌ها خبر دادند که به کشته شدن تعدادی از نیروهای حوثی انجامید."
-   ],
-   "title_ar": "التحالف بقيادة السعودية نفذ 128 هجوماً في سبع محافظات، وفقاً للحوثيين",
-   "summary_ar": "أعلن المتحدث العسكري باسم الحوثيين أن قوات التحالف الذي تقوده السعودية نفذت 128 هجوماً استهدفت سبع محافظات يمنية، مما أسفر عن سقوط ضحايا في صفوف المدنيين.",
-   "body_ar": [
-    "استهدفت الضربات المذكورة مناطق عدة، بما في ذلك أحياء في العاصمة صنعاء. في غضون ذلك، أفاد مسؤولون عسكريون تابعون للحكومة المعترف بها دولياً بتنفيذ مئات الهجمات ضد مواقع الحوثيين أسفرت عن سقوط قتلى في صفوفهم."
-   ]
-  },
-  {
-   "id": "0c00a96ae88d",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049520/underfunded-unrwa-pins-hope-on-gulf-states",
-   "date": "2026-12-07T02:50:51Z",
-   "countries": [
-    "PSE",
-    "QAT"
-   ],
-   "score": 6,
-   "title": "Underfunded UNRWA pins hope on Gulf states",
-   "title_en": "Underfunded UNRWA pins hope on Gulf states",
-   "summary_en": "UNRWA's acting commissioner-general Christian Saunders stated at the Doha Forum that the agency is hoping Gulf nations will help cover its financial deficit, which threatens its ability to function.",
-   "body_en": [
-    "The UN agency for Palestinian refugees faces severe funding gaps after the US froze its contributions following Israeli accusations that some agency staff aided Hamas. Saunders noted that although the US funding freeze previously created a $250 million deficit this year, the agency reduced it to $60 million.",
-    "Saunders and UN chief Antonio Guterres discussed the funding crisis with Qatari Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani, who promised to examine the issue. Saunders highlighted that while Gulf states covered UNRWA's deficit during a US funding freeze in 2019, their commitments this year amounted to only seven percent of what they provided in 2019."
-   ],
-   "title_fa": "آنروا که با کسر بودجه مواجه است به کشورهای خلیج فارس چشم امید دوخته است",
-   "summary_fa": "کریستین ساندرز، سرپرست کمیسر عمومی آنروا، در حاشیه مجمع دوحه اعلام کرد که این آژانس امیدوار است کشورهای خلیج فارس به جبران کسر بودجه آن کمک کنند؛ مشکلی که می‌تواند توانایی عملیاتی آن را مختل کند.",
-   "body_fa": [
-    "آژانس آوارگان فلسطینی سازمان ملل در پی تعلیق کمک‌های مالی آمریکا پس از اتهامات اسرائیل مبنی بر کمک کارمندان آن به حماس، با کمبود شدید بودجه مواجه است. ساندرز اشاره کرد که اگرچه توقف بودجه آمریکا شکافی ۲۵۰ میلیون دلاری در سال جاری ایجاد کرد، اما این آژانس توانست آن را به ۶۰ میلیون دلار کاهش دهد.",
-    "ساندرز و آنتونیو گوترش، دبیرکل سازمان ملل، این بحران بودجه را با شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر قطر مطرح کردند و او قول داد موضوع را به طور جدی بررسی کند. ساندرز خاطرنشان کرد در حالی که کشورهای خلیج فارس در سال ۲۰۱۹ کسری آنروا را پوشش دادند، تعهدات امسال آن‌ها تنها هفت درصد میزان پرداختی در سال ۲۰۱۹ بوده است."
-   ],
-   "title_ar": "الأونروا التي تعاني من نقص التمويل تعلق آمالها على دول الخليج",
-   "summary_ar": "صرح كريستيان سوندرز، القائم بأعمال المفوض العام للأونروا، على هامش منتدى الدوحة، أن آژانس امیدوار است دول الخليج لإنقاذها وتغطية العجز المالي الذي قد يعيق قدرتها على العمل.",
-   "body_ar": [
-    "تواجه وكالة غوث وتشغيل اللاجئين الفلسطينيين التابعة للأمم المتحدة عجزًا مالیًا حادًا بعد أن جمدت الولايات المتحدة تمويلها إثر اتهامات إسرائيلية لموظفين بالمساعدة في حماس. وأشار سوندرز إلى أنه رغم أن التجميد الأمريكي تسبب في فجوة أولية بقيمة 250 مليون دولار هذا العام، إلا أن الوكالة تمكنت من تقليصها إلى 60 مليون دولار.",
-    "وناقش سوندرز والأمين العام للأمم المتحدة أنتونيغو غوتيريش هذه الأزمة مع رئيس الوزراء والوزير القطري الشيخ محمد بن عبد الرحمن آل ثاني الذي وعد بالنظر في الأمر بجدية. وأوضح سوندرز أنه في حين غطت دول الخليج العجز في عام 2019، فإن التزاماتها هذا العام بلغت سبعة بالمئة فقط مما قدمته في 2019."
-   ]
-  },
-  {
-   "id": "3de6c52f33dc",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2049530/us-pakistan-to-resume-dialogue-after-a-decade",
-   "date": "2026-12-07T02:41:42Z",
-   "countries": [
-    "PAK"
-   ],
-   "score": 8,
-   "title": "US, Pakistan to resume dialogue after a decade",
-   "title_en": "US, Pakistan to resume dialogue after a decade",
-   "summary_en": "Pakistan and the United States are set to resume face-to-face political dialogue in Islamabad on December 10 after a nearly ten-year gap, signaling a renewed bilateral engagement focused on strategic, economic, and regional issues.",
-   "body_en": [
-    "The consultations will be led by US Under Secretary of State for Political Affairs Allison Hooker and Pakistani Foreign Secretary Asim Iftikhar Ahmad. The discussions are expected to cover political and strategic relations, regional security, economic cooperation, and critical mineral resources such as the Reko Diq mining project in Balochistan.",
-    "Relations between the two countries had cooled following the US military withdrawal from Afghanistan in August 2021. However, bilateral ties expanded under the second Trump administration, spanning investments in critical minerals, energy, cryptocurrency, and regional diplomatic facilitation."
-   ],
-   "title_fa": "آمریکا و پاکستان پس از یک دهه گفتگوهای سیاسی را از سر می‌گیرند",
-   "summary_fa": "پاکستان و ایالات متحده پس از وقفی نزدیک به یک دهه، گفتگوهای سیاسی حضوری خود را در ۱۰ دسامبر در اسلام‌آباد از سر می‌گیرند که نشان‌دهنده تعامل مجدد دو‌جانبه با تمرکز بر مسائل راهبردی، اقتصادی و منطقه‌ای است.",
-   "body_fa": [
-    "این رایزنی‌ها به سرپرستی آلیسون هوکر، معاون سیاسی وزارت خارجه آمریکا، و عاصم افتخار احمد، معاون وزیر امور خارجه پاکستان انجام خواهد شد. انتظار می‌رود گفتگوها موضوعاتی همچون روابط سیاسی و استراتژیک، امنیت منطقه‌ای، همکاری‌های اقتصادی و پروژه‌های معدنی از جمله معدن ریکو دک در بلوچستان را پوشش دهد.",
-    "روابط دو کشور پس از خروج نظامیان آمریکایی از افغانستان در اوت ۲۰۲۱ رو به سردی گذاشته بود. با این حال، روابط دوجانبه در دوره دوم ریاست‌جمهوری ترامپ گسترش یافته و شامل سرمایه‌گذاری در معادن بحرانی، انرژی، رمزارز و میانجی‌گری‌های دیپلماتیک منطقه‌ای شده است."
-   ],
-   "title_ar": "الولايات المتحدة وباكستان تستأنفان الحوار السياسي بعد انقطاع دام عقداً",
-   "summary_ar": "من المقرر أن تستأنف پاکستان والولايات المتحدة الحوار السياسي المباشر في إسلام آباد يوم 10 ديسمبر بعد انقطاع دام نحو عشر سنوات، مما يمثل مرحلة جديدة من التواصل الثنائي التركيز على القضايا الاستراتيجية والاقتصادية والإقليمية.",
-   "body_ar": [
-    "ستقود المحادثات وكيلة وزارة الخارجية الأمريكية للشؤون السياسية أليسون هوكر ووكيل وزارة الخارجية الباكستاني عاصم افتخار أحمد. ومن المتوقع أن تغطي المناقشات العلاقات السياسية والاستراتيجية، والأمن الإقليمي، والتعاون الاقتصادي، والموارد المعدنية مثل مشروع ريكو ديك للتعدين فيبلوشستان.",
-    "وكانت العلاقات بين البلدين قد شهدت فتوراً عقب الانسحاب الأمريكي من أفغانستان في أغسطس 2021. غير أن الاتصالات الثنائية توسعت خلال إدارة ترامب الثانية لتشمل الاستثمار في المعادن الحيوية والطاقة والعملات المشفرة والتسهيلات الدبلوماسية الإقليمية."
-   ]
-  },
-  {
-   "id": "542a598a6266",
-   "lang": "fa",
-   "source": "BBC Persian",
-   "url": "https://www.bbc.com/persian/articles/cmvg242844y9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-07T02:07:14Z",
-   "countries": [
-    "YEM"
-   ],
-   "score": 5,
-   "title": "حوثی‌ها چگونه از جنبشی محلی به قدرتی منطقه‌ای تبدیل شدند؟",
-   "title_en": "How the Houthis transformed from a local movement into a regional power",
-   "summary_en": "An analysis examines how the Houthi movement emerged from remote highlands in northern Yemen to become a powerful military force with regional influence.",
-   "body_en": [
-    "Following the 1962 revolution that overthrew the Zaidi Imamate and established the Yemen Arab Republic, the traditional Hashemite elites lost much of their political and economic influence. Decades of marginalization, combined with state alignment with rival Sunni currents and the spread of Salafism in Zaidi strongholds, fueled deep-seated grievances among the region's population.",
-    "In the early 1990s, the Believing Youth movement was formed in Saada province as an educational and religious revival initiative to protect Zaidi identity. Backed by social networks and tribal alliances, this movement laid the groundwork for what eventually became the armed Houthi movement."
-   ],
-   "title_fa": "حوثی‌ها چگونه از جنبشی محلی به قدرتی منطقه‌ای تبدیل شدند؟",
-   "summary_fa": "یک گزارش تحلیلی به بررسی چگونگی خروج جنبش حوثی‌ها از ارتفاعات دورافتاده شمال یمن و تبدیل آن به یک نیروی نظامی قدرتمند با نفوذ منطقه‌ای پرداخته است.",
-   "body_fa": [
-    "پس از انقلاب سال ۱۹۶۲ که به سرنگونی امامت زیدی و تاسیس جمهوری عربی یمن انجامید، نخبگان سنتی هاشمی بخش عمده‌ای از نفوذ سیاسی و اقتصادی خود را از دست دادند. دهه‌ها حاشیه‌رانی، در کنار گرایش دولت به جریان‌های سنی و گسترش اندیشه‌های سلفی در مناطق زیدی‌نشین، موجب انباشت نارضایتی در میان مردم این مناطق شد.",
-    "در اوایل دهه ۱۹۹۰، جنبش «جوانان مومن» در استان صعده به‌عنوان یک ابتکار آموزشی و مذهبی برای احیای هویت زیدی شکل گرفت. این جنبش با بهره‌گیری از شبکه‌های اجتماعی و پیوندهای قبایلی، پایه‌گذار چیزی شد که بعدها به جنبش مسلحانه حوثی‌ها تبدیل گردید."
-   ],
-   "title_ar": "كيف تحول الحوثيون من حركة محلية إلى قوة إقليمية؟",
-   "summary_ar": "يتناول تقرير تحليلي كيف نشأت حركة الحوثيين من المرتفعات النائية في شمال اليمن للتحول إلى قوة عسكرية ذات نفوذ إقليمي.",
-   "body_ar": [
-    "عقب ثورة عام 1962 التي أطاحت بالبسطة الإمامية الزيدية وأقامت الجمهورية العربية اليمنية، فقدت النخب الهاشمية التقليدية معظم نفوذها السياسي والاقتصادي. وأدى العقود من التهميش، إلى جانب تحالف الدولة مع التيارات السنية وانتشار الفكر السلفي في معاقل الزيدية، إلى تراكم الاستياء بين سكان المنطقة.",
-    "في أواخر التسعينيات، تأسست حركة \"الشباب المؤمن\" في محافظة صعدة كمبادرة تعليمية ودينية لإحياء الهوية الزيدية. ومع استنادها إلى شبكات اجتماعية وتحالفات قبائلية، أرست هذه الحركة البنية التحتية لما أصبح لاحقاً حركة الحوثيين المسلحة."
-   ]
-  },
-  {
-   "id": "5e87d1be3f8b",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-commercial-tanker-violating-naval-blockade-disabled-gulf",
-   "date": "2026-12-07T00:34:41Z",
-   "countries": [
-    "OMN"
-   ],
-   "score": 8,
-   "title": "Centcom says tanker 'violating' naval blockade disabled in Gulf of Oman",
-   "title_en": "Centcom says tanker 'violating' naval blockade disabled in Gulf of Oman",
-   "summary_en": "US Central Command announced that a military aircraft disabled a commercial tanker flagged in Angola after its crew repeatedly disregarded orders while trying to violate a naval blockade against Iran in the Gulf of Oman.",
-   "body_en": [
-    "According to CENTCOM, the Angolan-flagged vessel M/T Fogas was hit with precision munitions after warning shots or warnings were issued to the civilian crew on Saturday, December 6. No crew injuries were reported following the strike."
-   ],
-   "title_fa": "سنتکام: یک نفتکش «ناقض» محاصره دریایی در دریای عمان از کار افتاد",
-   "summary_fa": "ستاد فرماندهی مرکزی آمریکا (سنتکام) اعلام کرد که یک هواپیمای نظامی این کشور یک نفتکش تجاری با پرچم آنگولا را پس از بی‌توجهی مکرر خدمه آن به دستورها هنگام تلاش برای نقض محاصره دریایی ایران در دریای عمان از کار انداخته است.",
-   "body_fa": [
-    "به گفته سنتکام، نفتکش «ام‌تی فوگاس» با پرچم آنگولا روز شنبه ۶ دسامبر پس از هشدار به خدمه غیرنظامی، با مهمات دقیق هدف قرار گرفت و از کار افتاد. هیچ گزارشی از آسیب دیدن خدمه ارسال نشده است."
-   ],
-   "title_ar": "سنتكوم: تعطيل ناقلة نفط «تخترق» الحصار البحري في خليج عمان",
-   "summary_ar": "أعلنت القيادة المركزية الأمريكية (سنتكوم) أن طائرة عسكرية قامت بتعطيل ناقلة تجارية تحمل علم أنغولا في خليج عمان، بعد تجاهل طاقمها مكرراً تعليمات القوات الأمريكية أثناء محاولتها الخرق للحصار البحري المفروض على إيران.",
-   "body_ar": [
-    "وبحسب سنتكوم، تم استهداف الناقلة «إم/تي فوغاس» التي ترتفع علم أنغولا بأسلحة دقيقة يوم السبت 6 ديسمبر بعد توجيه تحذيرات لطاقمها المدني. ولم تسجل أي إصابات بين أفراد الطاقم."
-   ]
-  },
-  {
-   "id": "9afb542569e1",
-   "lang": "en",
-   "source": "Middle East Eye",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-politicians-react-after-eisenkots-announcement-new-israeli",
-   "date": "2026-12-06T23:02:10Z",
-   "countries": [
-    "ISR"
-   ],
-   "score": 5,
-   "title": "Israeli politicians react after Eisenkot's announcement of new Israeli government",
-   "title_en": "Israeli politicians react after Eisenkot's announcement of new Israeli government",
-   "summary_en": "Israeli political figures have voiced contrasting reactions following opposition leader Gadi Eisenkot's announcement that he is forming a new emergency government.",
-   "body_en": [
-    "President Isaac Herzog wished Eisenkot success, emphasizing the need for a broad, stable government to restore public trust. Opposition leaders Yair Lapid and Avigdor Liberman supported the initiative, with Lapid pledging assistance and Liberman anticipating further coalition expansion.",
-    "Conversely, Prime Minister Benjamin Netanyahu stated his intention to remain in power, while far-right ministers Bezalel Smotrich and Itamar Ben-Gvir criticized the move, with Ben-Gvir arguing Eisenkot lacked legitimacy to form a government."
-   ],
-   "title_fa": "واکنش سیاستمداران اسرائیلی پس از اعلام تشکیل حکومت جدید توسط آیزنکوت",
-   "summary_fa": "چهره‌های سیاسی اسرائیل واکنش‌های متفاوتی به اعلام گادی آیزنکوت، رهبر اپوزیسیون، مبنی بر تشکیل یک حکومت اضطراری جدید نشان داده‌اند.",
-   "body_fa": [
-    "اسحاق هرتزوگ، رئیس‌جمهور، برای گادی آیزنکوت آرزوی موفقیت کرد و بر اهمیت تشکیل یک حکومت فراگیر و پایدار تأکید نمود. یائیر لاپید و آویگدور لیبرمن، از رهبران اپوزیسیون، از این اقدام استقبال کردند؛ لاپید قول همکاری داد و لیبرمن ابراز امیدواری کرد احزاب دیگری نیز به این ائتلاف بپیوندند.",
-    "در مقابل، بنیامین نتانیاهو، نخست‌وزیر، اعلام کرد استعفا نمی‌دهد و باقی می‌ماند. بزالل اسموتریچ و ایتمار بن‌گویر، وزرای راست‌گرا، نیز به شدت از این اقدام انتقاد کردند و بن‌گویر مدعی شد آیزنکوت مشروعیتی برای تشکیل حکومت ندارد."
-   ],
-   "title_ar": "ردود فعل السياسيين الإسرائيليين بعد إعلان آيزنكوت تشكيل حكومة إسرائيلية جديدة",
-   "summary_ar": "أبدى سياسيون إسرائيليون ردود فعل متباينة عقب إعلان قائد المعارضة غادي آيزنكوت تشكيل حكومة طوارئ جديدة.",
-   "body_ar": [
-    "تمنى الرئيس يتسحاق هرتسوغ التوفيق لـ غادي آيزنكوت، مؤكداً على أهمية تشكيل حكومة واسعة ومستقرة لتعزيز ثقة الجمهور. ورحب قائدا المعارضة يائير لابيد وأفيغدور ليبرمان بالخطوة، حيث وعد لابيد بتقديم المساعدة وأبدى ليبرمان تطلعه لانضمام أطراف أخرى للائتلاف.",
-    "في المقابل، أكد رئيس الوزراء بنيامين نتنياهو أنه لن يستقيل وسوف يواصل المواجهة، بينما انتقد الوزيران اليمينيان بتسلئيل سموتريتش وإيتمار بن غفير إعلان آيزنكوت، معتبراً بن غفير أن آيزنكوت لا يملك الشرعية لتشكيل حكومة."
-   ]
-  },
-  {
-   "id": "69de655763bd",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-   "date": "2026-12-06T22:19:56Z",
-   "countries": [
-    "ISR",
-    "PSE",
-    "QAT"
-   ],
-   "score": 7,
-   "title": "Qatar PM says Middle East security must come from within the region",
-   "title_en": "Qatar PM says Middle East security must come from within the region",
-   "summary_en": "Qatari Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani stated that regional security must be established by Middle Eastern countries rather than through foreign offensive action. He emphasised that Doha's partnership with the United States is strictly defensive and will not serve as a platform for attacks against neighbouring nations.",
-   "body_en": [
-    "Speaking at the Doha Forum, Sheikh Mohammed noted that stronger regional ties would complement, rather than replace, partnerships with Washington, while asserting that such cooperation should not expose Qatar to attacks. Addressing broader regional conflicts, he revealed that Qatar has mediated for roughly six months to restore an agreement between the US and Iran, although a final deal has not yet been achieved.",
-    "On the Israeli-Palestinian conflict, Sheikh Mohammed stated that Qatar supports Donald Trump’s 20-point peace plan for Gaza, but noted that Israel has not fulfilled several commitments. He stressed that regional normalisation with Israel depends on the restoration of Palestinian rights, adding that the Palestinian people must decide their own leadership."
-   ],
-   "title_fa": "نخست‌وزیر قطر: امنیت خاورمیانه باید از درون منطقه تأمین شود",
-   "summary_fa": "شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر قطر، تأکید کرد که امنیت منطقه‌ای باید توسط خود کشورهای خاورمیانه تأمین شود، نه از طریق اقدامات تهاجمی خارجی. وی خاطرنشان کرد که همکاری دوحه با ایالات متحده صرفاً جنبه دفاعی دارد و بستری برای حمله به کشورهای همسایه نخواهد بود.",
-   "body_fa": [
-    "شیخ محمد در جریان مجمع دوحه تصریح کرد که تقویت پیوندهای منطقه‌ای جایگزین شراکت با واشینگتن نیست، اما این همکاری نیز نباید قطر را در معرض حملات قرار دهد. وی در ارتباط با مناقشات منطقه از میانجی‌گری حدوداً شش‌ماهه قطر برای احیای توافق میان ایالات متحده و ایران خبر داد و گفت اگرچه هنوز توافقی حاصل نشده، اما تماس‌ها ادامه دارد.",
-    "نخست‌وزیر قطر همچنین با اشاره به مسئله فلسطین اعلام کرد که دوحه از اجرای کامل طرح صلح ۲۰ ماده‌ای دونالد ترامپ برای غزه حمایت می‌کند، هرچند اسرائیل هنوز برخی تعهداتش را انجام نداده است. وی تأکید کرد عادی‌سازی روابط کشورهای منطقه با اسرائیل تنها پس از احقاق حقوق فلسطینیان امکان‌پذیر خواهد بود و تعیین رهبری آینده فلسطین نیز بر عهده خود مردم این سرزمین است."
-   ],
-   "title_ar": "رئيس وزراء قطر: أمن الشرق الأوسط يجب أن ينبع من داخل المنطقة",
-   "summary_ar": "أكد رئيس الوزراء القطري الشيخ محمد بن عبد الرحمن آل ثاني أن الأمن الإقليمي يجب أن تصنعه دول المنطقة ذاتها، مشدداً على أن التعاون بين الدوحة والولايات المتحدة يقتصر على الجانب الدفاعي فقط ولا يمكن أن يُستخدم كمنصة لشن هجمات ضد دول الجوار.",
-   "body_ar": [
-    "وخلال كلمته في منتدى الدوحة، أوضح الشيخ محمد أن تعزيز الروابط في الشرق الأوسط لا يمثل بديلاً عن الشراكة مع واشنطن، مؤكداً في الوقت ذاته أن هذه الشراكة لا ينبغي أن تجعل بلاده هدفاً لأي هجمات. وفيما يخص التوترات الإقليمية، كشف رئيس الوزراء أن الدوحة تبذل جهوداً منذ نحو ستة أشهر لإعادة إحياء الاتفاق بين الولايات المتحدة وإيران، مشيراً إلى أن الطرفين لم يتوصلا بعد إلى صيغة نهائية.",
-    "وحول النزاع الفلسطيني الإسرائيلي، ذكر الشيخ محمد أن قطر تؤيد التنفيذ الكامل لخطة السلام المكونة من 20 نقطة والتي طرحها دونالد ترامب بشأن غزة، لافتاً إلى أن إسرائيل لم تفِ ببعض التزاماتها بعد. وشدد على أن تطبيع العلاقات في المنطقة مرتبط باستعادة الفلسطينيين لحقوقهم، مؤكداً أن الشعب الفلسطيني هو صاحب الحق الوحيد في اختيار قيادته."
-   ]
-  },
-  {
-   "id": "18e4d0323a00",
-   "lang": "en",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-   "date": "2026-12-06T22:07:48Z",
-   "countries": [
-    "PSE",
-    "QAT"
-   ],
-   "score": 6,
-   "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-   "title_en": "Qatar’s PM says ending violence against Palestinians is a priority",
-   "summary_en": "Qatari Prime Minister Sheikh Mohammed bin Abdulrahman Al Thani stated that stopping violence against Palestinians in Gaza and the West Bank is a primary concern. He also affirmed that Qatar will back whatever leadership the Palestinians elect to govern them.",
-   "body_en": [
-    "Sheikh Mohammed bin Abdulrahman Al Thani, who also serves as Qatar's foreign minister, affirmed that his country will stand behind whichever leadership the Palestinian people decide upon. Furthermore, he emphasized the critical need to halt the ongoing violence across both Gaza and the West Bank."
-   ],
-   "title_fa": "نخست‌وزیر قطر: پایان دادن به خشونت علیه فلسطینی‌ها یک اولویت است",
-   "summary_fa": "شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر قطر، اعلام کرد توقف خشونت علیه فلسطینی‌ها در غزه و کرانه باختری اولویت اصلی است. او همچنین تأکید کرد که قطر از هر حاکمیتی که فلسطینی‌ها برگزینند، حمایت خواهد کرد.",
-   "body_fa": [
-    "شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر، اظهار داشت که این کشور از هر طرفی که فلسطینی‌ها برای اداره امور خود برگزینند پشتیبانی خواهد کرد. وی همچنین بر ضرورت پایان دادن به خشونت‌ها در نوار غزه و کرانه باختری تأکید ورزید."
-   ],
-   "title_ar": "رئيس وزراء قطر يقول إن إنهاء العنف ضد الفلسطينيين يمثل أولوية",
-   "summary_ar": "أكد رئيس مجلس الوزراء وزير الخارجية القطري الشيخ محمد بن عبد الرحمن آل ثاني أن وقف العنف ضد الفلسطينيين في غزة والضفة الغربية يمثل أولوية. كما شدد على أن بلاده ستدعم من يختاره الفلسطينيون لحكمهم.",
-   "body_ar": [
-    "أوضح الشيخ محمد بن عبد الرحمن آل ثاني، الذي يشغل أيضاً منصب وزير خارجية قطر، أن بلاده ستقدم الدعم لأي جهة يختارها الشعب الفلسطيني لحكمه. وأضاف أن وضع حد لأعمال العنف المستمرة في قطاع غزة والضفة الغربية يعد من الأولويات القصوى."
    ]
   }
  ]
