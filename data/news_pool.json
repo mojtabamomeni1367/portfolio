@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:14:13Z",
+ "updated": "2026-12-23T19:12:50Z",
  "items": [
   {
    "id": "09bf2b588042",
@@ -2451,6 +2451,790 @@
    "desc": "ينظم حزب الله، احتجاجات يومية منذ الأول من ديسمبر/كانون الأول، عندما قررت الحكومة إحالة ملف قضية متفجرات المعروفة بقضية \"ضهر البيدر\" إلى المجلس العدلي.",
    "score": 7,
    "dup_of": "e398d944daa7"
+  },
+  {
+   "id": "a025a662466d",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T16:56:28Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "score": 7,
+   "dup_of": "e398d944daa7"
+  },
+  {
+   "id": "7192be1fa994",
+   "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T18:54:05Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "Akram al-Abdullah controlled the notorious prison, which Amnesty International called the \"human slaughterhouse\", for three years.",
+   "score": 7
+  },
+  {
+   "id": "2751d19d40d6",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T15:26:37Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "score": 9
+  },
+  {
+   "id": "9e7c0f624c50",
+   "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T13:54:28Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
+   "score": 6
+  },
+  {
+   "id": "4d35f0212b2e",
+   "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T13:44:37Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+   "score": 7,
+   "dup_of": "e4c1552b21ae"
+  },
+  {
+   "id": "9e0f807bdf7c",
+   "title": "People in Lebanon adapt to protests and road closures",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "date": "2026-12-23T16:38:11Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+   "score": 6,
+   "dup_of": "e398d944daa7"
+  },
+  {
+   "id": "7d7aef8b871a",
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "date": "2026-12-23T16:34:23Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
+   "score": 7
+  },
+  {
+   "id": "a81c93f7cf18",
+   "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+   "date": "2026-12-23T16:12:58Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+   "score": 3
+  },
+  {
+   "id": "d16b82a08f4b",
+   "title": "Iran’s strategy for a wider war and building economic resilience",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
+   "date": "2026-12-23T15:43:05Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
+   "score": 7
+  },
+  {
+   "id": "80f2fbda8b95",
+   "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
+   "date": "2026-12-23T14:16:50Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
+   "score": 5
+  },
+  {
+   "id": "620cf2f4fd45",
+   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
+   "date": "2026-12-23T13:53:39Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
+   "score": 7
+  },
+  {
+   "id": "a92122444f93",
+   "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
+   "date": "2026-12-23T13:47:47Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
+   "score": 5,
+   "dup_of": "b634b7fc6823"
+  },
+  {
+   "id": "6295dc93b1b5",
+   "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+   "date": "2026-12-23T13:27:48Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+   "score": 7,
+   "dup_of": "e398d944daa7"
+  },
+  {
+   "id": "2bb10ec53e76",
+   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+   "date": "2026-12-23T12:58:12Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
+   "score": 5
+  },
+  {
+   "id": "ef40ee7aea42",
+   "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "date": "2026-12-23T16:12:28Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot takes office, one that aid officials said had yet to ease the restrictions. Continue ",
+   "score": 6
+  },
+  {
+   "id": "8945cd791ffb",
+   "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+   "date": "2026-12-23T14:22:17Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027. The price of Brent crude slipped by about 3% on Wednesday to $91.01 a barrel, ending a five-day run of rising prices that had lifted it from $83.10 a week ago. Continue reading...",
+   "score": 7,
+   "dup_of": "2751d19d40d6"
+  },
+  {
+   "id": "98a82d9b50f2",
+   "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+   "date": "2026-12-23T11:55:29Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond. Continue reading...",
+   "score": 7,
+   "dup_of": "e4c1552b21ae"
+  },
+  {
+   "id": "e6c3d53bbdb3",
+   "title": "US President: \"No immediate plan\" for more stikres on Iran",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran",
+   "date": "2026-12-23T12:11:20Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Israel's new Prime Minister Gadi Eisenkot met with Donald Trump on Tuesday for his first bilateral summit, seeking to reset relations amid a historic decline in US public support for Israel. The two leaders discussed the US war on Iran, with Trump saying no immediate further action was needed. Eisenkot, meanwhile, warned that Iran would pay a heavy price for any attack involving non-conventional weapons and thanked Trump for his contribution to Israel's security. France 24 International Affairs commentator Douglas Herbert shares further insights.",
+   "score": 9,
+   "dup_of": "2751d19d40d6"
+  },
+  {
+   "id": "4c8e6be8d5a2",
+   "title": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/abu-dhabi-offloads-major-stake-trump-owned-crypto-firm-ahead-investigations-democrats",
+   "date": "2026-12-23T18:33:04Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Abu Dhabi offloads stake in Trump co-owned crypto firm ahead of Democratic investigations Submitted by MEE staff on Wed, 12/23/2026 - 16:03 The funds are going to a US charity overseen by a former Democratic lawmaker US Secretary of State Marco Rubio poses for a photo with UAE National Security Adviser Sheikh Tahnoon bin Zayed Al Nahyan at the ADNEC Centre in Abu Dhabi on 19 February 2025 (Evelyn Hockstein/AFP) Off The US president has often said he hates \"losers\". Perhaps the Emiratis are sending the same message now. UAE national security adviser - and brother to the country's president - Sh",
+   "score": 5
+  },
+  {
+   "id": "afd5fa3940a4",
+   "title": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-praises-trumps-unwavering-support-israel-us-partnership",
+   "date": "2026-12-23T17:55:45Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Eisenkot praises Trump's 'unwavering support' for Israel-US partnership New Israeli Prime Minister Gadi Eisenkot issued a statement on Wednesday thanking US President Donald Trump for his “unwavering support for the strategic alliance and partnership” between their countries. \"Together, we will work to build a better future for both our nations, our people, our children, and grandchildren,\" Eisenkot wrote in a post on X. The statement comes after the two met for the first time on Tuesday at Trump’s Mar-a-Lago resort in Florida, during which they discussed disarming Hamas and preventing Iran fr",
+   "score": 6,
+   "dup_of": "e4c1552b21ae"
+  },
+  {
+   "id": "216096b091b9",
+   "title": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-chief-deeply-troubled-anti-arab-violence-israel",
+   "date": "2026-12-23T17:23:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "UN chief ‘deeply troubled’ by anti-Arab violence in Israel UN Secretary-General Antonio Guterres said that he is “deeply troubled” by recent political protests in Israel which “have descended into racist violence against Arab citizens”. In a Christmas address on Wednesday, Guterres told reporters that the occupied Palestinian territory “continues to be the scene of immense suffering,” warning that, in Gaza, nearly 1.4 million people are enduring harsh conditions amid winter weather and “babies are dying from hypothermia”.",
+   "score": 6
+  },
+  {
+   "id": "45593258a18f",
+   "title": "UKMTO says another vessel hit near Iraq’s Basra",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-another-vessel-hit-near-iraqs-basra",
+   "date": "2026-12-23T17:12:22Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "UKMTO says another vessel hit near Iraq’s Basra The UK Maritime Trade Operations (UKMTO) agency said on Wednesday that it received a report of a tanker being struck by an “unknown projectile” south of Basra in Iraq. In a post on X, UKMTO added the crew are “safe and accounted for” and the tanker suffered “minor damage and remains operational”, with no reports of environmental impact. The report comes shortly after Reuters reported that a third oil tanker was attacked in the same area, citing security and port sources. UKMTO WARNING 266-26 Click here to view the full warning⤵️ https://t.co/4lGU",
+   "score": 8,
+   "dup_of": "839d64947e2c"
+  },
+  {
+   "id": "562e4b8633ef",
+   "title": "Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french",
+   "date": "2026-12-23T16:46:30Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister Israel's ambassador to France has denied that his country has ever imposed a blockade on Gaza, contradicting nearly two decades of Israeli government statements and UN documentation. “There has never been an Israeli blockade of the Gaza Strip,” Joshua Zarka told French broadcaster RTL on Tuesday, before insisting that humanitarian aid had always entered the besieged Palestinian enclave. His remarks contradict a statement on the Israeli embassy’s own website defending Israel’s “naval blockade” of Gaza and ",
+   "score": 6
+  },
+  {
+   "id": "89479972723f",
+   "title": "Israeli forces set off explosives in southern Lebanon",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-set-explosives-southern-lebanon",
+   "date": "2026-12-23T16:43:41Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israeli forces set off explosives in southern Lebanon The Israeli army carried out an “extensive sweeping operation” in the Khiam area of southern Lebanon with explosives and machine-gun fire, Lebanon's National News Agency (NNA) reported on Wednesday. An explosion also occurred in the Wadi Zibqin area, NNA said. The incidents follow Lebanese President Joseph Aoun’s call for Israel to withdraw from the country in a Christmas statement. Aoun said he was praying that “the land be freed from Israeli occupation, that Lebanon recover its captives, that the state extend its authority over all its te",
+   "score": 7
+  },
+  {
+   "id": "c0888e9e2975",
+   "title": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz",
+   "date": "2026-12-23T16:30:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran’s navy says another vessel hits mine, catches fire near Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) navy said that a vessel transporting natural gas hit a mine and caught fire near the eastern end of the Strait of Hormuz, the such incident since Wednesday morning. The navy accused the tanker of violating Iran’s orders for crossing the strait in a statement carried by Tasnim news agency. This comes after Iran’s military said six oil tankers had hit sea mines and caught fire while trying to transit through Hormuz since last night.",
+   "score": 8,
+   "dup_of": "6bb10426f039"
+  },
+  {
+   "id": "7aa7f48dfb3c",
+   "title": "Egypt refuses entry to hundreds approved for urgent medical evacuation from Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/egypt-refuses-entry-hundreds-approved-urgent-medical-evacuation-gaza",
+   "date": "2026-12-23T16:22:03Z",
+   "countries": [
+    "EGY",
+    "PSE"
+   ],
+   "desc": "Egypt refuses entry to hundreds approved for urgent medical evacuation from Gaza Hundreds of Palestinians requiring urgent medical treatment have been refused entry to Egypt despite being granted permission to leave Gaza through a programme supported by the World Health Organization (WHO). At least 260 patients approved for evacuation by the Palestinian health ministry are currently blocked from travelling to Egypt through the Rafah crossing aboard WHO-coordinated convoys, Middle East Eye understands. The number is updated regularly, with convoys departing up to three times a week, and MEE und",
+   "score": 7
+  },
+  {
+   "id": "dfb454ae097d",
+   "title": "'No situation' where Hamas will remain in Gaza, Eisenkot tells Trump",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/no-situation-where-hamas-will-remain-gaza-eisenkot-tells-trump",
+   "date": "2026-12-23T16:21:02Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "'No situation' where Hamas will remain in Gaza, Eisenkot tells Trump Israeli Prime Minister Gadi Eisenkot said he told US President Donald Trump that dismantling Hamas is non-negotiable during their discussions about future plans for Gaza. “Hamas will be dismantled. There can be no situation in which Hamas remains a military and governing force in the Gaza Strip,” he said during a visit to Mar-a-Lago in Palm Beach, Florida, on Tuesday. The issue, he added, was “not up for discussion”. Eisenkot said disarming Hamas was a central part of implementing Trump’s 20-point Gaza plan. He estimated that",
+   "score": 7,
+   "dup_of": "e4c1552b21ae"
+  },
+  {
+   "id": "60fd5fe18a63",
+   "title": "Saudi Arabia offers to host talks for two-state solution",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-offers-host-talks-two-state-solution",
+   "date": "2026-12-23T15:29:04Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "SAU"
+   ],
+   "desc": "Saudi Arabia offers to host talks for two-state solution Saudi Arabia is prepared to host talks between Prime Minister Gadi Eisenkot and Palestinian Authority President Mahmoud Abbas, according to Israeli media. Discussion on creating a pathway for a two-state solution would happen in exchange for normalization between Israel and Arab states, a Saudi official told KAN News.",
+   "score": 8
+  },
+  {
+   "id": "a7fb65a90270",
+   "title": "Two oil tankers attacked off Iraq's Basra port",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-attacked-iraqs-basra-port",
+   "date": "2026-12-23T13:54:46Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "Two oil tankers attacked off Iraq's Basra port Two oil tankers were attacked by drones in waters south of Iraq's Basra port, the Iraqi state security information service said in a statement. No casualties were reported, but one of the tankers incurred some damage, the service added. Reporting by Reuters",
+   "score": 8,
+   "dup_of": "839d64947e2c"
+  },
+  {
+   "id": "451cb5227e31",
+   "title": "Rival Israeli football fans unite and call for death of Palestinian politician Ahmad Tibi",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/rival-israeli-football-fans-unite-death-chants-against-palestinian-politician-ahmad-tibi",
+   "date": "2026-12-23T13:26:27Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Rival Israeli football fans unite and call for death of Palestinian politician Ahmad Tibi Submitted by Elis Gjevori on Wed, 12/23/2026 - 12:35 Racist chants spread through Israeli football stadiums as online incitement against Palestinian politicians surges Maccabi Tel Aviv supporters gather in the stands before the Uefa Europa League match against PAOK at Toumba Stadium in Thessaloniki on 24 September 2025 (AFP/Sakis Mitrolidis) Off Rival football fans rarely unite in song, and when they do, it is often after a tragedy that brings a nation together. In Israel , however, fans united in calling",
+   "score": 3
+  },
+  {
+   "id": "b506a14b9266",
+   "title": "Eisenkot's first gift to Trump: An olive tree sculpture made from the rubble of Gaza's Jabalia",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia",
+   "date": "2026-12-23T12:20:11Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Eisenkot's first gift to Trump: An olive tree sculpture made from the rubble of Gaza's Jabalia Submitted by Maha Hussaini on Wed, 12/23/2026 - 11:30 In a message accompanying the gift, the Israeli prime minister referred to his son, who was killed while taking part in the genocide of Palestinians Israeli Prime Minister Gadi Eisenkot meets US President Donald Trump at Mar-a-Lago in Palm Beach, Florida, on 22 December 2026 (AFP/Saul Loeb) Off Israeli Prime Minister Gadi Eizenkot presented US President Donald Trump with a special gift from Gaza on Tuesday, featuring an olive tree growing out of a",
+   "score": 5,
+   "dup_of": "80f2fbda8b95"
+  },
+  {
+   "id": "cd7cd0ee781e",
+   "title": "Syrian families turn to Argentina in their search for the disappeared",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/syrian-families-turn-argentina-their-search-disappeared",
+   "date": "2026-12-23T12:16:16Z",
+   "countries": [
+    "SYR"
+   ],
+   "desc": "Syrian families turn to Argentina in their search for the disappeared Submitted by Ella Fernandez on Mon, 12/21/2026 - 15:43 Inspired by women who spent decades tracing loved ones abducted under Argentina’s military dictatorship, Syrians are seeking justice for crimes committed under Bashar al-Assad During a Mothers and Grandmothers of Plaza de Mayo march, a woman wears a pin reading “Siblings of the Disappeared for Truth and Justice”, in Buenos Aires, December 2026 (Ella Fernandez/MEE) Off The lives of Bayan Shurbaji and her family changed forever on 6 September 2011, when Bashar al-Assad’s r",
+   "score": 4
+  },
+  {
+   "id": "a24e4eebb3c8",
+   "title": "Israel is committing genocide in the West Bank too",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/israel-genocide-west-bank-palestinians-settlers-hebron-jenin-intent",
+   "date": "2026-12-23T11:24:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel is committing genocide in the West Bank too Submitted by Gregory Shupak on Tue, 12/22/2026 - 05:34 The killing, torture and forced displacement of Palestinians, coupled with Israeli officials' declarations of intent, meet the legal definition of the crime A Palestinian man looks on as Israeli forces demolish homes in the village of Deirat, south of Hebron in the occupied West Bank, on 16 November 2026 (Mosab Shawer/JNA Press/Sipa USA via Reuters) Off More than three years into Israel 's war on Gaza, honest, minimally informed, non-racist people who dispute that it is a genocide are in s",
+   "score": 6,
+   "skip": true
+  },
+  {
+   "id": "a1abd9a58ce4",
+   "title": "Spain announces boycott of Eurovision for 2027",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/spain-announces-boycott-eurovision-2027",
+   "date": "2026-12-23T11:15:51Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Spain announces boycott of Eurovision for 2027 Spain will again not take part in next year's edition of the Eurovision Song Contest in protest against Israel's participation in the event. State broadcaster RTVE made the announcement on Wednesday, repeating last year's boycott over the genocide in Gaza.",
+   "score": 3,
+   "dup_of": "a81c93f7cf18"
+  },
+  {
+   "id": "81754fc977bc",
+   "title": "Israel: Racist attacks leave Palestinians traumatised and fearful",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israel-racist-attacks-leave-palestinians-traumatised-and-fearful",
+   "date": "2026-12-23T11:10:50Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel: Racist attacks leave Palestinians traumatised and fearful Submitted by Samah Watad on Wed, 12/23/2026 - 09:06 Palestinians recount racist attacks as a wave of anti-Arab hostility in Israel leaves many traumatised and afraid to go about their daily lives Demonstrators face police during a protest by right-wing activists against Israel’s newly formed government in Tel Aviv on 19 December 2026 (Jack Guez/AFP) Off Marah Marzouk had made the journey home from work countless times over the past six years. But last Saturday, the familiar drive through the town of Karkur turned into a nightmar",
+   "score": 6
+  },
+  {
+   "id": "0b803b59f074",
+   "title": "Govt raises petrol, diesel prices by Re1 per litre",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053268/govt-raises-petrol-diesel-prices-by-re1-per-litre",
+   "date": "2026-12-23T17:00:31Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fuel prices, 2026 Official ex-depot prices (PKR/litre) — OGRA & Ministry of Energy notifications Petrol (MS-92) Diesel (HSD) Pre-crisis baseline Source: OGRA / Ministry of Energy (Petroleum Division); Dawn.com · .fpw-root { --fpw-navy: #0a2240; --fpw-red: #b5341a; --fpw-grey: #888888; --fpw-border: #e0e0e0; --fpw-bg: #ffffff; --fpw-text: #1a1a1a; --fpw-muted: #666666; --fpw-insight-bg: #f0f4f8; font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.4; color: var(--fpw-text); background: var(--fpw-bg); border: 1",
+   "score": 3
+  },
+  {
+   "id": "1c5af9f6e289",
+   "title": "Bangladesh ex-PM Hasina to return home on Saturday by land: aide",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053283/bangladesh-ex-pm-hasina-to-return-home-on-saturday-by-land-aide",
+   "date": "2026-12-23T18:31:02Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Fugitive Bangladeshi ex-prime minister Sheikh Hasina will return home from exile on Saturday by crossing the border from India by land, her political aide told AFP . Despite facing a death sentence , Hasina has “expressed her determination and outlined plans” for a “homecoming” via the Benapole-Petrapole land crossing, the aide, Abu Obaidha Arin, said on Wednesday. “This time, we are prepared, and we believe that at least 20 million people will come forward to welcome her home,” he said. “We have the organisational strength and capacity to mobilise such a historic reception.” Hasina, 79, was s",
+   "score": 7,
+   "dup_of": "94805f6ee717"
+  },
+  {
+   "id": "2c15ab42caae",
+   "title": "NA voices concern as JUI-F secretary general Haideri held under MPO in Islamabad",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053242/na-voices-concern-as-jui-f-secretary-general-haideri-held-under-mpo-in-islamabad",
+   "date": "2026-12-23T18:19:06Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Assembly on Wednesday echoed with concerns regarding the detention of Jamiat Ulema-i-Islam (JUI-F) Secretary General Abdul Ghafoor Haideri, compelling Speaker Ayaz Sadiq to summon the Islamabad police chief to ascertain the MNA’s whereabouts. The speaker summoned Islamabad Inspector General (IG) Mohammad Sohail Chaudhry after JUI-F MNA Aliya Kamran raised the issue of Haideri being held and asked about his whereabouts. After meeting Sadiq at Parliament House, IG Chaudhry issued a statement, which private TV channels also carried, confirming that the JUI-F lawmaker was t",
+   "score": 5
+  },
+  {
+   "id": "fe4864a3b9a3",
+   "title": "Haris Rauf clarifies PSL salary remarks, says comments taken out of context",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053278/haris-rauf-clarifies-psl-salary-remarks-says-comments-taken-out-of-context",
+   "date": "2026-12-23T16:15:14Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan fast bowler Haris Rauf has clarified his remarks about player salaries in the Pakistan Super League (PSL), saying his comments during an Australian media interview were taken out of context and twisted. Haris, who is currently representing Adelaide Strikers in the Big Bash League (BBL), was asked about the growing number of high-profile overseas signings in the PSL, where franchises have started offering lucrative multi-year deals under the new direct-signing rules. One such deal reportedly involves Australia’s Mitchell Marsh, who has signed a three-year contract worth $8.4 million wi",
+   "score": 1
+  },
+  {
+   "id": "22ff599e1504",
+   "title": "Israeli bus drivers threaten strike after Arab colleague attacked in Haifa",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053279/israeli-bus-drivers-threaten-strike-after-arab-colleague-attacked-in-haifa",
+   "date": "2026-12-23T16:55:44Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Bus drivers threatened a strike on Wednesday in Israel’s third-largest city of Haifa after an Arab driver was assaulted, amid a surge in anti-Arab violence following the ouster of right-wing leader Benjamin Netanyahu. The driver, a member of Israel’s Druze minority, was attacked on Tuesday night after a group of teenagers forced his bus to stop, according to the Histadrut, Israel’s largest trade union. When he stepped out of the vehicle, the youths pelted him with stones, causing head injuries that required hospitalisation. He remained in hospital on Wednesday. The Histadrut announced the susp",
+   "score": 4
+  },
+  {
+   "id": "111411f33ca4",
+   "title": "In meeting with Sri Lanka minister, PM calls for intensified cooperation in countering terrorism, narcotics",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053222/in-meeting-with-sri-lanka-minister-pm-calls-for-intensified-cooperation-in-countering-terrorism-narcotics",
+   "date": "2026-12-23T16:29:18Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Prime Minister Shehbaz Sharif called for intensified cooperation in counter-terrorism and anti-narcotics efforts in a meeting with a Sri Lankan minister on Wednesday. Sri Lanka’s Minister of Public Security and Parliamentary Affairs Ananda Wijepala called on the premier in Islamabad, according to a statement issued by the Prime Minister’s Office (PMO). Chief of Defence Forces and Chief of the Army Staff Field Marshal Asim Munir, Interior Minister Mohsin Naqvi and Minister of State for Interior Tallal Chaudhry were also present at the meeting. During the meeting, the premier “emphasised the imp",
+   "score": 6
+  },
+  {
+   "id": "7a4cc88c5dc7",
+   "title": "Polio case from Bajaur takes countrywide tally for 2026 to 13",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053264/polio-case-from-bajaur-takes-countrywide-tally-for-2026-to-13",
+   "date": "2026-12-23T14:55:47Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Khyber Pakhtunkhwa’s Bajaur district reported its first paralytic polio case of 2026, bringing the countrywide tally for this year to 13. A Pakistan Polio Eradication Programme official said that the affected child was an 18-month-old girl from Bajaur’s Tali Union Council. According to the Regional Reference Laboratory for Polio Eradication at the National Institutes of Health (NIH), the virus detected from samples collected from the child was genetically linked to the virus detected earlier this year in Afghanistan , which is facing an intense outbreak and has reported 50 cases so ",
+   "score": 4
+  },
+  {
+   "id": "6b637b788063",
+   "title": "Lahore’s winter smog has worsened by around 45pc every decade since 2003, says WWF-Pakistan report",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053262/lahores-winter-smog-has-worsened-by-around-45pc-every-decade-since-2003-says-wwf-pakistan-report",
+   "date": "2026-12-23T14:02:33Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: Lahore’s winter smog has worsened by approximately 45 per cent every decade since 2003, with December 2026 recording the sharpest deterioration despite having the fewest crop fires, according to a report released by the World Wide Fund for Nature-Pakistan (WWF-Pakistan) on Wednesday. The report, titled “Lahore’s Smog Season: What the Data Shows”, found that the city’s worsening air pollution could not be attributed to crop-residue burning alone. Instead, it pointed to emissions from vehicles, industries, commercial buildings, brick kilns and households, as well as road and construction",
+   "score": 3
+  },
+  {
+   "id": "598d390255c3",
+   "title": "Turkiye, Saudi Arabia seek joint production of fighter jets and drones",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones",
+   "date": "2026-12-23T13:27:48Z",
+   "countries": [
+    "SAU",
+    "TUR"
+   ],
+   "desc": "Turkiye and Saudi Arabia are working towards jointly making warplanes and other military equipment, the government’s defence industry agency said after a visit by a Saudi minister to the manufacturer of the Kaan fighter jet. “We are focusing on collaborative areas that will strengthen the industrial and technological capabilities of our respective nations,” Haluk Gorgun, head of the Presidency of the Defence Industries (SSB), said in a statement released late on Tuesday. His comments came after Saudi Minister of State Bandar bin Ibrahim Al-Khorayef visited Turkish Aerospace Industries (TUSAS) ",
+   "score": 7
+  },
+  {
+   "id": "c59683b53c70",
+   "title": "Karachi court sentences Armaghan's father to 3 years in drugs possession case",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053256/karachi-court-sentences-armaghans-father-to-3-years-in-drugs-possession-case",
+   "date": "2026-12-23T13:23:47Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: A Karachi court on Wednesday sentenced Kamran Asghar Qureshi, the father of the main accused in the Mustafa Amir murder case, to three years in prison after finding him guilty in a drugs possession case, prosecutor Nasrullah Majeed told Dawn . Qureshi was arrested by the Anti-Violent Crime Cell (AVCC) in March 2025 during a raid at a house in Karachi’s Defence Housing Authority (DHA). The raid was conducted following a tip-off, and the AVCC said it had found 200 grams of ice or methamphetamine and a 9mm pistol along with two magazines and 10 bullets in his possession. Police had regis",
+   "score": 2
+  },
+  {
+   "id": "e2ac34ed7566",
+   "title": "Turbat airport undergoes Rs944m upgrade, becomes capable of accommodating A320 aircraft",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053248/turbat-airport-undergoes-rs944m-upgrade-becomes-capable-of-accommodating-a320-aircraft",
+   "date": "2026-12-23T11:46:53Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "The Pakistan Airports Authority (PAA) announced on Wednesday that it had completed an Rs944 million improvement and rehabilitation project at Turbat International Airport, enabling it to accommodate A320 aircraft. In a statement, the PAA said the project had significantly enhanced the airport’s operational capacity and passenger facilities. “The upgrade represents an important development for Turbat, the second-largest city of Balochistan, and a strategic hub of southern Balochistan,” PAA said. The project also “substantially enhanced” the airport’s passenger terminal and airside infrastructur",
+   "score": 4
+  },
+  {
+   "id": "1dad516292bb",
+   "title": "IHC reserves verdict on plea challenging sealing of Fazl's Islamabad residence",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053244/ihc-reserves-verdict-on-plea-challenging-sealing-of-fazls-islamabad-residence",
+   "date": "2026-12-23T10:14:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Islamabad High Court (IHC) on Wednesday reserved its verdict on a petition challenging the sealing of Jamiat Ulema-i-Islam (JUI-F) chief Maulana Fazalur Rehman’s residence in Islamabad and the cancellation of the property’s transfer. On Nov 28, the Capital Development Authority (CDA) sealed Fazl’s Islamabad residence after the identity card of the property’s legal owner was cancelled. Subsequently, Fazl’s sons formally challenged the sealing in IHC, filing a detailed writ petition against the federation of Pakistan and the CDA. Justice Muhammad Azam Khan reserved the verdict on ",
+   "score": 3
+  },
+  {
+   "id": "995987143549",
+   "title": "‘Mom, I’m hungry’: War displaces families in Yemen’s Taiz as blockade worsens suffering",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053254/mom-im-hungry-war-displaces-families-in-yemens-taiz-as-blockade-worsens-suffering",
+   "date": "2026-12-23T15:10:12Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Caught between the fires of war and the hardships of a blockade , displaced families in Yemen’s southwestern city of Taiz have been forced to live in the open after fleeing their homes amid military confrontations between government forces and the Houthi group. Their suffering did not end with their escape from the fighting. They now face extremely difficult humanitarian conditions amid a blockade imposed by the Houthis on the city, a move that has further deteriorated living conditions, particularly for its most vulnerable residents, including displaced people. The Houthis have maintained a t",
+   "score": 7,
+   "dup_of": "d0f46f626da3"
+  },
+  {
+   "id": "5742b51aed38",
+   "title": "PAKISTAN’S SHADOW SOCIAL SAFETY NET",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2052147/pakistans-shadow-social-safety-net",
+   "date": "2026-12-23T11:51:43Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "All diagrams courtesy the writer The fact that Pakistan is a giving society is not news. However, three years of intensely studying Pakistani society through the lens of its giving practices has highlighted for me the central idea that philanthropy is not merely a reflection of society; it is also a determinant of how society gets shaped. Giving is not just the passive outcome of wealth accumulated by the rich and laws enacted by government. It is, especially in the Pakistan context, a powerful social force that touches literally every member of society, an activity that is both routine and hi",
+   "score": 4
+  },
+  {
+   "id": "4020ec715d75",
+   "title": "Bangladesh ex-Minister books flight home despite death sentence",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece",
+   "date": "2026-12-23T17:39:09Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Asaduzzaman Khan Kamal and former lawmaker Md Saiful Islam have booked tickets to fly to Dhaka from Kolkata with IndiGo airlines",
+   "score": 7,
+   "dup_of": "94805f6ee717"
+  },
+  {
+   "id": "eabc1b540c69",
+   "title": "Turkey, Saudi Arabia seek joint production of fighter jets and drones",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones/article71850135.ece",
+   "date": "2026-12-23T16:43:49Z",
+   "countries": [
+    "SAU",
+    "TUR"
+   ],
+   "desc": "A scale model of the fifth-generation Kaan fighter jet developed by TUSAS was visible at the meeting of the Turkish and Saudi delegations in a photograph released by the SSB on X",
+   "score": 7,
+   "dup_of": "598d390255c3"
+  },
+  {
+   "id": "63134ac4d1b0",
+   "title": "آموزش مجازی مدارس ایران؛ کاهش نگرانی خانواده‌ها یا باری مضاعف بر دوش مادران؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm700w27p0pwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T17:02:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "کرونا، جنگ، شیوع آنفلوآنزا و حالا صرفه‌جویی در مصرف انرژی. در سال‌های اخیر، دانش‌آموزان و معلمان بارها به دلایل مختلف از کلاس‌های درس فاصله گرفته و در دو سوی صفحه‌های نمایشگر قرار گرفته‌اند. آموزش مجازی که زمانی راهکاری موقت برای ادامه تحصیل در شرایط اضطراری بود حالا به بخشی از تجربه آموزشی خانواده‌ها تبدیل شده است. تجربه‌ای که موافقان و مخالفان خود را دارد.",
+   "score": 4
+  },
+  {
+   "id": "9d9d176c9721",
+   "title": "درگذشت عبدالعلی دستغیب؛ کاشف «سایه‌روشن‌های» ادبیات ایران",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cwj3314dgnj3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T14:01:08Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "عبدالعلی دستغیب، مترجم، شاعر و منتقد ادبی، که روز یکم دیماه در ۹۵ سالگی درگذشت، از نسل منتقدان ادبی چون رضا براهنی و محمد حقوقی بود که در دهه‌های شکوفایی ادبی پیش از انقلاب ظهور یافت و با استمرار و پیوستگی، شش دهه در عرصه نقد ادبی ایران فعال ماند. او از معدود منتقدانی بود که نقد ادبی را نه فعالیتی حاشیه‌ای در کنار نویسندگی، بلکه حرفه اصلی خود می‌دانست؛ حرفه‌ای که در آن، حتی نام‌های تثبیت شده ادبیات فارسی نیز از داوری و پرسشگری مصون نبودند. پژوهش‌های دستغیب دانشگاهی نبودند و بیشتر مطبوعاتی به شمار می‌رفتند، اما وسعت آثارش برای منتقدان قابل توجه بود؛ به طوری که از دهه ۱۳۳۰ تا زمانی که می‌توانست ",
+   "score": 2
+  },
+  {
+   "id": "83ddec5d2a4b",
+   "title": "درخت کریسمس، حزب‌الله و بحران بیروت",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c57449geplxjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T11:22:08Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "بیروت امروز صبح، روز را با تصاویر در آتش سوختن درخت کریسمس در میدان شهدا این شهر آغاز کرد. در عین حال، از صبح زود، بیشتر راه‌ها توسط حامیان حزب‌الله با آتش زدن تایر و ریختن خاک و سنگ آوارهای حملات اسرائیل بسته شدند.",
+   "score": 6,
+   "dup_of": "e398d944daa7"
+  },
+  {
+   "id": "f99f23905c7e",
+   "title": "بریتانیا «بازداشت خودسرانه» دو شهروندش در ایران را رسما محکوم کرد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm4gg5nqxq70o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T13:28:16Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "بریتانیا بازداشت دو شهروندش در ایران را رسما «خودسرانه» اعلام و آن را محکوم کرد. وزارت خارجه بریتانیا در بیانیه‌اش گفت که از مدت‌ها پیش روشن بوده است که محکومیت این زوج به‌هیچ‌وجه قابل توجیه نیست.",
+   "score": 6,
+   "dup_of": "9e7c0f624c50"
+  },
+  {
+   "id": "af8069b67dbc",
+   "title": "الكشف عن سرقة سيارات بقيمة 2.6 مليون جنيه استرليني في لندن لشحنها إلى الإمارات",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqr775gn7d1ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T18:30:48Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "قالت المدعية العامة لويز أوكلي، أمام المحكمة، بأن الرجلين متورطان في سرقة 88 سيارة، معظمها من طراز لاند روفر وتويوتا ولكزس جديدة، رغم أن الشرطة تعتقد أن العدد الإجمالي قد يكون أعلى بكثير.",
+   "score": 2
+  },
+  {
+   "id": "358070792ebf",
+   "title": "تركيا والسعودية تخططان لإنتاج طائرات حربية ومعدات عسكرية",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6r775g8nxmgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-23T14:27:27Z",
+   "countries": [
+    "TUR"
+   ],
+   "desc": "تسعى تركيا والسعودية إلى إنتاج طائرات حربية ومعدات عسكرية أخرى بشكل مشترك، حسب ما أعلنت وكالة صناعة الدفاع التركية عقب زيارة وزير سعودي لمنشآت الشركة المصنعة للمقاتلة \"قآن\".",
+   "score": 7,
+   "dup_of": "598d390255c3"
   }
  ]
 }
