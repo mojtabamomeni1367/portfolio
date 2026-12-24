@@ -1,6 +1,41 @@
 {
- "count": 28,
+ "count": 29,
  "items": [
+  {
+   "id": "baghdad-erbil-border-agreement",
+   "date": "2026-12-22",
+   "countries": [
+    "IRQ"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Baghdad–Erbil Border Agreement: Stronger State or Weaker Iraqi Federalism?",
+     "summary": "The dispute over control of the Region’s borders is intertwined with oil, revenue and the budget. Success depends on an implementable settlement consistent with both parties’ constitutional rights.",
+     "focus_keyword": "Baghdad–Erbil border agreement",
+     "image": "/assets/uploads/baghdad-erbil-border-agreement.jpg",
+     "url": "analysis/baghdad-erbil-border-agreement-en.html"
+    },
+    "fa": {
+     "title": "توافق مرزی بغداد و اربیل؛ تقویت دولت یا تضعیف فدرالیسم عراق؟",
+     "summary": "اختلاف بر سر اداره مرزهای اقلیم با مسائل نفت، درآمد و بودجه گره خورده است. معیار موفقیت، توافقی قابل اجرا و سازگار با حقوق قانونی دو طرف خواهد بود.",
+     "focus_keyword": "توافق مرزی بغداد و اربیل",
+     "image": "/assets/uploads/baghdad-erbil-border-agreement.jpg",
+     "url": "analysis/baghdad-erbil-border-agreement-fa.html"
+    },
+    "ar": {
+     "title": "اتفاق بغداد وأربيل الحدودي: تعزيز الدولة أم إضعاف الفيدرالية العراقية؟",
+     "summary": "يتداخل الخلاف بشأن إدارة حدود الإقليم مع قضايا النفط والإيرادات والموازنة. ويتوقف النجاح على تسوية قابلة للتنفيذ تتوافق مع الحقوق الدستورية للطرفين.",
+     "focus_keyword": "اتفاق بغداد وأربيل الحدودي",
+     "image": "/assets/uploads/baghdad-erbil-border-agreement.jpg",
+     "url": "analysis/baghdad-erbil-border-agreement-ar.html"
+    }
+   },
+   "added": "2026-12-24T09:42:00Z"
+  },
   {
    "id": "iran-pakistan-border-security-sistan",
    "date": "2026-12-21",
