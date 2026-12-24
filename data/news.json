@@ -1,62 +1,478 @@
 {
- "updated": "2026-12-24T10:38:06Z",
- "count": 369,
+ "updated": "2026-12-24T18:52:07Z",
+ "count": 381,
  "items": [
   {
-   "id": "90a03fd6d62b",
+   "id": "0121f88c5d67",
    "lang": "en",
    "source": "Dawn",
-   "url": "https://www.dawn.com/news/2053464/naqvi-defends-detention-of-jui-fs-abdul-ghafoor-haideri-says-such-measures-govts-right",
-   "date": "2026-12-24T10:09:58Z",
+   "url": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber",
+   "date": "2026-12-24T18:27:44Z",
    "countries": [
     "PAK"
    ],
-   "score": 5,
-   "title": "Naqvi defends detention of JUI-F's Abdul Ghafoor Haideri, says such measures govt's 'right'",
-   "title_en": "Naqvi defends detention of JUI-F's Abdul Ghafoor Haideri, says such measures govt's 'right'",
-   "summary_en": "Pakistan's Interior Minister Mohsin Naqvi defended the detention of Jamiat Ulema-i-Islam leader Abdul Ghafoor Haideri, asserting in parliament that the government had the right to prevent planned highway blockades.",
+   "score": 9,
+   "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+   "title_en": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
+   "summary_en": "A suicide bombing during a funeral prayer in the Khyber district of Khyber Pakhtunkhwa left around 20 people dead and 30 others injured, Pakistani officials said.",
    "body_en": [
-    "Naqvi told the National Assembly that Haideri was detained under public order regulations after calling for nationwide road closures on December 25, a date coinciding with Christmas and Quaid-i-Azam's birth anniversary. Although Speaker Ayaz Sadiq had issued a production order for the detained lawmaker to attend Thursday's session, Haideri was not brought to the House before it adjourned.",
-    "The detention drew criticism from the Human Rights Commission of Pakistan and opposition politicians, who raised concerns over due process and the treatment of an elected legislator. Naqvi and Defence Minister Khawaja Asif also urged opposition members to end their boycott of parliamentary committees and engage with the legislative process."
+    "The explosion occurred in the Qambar Khel area of Bara tehsil just as attendees finished funeral prayers. Official casualty reports varied slightly, with local administrative officials citing 22 fatalities and a provincial governor's adviser reporting 19 dead. A medical emergency was declared across health facilities in the area to treat the wounded.",
+    "Police in Khyber Pakhtunkhwa blamed the banned Tehreek-i-Taliban Pakistan for the attack and launched a search operation. Federal Information Minister Attaullah Tarar stated that initial findings tied the bombing to Afghan soil, while Prime Minister Shehbaz Sharif condemned the assault and ordered a thorough investigation."
    ],
-   "title_fa": "نقوی با دفاع از بازداشت عبدالغفور حیدری از حزب جمعیت علمای اسلام، این اقدام را «حق» دولت دانست",
-   "summary_fa": "محسن نقوی، وزیر داخله پاکستان، از بازداشت عبدالغفور حیدری، از رهبران جمعیت علمای اسلام، دفاع کرد و در پارلمان گفت که دولت این حق را دارد تا از مسدود شدن برنامه‌ریزی‌شده بزرگراه‌ها جلوگیری کند.",
+   "title_fa": "بیش از ۲۰ کشته و ۳۰ زخمی در پی حمله انتحاری هنگام نماز جنازه در خیبرِ خیبر پختونخوا",
+   "summary_fa": "مقامات پاکستانی اعلام کردند که در پی یک حمله انتحاری در جریان برگزاری نماز جنازه در منطقه خیبر واقع در ایالت خیبر پختونخوا، حدود ۲۰ نفر کشته و ۳۰ تن دیگر زخمی شدند.",
    "body_fa": [
-    "نقوی در مجلس ملی پاکستان اعلام کرد که حیدری پس از فراخوان برای مسدود کردن جاده‌های سراسر کشور در ۲۵ دسامبر—که هم‌زمان با کریسمس و سالروز تولد قائد اعظم است—بر اساس مقررات حفظ نظم عمومی بازداشت شد. با وجود آنکه ایاز صادق، رئیس مجلس، دستور احضار این نماینده بازداشتی را برای حضور در نشست روز پنج‌شنبه صادر کرده بود، او تا زمان پایان جلسه به صحن آورده نشد.",
-    "این بازداشت با انتقاد کمیسیون حقوق بشر پاکستان و سیاستمداران مخالف روبه‌رو شد که نسبت به رعایت موازین قانونی و برخورد با یک نماینده منتخب ابراز نگرانی کردند. نقوی و خواجه آصف، وزیر دفاع، همچنین از اعضای اپوزیسیون خواستند تا به تحریم کمیته‌های پارلمانی پایان دهند و در روندهای قانون‌گذاری شرکت کنند."
+    "این انفجار در منطقه قنبر خیل واقع در بخش باړه درست پس از پایان نماز جنازه روی داد. گزارش‌های رسمی درباره تلفات اندکی تفاوت داشت؛ به‌طوری که مسئولان اداری محلی از کشته شدن ۲۲ نفر خبر دادند و مشاور والی این ایالت آمار جان‌باختگان را ۱۹ تن اعلام کرد. در پی این واقعه، در تمامی مراکز درمانی منطقه وضعیت اضطراری اعلام شد.",
+    "پلیس خیبر پختونخوا گروه ممنوعه تحریک طالبان پاکستان را مسئول این حمله معرفی کرد و از آغاز عملیات جست‌وجو خبر داد. عطاالله تارر، وزیر اطلاع‌رسانی پاکستان، بیان کرد که بر اساس داده‌های اولیه این بمب‌گذاری با خاک افغانستان مرتبط بوده است، در حالی که شهباز شریف نخست‌وزیر ضمن محکوم کردن این اقدام، دستور تحقیقاتی همه‌جانبه را صادر کرد."
    ],
-   "title_ar": "النقوي يدافع عن احتجاز عبد الغفور حيدري من جمعية علماء الإسلام ويعده «حقاً» للحكومة",
-   "summary_ar": "دافع وزير الداخلية الباكستاني محسن النقوي عن احتجاز القيادي في جمعية علماء الإسلام عبد الغفور حيدري، مؤكداً أمام البرلمان أن من حق الحكومة اتخاذ هذه الإجراءات لمنع إغلاق الطرق السريعة المقررة.",
+   "title_ar": "مقتل أكثر من 20 شخصاً وإصابة 30 في هجوم انتحاري أثناء صلاة الجنازة في خيبر بباكستان",
+   "summary_ar": "أفاد مسؤولون باكستانيون بمقتل نحو 20 شخصاً وإصابة 30 آخرين إثر تفجير انتحاري استهدف مصلين أثناء أداء صلاة الجنازة في منطقة خيبر بإقليم خيبر بختونخوا.",
    "body_ar": [
-    "وأوضح النقوي أمام الجمعية الوطنية أن حيدري احتُجز بموجب لوائح الحفاظ على النظام العام إثر دعوته لإغلاق الطرق في جميع أنحاء البلاد يوم 25 ديسمبر، وهو موعد يتزامن مع احتفالات عيد الميلاد وذكرى ميلاد قائد الأعظم. ورغم إصدار رئيس المجلس أياز صادق أمراً بتمكينه من حضور جلسة الخميس، لم يُحضر النائب المحتجز حتى اختتام الجلسة.",
-    "وأثار الاحتجاز انتقادات من لجنة حقوق الإنسان الباكستانية وقادة المعارضة، الذين أبدوا قلقهم بشأن سلامة الإجراءات القانونية ومعاملة برلماني منتخب. كما حث النقوي ووزير الدفاع خواجة آصف نواب المعارضة على إنهاء مقاطعتهم للجان البرلمانية والمشاركة في العمل التشريعي."
+    "وقع الانفجار في منطقة قمبر خيل التابعة لناحية بارا عقب انتهاء المصلين من أداء صلاة الجنازة مباشرة. وتباينت الحصائل الرسمية للضحايا قليلاً؛ إذ أفاد مسؤولو الإدارة المحلية بمقتل 22 شخصاً، بينما ذكرت مستشارة حاكم الإقليم أن الحصيلة بلغت 19 قتيلاً. وأعلنت السلطات حالة الطوارئ في المرافق الصحية بالمنطقة لعلاج المصابين.",
+    "وحملت شرطة خيبر بختونخوا حركة طالبان باكستان المحظورة مسؤولية الهجوم وأطلقت عملية تمشيط في المنطقة. من جهته، صرح وزير الإعلام عطا الله تارار بأن المعلومات الأولية تشير إلى ارتباط هذا الهجوم بالأراضي الأفغانية، في حين أدان رئيس الوزراء شهباز شريف الحادثة وأمر بإجراء تحقيق تفصيلي في ملابساتها."
    ]
   },
   {
-   "id": "60316449c55b",
+   "id": "10c65224d7da",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-air-strikes-injure-six-palestinians-across-gaza-strip",
+   "date": "2026-12-24T18:27:02Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli air strikes injure six Palestinians across Gaza Strip",
+   "title_en": "Israeli air strikes injure six Palestinians across Gaza Strip",
+   "summary_en": "Israeli air strikes wounded six Palestinians across the Gaza Strip on Thursday evening, according to the Wafa news agency.",
+   "body_en": [
+    "Ambulance and emergency services told the agency that some of the injured individuals were in critical condition."
+   ],
+   "title_fa": "حملات هوایی اسرائیل شش فلسطینی را در سراسر نوار غزه مجروح کرد",
+   "summary_fa": "به گزارش خبرگزاری وفا، حملات هوایی اسرائیل در شامگاه پنجشنبه موجب زخمی شدن شش فلسطینی در سراسر نوار غزه شد.",
+   "body_fa": [
+    "خدمات اورژانس و آمبولانس به این خبرگزاری اعلام کردند که وضعیت جسمانی برخی از زخمی‌ها وخیم است."
+   ],
+   "title_ar": "غارات جوية إسرائيلية تصيب ستة فلسطينيين في أنحاء متفرقة من قطاع غزة",
+   "summary_ar": "أفادت وكالة الأنباء وفا بأن غارات جوية إسرائيلية أسفرت عن إصابة ستة فلسطينيين مساء يوم الخميس في أنحاء متفرقة من قطاع غزة.",
+   "body_ar": [
+    "وذكرت خدمات الإسعاف والطوارئ للوكالة أن بعض المصابين في حالة حرجة."
+   ]
+  },
+  {
+   "id": "c30ee9c7f252",
    "lang": "en",
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-   "date": "2026-12-24T08:22:59Z",
+   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+   "date": "2026-12-24T17:38:04Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 7,
+   "title": "Yemen’s children take on the burden of feeding families as war rages",
+   "title_en": "Yemen’s children take on the burden of feeding families as war rages",
+   "summary_en": "As Yemen's conflict intensifies between Saudi-backed forces and the Houthis, worsening economic conditions are increasingly forcing children to work to help support their families.",
+   "body_en": [
+    "In the Houthi-controlled capital of Sanaa, parents facing mounting debt, rising prices, and widespread unemployment increasingly rely on income earned by their children. Experts note that child labour acts as a negative coping mechanism following severe economic shocks, while UN figures indicate that 22.3 million people in Yemen need humanitarian aid and 18.3 million lack sufficient food.",
+    "The World Bank has warned that the renewed fighting is placing further pressure on livelihoods, jobs, and basic services, pushing vulnerable households deeper into distress and keeping children out of school."
+   ],
+   "title_fa": "کودکان یمنی هم‌زمان با ادامه جنگ بار تأمین غذای خانواده‌ها را به دوش می‌کشند",
+   "summary_fa": "با شدت گرفتن درگیری‌ها میان نیروهای مورد حمایت عربستان و حوثی‌ها در یمن، وخامت اوضاع اقتصادی شمار روزافزونی از کودکان را ناچار به کار برای تأمین معیشت خانواده‌هایشان کرده است.",
+   "body_fa": [
+    "در صنعا، پایتخت تحت کنترل حوثی‌ها، والدینی که با بدهی‌های فزاینده، گرانی و بیکاری روبه‌رو هستند، بیش از پیش به درآمد فرزندانشان تکیه می‌کنند. کارشناسان اشاره می‌کنند که کار کودکان به سازوکاری منفی برای مقابله با شوک‌های اقتصادی تبدیل شده است، در حالی که بر اساس آمار سازمان ملل، ۲۲.۳ میلیون یمنی به کمک‌های بشردوستانه نیاز دارند و ۱۸.۳ میلیون نفر با کمبود غذا مواجهند.",
+    "بانک جهانی هشدار داده است که تجدید درگیری‌ها فشارها را بر معیشت، مشاغل و خدمات اساسی تشدید کرده و علاوه بر تعمیق بحران خانواده‌های آسیب‌پذیر، مانع بازگشت کودکان به مدارس شده است."
+   ],
+   "title_ar": "أطفال اليمن يتحملون عبء إطعام عائلاتهم مع استمرار الحرب",
+   "summary_ar": "مع تصاعد الحرب في اليمن بين القوات المدعومة من السعودية والحوثيين، يدفع تدهور الأوضاع الاقتصادية مزيداً من الأطفال إلى العمل للمساهمة في إعالة أسرهم.",
+   "body_ar": [
+    "في العاصمة صنعاء الخاضعة لسيطرة الحوثيين، بات الآباء الذين يواجهون تراكم الديون وارتفاع الأسعار والبطالة يعتمدون على الدخل الذي يجنيه أطفالهم. ويشير خبراء إلى أن عمالة الأطفال أصبحت آلية تكيف سلبية في مواجهة الصدمات الاقتصادية، بينما تُظهر بيانات الأمم المتحدة أن 22.3 مليون يمني بحاجة إلى مساعدات إنسانية ويعاني 18.3 مليون من نقص الغذاء.",
+    "وقد حذر البنك الدولي من أن تجدد النزاع يفرض مزيداً من الضغوط على سبل العيش والوظائف والخدمات الأساسية، مما يفاقم معاناة الأسر الأشد فقراً ويحرم الأطفال من العودة إلى المدارس."
+   ]
+  },
+  {
+   "id": "7da2c0a56f57",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
+   "date": "2026-12-24T16:37:52Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 8,
+   "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
+   "title_en": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
+   "summary_en": "Bangladesh has signed an agreement with China to procure J-10CE multirole fighter aircraft for its air force as part of efforts to modernise its military fleet.",
+   "body_en": [
+    "The contract was finalised in Dhaka between the Bangladesh Air Force and the China National Aero-Technology Import and Export Corporation. The Bangladeshi Defence Ministry withheld the cost, delivery schedule, and number of jets involved, although earlier local media estimates mentioned an order of 24 aircraft valued at around $2.3 billion.",
+    "Bangladeshi military and government officials stated that the procurement process began under the previous interim administration and will bolster the country's sovereign airspace defence. The Chinese embassy highlighted the deal as a significant development in bilateral military cooperation and strategic ties."
+   ],
+   "title_fa": "بنگلادش قرارداد خرید جنگنده‌های جی-۱۰سی‌ئی چین را امضا کرد",
+   "summary_fa": "بنگلادش در راستای نوسازی ناوگان نظامی خود، قراردادی را با چین برای خرید جنگنده‌های چندمنظوره جی-۱۰سی‌ئی نیروی هوایی امضا کرد.",
+   "body_fa": [
+    "این قرارداد در داکا میان نیروی هوایی بنگلادش و شرکت ملی صادرات و واردات فناوری هوانوردی چین منعقد شد. وزارت دفاع بنگلادش جزئیاتی مانند هزینه، برنامه تحویل یا شمار جنگنده‌ها را اعلام نکرد، اما گزارش‌های پیشین رسانه‌های محلی به سفارش ۲۴ فروند به ارزش تقریبی ۲٫۳ میلیارد دلار اشاره داشتند.",
+    "مقامات نظامی و دولتی بنگلادش اعلام کردند که این روند در دولت موقت پیشین آغاز شده بود و موجب تقویت حفاظت از حریم هوایی کشور خواهد شد. سفارت چین نیز این توافق را تحولی چشمگیر در روابط راهبردی و همکاری‌های دفاعی دوجانبه خواند."
+   ],
+   "title_ar": "بنغلاديش توقع صفقة لشراء مقاتلات جيه-10 سي إي الصينية",
+   "summary_ar": "وقعت بنغلاديش اتفاقية مع الصين لشراء مقاتلات متعددة المهام من طراز «جيه-10 سي إي» لصالح سلاح الجو، وذلك في إطار جهودها لتحديث أسطولها العسكري.",
+   "body_ar": [
+    "أُبرم الاتفاق في دكا بين القوات الجوية البنغلاديشية والشركة الوطنية الصينية لاستيراد وتصدير تكنولوجيا الطيران. ولم تكشف وزارة الدفاع البنغلاديشية عن تكلفة الصفقة أو جدول التسليم أو عدد الطائرات، رغم أن تقارير إعلامية محلية سابقة ذكرت اعتزام شراء 24 مقاتلة بنحو 2.3 مليار دولار.",
+    "وأوضح مسؤولون عسكريون وحكوميون في بنغلاديش أن المحادثات بدأت في عهد الإدارة الانتقالية السابقة، مؤكدين أن هذه المقاتلات ستعزز قدرات الدفاع عن المجال الجوي للبلاد. من جهتها، وصفت السفارة الصينية الصفقة بأنها محطة بارزة في التعاون العسكري والعلاقات الاستراتيجية بين البلدين."
+   ]
+  },
+  {
+   "id": "9aff1ee10937",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cmeww2jv2rqno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T16:09:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره با اروپا",
+   "title_en": "Paris urges Tehran to halt 'hostile' acts against France; Iran signals readiness for talks with Europe",
+   "summary_en": "French President Emmanuel Macron condemned alleged Iranian \"hostile\" actions during a discussion with Iranian President Masoud Pezeshkian, while Pezeshkian stated that Tehran favours diplomacy and is ready for expert talks with European nations.",
+   "body_en": [
+    "Macron wrote on X that Iran's hostile actions violate basic international norms and must cease immediately, also reaffirming commitment to regional negotiations that include freedom of navigation in the Strait of Hormuz and the resumption of IAEA inspections. The remarks followed earlier French accusations blaming the Islamic Revolutionary Guard Corps for cyberattacks against French supermarket refrigeration systems, with Paris threatening European-level sanctions.",
+    "Pezeshkian countered that Iran does not want war and views diplomacy as the best path to resolving disputes, though this requires abandoning policies of force, threats, and sanctions. Criticising European alignment with sanctions on Tehran, the Iranian president expressed readiness to engage in expert-level discussions to address bilateral issues constructively."
+   ],
+   "title_fa": "پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره با اروپا",
+   "summary_fa": "امانوئل مکرون، رئیس‌جمهور فرانسه، در گفت‌وگو با همتای ایرانی خود، مسعود پزشکیان، اقدامات «خصمانه» منتسب به ایران را محکوم کرد؛ در حالی که پزشکیان با تأکید بر تمایل تهران به دیپلماسی، از آمادگی برای مذاکرات کارشناسی با کشورهای اروپایی خبر داد.",
+   "body_fa": [
+    "مکرون در شبکه ایکس نوشت که اقدامات خصمانه ایران مغایر با اصول اولیه روابط بین‌الملل است و باید فوراً متوقف شود؛ او همچنین بر تعهد به مذاکرات منطقه‌ای شامل آزادی دریانوردی در تنگه هرمز و ازسرگیری بازرسی‌های آژانس بین‌المللی انرژی اتمی تأکید کرد. این اظهارات در پی اتهام فرانسه به سپاه پاسداران مبنی بر حملات سایبری به یخچال سوپرمارکت‌های این کشور و تهدید به وضع تحریم‌های اروپایی مطرح شد.",
+    "در مقابل، پزشکیان تأکید کرد که ایران به دنبال جنگ نیست و دیپلماسی را بهترین راه حل‌وفصل اختلافات می‌داند، مشروط بر آنکه سیاست‌های مبتنی بر زور، تهدید و تحریم کنار گذاشته شوند. او با انتقاد از همراهی اروپا با تحریم‌ها علیه تهران، از آمادگی ایران برای آغاز گفتگوهای کارشناسی جهت بررسی و حل سازنده مسائل دوجانبه خبر داد."
+   ],
+   "title_ar": "باريس تدعو طهران لوقف الأعمال «العدائية» ضد فرنسا؛ وإيران تبدي استعدادها للتفاوض مع أوروبا",
+   "summary_ar": "أدان الرئيس الفرنسي إيمانويل ماكرون خلال محادثة مع نظيره الإيراني مسعود بزشكيان ما وصفه بأعمال إيران «العدائية»، في حين أكد بزشكيان أن طهران تفضل المسار الدبلوماسي ومستعدة لإجراء محادثات على مستوى الخبراء مع الدول الأوروبية.",
+   "body_ar": [
+    "كتب ماكرون على منصة إكس أن الأعمال العدائية لإيران تتعارض مع القواعد الأساسية للعلاقات الدولية ويجب أن تتوقف فوراً، مؤكداً التزامه بمفاوضات إقليمية تشمل ضمان حرية الملاحة في مضيق هرمز واستئناف تفتيش الوكالة الدولية للطاقة الذرية. وجاءت هذه التصريحات بعد اتهام باريس للحرس الثوري بشن هجمات إلكترونية استهدفت ثلاجات المتاجر الفرنسية وتهديدها بفرض عقوبات أوروبية.",
+    "من جانبه، شدد بزشكيان على أن إيران لا تسعى للحرب وتعتبر الدبلوماسية السبيل الأمثل لتسوية الخلافات، داعياً إلى التخلي عن سياسات القوة والتهديد والعقوبات. كما انتقد مجاراة الدول الأوروبية للعقوبات المفروضة على طهران، مؤكداً استعداد بلاده لعقد محادثات مع الخبراء الأوروبيين لبحث القضايا الثنائية وإيجاد حلول عملية لها."
+   ]
+  },
+  {
+   "id": "ac9768d64ad7",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+   "date": "2026-12-24T15:00:34Z",
    "countries": [
     "SYR"
    ],
-   "score": 5,
-   "title": "Church vandalised ahead of Christmas in Syria",
-   "title_en": "Church vandalised ahead of Christmas in Syria",
-   "summary_en": "A Greek Orthodox church in Rural Damascus was vandalised ahead of the Christmas holidays, with attackers burning a Christmas tree and spraying sectarian threats.",
+   "score": 7,
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "title_en": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "summary_en": "At least three people were killed and seven others injured when an explosive device detonated inside a car in the Mezzeh district of Damascus, according to Syria's Ministry of Health.",
    "body_en": [
-    "The Greek Orthodox Church of Saint George in Jdeidet Artouz was targeted with sectarian slogans spray-painted inside the building threatening Syrian Christians. In addition, the church's Nativity scene was vandalised and its Christmas tree was set on fire."
+    "Internal security authorities said the blast occurred in a taxi in al-Huda Square near a security checkpoint, prompting them to seal off the area and begin an investigation. Although an official blamed Syria's enemies for the attack, no group has claimed responsibility.",
+    "Witnesses reported that an individual had parked the vehicle and exited shortly before it blew up, scattering shrapnel across the busy street. The incident reflects ongoing security challenges for the authorities following the fall of Bashar al-Assad, particularly in Mezzeh, an area known as a bastion for former regime loyalists."
    ],
-   "title_fa": "حمله به یک کلیسا در آستانه کریسمس در سوریه",
-   "summary_fa": "یک کلیسای ارتدکس یونانی در ریف دمشق در آستانه تعطیلات کریسمس هدف خرابکاری قرار گرفت و مهاجمان درخت کریسمس را به آتش کشیدند و شعارهای تهدیدآمیز فرقه‌ای نوشتند.",
+   "title_fa": "سه کشته و هفت زخمی در پی انفجار خودرو در دمشق سوریه",
+   "summary_fa": "به گفته وزارت بهداشت سوریه، در پی انفجار یک بمب تعبیه‌شده در داخل خودرویی در منطقه مزه دمشق، دست‌کم سه نفر کشته و هفت تن دیگر زخمی شدند.",
    "body_fa": [
-    "کلیسای ارتدکس یونانی سنت جورج در جدیده ارتوز هدف شعارنویسی‌های فرقه‌ای قرار گرفت که بر دیوارهای داخلی آن مسیحیان سوریه را تهدید می‌کرد. علاوه بر این، ماکت صحنه میلاد تخریب شد و درخت کریسمس کلیسا به آتش کشیده شد."
+    "نیروهای امنیت داخلی اعلام کردند این انفجار در یک تاکسی در میدان الهدی و در نزدیکی یک ایست بازرسی رخ داده است؛ نیروهای امنیتی محل حادثه را مسدود کرده و تحقیقاتی را برای روشن شدن ماجرا آغاز کرده‌اند. اگرچه یکی از مقامات، «دشمنان» سوریه را عامل این حمله دانست، اما تاکنون هیچ گروهی مسئولیت آن را بر عهده نگرفته است.",
+    "شاهدان عینی گزارش دادند فردی خودرو را پارک کرده و لحظاتی پیش از انفجار از آن پیاده شده بود که ترکش‌های ناشی از آن خیابان پرتردد را فرا گرفت. این حادثه نشان‌دهنده چالش‌های امنیتی پیاپی مقامات جدید پس از سقوط بشار اسد است، به‌ویژه در منطقه مزه که به عنوان پایگاهی برای هواداران رژیم سابق شناخته می‌شود."
    ],
-   "title_ar": "تخريب كنيسة قبيل عيد الميلاد في سوريا",
-   "summary_ar": "تعرضت كنيسة للروم الأرثوذكس في ريف دمشق للتخريب قبيل عطلة عيد الميلاد، حيث أضرم المعتدون النار في شجرة الميلاد وكتبوا عبارات تهديد طائفية.",
+   "title_ar": "مقتل ثلاثة وإصابة سبعة في انفجار سيارة بدمشق في سوريا",
+   "summary_ar": "أفادت وزارة الصحة السورية بمقتل ثلاثة أشخاص على الأقل وإصابة سبعة آخرين إثر انفجار عبوة ناسفة داخل سيارة في حي المزة بدمشق.",
    "body_ar": [
-    "استُهدفت كنيسة القديس جاورجيوس للروم الأرثوذكس في جديدة عرتوز بريف دمشق بكتابة شعارات طائفية تهدد مسيحيي سوريا داخل المبنى. كما جرى تخريب مغارة الميلاد وإشعال النار في شجرة عيد الميلاد."
+    "وقالت قوى الأمن الداخلي إن الانفجار وقع في سيارة أجرة بساحة الهدى قرب نقطة تفتيش أمنية، مما دفع السلطات لتطويق الموقع وبدء تحقيق لتحديد ملابساته. ورغم تحميل مسؤول أمني المسؤولية لـ«أعداء» سوريا، لم تعلن أي جهة مسؤوليتها عن الهجوم.",
+    "وأفاد شهود عيان بأن شخصاً ركن المركبة وترجل منها قبل انفجارها بوقت قصير، مما أدى لتناثر الشظايا في الشارع المزدحم. ويعكس الحادث التحديات الأمنية المستمرة التي تواجهها السلطات بعد سقوط بشار الأسد، لا سيما في حي المزة المعروف بكونه معقلاً لموالي النظام السابق."
+   ]
+  },
+  {
+   "id": "6993c4764023",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-newborns-imminent-risk-after-generators-fail-sole-pediatric",
+   "date": "2026-12-24T14:18:17Z",
+   "countries": [
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
+   "title_en": "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
+   "summary_en": "Palestinian health officials warned that newborn and infant lives are at imminent risk after the only functioning children's hospital in the Gaza Strip lost power from a second essential generator.",
+   "body_en": [
+    "The Ministry of Health reported on Wednesday that the primary power source at al-Rantisi Medical Centre in Gaza City shut down due to a lack of routine maintenance items, including oil and filters, caused by the Israeli siege. A companion generator had also stopped operating days prior for the same reason.",
+    "The total breakdown of the two generators has completely halted the facility's oxygen production plant. Officials stressed that this outage leaves infants and patients in intensive care and neonatal departments facing an immediate threat of suffocation."
+   ],
+   "title_fa": "نوزادان غزه در پی از کار افتادن ژنراتورهای تنها بیمارستان تخصصی کودکان در معرض «خطر حتمی» قرار گرفتند",
+   "summary_fa": "مقامات بهداشتی فلسطین هشدار دادند که در پی از کار افتادن دومین ژنراتور حیاتی تنها بیمارستان تخصصی فعال کودکان در نوار غزه، جان نوزادان در معرض خطر حتمی قرار گرفته است.",
+   "body_fa": [
+    "وزارت بهداشت روز چهارشنبه اعلام کرد که منبع اصلی تأمین برق مرکز درمانی الرنتیسی در شهر غزه به دلیل کمبود اقلام ضروری مانند روغن و فیلترهای لازم برای تعمیرات دوره‌ای که ناشی از محاصره اسرائیل است، به طور کامل متوقف شد. ژنراتور اصلی دیگر این بیمارستان نیز چند روز قبل‌تر به همین دلیل از کار افتاده بود.",
+    "خرابی کامل هر دو ژنراتور اصلی، فعالیت کارخانه تولید اکسیژن این بیمارستان را کاملاً متوقف کرده است. به هشدار مقامات، این قطعی سبب شده تا نوزادان و کودکان بستری در بخش‌های مراقبت‌های ویژه در آستانه خفگی و مرگ قرار گیرند."
+   ],
+   "title_ar": "حديثو الولادة في غزة يواجهون «خطراً وشيكاً» إثر تعطل مولدات المستشفى الوحيد المخصص للأطفال",
+   "summary_ar": "حذرت السلطات الصحية الفلسطينية من أن حياة الرضع وحديثي الولادة أصبحت مهددة بخطر وشيك إثر توقف المولد الحيوي الثاني في مستشفى الأطفال الوحيد الذي لا يزال يعمل بالقطاع.",
+   "body_ar": [
+    "أعلنت وزارة الصحة يوم الأربعاء عن التوقف الكامل لمولد الكهرباء في مركز الرنتيسي الطبي بمدينة غزة، جراء الحصار الإسرائيلي المفروض على القطاع الذي منع توفير المواد الأساسية مثل الزيوت والفلاتر اللازمة للصيانة الدورية، وذلك بعد أيام من تعطل المولد الرئيسي الأول لنفس السبب.",
+    "وقد أدى توقف كلا المولدين إلى خروج محطة توليد الأكسجين في المستشفى عن الخدمة بالكامل، مما يهدد الأطفال والمرضى في أقسام الحضانة والعناية المركزة بخطر الاختناق الوشيك."
+   ]
+  },
+  {
+   "id": "10d1437a764a",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+   "date": "2026-12-24T13:54:46Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "score": 7,
+   "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+   "title_en": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+   "summary_en": "Tensions between Tehran and Baghdad have escalated as Iraqi Prime Minister Ali al-Zaidi seeks to curb Iran-backed armed groups and deepen ties with Washington.",
+   "body_en": [
+    "Frictions intensified following an alleged US drone strike in Dhi Qar that killed Iranian personnel and a Kataib Hezbollah commander, prompting Tehran to vow revenge before oil tankers were struck near Basra. Iraqi forces have also moved against Kataib Hezbollah strongholds such as Jurf al-Sakhar to seize weapons and curb oil smuggling, drawing fierce backlash from Iranian political, judicial, and religious figures.",
+    "Analysts observe that Iran fears losing vital sanctions-evading trade routes, military forward positions, and its long-held political sway over the government in Baghdad. They caution that as the prime minister asserts state authority amidst the wider confrontation between Washington and Tehran, Iraq risks becoming a more direct battleground."
+   ],
+   "title_fa": "از «سهام‌دار» تا همسایه‌ای معمولی؟ چرا ایران به عراق می‌تازد",
+   "summary_fa": "در پی تلاش‌های علی الزیدی، نخست‌وزیر عراق، برای مهار گروه‌های مسلح وابسته به ایران و تقویت روابط با واشنگتن، تنش‌ها میان تهران و بغداد شدت یافته است.",
+   "body_fa": [
+    "این اصطکاک‌ها پس از حمله پهپادی منسوب به آمریکا در استان ذی‌قار که به کشته شدن چند نیروی ایرانی و یکی از فرماندهان کتائب حزب‌الله انجامید و با وعده انتقام تهران و حمله به چند نفت‌کش در نزدیکی بصره همراه شد، اوج گرفت. نیروهای امنیتی عراق همچنین برای ضبط سلاح‌ها و مقابله با قاچاق نفت وارد مقرهای کتائب حزب‌الله از جمله جرف الصخر شدند که این اقدامات واکنش‌های تند مقامات مذهبی، قضایی و سیاسی ایران را برانگیخت.",
+    "تحلیل‌گران بر این باورند که تهران نگران از دست دادن مسیرهای دور زدن تحریم‌ها، پایگاه‌های نظامی پیشین خود و اهرم نفوذ سیاسی بر دولت بغداد است. آن‌ها هشدار می‌دهند که تلاش‌های نخست‌وزیر برای بازگرداندن اقتدار دولت در میانه کشمکش‌های واشنگتن و تهران، می‌تواند عراق را به میدانی مستقیم‌تر برای نزاع بدل کند."
+   ],
+   "title_ar": "من «شريك» إلى مجرد جار؟ لماذا تشن إيران هجوماً على العراق",
+   "summary_ar": "تصاعد التوتر بين طهران وبغداد في ظل مساعي رئيس الوزراء العراقي علي الزيدي للسيطرة على الفصائل المسلحة الموالية لإيران وتوثيق علاقاته مع واشنطن.",
+   "body_ar": [
+    "تصاعد الخلاف عقب ضربة بطائرة مسيرة في محافظة ذي قار نُسبت إلى الولايات المتحدة أسفرت عن مقتل إيرانيين وقائد في كتائب حزب الله، لتتوعد طهران بالرد وتُستهدف بعد ذلك ناقلات نفط قرب البصرة. كما تحركت القوات العراقية نحو معاقل لكتائب حزب الله مثل جرف الصخر لمصادرة الأسلحة ومكافحة تهريب النفط، وهو ما قوبل بانتقادات حادة من شخصيات دينية وقضائية وسياسية في إيران.",
+    "ويرى محللون أن طهران تتخوف من خسارة مسارات تهريب النفط الملتفة على العقوبات، ومواقعها العسكرية المتقدمة، ونفوذها السياسي في بغداد. كما حذروا من أن سعي رئيس الوزراء لفرض سلطة الدولة في خضم النزاع الدائر بين واشنطن وطهران قد يجعل من العراق ساحة مواجهة أكثر مباشرة."
+   ]
+  },
+  {
+   "id": "1c7f71c07932",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-three-palestinians-gaza-wound-11",
+   "date": "2026-12-24T13:41:32Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli attacks kill three Palestinians in Gaza, wound 11",
+   "title_en": "Israeli attacks kill three Palestinians in Gaza, wound 11",
+   "summary_en": "Israeli forces killed three Palestinians and wounded 11 others in strikes across the Gaza Strip on Thursday, according to medical sources.",
+   "body_en": [
+    "Casualties included a Palestinian man who was killed in an Israeli drone strike on the central Gaza city of Deir el-Balah, hospital officials reported."
+   ],
+   "title_fa": "حملات اسرائیل سه فلسطینی را در غزه کشت و ۱۱ نفر را زخمی کرد",
+   "summary_fa": "به گفته منابع پزشکی، نیروهای اسرائیلی روز پنجشنبه در حملاتی در سراسر نوار غزه، سه فلسطینی را کشته و ۱۱ تن دیگر را زخمی کردند.",
+   "body_fa": [
+    "به گزارش مسئولان بیمارستان شهدای الاقصی، یکی از کشته‌شدگان مردی فلسطینی بود که در پی حمله پهپادی اسرائیل به دیرالبلح در مرکز نوار غزه جان باخت."
+   ],
+   "title_ar": "هجمات إسرائيلية تقتل ثلاثة فلسطينيين في غزة وتصيب 11 آخرين",
+   "summary_ar": "أفادت مصادر طبية بأن القوات الإسرائيلية قتلت ثلاثة فلسطينيين وأصابت 11 آخرين في هجمات متفرقة بقطاع غزة يوم الخميس.",
+   "body_ar": [
+    "ووفقاً لما أعلنه مستشفى شهداء الأقصى، كان من بين الضحايا رجل فلسطيني استُشهد إثر استهدافه بطائرة مسيرة إسرائيلية في مدينة دير البلح وسط القطاع."
+   ]
+  },
+  {
+   "id": "a7ee5db21bd8",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "date": "2026-12-24T13:00:19Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "title_en": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "summary_en": "The European Union and Israel have agreed on a diplomatic roadmap to reset relations following the appointment of Prime Minister Gadi Eisenkot, after ties deteriorated under his predecessor.",
+   "body_en": [
+    "The agreement will revive high-level political talks, cooperation under the EU-Israel Association Agreement, and joint innovation initiatives, with the EU planning to host Israeli Foreign Minister Yair Lapid. In return, the European Commission stated that Israel's new administration pledged to counter settler violence in the occupied West Bank, aid reconstruction in Gaza, and safeguard the Palestinian Authority's financial stability.",
+    "Critics and rights advocates argue the shift merely changes tone without halting ongoing Israeli military strikes on Gaza or settlement projects in the West Bank. Former EU representative Sven Kuhn von Burgsdorff noted that despite the change in leadership, severe conditions for Palestinians persist and tax revenues remain withheld from the Palestinian Authority."
+   ],
+   "title_fa": "«شراب نو در جام‌های کهنه»؛ توافق اتحادیه اروپا و اسرائیل برای ازسرگیری روابط در دوره آیزنکوت",
+   "summary_fa": "اتحادیه اروپا و اسرائیل بر سر یک نقشه راه دیپلماتیک جهت ازسرگیری روابط پس از روی کار آمدن گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، به توافق رسیدند؛ روابطی که در دوران سلف او به تیرگی گراییده بود.",
+   "body_fa": [
+    "این توافق باعث احیای مذاکرات سیاسی عالی‌رتبه، همکاری‌ها ذیل توافقنامه شراکت و طرح‌های مشترک نوآوری می‌شود و اتحادیه اروپا نیز در پی دعوت از یائیر لاپید، وزیر امور خارجه اسرائیل، است. به گفته کمیسیون اروپا، دولت جدید اسرائیل متعهد شده است با خشونت شهرک‌نشینان در کرانه باختری مقابله کرده، به بازسازی غزه کمک کند و ثبات مالی تشکیلات خودگردان فلسطین را حفظ نماید.",
+    "با این حال، منتقدان و نهادهای حقوق بشری معتقدند این رویکرد جدید صرفاً تغییری در لحن است و حملات نظامی مستمر به غزه یا شهرک‌سازی‌ها در کرانه باختری را متوقف نمی‌کند. اسون کوهن فون بورگسدورف، نماینده پیشین اتحادیه اروپا، اشاره کرد که با وجود تغییر نخست‌وزیر، شرایط وخیم فلسطینی‌ها ادامه دارد و درآمدهای مالیاتی تشکیلات خودگردان همچنان مسدود مانده است."
+   ],
+   "title_ar": "\"خمر جديدة في قوارير قديمة\"؛ الاتحاد الأوروبي وإسرائيل يتفقان على استئناف العلاقات برئاسة آيزنكوت",
+   "summary_ar": "اتفق الاتحاد الأوروبي وإسرائيل على خارطة طريق دبلوماسية لاستئناف العلاقات عقب تولي رئيس الوزراء غادي آيزنكوت منصبه، وذلك بعد تدهور الروابط في عهد سلفه.",
+   "body_ar": [
+    "يشمل هذا الاتفاق استئناف المحادثات السياسية رفيعة المستوى، وتفعيل آليات التعاون بموجب اتفاقية الشراكة والمبادرات البحثية، مع تخطيط الاتحاد لدعوة وزير الخارجية الإسرائيلي يائير لابيد للقاء نظرائه الأوروبيين. وبحسب المفوضية الأوروبية، تعهدت الحكومة الإسرائيلية بمعالجة عنف المستوطنين في الضفة الغربية، ودعم إعادة إعمار غزة، وحماية الاستقرار المالي للسلطة الفلسطينية.",
+    "في المقابل، اعتبر محللون وحقوقيون أن هذه الخطوة لا تعدو كونها تغييراً في الخطاب دون أن توقف الهجمات العسكرية على غزة أو الاستيطان في الضفة الغربية. وأوضح سفين كون فون بورغسدورف، الممثل السابق للاتحاد الأوروبي، أنه رغم وصول رئيس الوزراء الجديد، فإن المعاناة الإنسانية للفلسطينيين مستمرة مع مواصلة حجب أموال الضرائب عن السلطة الفلسطينية."
+   ]
+  },
+  {
+   "id": "10f7577b7155",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-and-eisenkot-commit-more-constructive-collaborative-uk-israel",
+   "date": "2026-12-24T12:47:59Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "Burnham and Eisenkot commit to 'more constructive, collaborative' UK-Israel relationship",
+   "title_en": "Burnham and Eisenkot commit to 'more constructive, collaborative' UK-Israel relationship",
+   "summary_en": "British Prime Minister Andy Burnham and Israeli Prime Minister Gadi Eisenkot held their first phone call, committing to build a more constructive and collaborative relationship between their countries.",
+   "body_en": [
+    "The phone conversation followed months of significant strain in bilateral ties under Burnham and former Israeli Prime Minister Benjamin Netanyahu. According to the Israeli prime minister's office, Eisenkot underlined the importance of the strategic partnership and expressed his aim to deepen it, while Downing Street noted the leaders' commitment to deliver for the people of both nations.",
+    "The Israeli statement added that the two leaders addressed several regional issues during the call, including the Iranian threat, the situation on the Northern Front, and the activities of the Board of Peace in the Gaza Strip, Judea, and Samaria."
+   ],
+   "title_fa": "تعهد برنهام و آیزنکوت به برقراری روابط «سازنده‌تر و مبتنی بر همکاری بیشتر» میان بریتانیا و اسرائیل",
+   "summary_fa": "اندی برنهام، نخست‌وزیر بریتانیا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، در اولین گفت‌وگوی تلفنی خود متعهد شدند روابطی سازنده‌تر و مبتنی بر همکاری بیشتر میان دو کشور ایجاد کنند.",
+   "body_fa": [
+    "این گفت‌وگوی تلفنی پس از ماه‌ها تنش شدید در روابط دوجانبه در دوران برنهام و بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، انجام شد. بر اساس بیانیه دفتر نخست‌وزیر اسرائیل، آیزنکوت بر اهمیت روابط راهبردی با بریتانیا تأکید کرد و از قصد خود برای تقویت آن خبر داد، در حالی که داونینگ استریت نیز از تعهد طرفین به همکاری به سود مردم هر دو کشور سخن گفت.",
+    "طبق این بیانیه، دو مقام درباره مجموعه‌ای از مسائل منطقه‌ای از جمله تهدید ایران، وضعیت در جبهه شمالی و فعالیت‌های «هیئت صلح» در نوار غزه، یهودا و سامره بحث و تبادل نظر کردند."
+   ],
+   "title_ar": "بيرنهام وآيزنكوت يتعهدان بعلاقات «أكثر بناءً وتعاوناً» بين بريطانيا وإسرائيل",
+   "summary_ar": "أجرى رئيس الوزراء البريطاني آندي بيرنهام ورئيس الوزراء الإسرائيلي غادي آيزنكوت أول اتصال هاتفي بينهما، حيث تعهدا ببناء علاقات أكثر بناءً وتعاوناً بين بلديهما.",
+   "body_ar": [
+    "جاء هذا الاتصال في أعقاب تدهور حاد في العلاقات الثنائية خلال الأشهر الماضية في عهد بيرنهام ورئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو. وبحسب بيان لمكتب رئيس الوزراء الإسرائيلي، شدد آيزنكوت على أهمية الشراكة الاستراتيجية وعزمه على تعزيزها، في حين أفاد «داونينغ ستريت» بالتزام الجانبين بالعمل معاً لتحقيق مصالح الشعبين.",
+    "وأضاف البيان الإسرائيلي أن الزعيمين بحثا عدداً من الملفات الإقليمية، تضمنت التهديد الإيراني، والوضع على الجبهة الشمالية، بالإضافة إلى أنشطة «مجلس السلام» في قطاع غزة والضفة الغربية (يهودا والسامرة)."
+   ]
+  },
+  {
+   "id": "ddb6964495fe",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-more-palestinians-gaza-death-toll-reaches-74968",
+   "date": "2026-12-24T12:25:11Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israel kills six more Palestinians in Gaza as death toll reaches 74,968",
+   "title_en": "Israel kills six more Palestinians in Gaza as death toll reaches 74,968",
+   "summary_en": "The Palestinian Health Ministry reported that Israeli forces killed six Palestinians and injured 18 across Gaza in the past 24 hours.",
+   "body_en": [
+    "According to the ministry, the overall casualty toll in Gaza since 7 October 2023 has reached at least 74,968 people killed and 176,750 wounded.",
+    "The ministry also stated that since the ceasefire took effect on 11 October 2025, Israeli actions have resulted in the deaths of 1,829 Palestinians and wounded 6,601 others."
+   ],
+   "title_fa": "اسرائیل شش فلسطینی دیگر را در غزه کشت؛ شمار قربانیان به ۷۴ هزار و ۹۶۸ نفر رسید",
+   "summary_fa": "وزارت بهداشت فلسطین اعلام کرد نیروهای اسرائیلی در ۲۴ ساعت گذشته ۶ فلسطینی را در سراسر نوار غزه کشته و ۱۸ نفر دیگر را زخمی کرده‌اند.",
+   "body_fa": [
+    "به گزارش این وزارتخانه، شمار کلی تلفات در غزه از ۷ اکتبر ۲۰۲۳ تاکنون به دست‌کم ۷۴ هزار و ۹۶۸ کشته و ۱۷۶ هزار و ۷۵۰ زخمی رسیده است.",
+    "این وزارتخانه همچنین افزود از زمان اجرایی شدن آتش‌بس در ۱۱ اکتبر ۲۰۲۵، حملات نیروهای اسرائیلی موجب کشته شدن ۱٬۸۲۹ فلسطینی و زخمی شدن ۶٬۶۰۱ تن دیگر شده است."
+   ],
+   "title_ar": "إسرائيل تقتل ستة فلسطينيين آخرين في غزة وحصيلة القتلى ترتفع إلى 74,968",
+   "summary_ar": "أعلنت وزارة الصحة الفلسطينية أن القوات الإسرائيلية قتلت ستة فلسطينيين وأصابت 18 آخرين في أنحاء قطاع غزة خلال الساعات الأربع والعشرين الماضية.",
+   "body_ar": [
+    "وأوضحت الوزارة أن الحصيلة الإجمالية للضحايا في غزة منذ 7 أكتوبر 2023 قد ارتفعت إلى 74,968 قتيلاً على الأقل و176,750 جريحاً.",
+    "كما أشارت الوزارة إلى أن العمليات الإسرائيلية منذ سريان ما سُمي بوقف إطلاق النار في 11 أكتوبر 2025 أسفرت عن مقتل 1,829 فلسطينياً وإصابة 6,601 آخرين."
+   ]
+  },
+  {
+   "id": "ad1a574985b0",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+   "date": "2026-12-24T12:00:24Z",
+   "countries": [
+    "PSE"
+   ],
+   "score": 7,
+   "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+   "title_en": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+   "summary_en": "Severe shortages of medical equipment and space in Gaza have forced doctors at al-Sahaba hospital to place multiple newborns in single incubators amidst a sharp surge in sick and premature babies.",
+   "body_en": [
+    "Al-Sahaba is one of the few functional neonatal intensive care units remaining in Gaza, equipped with nine incubators and a single ventilator that runs around the clock. Medical staff report an influx of newborns with severe jaundice, chest infections, and sepsis, largely caused by cold, dust, malnutrition, and contaminated floodwaters in camps housing 1.4 million displaced people. Doctors describe severe oxygen shortages and the necessity of overcrowding incubators with up to three babies despite serious risks of cross-infection.",
+    "Before the war, Gaza had eight neonatal units with 178 incubators, but Israeli attacks have destroyed at least three key units. While some replacements arrived, Unicef data indicates Gaza now has only 134 incubators, with just 51 equipped for high-level intensive care, even as hospital admissions for neonates rose by 49% over the past year."
+   ],
+   "title_fa": "«مجبور شدیم سه نوزاد را در یک انکوباتور قرار دهیم»؛ مرگ، زندگی و امید در بخش نوزادان غزه",
+   "summary_fa": "کمبود شدید تجهیزات و فضای درمانی در غزه، پزشکان بیمارستان الصحابه را ناچار کرده است در پی افزایش چشمگیر نوزادان بیمار و نارس، چندین نوزاد را در یک انکوباتور قرار دهند.",
+   "body_fa": [
+    "بیمارستان الصحابه یکی از معدود بخش‌های مراقبت‌های ویژه نوزادان فعال در غزه است که با داشتن نه انکوباتور و تنها یک دستگاه تنفس مصنوعی به صورت شبانه‌روزی فعالیت می‌کند. کادر پزشکی گزارش می‌دهند که به دلیل سرما، گرد و غبار، سوءتغذیه و آب‌های آلوده به فاضلاب در اردوگاه‌های اسکان ۱٫۴ میلیون آواره، موارد ابتلا به زردی شدید، عفونت‌های ریوی و عفونت خونی در میان نوزادان به شدت افزایش یافته است. پزشکان از کمبود شدید اکسیژن و اجبار به قرار دادن حداکثر سه نوزاد در یک انکوباتور، علیرغم خطر بالای سرایت عفونت، خبر می‌دهند.",
+    "پیش از آغاز جنگ، نوار غزه دارای هشت بخش مراقبت از نوزادان با ۱۷۸ انکوباتور بود، اما حملات اسرائیل دست‌کم سه بخش اصلی بیمارستانی را ویران کرده است. با وجود ورود برخی دستگاه‌های جدید، داده‌های یونیسف نشان می‌دهد اکنون تنها ۱۳۴ انکوباتور در غزه موجود است که فقط ۵۱ دستگاه از آنها تجهیزات مراقبت‌های ویژه پیشرفته دارند؛ این در حالی است که پذیرش نوزادان بیمار نسبت به سال گذشته ۴۹ درصد رشد داشته است."
+   ],
+   "title_ar": "«اضطررنا لوضع ثلاثة أطفال في حاضنة واحدة»: الموت والحياة والأمل في جناح حديثي الولادة بغزة",
+   "summary_ar": "أجبر النقص الحاد في المعدات والمساحة الطبية في قطاع غزة الأطباء في مستشفى الصحابة على وضع عدة أطفال حديثي الولادة في حاضنة واحدة، وسط زيادة كبيرة في أعداد الأطفال المرضى والخدج.",
+   "body_ar": [
+    "يعد مستشفى الصحابة أحد وحدات العناية المركزة لحديثي الولادة القليلة التي لا تزال تعمل في غزة، حيث يضم تسع حاضنات وجهاز تنفس اصطناعي واحد فقط يعمل دون توقف. وأفادت الطواقم الطبية بتدفق حالات إصابة باليرقان الشديد والتهابات الصدر وتسمم الدم، نتيجة البرد والغبار وسوء التغذية ومياه الصرف الصحي في مخيمات تؤوي 1.4 مليون نازح. وأشار الأطباء إلى نقص حاد في الأكسجين واضطرارهم لوضع ما يصل إلى ثلاثة أطفال في حاضنة واحدة رغم المخاطر الجسيمة لانتقال العدوى.",
+    "قبل اندلاع الحرب، كان قطاع غزة يضم ثماني وحدات لحديثي الولادة تحوي 178 حاضنة، إلا أن القصف الإسرائيلي دمر ثلاث وحدات رئيسية على الأقل. ورغم إدخال أجهزة جديدة مؤخراً، تظهر بيانات اليونيسف وجود 134 حاضنة فقط حالياً، منها 51 حاضنة مجهزة للعناية المركزة المتقدمة، وذلك في وقت ارتفعت فيه معدلات دخول الأطفال إلى وحدات حديثي الولادة بنسبة 49% مقارنة بالعام الماضي."
+   ]
+  },
+  {
+   "id": "943e1c41dd7a",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+   "date": "2026-12-24T11:43:44Z",
+   "countries": [
+    "TUR"
+   ],
+   "score": 8,
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "title_en": "Turkiye begins transfer of Russian S-400 missile systems",
+   "summary_en": "Turkey's Defence Ministry announced that it has begun transferring the ownership of its Russian S-400 air defence systems to clear the way for acquiring American F-35 fighter jets.",
+   "body_en": [
+    "The ministry stated that concluding the transfer will permit the lifting of US CAATSA sanctions and eliminate legal barriers to acquiring the F-35 jets. The announcement follows statements from US President Donald Trump during a recent G20 summit with Turkish President Recep Tayyip Erdoğan, where Trump indicated the proposed aircraft sales were ready to proceed."
+   ],
+   "title_fa": "ترکیه روند واگذاری سامانه‌های موشکی اس-۴۰۰ روسی را آغاز کرد",
+   "summary_fa": "وزارت دفاع ترکیه اعلام کرد که روند واگذاری مالکیت سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه را به منظور هموار کردن مسیر خرید جنگنده‌های اف-۳۵ آمریکایی آغاز کرده است.",
+   "body_fa": [
+    "وزارت دفاع ترکیه اعلام کرد که پس از اتمام واگذاری این سامانه‌ها، زمینه رفع تحریم‌های قانون کاتسا از سوی آمریکا و برطرف شدن موانع قانونی خرید جنگنده‌های اف-۳۵ فراهم خواهد شد. این اطلاعیه پس از آن صادر شد که دونالد ترامپ، رئیس‌جمهور آمریکا، در حاشیه نشست گروه ۲۰ به رجب طیب اردوغان، رئیس‌جمهور ترکیه، اعلام کرد مقدمات تحویل جنگنده‌ها مهیا شده است."
+   ],
+   "title_ar": "تركيا تبدأ نقل ملكية منظومات صواريخ إس-400 الروسية",
+   "summary_ar": "أعلنت وزارة الدفاع التركية بدء نقل ملكية منظومات الدفاع الجوي الروسية «إس-400»، وذلك سعياً لإزالة العقبات أمام شراء مقاتلات «إف-35» من الولايات المتحدة.",
+   "body_ar": [
+    "وذكرت الوزارة أن استكمال نقل المنظومة سيتيح رفع عقوبات قانون «كاتسا» الأميركي وتجاوز العوائق القانونية التي تحول دون استيراد مقاتلات «إف-35». ويأتي هذا الإجراء عقب تصريحات للرئيس الأميركي دونالد ترامب خلال قمة مجموعة العشرين الأخيرة، أبلغ فيها نظيره التركي رجب طيب أردوغان بجاهزية المضي قدماً في إتمام صفقة المقاتلات."
+   ]
+  },
+  {
+   "id": "377166b030b7",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+   "date": "2026-12-24T10:28:57Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+   "title_en": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+   "summary_en": "Internal Israeli military data reveals that humanitarian aid allowed into Gaza has fallen far short of the 600 daily trucks agreed upon under Donald Trump's plan to end the war.",
+   "body_en": [
+    "Figures compiled by the Israeli military unit Cogat show that from May to late November, shipments never met or approached the weekly target of 4,200 trucks, remaining below two-thirds of that level for most of the time. The revelation represents a violation of the 20-point US-brokered agreement, which also mandates military withdrawals and a halt to deadly attacks. While Cogat called the data inaccurate, it declined to provide details on errors and asserted that Israel complies with its obligations.",
+    "Complex entry controls, routing supplies primarily through Kerem Shalom, and severe restrictions on rebuilding equipment and spare parts have driven up living costs and crippled humanitarian programs. With UN agencies struggling with severe funding gaps and families surviving on heavily strained finances, the aid blockade has drastically worsened conditions for displaced residents facing storms, hunger, and sewage-contaminated floods."
+   ],
+   "title_fa": "داده‌های ارتش اسرائیل نشان می‌دهد این کشور با نقض طرح ترامپ، مانع ارسال کمک‌های حیاتی به غزه شده است",
+   "summary_fa": "داده‌های درونی ارتش اسرائیل نشان می‌دهد میزان کمک‌های بشردوستانه ورودی به غزه، بسیار کمتر از سقف روزانه ۶۰۰ کامیون است که طبق طرح دونالد ترامپ برای پایان جنگ تعیین شده بود.",
+   "body_fa": [
+    "آمارهای واحد هماهنگی امور غیرنظامی ارتش اسرائیل (کوگات) نشان می‌دهد که از ماه مه تا پایان نوامبر، محموله‌های ارسالی هرگز به هدف هفتگی ۴٬۲۰۰ کامیون نرسیده و در بیشتر مواقع کمتر از دو سوم این میزان بوده است. این موضوع نشان‌دهنده نقض توافق ۲۰ ماده‌ای میانجی‌گری‌شده توسط ترامپ است که شامل عقب‌نشینی نظامی و توقف حملات نیز می‌شد. اگرچه سخنگوی کوگات این ارقام را نادرست خواند، اما از توضیح درباره جزئیات خودداری و ادعا کرد اسرائیل به تعهدات خود پایبند است.",
+    "کنترل‌های پیچیده ورود کالا، عبور بخش عمده محموله‌ها تنها از گذرگاه کرم ابوسالم و محدودیت‌های سنگین برای واردات تجهیزات بازسازی، هزینه‌های زندگی را افزایش داده و برنامه‌های امدادی را با بحران مواجه کرده است. در حالی که سازمان ملل به دلیل کمبود بودجه مجبور به کاهش کمک‌ها شده و خانواده‌ها با منابع بسیار محدود زندگی می‌کنند، ممانعت از ارسال تجهیزات زیرساختی شرایط آوارگان آسیب‌دیده از طوفان، گرسنگی و آب‌های آلوده را وخیم‌تر کرده است."
+   ],
+   "title_ar": "بيانات للجيش الإسرائيلي تظهر حجبه مساعدات حيوية عن غزة في انتهاك لخطة ترامب",
+   "summary_ar": "كشفت بيانات عسكرية إسرائيلية داخلية أن المساعدات الإنسانية التي سمح بدخولها إلى قطاع غزة تقل كثيراً عن المعدل المتفق عليه والبالغ 600 شاحنة يومياً بموجب خطة دونالد ترامب لإنهاء الحرب.",
+   "body_ar": [
+    "وأظهرت الأرقام التي أعدتها وحدة «تنسيق أعمال الحكومة في المناطق» (كوغات) التابعة لوزارة الدفاع الإسرائيلية أن الشحنات لم تقترب من الهدف الأسبوعي البالغ 4,200 شاحنة بين مايو ونهاية نوفمبر، وظلت في أغلب الأوقات دون ثلثي ذلك المعدل. ويمثل ذلك انتهاكاً للاتفاق المكون من 20 نقطة الذي رعاه ترامب، والذي يلزم إسرائيل أيضاً بالانسحاب ووقف العمليات القتالية. من جانبه، زعم متحدث باسم «كوغات» أن البيانات غير دقيقة، لكنه رفض تفصيل أي أخطاء، مؤكداً التزام إسرائيل بالقانون الدولي.",
+    "وأدت الإجراءات المعقدة، مثل قصر الدخول على معبر كرم أبو سالم ومنع إدخال المعدات وقطع الغيار اللازمة لإعادة الإعمار، إلى ارتفاع حاد في تكاليف المعيشة وعرقلة برامج المساعدات. ومع اضطرار وكالات الأمم المتحدة لتقليص برامجها الإغاثية جراء نقص التمويل، فاقمت هذه القيود من معاناة النازحين في المخيمات الذين يواجهون العواصف والجوع واختلاط مياه الفيضانات بمياه الصرف الصحي."
+   ]
+  },
+  {
+   "id": "e5bef8caa3c8",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "date": "2026-12-24T08:46:50Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 8,
+   "title": "Suicide attack kills several at funeral in Pakistan",
+   "title_en": "Suicide attack kills several at funeral in Pakistan",
+   "summary_en": "At least 12 people have been killed and 30 others injured in a suicide attack during a funeral near Peshawar, Pakistan.",
+   "body_en": [
+    "The attack occurred one day after Pakistan and Afghanistan carried out their latest exchange of cross-border strikes."
+   ],
+   "title_fa": "حمله انتحاری در یک مراسم تشییع جنازه در پاکستان چندین کشته برجای گذاشت",
+   "summary_fa": "در پی یک حمله انتحاری در جریان یک مراسم تشییع جنازه در نزدیکی پیشاور پاکستان، دست‌کم ۱۲ نفر کشته و ۳۰ تن دیگر زخمی شدند.",
+   "body_fa": [
+    "این حمله یک روز پس از تازه‌ترین تبادل حملات فرامرزی میان پاکستان و افغانستان رخ داده است."
+   ],
+   "title_ar": "هجوم انتحاري يودي بحياة عدة أشخاص خلال جنازة في باكستان",
+   "summary_ar": "قُتل ما لا يقل عن 12 شخصاً وأُصيب 30 آخرون في هجوم انتحاري وقع أثناء مراسم تشييع جنازة بالقرب من بيشاور في باكستان.",
+   "body_ar": [
+    "وجاء هذا الهجوم غداة تبادل أحدث الضربات عبر الحدود بين باكستان وأفغانستان."
    ]
   },
   {
@@ -89,67 +505,6 @@
    "body_ar": [
     "وخلال اتصال هاتفي، استعرض الوزيران التعاون الاقتصادي الثنائي والتجارة والاستثمار والتطورات في الشرق الأوسط، مؤكدين التزامهما بالاستقرار الإقليمي. كما اتفقا على البقاء على اتصال وثيق بشأن الاجتماع المقبل للتحالف الثلاثي الذي أُبرم بين باكستان والسعودية وتركيا في أغسطس.",
     "وينص اتفاق الدفاع المشترك على اعتبار أي هجوم على دولة عضو هجوماً على الدول الثلاث مجتمعة. وكانت الهيئة الرئيسية لصنع القرار في الحلف، لجنة السياسة والدفاع الاستراتيجية، قد اجتمعت آخر مرة في إسلام آباد أواخر نوفمبر وأدانت هجمات الحوثيين المتكررة على السعودية."
-   ]
-  },
-  {
-   "id": "b049a19f9459",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly",
-   "date": "2026-12-24T03:00:30Z",
-   "countries": [
-    "PAK"
-   ],
-   "score": 5,
-   "title": "Defence production bill sails through National Assembly",
-   "title_en": "Defence production bill sails through National Assembly",
-   "summary_en": "Pakistan's National Assembly has passed the Defence Industrial Production and Regulatory Authority of Pakistan Bill 2026. The legislation was approved following an earlier delay caused by objections from the Pakistan Peoples Party.",
-   "body_en": [
-    "The new legislative framework aims to set up a unified policy structure, convert the Ministry of Defence Production into the Defence Industrial Production and Regulatory Authority, and corporatise state-owned defence manufacturing entities. It also seeks to diminish the public sector's role by attracting private capital and encouraging collaborative research and development involving the government, industry, and universities.",
-    "Under the bill, defence procurement is defined broadly to cover the acquisition of military products, security gear, services, industrial facilities, machinery, and raw materials. Defence products will encompass munitions, technical systems, and equipment designated for the military and relevant law enforcement bodies."
-   ],
-   "title_fa": "لایحه تولیدات دفاعی به تصویب مجلس ملی پاکستان رسید",
-   "summary_fa": "مجلس ملی پاکستان لایحه «سازمان تنظیم مقررات و تولیدات صنایع دفاعی پاکستان ۲۰۲۶» را تصویب کرد. این قانون پس از تأخیری تصویب شد که در پی مخالفت حزب مردم پاکستان ایجاد شده بود.",
-   "body_fa": [
-    "چارچوب قانونی جدید به دنبال ایجاد ساختار سیاستی یکپارچه، تبدیل وزارت تولیدات دفاعی به «سازمان تنظیم مقررات و تولیدات صنایع دفاعی»، و شرکتی‌سازی نهادهای دولتی تولیدات دفاعی است. این لایحه همچنین قصد دارد با جلب سرمایه‌گذاری بخش خصوصی و ترویج تحقیق و توسعه مشترک میان دولت، صنعت و دانشگاه‌ها، نقش بخش دولتی را کاهش دهد.",
-    "بر اساس این قانون، تدارکات دفاعی به شکلی گسترده تعریف شده تا خرید محصولات دفاعی، تجهیزات امنیتی، خدمات، کارخانه‌ها و ماشین‌آلات صنعتی و مواد اولیه را در بر گیرد. محصولات دفاعی نیز شامل مهمات، سامانه‌های فنی و تجهیزاتی خواهد بود که برای نیروهای مسلح و نهادهای مجری قانون تهیه یا تولید می‌شوند."
-   ],
-   "title_ar": "مشروع قانون الإنتاج الدفاعي يمر عبر الجمعية الوطنية الباكستانية",
-   "summary_ar": "أقرت الجمعية الوطنية الباكستانية مشروع قانون هيئة الإنتاج والتنظيم للصناعات الدفاعية الباكستانية لعام 2026. وجاء إقرار التشريع بعد تأخير ناجم عن اعتراضات سابقة من حزب الشعب الباكستاني.",
-   "body_ar": [
-    "يهدف الإطار التشريعي الجديد إلى إرساء هيكل سياساتي موحد، وتحويل وزارة الإنتاج الدفاعي إلى هيئة الإنتاج والتنظيم للصناعات الدفاعية، فضلًا عن تحويل مؤسسات الإنتاج الدفاعي الحكومية إلى شركات. كما يسعى إلى تقليص دور القطاع العام من خلال تشجيع الاستثمار الخاص ودعم البحث والتطوير عبر التعاون بين الحكومة والصناعة والأوساط الأكاديمية.",
-    "ويعرف القانون المشتريات الدفاعية بشكل واسع لتشمل شراء المنتجات الدفاعية، والمعدات الأمنية، والخدمات، والمنشآت الصناعية، والآلات، والمواد الخام. كما تشمل المنتجات الدفاعية الذخائر والأنظمة التقنية والمعدات المخصصة للقوات المسلحة وأجهزة إنفاذ القانون."
-   ]
-  },
-  {
-   "id": "86c6df7161ef",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2053393/pakistan-oman-to-deepen-partnerships",
-   "date": "2026-12-24T01:49:48Z",
-   "countries": [
-    "OMN",
-    "PAK"
-   ],
-   "score": 5,
-   "title": "Pakistan, Oman to deepen partnerships",
-   "title_en": "Pakistan, Oman to deepen partnerships",
-   "summary_en": "Pakistan and Oman have agreed to pursue industrial partnerships, enhance maritime connectivity, and expand two-way trade and investment. The understanding came during discussions between Pakistan's Commerce Minister Jam Kamal Khan and the head of Oman's economic zones authority, Qais bin Mohammed Al Yousef.",
-   "body_en": [
-    "During the meeting, Al Yousef noted that Oman is targeting six key industrial clusters, including agriculture, mining, supply chains, green energy, food security, and the automotive sector. Khan emphasised the need to enhance connections between Pakistani and Omani seaports and dry ports to remove logistical obstacles and unlock the full potential of bilateral commerce.",
-    "Khan also met with Omani business leaders to discuss opportunities in trade and investment, notably in agriculture and food. He invited Omani investors to consider projects in Pakistan's food processing and value-addition sectors while outlining governmental measures to boost farming output and export capability."
-   ],
-   "title_fa": "پاکستان و عمان به سوی تعمیق همکاری‌ها حرکت می‌کنند",
-   "summary_fa": "پاکستان و عمان توافق کردند که همکاری‌های صنعتی را بررسی، ارتباطات بنادر را تقویت، و تجارت و سرمایه‌گذاری دوجانبه را گسترش دهند. این تفاهم در جریان دیدار جام کمال خان، وزیر بازرگانی پاکستان، با قیس بن محمد الیوسف، رئیس سازمان مناطق ویژه اقتصادی عمان، حاصل شد.",
-   "body_fa": [
-    "در این نشست، الیوسف خاطرنشان کرد که عمان در حال ارتقای شش حوزه صنعتی اولویت‌دار از جمله کشاورزی، معدن، زنجیره تأمین، انرژی سبز، امنیت غذایی و خودروسازی است. خان نیز بر اهمیت تقویت ارتباط بنادر دریایی و بنادر خشک دو کشور برای رفع موانع لجستیکی و آزادسازی ظرفیت‌های تجاری تأکید کرد.",
-    "خان علاوه بر این با بازرگانان عمانی دیدار کرد تا به بررسی فرصت‌های تجاری و سرمایه‌گذاری، به‌ویژه در بخش‌های کشاورزی و غذایی بپردازد. وی سرمایه‌گذاران عمانی را به مشارکت در صنایع تبدیلی و فرآوری مواد غذایی پاکستان دعوت کرد و اقدامات دولت خود را برای افزایش تولید و توان صادراتی کشاورزی تشریح نمود."
-   ],
-   "title_ar": "باكستان وعمان تتجهان لتعميق الشراكات",
-   "summary_ar": "اتفقت باكستان وسلطنة عمان على استكشاف الشراكات الصناعية، وتعزيز الربط بين الموانئ، وتوسيع التجارة والاستثمار الثنائيين. وجاء هذا التفاهم خلال مباحثات بين وزير التجارة الباكستاني جام كمال خان ورئيس الهيئة العامة للمناطق الاقتصادية الخاصة والمناطق الحرة في عمان، قيس بن محمد اليوسف.",
-   "body_ar": [
-    "وخلال اللقاء، أوضح اليوسف أن عمان تركز على تطوير ستة قطاعات صناعية ذات أولوية، تشمل الزراعة والتعدين وسلاسل الإمداد والطاقة الخضراء والأمن الغذائي وصناعة السيارات. من جانبه، أكد خان على أهمية تعزيز الروابط بين الموانئ البحرية والجافة لدى البلدين لتجاوز العقبات اللوجستية وتفعيل الإمكانات التجارية الكاملة.",
-    "كما عقد خان محادثات مع رجال أعمال عمانيين لمناقشة فرص التجارة والاستثمار، لا سيما في مجالي الزراعة والأغذية. ودعا الوزير المستثمرين العمانيين لاستكشاف الفرص في قطاعي تصنيع الأغذية وإضافة القيمة في باكستان، مستعرضًا الإجراءات الحكومية لتعزيز الإنتاج الزراعي والقدرات التصديرية."
    ]
   },
   {
