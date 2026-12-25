@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-25T01:34:14Z",
- "count": 379,
+ "updated": "2026-12-25T10:45:31Z",
+ "count": 382,
  "items": [
+  {
+   "id": "8170c9f858c1",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+   "date": "2026-12-25T06:47:54Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "title_en": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "summary_en": "Advanced Nvidia chips were found inside intercepted Iranian drones used in attacks on US forces in the Middle East, according to US intelligence cited by The New York Times. The chips were reportedly smuggled to Iran through intermediary networks in Southeast Asia and China.",
+   "body_en": [
+    "The components reportedly acquired by Iran include Nvidia's Jetson Orin and Jetson Thor platforms, which provide on-board artificial intelligence capabilities that enable autonomous navigation and reduce reliance on communication links. Nvidia said it opposes the use of its technology by adverse militaries and supports anti-diversion measures.",
+    "The findings emerge amid heightened scrutiny in Washington, where the US Senate passed the Export Controls Modernization Act to restrict advanced chip sales to China and countries of concern. The legislation now awaits Donald Trump's signature."
+   ],
+   "title_fa": "آیا ایران در پهپادهای خود برای هدف قرار دادن پایگاه‌های آمریکایی از تراشه‌های قاچاق انویدیا استفاده کرده است؟",
+   "summary_fa": "به گزارش نیویورک تایمز به نقل از منابع اطلاعاتی آمریکا، تراشه‌های پیشرفته انویدیا در پهپادهای رهگیری‌شده ایرانی که به نیروهای آمریکایی در خاورمیانه حمله کرده بودند، پیدا شده است. گزارش‌ها حاکی است این تراشه‌ها از طریق شبکه‌های واسطه در جنوب شرق آسیا و چین به ایران قاچاق شده‌اند.",
+   "body_fa": [
+    "تراشه‌هایی که گفته می‌شود ایران تهیه کرده است شامل پلتفرم‌های جت‌سون اورین و جت‌سون ثور انویدیا هستند که با فراهم کردن هوش مصنوعی داخلی، مسیریابی مستقل را ممکن کرده و وابستگی به پیوندهای ارتباطی را کاهش می‌دهند. انویدیا اعلام کرد با استفاده نظامی از محصولاتش مخالف است و از مقابله با انحراف زنجیره تأمین حمایت می‌کند.",
+    "این اطلاعات هم‌زمان با تشدید نظارت‌ها در واشینگتن منتشر شده است؛ جایی که سنای آمریکا لایحه مدرن‌سازی کنترل صادرات را تصویب کرد تا فروش تراشه‌های پیشرفته به چین و کشورهای نگران‌کننده را محدود کند؛ مصوبه‌ای که برای امضا به دونالد ترامپ تحویل داده شده است."
+   ],
+   "title_ar": "هل استخدمت إيران رقائق إنفيديا المهربة في مسيراتها لاستهداف قواعد أمريكية؟",
+   "summary_ar": "عُثر على رقائق متطورة من شركة إنفيديا مدمجة في طائرات مسيرة إيرانية استهدفت القوات الأمريكية في الشرق الأوسط، بحسب ما نقلته نيويورك تايمز عن الاستخبارات الأمريكية. وأفادت التقارير أن الرقائق هُرّبت إلى طهران عبر شبكات وسطاء في جنوب شرق آسيا والصين.",
+   "body_ar": [
+    "وتشمل الرقائق التي ورد أن إيران حصلت عليها منصتي جيتسون أورين وجيتسون ثور، اللتين توفران قدرات ذكاء اصطناعي مدمجة تتيح التوجيه الذاتي وتقلل الاعتماد على الاتصالات. وصرحت إنفيديا بأنها تعارض استخدام منتجاتها من قِبل أي جهات عسكرية معادية وتدعم جهود منع تحويل مسارها.",
+    "تأتي هذه الأنباء في وقت أقر فيه مجلس الشيوخ الأمريكي تشريعاً لتحديث ضوابط التصدير يهدف إلى تشديد القيود على بيع الرقائق المتقدمة إلى الصين ودول أخرى تثير القلق، وقد أحيل المشروع إلى دونالد ترامب لتوقيعه."
+   ]
+  },
+  {
+   "id": "b22756cb77fc",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+   "date": "2026-12-25T06:40:04Z",
+   "countries": [
+    "IRQ"
+   ],
+   "score": 8,
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "title_en": "Iraq’s prime minister says army to be deployed across country",
+   "summary_en": "Iraqi Prime Minister Ali al-Zaidi announced that security forces will be deployed across the country to bring armed groups under state control and fight corruption. He stated the government intends to resolve the issue of uncontrolled weapons within six months.",
+   "body_en": [
+    "Speaking at an event on Thursday, al-Zaidi stressed that no region would remain outside the authority of the state and promised that anti-corruption efforts would proceed without pause. He also indicated plans to work on separating armed factions from the Popular Mobilisation Forces.",
+    "Since taking office in May, al-Zaidi has worked to curb oil smuggling and expand federal authority, including reaching a recent border security agreement with the semi-autonomous Kurdish region and disbanding three brigades affiliated with Kataib Hezbollah."
+   ],
+   "title_fa": "نخست‌وزیر عراق از استقرار نیروهای امنیتی در سراسر کشور خبر داد",
+   "summary_fa": "علی الزیدی، نخست‌وزیر عراق، اعلام کرد که نیروهای امنیتی به منظور مهار گروه‌های مسلح تحت کنترل دولت و مبارزه با فساد، در سراسر کشور مستقر خواهند شد. وی گفت دولت قصد دارد پرونده سلاح‌های مهارنشده را ظرف شش ماه آینده ببندد.",
+   "body_fa": [
+    "الزیدی روز پنجشنبه در مراسمی تأکید کرد که هیچ منطقه‌ای خارج از اقتدار دولت باقی نخواهد ماند و عملیات مبارزه با فساد بدون توقف ادامه خواهد داشت. وی همچنین از برنامه دولت برای تفکیک جناح‌ها از حشد شعبی خبر داد.",
+    "الزیدی از زمان تصدی مقام خود در ماه مه، اقداماتی را برای مهار قاچاق نفت و گسترش اختیارات حکومت مرکزی آغاز کرده که از جمله آنها توافق اخیر در مورد امنیت مرزها با اقلیم کردستان و انحلال سه تیپ وابسته به گردان‌های حزب‌الله است."
+   ],
+   "title_ar": "رئيس الوزراء العراقي يعلن نشر قوات الأمن في جميع أنحاء البلاد",
+   "summary_ar": "أعلن رئيس الوزراء العراقي علي الزيدي أن القوات الأمنية ستنتشر في جميع أنحاء البلاد لفرض سلطة الدولة على الجماعات المسلحة ومكافحة الفساد. وأكد أن حكومته تسعى لإنهاء ملف السلاح المنفلت خلال الأشهر الستة المقبلة.",
+   "body_ar": [
+    "وشدد الزيدي في كلمة له يوم الخميس على أنه لن تكون هناك أي مناطق خارجة عن سلطة الدولة، متعهداً بمواصلة عمليات مكافحة الفساد دون توقف. كما أشار إلى العمل على فصل الفصائل عن الحشد الشعبي.",
+    "ومنذ توليه منصبه في مايو، سعى الزيدي إلى الحد من تهريب النفط وتوسيع سلطة الحكومة الاتحادية، بما في ذلك التوصل مؤخراً إلى اتفاق أمني مشترك بشأن الحدود مع إقليم كردستان، فضلاً عن حل ثلاثة ألوية تابعة لكتائب حزب الله."
+   ]
+  },
+  {
+   "id": "e1ab7434c1e8",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+   "date": "2026-12-25T06:00:44Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "title_en": "Alarm at US building new Jerusalem embassy on Palestinian land",
+   "summary_en": "Palestinian families have raised alarm over the United States building its new embassy compound in East Jerusalem on land confiscated by Israel in 1950. The site historically belonged to dozens of Palestinian heirs and includes Islamic endowment property.",
+   "body_en": [
+    "Clearing work for the project at the former Allenby barracks began in October after US Ambassador Mike Huckabee signed a lease for the location with Israeli authorities. The land, which includes property belonging to the ancestors of historian Rashid Khalidi and former diplomat Mounir Kleibo, was expropriated under Israel's Absentees' Property Law.",
+    "Landowners fear that the government of Gadi Eisenkot will continue the policies of the previous administration under Benjamin Netanyahu. Those concerns were reinforced after the Eisenkot government approved more than 3,000 housing units in the West Bank and granted official status to three settlement outposts."
+   ],
+   "title_fa": "نگرانی از احداث سفارت جدید آمریکا در اورشلیم بر روی زمین‌های فلسطینی",
+   "summary_fa": "خانواده‌های فلسطینی نسبت به احداث مجتمع جدید سفارت ایالات متحده در شرق اورشلیم بر روی زمین‌هایی که در سال ۱۹۵۰ توسط اسرائیل مصادره شده بود، ابراز نگرانی کردند. این زمین‌ها از نظر تاریخی متعلق به ده‌ها وارث فلسطینی است و بخشی از آن نیز زمین‌های وقفی است.",
+   "body_fa": [
+    "عملیات خاک‌برداری این پروژه در پادگان سابق آلنبی از ماه اکتبر، پس از امضای توافق‌نامه اجاره این محل توسط مایک هاکبی، سفیر آمریکا، با مقامات اسرائیلی آغاز شد. این اراضی، از جمله املاک نیاکان رشید خالدی و منیر کلیبو، بر اساس قانون املاک غایبان مصادره شده بود.",
+    "مالکان زمین‌ها بیم آن دارند که دولت گادی آیزنکوت روند سیاست‌های دولت پیشین به رهبری بنیامین نتانیاهو را دنبال کند؛ نگرانی‌هایی که پس از تأیید ساخت بیش از سه هزار واحد مسکونی در کرانه باختری و قانونی‌سازی سه کانون شهرک‌نشینی توسط دولت آیزنکوت تشدید شده است."
+   ],
+   "title_ar": "مخاوف من بناء السفارة الأمريكية الجديدة في القدس على أراض فلسطينية",
+   "summary_ar": "أبدت عائلات فلسطينية قلقها إزاء شروع الولايات المتحدة في بناء مجمع سفارتها الجديد في القدس الشرقية على أراض صادرتها إسرائيل في عام 1950. وتعود ملكية الموقع تاريخياً لعشرات الورثة الفلسطينيين، كما يشمل جزءاً من أراضي الأوقاف.",
+   "body_ar": [
+    "بدأت أعمال تجريف الموقع في ثكنة اللنبي السابقة في أكتوبر، بعد أن وقّع السفير الأمريكي مايك هاكابي اتفاقية إيجار مع السلطات الإسرائيلية. وقد صودرت هذه الأراضي، التي تضم ممتلكات لأجداد المؤرخ رشيد الخالدي والدبلوماسي السابق منير كليبو، بموجب قانون أملاك الغائبين.",
+    "ويخشى ملاك الأراضي من أن تواصل حكومة غادي آيزنكوت سياسات الحكومة السابقة بقيادة بنيامين نتنياهو، لا سيما بعد مصادقة حكومة آيزنكوت على بناء أكثر من 3000 وحدة سكنية في الضفة الغربية وإضفاء الطابع الرسمي على ثلاث بؤر استيطانية."
+   ]
+  },
   {
    "id": "6abeb47498b5",
    "lang": "fa",
@@ -772,38 +863,6 @@
    ]
   },
   {
-   "id": "b9fea36a6377",
-   "lang": "en",
-   "source": "Dawn",
-   "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo",
-   "date": "2026-12-24T07:18:09Z",
-   "countries": [
-    "PAK",
-    "SAU",
-    "TUR"
-   ],
-   "score": 6,
-   "title": "Dar, Saudi FM discuss convening of next Makkah pact meeting: FO",
-   "title_en": "Dar, Saudi FM discuss convening of next Makkah pact meeting: FO",
-   "summary_en": "Pakistani Foreign Minister Ishaq Dar and Saudi Foreign Minister Prince Faisal bin Farhan Al Saud discussed bilateral ties and arrangements to convene the next meeting of the Makkah defence alliance, Pakistan's Foreign Office said on Thursday.",
-   "body_en": [
-    "During a phone call, the two ministers reviewed bilateral economic cooperation, trade, investment, and Middle East developments, while reaffirming their commitment to regional stability. They also agreed to stay in contact regarding the upcoming meeting of the tripartite alliance formed by Pakistan, Saudi Arabia, and Turkey in August.",
-    "The mutual defence agreement stipulates that an attack on any member state is regarded as an attack on all three. Its key decision-making body, the Strategic Political and Defence Committee, last gathered in Islamabad in late November, where it condemned ongoing attacks by the Houthis against Saudi Arabia."
-   ],
-   "title_fa": "گفتگوی دار و وزیر خارجه عربستان درباره برگزاری نشست بعدی پیمان مکه: وزارت خارجه پاکستان",
-   "summary_fa": "وزارت امور خارجه پاکستان روز پنج‌شنبه اعلام کرد که اسحاق دار، وزیر امور خارجه پاکستان، و فیصل بن فرحان آل سعود، وزیر امور خارجه عربستان سعودی، در خصوص روابط دوجانبه و تمهیدات برگزاری نشست بعدی ائتلاف دفاعی مکه گفتگو کردند.",
-   "body_fa": [
-    "در یک گفتگوی تلفنی، وزیران دو کشور همکاری‌های اقتصادی دوجانبه، تجارت، سرمایه‌گذاری و تحولات خاورمیانه را بررسی کرده و بر تعهد خود به ثبات منطقه‌ای تأکید نمودند. آن‌ها همچنین موافقت کردند که در خصوص نشست آتی این ائتلاف سه‌جانبه میان پاکستان، عربستان سعودی و ترکیه که در ماه اوت تشکیل شده بود، در تماس نزدیک بمانند.",
-    "این توافقنامه دفاعی متقابل تصریح می‌کند که حمله به هر یک از اعضا به منزله حمله به هر سه کشور تلقی می‌شود. نهاد اصلی تصمیم‌گیری این ائتلاف، کمیته راهبردی سیاسی و دفاعی، آخرین بار در اواخر نوامبر در اسلام‌آباد تشکیل جلسه داد و حملات مداوم حوثی‌ها علیه عربستان سعودی را محکوم کرد."
-   ],
-   "title_ar": "دار ووزير الخارجية السعودي يبحثان عقد الاجتماع المقبل لحلف مكة: الخارجية الباكستانية",
-   "summary_ar": "أعلنت وزارة الخارجية الباكستانية يوم الخميس أن وزير الخارجية إسحاق دار ونظيره السعودي الأمير فيصل بن فرحان آل سعود بحثا العلاقات الثنائية والترتيبات لعقد الاجتماع المقبل لحلف مكة الدفاعي.",
-   "body_ar": [
-    "وخلال اتصال هاتفي، استعرض الوزيران التعاون الاقتصادي الثنائي والتجارة والاستثمار والتطورات في الشرق الأوسط، مؤكدين التزامهما بالاستقرار الإقليمي. كما اتفقا على البقاء على اتصال وثيق بشأن الاجتماع المقبل للتحالف الثلاثي الذي أُبرم بين باكستان والسعودية وتركيا في أغسطس.",
-    "وينص اتفاق الدفاع المشترك على اعتبار أي هجوم على دولة عضو هجوماً على الدول الثلاث مجتمعة. وكانت الهيئة الرئيسية لصنع القرار في الحلف، لجنة السياسة والدفاع الاستراتيجية، قد اجتمعت آخر مرة في إسلام آباد أواخر نوفمبر وأدانت هجمات الحوثيين المتكررة على السعودية."
-   ]
-  },
-  {
    "id": "110a5afc7d23",
    "lang": "en",
    "source": "The Hindu",
@@ -832,6 +891,37 @@
    "body_ar": [
     "وجهت هيئة السكك الحديدية في بنغلاديش طلباً عاجلاً لنظيرتها الهندية لإيقاف العمليات فوراً عبر ممر دارشانا-غيدي في مقاطعة تشوادانغا، وحظرت السلطات دخول العربات الفارغة والقاطرات الهندية. وجاء هذا القرار في أعقاب إعلان حرس الحدود البنغلاديشي إطلاق النار مرتين خلال ثلاثة أيام على ما زُعم أنها طائرات مسيرة هندية، وهو ما نفته قوات الأمن الحدودية الهندية.",
     "وعززت دكا الإجراءات الأمنية بنشر نحو ١٠ آلاف عنصر أمني وتشييد حواجز في المناطق الحدودية لمنع أي محاولة من شيخ حسينة للعودة عبر مروحية من الهند. وتشهد البلاد اضطرابات واشتباكات دامية بين قوات الأمن وأنصار حزب رابطة عوامي، في وقت أكد فيه رئيس الوزراء طارق رحمان أنه لا مساومة على أمن البلاد القومي."
+   ]
+  },
+  {
+   "id": "1baa2ec9cc92",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
+   "date": "2026-12-24T06:20:48Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "score": 8,
+   "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site",
+   "title_en": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site",
+   "summary_en": "Afghanistan's Taliban government stated it conducted retaliatory overnight strikes against a Pakistani intelligence facility in northwestern Pakistan. The action followed Pakistani strikes in eastern Afghanistan a day earlier.",
+   "body_en": [
+    "The Afghan Defense Ministry claimed on X that the operation destroyed a facility in North Waziristan housing Pakistani intelligence personnel and militants, leaving nearly 60 people dead or wounded. The claim could not be independently confirmed, and Pakistan's government did not comment immediately.",
+    "A day prior, Pakistani strikes in Paktika province killed at least eight civilians according to the United Nations mission, while Kabul reported 12 deaths. Pakistan denied causing civilian casualties, saying it targeted a militant bomb-making center and killed over 21 fighters."
+   ],
+   "title_fa": "افغانستان مدعی انجام حملات تلافی‌جویانه شبانه به یک مقر اطلاعاتی پاکستان شد",
+   "summary_fa": "حکومت طالبان افغانستان اعلام کرد که در واکنش به حملات روز گذشته پاکستان به شرق افغانستان، حملات تلافی‌جویانه شبانه‌ای را علیه یک مقر اطلاعاتی پاکستان در شمال غرب این کشور انجام داده است.",
+   "body_fa": [
+    "وزارت دفاع افغانستان در شبکه اجتماعی اکس ادعا کرد که در این عملیات یک تأسیسات در وزیرستان شمالی که محل استقرار نیروهای اطلاعاتی پاکستان و شبه‌نظامیان بود منهدم شده و حدود ۶۰ نفر کشته یا زخمی شده‌اند. این ادعا به طور مستقل تأیید نشده و دولت پاکستان نیز فوراً واکنشی نشان نداد.",
+    "یک روز قبل از آن، حملات پاکستان در ولایت پکتیکا طبق اعلام هیئت معاونت ملل متحد در افغانستان دست‌کم هشت غیرنظامی را کشت، در حالی که کابل شمار کشته‌ها را ۱۲ نفر اعلام کرده بود. پاکستان با رد تلفات غیرنظامی اعلام کرد یک مرکز ساخت بمب شبه‌نظامیان را هدف قرار داده و بیش از ۲۱ جنگجو را کشته است."
+   ],
+   "title_ar": "أفغانستان تعلن شن ضربات ليلية انتقامية على موقع استخباراتي باكستاني",
+   "summary_ar": "أعلنت حكومة طالبان في أفغانستان أنها شنت ضربات ليلية انتقامية استهدفت منشأة استخباراتية باكستانية شمال غربي باكستان، وذلك رداً على ضربات نفذتها باكستان في شرق أفغانستان في اليوم السابق.",
+   "body_ar": [
+    "زعمت وزارة الدفاع الأفغانية في منشور على منصة إكس أن العملية دمرت منشأة في شمال وزيرستان تضم عناصر استخبارات باكستانيين ومسلحين، مما أسفر عن مقتل أو إصابة ما يقرب من 60 شخصاً. ولم يتسن التحقق من هذا الادعاء بشكل مستقل، كما لم يصدر تعليق فوري عن الحكومة الباكستانية.",
+    "وقبل ذلك بيوم، أسفرت ضربات باكستانية في ولاية بكتيكا عن مقتل ثمانية مدنيين على الأقل وفقاً لبعثة الأمم المتحدة، بينما ذكرت كابل أن 12 شخصاً قُتلوا. ونفت باكستان سقوط ضحايا من المدنيين، مؤكدة أنها استهدفت مركزاً لتصنيع القنابل تابعاً لمسلحين وقتلت أكثر من 21 مقاتلاً."
    ]
   },
   {
