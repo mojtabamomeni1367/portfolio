@@ -1,6 +1,149 @@
 {
- "count": 29,
+ "count": 33,
  "items": [
+  {
+   "id": "iran-france-cyber-diplomacy",
+   "date": "2026-12-25",
+   "countries": [
+    "IRN"
+   ],
+   "topics": [
+    "iran-policy",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Iran-France Relations: Will the Cyber Dispute Close the Door to Diplomacy?",
+     "summary": "Presidential contact preserves a diplomatic channel; the real test is whether the disputes can be managed separately and dialogue leads to action.",
+     "focus_keyword": "Iran-France relations",
+     "image": "/assets/uploads/iran-france-cyber-diplomacy-2026.png",
+     "url": "analysis/iran-france-cyber-diplomacy-en.html"
+    },
+    "fa": {
+     "title": "روابط ایران و فرانسه؛ آیا پرونده سایبری راه دیپلماسی را می بندد؟",
+     "summary": "تماس دو رئیس جمهور نشانه حفظ کانال ارتباطی است؛ آزمون اصلی، امکان تفکیک و مدیریت اختلافات و تبدیل رایزنی به اقدام است.",
+     "focus_keyword": "روابط ایران و فرانسه",
+     "image": "/assets/uploads/iran-france-cyber-diplomacy-2026.png",
+     "url": "analysis/iran-france-cyber-diplomacy-fa.html"
+    },
+    "ar": {
+     "title": "العلاقات الإيرانية الفرنسية؛ هل يغلق الخلاف السيبراني باب الدبلوماسية؟",
+     "summary": "يبقي الاتصال بين الرئيسين قناة دبلوماسية مفتوحة، فيما يكمن الاختبار في إدارة الخلافات بصورة مستقلة وتحويل المشاورات إلى خطوات عملية.",
+     "focus_keyword": "العلاقات الإيرانية الفرنسية",
+     "image": "/assets/uploads/iran-france-cyber-diplomacy-2026.png",
+     "url": "analysis/iran-france-cyber-diplomacy-ar.html"
+    }
+   },
+   "added": "2026-12-26T10:14:31Z"
+  },
+  {
+   "id": "iran-qatar-al-shamal-diplomacy",
+   "date": "2026-12-25",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "topics": [
+    "iran-policy",
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Iran-Qatar relations: A diplomatic test after Al Shamal",
+     "summary": "Iran-Qatar relations face a new diplomatic test after Al Shamal. Will Doha continue mediating between Tehran and Washington, and at what cost to Iran?",
+     "focus_keyword": "Iran-Qatar relations",
+     "image": "/assets/uploads/iran-qatar-al-shamal-2026.png",
+     "url": "analysis/iran-qatar-al-shamal-diplomacy-en.html"
+    },
+    "fa": {
+     "title": "روابط ایران و قطر؛ آزمون دیپلماسی پس از حادثه الشمال",
+     "summary": "روابط ایران و قطر پس از حادثه الشمال با آزمون تازه‌ای مواجه است؛ آیا دوحه میانجی ایران و آمریکا می‌ماند و هزینه دیپلماتیک بحران برای تهران چه خواهد بود؟",
+     "focus_keyword": "روابط ایران و قطر",
+     "image": "/assets/uploads/iran-qatar-al-shamal-2026.png",
+     "url": "analysis/iran-qatar-al-shamal-diplomacy-fa.html"
+    },
+    "ar": {
+     "title": "العلاقات الإيرانية القطرية: اختبار الدبلوماسية بعد حادث الشمال",
+     "summary": "تواجه العلاقات الإيرانية القطرية اختباراً دبلوماسياً بعد حادث الشمال. هل تستمر وساطة الدوحة بين طهران وواشنطن، وما الكلفة السياسية للأزمة بالنسبة لإيران؟",
+     "focus_keyword": "العلاقات الإيرانية القطرية",
+     "image": "/assets/uploads/iran-qatar-al-shamal-2026.png",
+     "url": "analysis/iran-qatar-al-shamal-diplomacy-ar.html"
+    }
+   },
+   "added": "2026-12-26T10:14:31Z"
+  },
+  {
+   "id": "pakistan-afghanistan-tensions-paktika",
+   "date": "2026-12-25",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Pakistan-Afghanistan tensions: Three tests after Paktika",
+     "summary": "Pakistan-Afghanistan tensions after Paktika put security cooperation, civilian protection, refugee returns and border trade at the centre of regional diplomacy.",
+     "focus_keyword": "Pakistan-Afghanistan tensions",
+     "image": "/assets/uploads/pakistan-afghanistan-tensions-paktika-2026.jpg",
+     "url": "analysis/pakistan-afghanistan-tensions-paktika-en.html"
+    },
+    "fa": {
+     "title": "تنش پاکستان و افغانستان؛ سه آزمون پس از پکتیکا",
+     "summary": "تنش پاکستان و افغانستان پس از پکتیکا، همکاری امنیتی، حمایت از غیرنظامیان، وضعیت مهاجران و تجارت مرزی را به سه آزمون برای دیپلماسی منطقه‌ای تبدیل کرده است.",
+     "focus_keyword": "تنش پاکستان و افغانستان",
+     "image": "/assets/uploads/pakistan-afghanistan-tensions-paktika-2026.jpg",
+     "url": "analysis/pakistan-afghanistan-tensions-paktika-fa.html"
+    },
+    "ar": {
+     "title": "التوتر بين باكستان وأفغانستان: ثلاثة اختبارات بعد بكتيكا",
+     "summary": "يفرض التوتر بين باكستان وأفغانستان بعد بكتيكا اختبارات تتعلق بالتعاون الأمني وحماية المدنيين وعودة اللاجئين والتجارة الحدودية أمام الدبلوماسية الإقليمية.",
+     "focus_keyword": "التوتر بين باكستان وأفغانستان",
+     "image": "/assets/uploads/pakistan-afghanistan-tensions-paktika-2026.jpg",
+     "url": "analysis/pakistan-afghanistan-tensions-paktika-ar.html"
+    }
+   },
+   "added": "2026-12-26T10:14:31Z"
+  },
+  {
+   "id": "un-hormuz-trade-mechanism",
+   "date": "2026-12-25",
+   "countries": [
+    "IRN"
+   ],
+   "topics": [
+    "iran-policy",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "UN mechanism for Hormuz: Can Tehran and Washington agree on civilian trade?",
+     "summary": "A limited UN trade initiative could reduce the human costs of the crisis, but only with the political consent of the parties to the conflict.",
+     "focus_keyword": "UN mechanism for Hormuz",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/un-hormuz-trade-mechanism-en.html"
+    },
+    "fa": {
+     "title": "سازوکار سازمان ملل برای هرمز؛ آیا تهران و واشنگتن بر سر تجارت غیرنظامی توافق می کنند؟",
+     "summary": "ابتکار محدود تجاری سازمان ملل می‌تواند فرصتی برای کاهش هزینه‌های انسانی بحران باشد، اما تنها با موافقت سیاسی طرف‌های درگیر.",
+     "focus_keyword": "سازوکار سازمان ملل برای هرمز",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/un-hormuz-trade-mechanism-fa.html"
+    },
+    "ar": {
+     "title": "آلية الأمم المتحدة لهرمز: هل تتفق طهران وواشنطن على التجارة المدنية؟",
+     "summary": "قد تخفف مبادرة الأمم المتحدة التجارية المحدودة التكاليف الإنسانية للأزمة، لكن ذلك يبقى مشروطا بموافقة الأطراف المتحاربة سياسيا.",
+     "focus_keyword": "آلية الأمم المتحدة لهرمز",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/un-hormuz-trade-mechanism-ar.html"
+    }
+   },
+   "added": "2026-12-26T10:14:31Z"
+  },
   {
    "id": "baghdad-erbil-border-agreement",
    "date": "2026-12-22",
