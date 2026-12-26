@@ -1,7 +1,160 @@
 {
- "updated": "2026-12-26T17:59:51Z",
- "count": 398,
+ "updated": "2026-12-26T21:54:39Z",
+ "count": 406,
  "items": [
+  {
+   "id": "9f92ca6717ab",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T21:38:10Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "score": 9,
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "title_en": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "summary_en": "The Israeli military stated that it targeted Hezbollah's top military commander, Bilal Abu Issa, in an air strike south of Beirut. Israeli media reports indicate the army believes the chief of staff was killed in the operation.",
+   "body_en": [
+    "According to the Israel Defense Forces, Abu Issa was struck at a hideout in the Mount Lebanon area to remove an immediate threat. This operation represents the most significant Israeli strike against Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "If his death is confirmed, Abu Issa would be the third military chief of the group killed by Israel since October 2023. Fighting between the two sides flared again in March, and Israeli forces continue to carry out strikes and occupy dozens of southern Lebanese towns despite a ceasefire framework reached in June."
+   ],
+   "title_fa": "اسرائیل می‌گوید ارشدترین فرمانده نظامی حزب‌الله را در یک حمله هوایی هدف قرار داده است",
+   "summary_fa": "ارتش اسرائیل اعلام کرد که ارشدترین فرمانده نظامی حزب‌الله، بلال ابو عیسی، را در یک حمله هوایی در جنوب بیروت هدف قرار داده است. بر اساس گزارش‌های رسانه‌های اسرائیلی، ارتش معتقد است که این رئیس ستاد در این عملیات کشته شده است.",
+   "body_fa": [
+    "به گفته ارتش اسرائیل، ابوعیسی در مخفیگاهی در منطقه جبل لبنان هدف قرار گرفت تا یک تهدید فوری برطرف شود. این عملیات مهم‌ترین حمله اسرائیل علیه حزب‌الله از زمان نخست‌وزیری گادی آیزنکوت در اوایل ماه جاری میلادی به شمار می‌رود.",
+    "در صورت تأیید مرگ او، ابوعیسی سومین فرمانده نظامی این گروه خواهد بود که از اکتبر ۲۰۲۳ تاکنون توسط اسرائیل کشته شده است. درگیری‌ها میان دو طرف در ماه مارس دوباره شدت گرفت و نیروهای اسرائیلی با وجود چارچوب آتش‌بسی که در ماه ژوئن حاصل شد، به حملات خود و اشغال ده‌ها شهر و روستا در جنوب لبنان ادامه می‌دهند."
+   ],
+   "title_ar": "إسرائيل تعلن استهداف القائد العسكري الأبرز في حزب الله في غارة جوية",
+   "summary_ar": "أعلن الجيش الإسرائيلي أنه استهدف القائد العسكري الأبرز في حزب الله، بلال أبو عيسى، في غارة جوية جنوب بيروت. وتفيد تقارير إعلامية إسرائيلية بأن الجيش يعتقد أن رئيس الأركان قُتل في العملية.",
+   "body_ar": [
+    "وفقاً لجيش الدفاع الإسرائيلي، فقد استُهدف أبو عيسى في مخبأ بمنطقة جبل لبنان بهدف إزالة تهديد فوري. وتمثل هذه العملية أبرز هجوم إسرائيلي على حزب الله منذ تولي غادي آيزنكوت منصب رئيس الوزراء في وقت سابق من هذا الشهر.",
+    "وفي حال تأكد مقتله، سيكون أبو عيسى ثالث قائد عسكري في الحزب تقتله إسرائيل منذ أكتوبر 2023. وكانت الاشتباكات بين الجانبين قد تجددت في مارس، وتواصل القوات الإسرائيلية شن ضربات واحتلال عشرات البلدات والقرى في جنوب لبنان رغم التوصل إلى إطار لوقف إطلاق النار في يونيو."
+   ]
+  },
+  {
+   "id": "66149607de46",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
+   "date": "2026-12-26T20:26:30Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah",
+   "title_en": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah",
+   "summary_en": "Iran's foreign ministry has called for dialogue to resolve the current deadlock between the Iraqi government and Kataeb Hezbollah, urging all parties to show restraint and avoid escalating tensions.",
+   "body_en": [
+    "The ministry stated it backs any measures that strengthen national unity and stability in Iraq. It also condemned the violation of Iraqi sovereignty by the US military following a recent drone strike in southern Iraq that killed three Iranian Quds Force commanders and an Iraqi commander, demanding an immediate investigation into the incident.",
+    "Tensions between Baghdad and the armed faction have grown after Kataeb Hezbollah refused government orders to disband affiliated brigades and pull back from its stronghold in Jurf al-Sakhar."
+   ],
+   "title_fa": "ایران خواستار گفت‌وگو برای حل بن‌بست میان دولت عراق و کتائب حزب‌الله شد",
+   "summary_fa": "وزارت امور خارجه ایران خواستار حل بن‌بست کنونی میان دولت عراق و کتائب حزب‌الله از طریق گفت‌وگو شد و از همه طرف‌ها خواست با خویشتنداری از تشدید تنش‌ها جلوگیری کنند.",
+   "body_fa": [
+    "این وزارتخانه اعلام کرد از هر اقدامی که به تقویت وحدت ملی و ثبات در عراق منجر شود حمایت می‌کند. تهران همچنین نقض حاکمیت عراق توسط ارتش آمریکا در حمله پهپادی اخیر در جنوب عراق را که به کشته شدن سه فرمانده نیروی قدس ایران و یک فرمانده عراقی انجامید محکوم کرد و خواستار تحقیق فوری در این خصوص شد.",
+    "تنش‌ها میان بغداد و این گروه مسلح در هفته‌های اخیر و پس از مخالفت کتائب حزب‌الله با دستورهای دولت مبنی بر انحلال تیپ‌های وابسته و عقب‌نشینی از پایگاه اصلی‌اش در جرف الصخر افزایش یافته است."
+   ],
+   "title_ar": "إيران تدعو إلى الحوار لإنهاء المأزق بين الحكومة العراقية وكتائب حزب الله",
+   "summary_ar": "دعت وزارة الخارجية الإيرانية إلى حل المأزق القائم بين الحكومة العراقية وكتائب حزب الله عبر الحوار، وحثت جميع الأطراف على ضبط النفس وتجنب تصعيد الخلافات.",
+   "body_ar": [
+    "وأكدت الوزارة دعمها لأي خطوات تعزز الوحدة الوطنية والاستقرار في العراق. كما أدانت انتهاك الجيش الأمريكي لسيادة العراق في أعقاب غارة بطائرة مسيرة جنوبي البلاد أسفرت عن مقتل ثلاثة قادة في فيلق القدس الإيراني وقائد عراقي، مطالبة بإجراء تحقيق فوري في الواقعة.",
+    "وتصاعد التوتر بين بغداد والفصيل المسلح خلال الأسابيع الأخيرة بعد رفض كتائب حزب الله أوامر حكومية بحل ألوية تابعة لها والانسحاب من معقلها في جرف الصخر."
+   ]
+  },
+  {
+   "id": "48bf71ab2064",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T19:03:59Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "TUR"
+   ],
+   "score": 8,
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "title_en": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "summary_en": "Turkey placed Hamas leader Khalil al-Hayya under strict security protection and restricted his communications during the final weeks of Benjamin Netanyahu's tenure due to fears of an Israeli assassination attempt, a Palestinian official told the BBC.",
+   "body_en": [
+    "The official said that Turkish authorities relocated al-Hayya to a heavily fortified facility in Istanbul, barred him from using electronic devices, and informed him of intercepted messages revealing an Israeli plot. Al-Hayya took over leadership of the movement after Yahya Sinwar was killed in October 2024 and previously survived an Israeli strike in Qatar.",
+    "Separately, a Palestinian official stated that Hamas reaffirmed to mediators and American representatives its commitment to Donald Trump's 20-point peace plan, provided Israel honors its obligations. The plan includes handing offensive weapons to a Palestinian entity to be kept in Gaza in return for phased Israeli withdrawals."
+   ],
+   "title_fa": "مقام فلسطینی به بی‌بی‌سی: ترکیه رهبر حماس را از بیم ترور توسط اسرائیل تحت حفاظت قرار داد",
+   "summary_fa": "یک مقام فلسطینی به بی‌بی‌سی گفت که ترکیه در هفته‌های پایانی نخست‌وزیری بنیامین نتانیاهو، خلیل الحیه، رهبر حماس را به دلیل نگرانی از تلاش اسرائیل برای ترور او، تحت تدابیر شدید امنیتی قرار داد و ارتباطات وی را محدود کرد.",
+   "body_fa": [
+    "به گفته این مقام، مقامات ترکیه الحیه را به مکانی شدیداً حفاظت‌شده در استانبول منتقل کردند، او را از استفاده از وسایل ارتباطی الکترونیکی بازداشتند و اعلام کردند پیام‌هایی محرمانه درباره توطئه اسرائیل برای ترور وی رهگیری شده است. الحیه پس از کشته شدن یحیی سنوار در اکتبر ۲۰۲۴ رهبری این جنبش را بر عهده گرفت و پیش‌تر از یک حمله هوایی اسرائیل در قطر جان سالم به در برده بود.",
+    "به طور جداگانه، یک مقام فلسطینی اعلام کرد که حماس پایبندی کامل خود را به طرح صلح ۲۰ ماده‌ای دونالد ترامپ به میانجی‌ها و نمایندگان آمریکایی اعلام کرده است، مشروط بر اینکه اسرائیل نیز به تعهداتش پایبند باشد. این طرح شامل تحویل سلاح‌های تهاجمی به یک نهاد فلسطینی به شرط نگهداری آنها در غزه در ازای خروج مرحله‌ای اسرائیل است."
+   ],
+   "title_ar": "مسؤول فلسطيني لبي بي سي: تركيا وضعت رئيس حماس تحت الحماية خشية اغتياله على يد إسرائيل",
+   "summary_ar": "قال مسؤول فلسطيني لبي بي سي إن تركيا وضعت رئيس حركة حماس خليل الحية تحت حراسة أمنية مشددة وقيدت اتصالاته خلال الأسابيع الأخيرة من ولاية بنيامين نتنياهو، وذلك خشية تعرضه لمحاولة اغتيال إسرائيلية.",
+   "body_ar": [
+    "وأوضح المسؤول أن السلطات التركية نقلت الحية إلى منشأة شديدة التحصين في إسطنبول ومنعته من استخدام الاتصالات الإلكترونية، بعد إبلاغه برصد رسائل سرية تشير إلى مخطط إسرائيلي لاغتياله. وكان الحية قد تولى قيادة الحركة خلفاً ليحيى السنوار بعد مقتله في أكتوبر 2024، كما نجا سابقاً من غارة إسرائيلية في قطر.",
+    "وعلى صعيد منفصل، صرح مسؤول فلسطيني بأن حماس أكدت للوسطاء وللجانب الأمريكي التزامها الكامل بخطة دونالد ترامب للسلام المكونة من 20 نقطة، شريطة التزام إسرائيل بتعهداتها. وتنص الخطة على تسليم الأسلحة الهجومية لجهة فلسطينية لتخزينها داخل غزة مقابل انسحاب إسرائيلي تدريجي."
+   ]
+  },
+  {
+   "id": "7e719c6b67bc",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say",
+   "date": "2026-12-26T19:01:54Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israel kills freed Palestinian prisoner in Gaza strike, reports say",
+   "title_en": "Israel kills freed Palestinian prisoner in Gaza strike, reports say",
+   "summary_en": "Israeli forces killed Shakib al-Awiwi, a freed Palestinian prisoner from the West Bank who headed Hamas's West Bank office in Gaza, during a strike on Gaza City, according to Al Jazeera.",
+   "body_en": [
+    "Awiwi, originally from Hebron, was deported to Gaza after being released from an Israeli prison. The Israeli army previously stated it had targeted a senior Hamas member in Gaza, with an Israeli military source identifying the target as the head of Hamas's West Bank headquarters."
+   ],
+   "title_fa": "بر اساس گزارش‌ها، اسرائیل یک زندانی آزادشده فلسطینی را در حمله‌ای در غزه کشت",
+   "summary_fa": "به گزارش الجزیره، نیروهای اسرائیلی شکیب العویوی، زندانی آزادشده فلسطینی اهل کرانه باختری را که مسئول دفتر کرانه باختری حماس در غزه بود، در حمله‌ای به شهر غزه کشتند.",
+   "body_fa": [
+    "العویوی، که اصالتاً اهل الخلیل در کرانه باختری اشغالی بود، پس از آزادی از زندان اسرائیل به غزه تبعید شده بود. ارتش اسرائیل پیش‌تر اعلام کرده بود یکی از اعضای ارشد حماس را در غزه هدف قرار داده است و یک منبع نظامی اسرائیل نیز هدف را رئیس مقر کرانه باختری حماس معرفی کرد."
+   ],
+   "title_ar": "تقارير تفيد بمقتل أسير فلسطيني مفرج عنه في غارة إسرائيلية على غزة",
+   "summary_ar": "قتلت القوات الإسرائيلية الأسير الفلسطيني المفرج عنه شكيب العويوي، الذي كان يرأس مكتب حركة حماس الخاص بالضفة الغربية في غزة، وذلك في غارة على مدينة غزة بحسب قناة الجزيرة.",
+   "body_ar": [
+    "وكان العويوي، وهو في الأصل من مدينة الخليل بالضفة الغربية المحتلة، قد أُبعد إلى قطاع غزة إثر الإفراج عنه من السجون الإسرائيلية. وكان الجيش الإسرائيلي قد أعلن في وقت سابق استهداف قيادي بارز في حماس بغزة، بينما نقلت مصادر عسكرية إسرائيلية أن الهدف كان رئيس مقر الضفة الغربية في الحركة."
+   ]
+  },
+  {
+   "id": "836ed3c6ec27",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T18:27:47Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 7,
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "title_en": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "summary_en": "Supporters of Hezbollah have resumed anti-government protests in Lebanon, once again blocking roads leading to Beirut airport after a two-day pause over Christmas. The demonstrations follow government moves to disarm the group after explosives were referred to a national security court.",
+   "body_en": [
+    "Protesters blocked the main road to Beirut's airport with burning tyres and piles of dirt, forcing passengers to walk with their luggage amid the busy holiday travel season. Tensions also rose south of the capital in Khaldeh, where security forces intervened following gunfire as demonstrators attempted to close roads. The unrest follows more than three weeks of mobilization triggered by the government's decision to refer half a tonne of seized Hezbollah explosives to a national security court.",
+    "Hezbollah has rejected the disarmament push as an existential threat driven by foreign pressure, maintaining that it must retain its arms to resist Israel. While Lebanese President Joseph Aoun has called for resolving the crisis through dialogue under the constitution, Maronite Patriarch Bechara Rai questioned Hezbollah's national identity, reflecting deep domestic divisions over the group's armed status."
+   ],
+   "title_fa": "اعتراضات حزب‌الله پس از وقفه کریسمس بار دیگر به فرودگاه بیروت رسید",
+   "summary_fa": "طرفداران حزب‌الله پس از وقفه‌ای دو روزه در ایام کریسمس، اعتراضات ضد دولتی را در لبنان از سر گرفتند و مجدداً مسیرهای منتهی به فرودگاه بیروت را مسدود کردند. این تظاهرات در پی اقدام دولت برای خلع سلاح این گروه پس از ارجاع پرونده کشف مواد منفجره به دادگاه امنیت ملی شکل گرفته است.",
+   "body_fa": [
+    "معترضان مسیر اصلی به سمت فرودگاه بیروت را با سوزاندن لاستیک و ریختن تپه‌های خاک مسدود کردند و مسافران ناچار شدند در شلوغی سفرهای تعطیلات، بار و چمدان خود را با پای پیاده حمل کنند. تنش‌ها در شهر خلده در جنوب پایتخت نیز بالا گرفت، جایی که نیروهای امنیتی در پی تیراندازی‌های شدید در جریان تلاش معترضان برای بستن راه‌ها مداخله کردند. این ناآرامی‌ها پس از بیش از سه هفته اعتراض در پی تصمیم دولت برای ارجاع پرونده توقیف نیم تُن مواد منفجره متعلق به حزب‌الله به دادگاه امنیت ملی رخ می‌دهد.",
+    "حزب‌الله این اقدامات خلع سلاح را تهدیدی وجودی ناشی از فشارهای خارجی خوانده و اصرار دارد که باید سلاح خود را برای مقاومت در برابر اسرائیل حفظ کند. در حالی که جوزف عون، رئیس‌جمهور لبنان، خواستار حل بحران از طریق گفتگو در چارچوب قانون اساسی شده است، بشاره پطرس الراعی، پاتریارک مارونی، هویت لبنانی حزب‌الله را زیر سؤال برد که بازتابی از شکاف عمیق داخلی بر سر موقعیت نظامی این گروه است."
+   ],
+   "title_ar": "احتجاجات حزب الله تطال المطار مجدداً بعد هدنة عيد الميلاد في بيروت",
+   "summary_ar": "استأنف أنصار حزب الله الاحتجاجات المناهضة للحكومة في لبنان، قاطعين مجدداً الطرق المؤدية إلى مطار بيروت بعد تعليق دام يومين خلال عطلة عيد الميلاد. وتأتي هذه التحركات على خلفية مساعي السلطات لنزع سلاح الحزب بعد إحالة قضية متفجرات مصادرة إلى محكمة أمن الدولة.",
+   "body_ar": [
+    "قطع المتظاهرون الطريق الرئيسي المؤدي إلى مطار بيروت بإطارات مشتعلة وسواتر ترابية، مما أجبر المسافرين على السير على الأقدام مع أمتعتهم في ذروة موسم السفر خلال العطلات. كما تصاعد التوتر جنوب العاصمة في بلدة خلدة، حيث تدخلت القوات الأمنية عقب إطلاق نار كثيف أثناء محاولة محتجين قطع الطرق. وتأتي هذه التطورات في سياق احتجاجات مستمرة منذ أكثر من ثلاثة أسابيع إثر إحالة الحكومة ملف مصادرة نصف طن من متفجرات الحزب إلى القضاء العسكري والأمني.",
+    "ويرفض حزب الله مساعي نزع سلاحه معتبراً إياها تهديداً وجودياً وخضوعاً لضغوط خارجية، متمسكاً بسلاحه بدعوى مواجهة إسرائيل. وفي حين دعا الرئيس اللبناني جوزيف عون إلى حل الأزمة عبر الحوار ودون شروط مسبقة ضمن إطار الدستور، شكك البطريرك الماروني بشارة الراعي في الهوية اللبنانية للحزب، ما يعكس انقساماً داخلياً متزايداً حول دوره وسلاحه."
+   ]
+  },
   {
    "id": "374cef7b45f5",
    "lang": "en",
@@ -352,6 +505,37 @@
    ]
   },
   {
+   "id": "9c61cbf8c6c0",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israeli-settler-violence-turns-school-daily-ordeal-palestinian-children",
+   "date": "2026-12-26T12:18:17Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "Israeli settler violence turns school into a daily ordeal for Palestinian children",
+   "title_en": "Israeli settler violence turns school into a daily ordeal for Palestinian children",
+   "summary_en": "Palestinian students and teachers at a boys' secondary school in the West Bank village of al-Mughayyir face regular attacks and harassment from Israeli settlers and soldiers. The continuous gunfire, tear gas, and military checkpoints have disrupted education and made reaching the school perilous.",
+   "body_en": [
+    "Pupils and educators at the 500-student school report frequent incursions, arrests, and the firing of live bullets and tear gas by Israeli forces and settlers. The violence turned deadly in April when an armed raid resulted in the killing of a 14-year-old student and a teacher's brother near the premises, an incident the UN condemned as part of a pattern of unchecked settler violence.",
+    "Surrounded by settlement outposts and a military checkpoint, the school's staff now regularly stand along the roads to safeguard children during their commute. Movement restrictions and closures at the village entrances repeatedly delay or prevent teachers from holding classes, prompting the school to build perimeter walls in an attempt to protect pupils."
+   ],
+   "title_fa": "خشونت شهرک‌نشینان اسرائیلی مدرسه را به کابوسی روزمره برای کودکان فلسطینی بدل کرده است",
+   "summary_fa": "دانش‌آموزان و معلمان یک دبیرستان پسرانه در روستای المغیر در کرانه باختری مرتباً با حملات و آزار شهرک‌نشینان و سربازان اسرائیلی روبه‌رو هستند. شلیک مداوم گاز اشک‌آور، گلوله‌های جنگی و ایست‌های بازرسی نظامی، آموزش را مختل کرده و رسیدن به مدرسه را به خطری جانی تبدیل کرده است.",
+   "body_fa": [
+    "دانش‌آموزان و مربیان این مدرسه ۵۰۰ نفره از یورش‌های مکرر، بازداشت‌ها و شلیک گلوله‌های جنگی و گاز اشک‌آور از سوی نیروهای اسرائیلی و شهرک‌نشینان خبر می‌دهند. این خشونت‌ها در ماه آوریل به مرگ انجامید؛ زمانی که یک حمله مسلحانه منجر به کشته شدن یک دانش‌آموز ۱۴ ساله و برادر یکی از معلمان در نزدیکی مدرسه شد، رویدادی که سازمان ملل آن را بخشی از خشونت‌های لجام‌گسیخته شهرک‌نشینان توصیف و محکوم کرد.",
+    "این مدرسه که در محاصره پاسگاه‌های شهرک‌نشینان و یک ایست بازرسی نظامی قرار دارد، معلمان را وادار کرده برای محافظت از کودکان در مسیر رفت‌وآمد در خیابان‌ها مستقر شوند. محدودیت‌های عبور و مرور و انسداد ورودی‌های روستا به‌طور مرتب مانع از رسیدن معلمان به کلاس‌ها می‌شود و مدرسه را ناچار به ساخت دیوارهای پیرامونی برای حفاظت از دانش‌آموزان کرده است."
+   ],
+   "title_ar": "عنف المستوطنين الإسرائيليين يحول المدرسة إلى معاناة يومية للأطفال الفلسطينيين",
+   "summary_ar": "يواجه الطلاب والمعلمون في مدرسة ثانوية للبنين بقرية المغير في الضفة الغربية اعتداءات ومضايقات متكررة من جانب المستوطنين والجنود الإسرائيليين. وأدى إطلاق قنابل الغاز المسيل للدموع والرصاص الحي وإغلاق الحواجز العسكرية إلى عرقلة التعليم وجعل الوصول إلى الفصول الدراسية أمراً محفوفاً بالمخاطر.",
+   "body_ar": [
+    "يفيد طلاب ومعلمو المدرسة التي تضم نحو 500 تلميذ بتعرضهم لاقتحامات متكررة واعتقالات وإطلاق قنابل غاز ورصاص حي من قبل القوات الإسرائيلية والمستوطنين. وبلغ العنف ذروته في أبريل عندما أسفر هجوم مسلح عن مقتل طالب يبلغ من العمر 14 عاماً وشقيق أحد المعلمين قرب المنشأة، وهو اعتداء أدانته الأمم المتحدة واعتبرته نمطاً متصاعداً من عنف المستوطنين غير الخاضع للمحاسبة.",
+    "ومع محاصرة المدرسة ببؤر استيطانية وحاجز عسكري، يضطر المعلمون للوقوف على الطرقات يومياً لحماية الطلاب أثناء توجههم وعودتهم. كما تتسبب قيود التنقل وإغلاق مداخل القرية في تأخير الكادر التدريسي أو منعه من الوصول، ما دفع إدارة المدرسة لتشييد أسوار إضافية أملاً في تأمين حماية للطلاب."
+   ]
+  },
+  {
    "id": "4f4f3da618b1",
    "lang": "en",
    "source": "The Hindu",
@@ -380,6 +564,66 @@
    "body_ar": [
     "ويضم الوفد الذي يترأسه هادي العامري مساعدة كبار المسؤولين الأمنيين والعسكريين وفي مجال الطاقة. وتأتي الزيارة أعقاب هجمات استهدفت أكثر من 10 ناقلات نفط قبالة سواحل العراق الجنوبية، ما دفع رئيس الوزراء علي الزيدي إلى تشكيل لجنة للتحقيق في دوافع هذه الحوادث وسط ضغوط متزايدة من واشنطن لنزع سلاح الفصائل المسلحة.",
     "وتشهد العلاقات بين بغداد وتهران توتراً في ظل محاولات الزيدي حصر السلاح بيده السلطة المركزية. وتأبي كتائب حزب الله التعاون مع جهود نزع السلاح هذه، وقد أعلنت مؤخراً مسؤوليتها عن هجوم بطائرة مسيرة استهدف موقعاً في الكويت."
+   ]
+  },
+  {
+   "id": "e54ca54aecd0",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
+   "date": "2026-12-26T11:37:14Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 6,
+   "title": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+   "title_en": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+   "summary_en": "Former Israeli prime minister Benjamin Netanyahu has called on his supporters to demonstrate again in Tel Aviv against his successor, Gadi Eisenkot, following a previous protest that ended in violent clashes and dozens of injuries. Netanyahu continues to challenge the legitimacy of the governing coalition due to the involvement of Arab parties.",
+   "body_en": [
+    "The call for another demonstration follows unrest last week where thousands gathered, leading to assaults, the chanting of racist slogans, attacks on Arab citizens and reporters, and clashes with police that resulted in 45 arrests and 43 injuries. In response to the upcoming gathering, police announced plans to deploy reinforced units and close roads, while Prime Minister Eisenkot scheduled a National Security Council meeting to discuss violence and incitement.",
+    "Netanyahu urged attendees to remain peaceful while continuing to accuse the new government of being controlled by supporters of terrorism. Eisenkot dismissed his rival's calls to avoid violence as empty rhetoric accompanied by hateful statements, amid persistent accusations by Netanyahu targeting Arab politicians such as Mansour Abbas."
+   ],
+   "title_fa": "نتانیاهو یک هفته پس از درگیری‌های خشونت‌آمیز خواستار تظاهرات اعتراضی جدید علیه دولت شد",
+   "summary_fa": "بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، در پی تظاهراتی که به درگیری‌های خشونت‌آمیز و زخمی شدن ده‌ها تن انجامید، بار دیگر از هوادارانش خواست در تل‌آویو علیه جانشین خود، گادی آیزنکوت، راهپیمایی کنند. نتانیاهو همچنان مشروعیت ائتلاف حاکم را به دلیل حضور احزاب عربی زیر سؤال می‌برد.",
+   "body_fa": [
+    "این فراخوان در پی ناآرامی‌های هفته گذشته مطرح می‌شود؛ جایی که هزاران نفر تجمع کردند و تظاهرات به سر دادن شعارهای نژادپرستانه، حمله به شهروندان عرب و خبرنگاران و درگیری با پلیس انجامید که ۴۵ بازداشتی و ۴۳ زخمی بر جای گذاشت. در واکنش به تجمع آتی، پلیس اعلام کرد نیروهای تقویتی مستقر کرده و برخی مسیرها را خواهد بست، و در همان حال نخست‌وزیر آیزنکوت نشست ویژه‌ای را در شورای امنیت ملی برای بررسی خشونت‌ها و تحریک به نفرت ترتیب داده است.",
+    "نتانیاهو از حامیانش خواست آرامش خود را حفظ کنند، اما هم‌زمان به متهم کردن دولت جدید به کنترل شدن توسط حامیان تروریسم ادامه داد. آیزنکوت هشدارهای رقیب خود برای پرهیز از خشونت را سخنانی توخالی خواند که با نفرت‌پراکنی همراه شده است، به ویژه که نتانیاهو همچنان اتهاماتی را متوجه سیاستمداران عرب از جمله منصور عباس می‌کند."
+   ],
+   "title_ar": "نتنياهو يدعو لاحتجاج جديد ضد الحكومة بعد أسبوع من مواجهات عنيفة",
+   "summary_ar": "دعا رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو أنصاره إلى تنظيم تظاهرة جديدة في تل أبيب ضد خلفه غادي آيزنكوت، وذلك في أعقاب احتجاجات سابقة تخللتها مواجهات عنيفة وأسفرت عن إصابة العشرات. ويواصل نتنياهو الطعن في شرعية الائتلاف الحاكم بالنظر لاعتماده على أحزاب عربية.",
+   "body_ar": [
+    "تأتي هذه الدعوة بعد اضطرابات شهدها الأسبوع الماضي عندما تظاهر الآلاف وتخلل الاحتجاج ترديد هتافات عنصرية واعتداءات على عرب وصحفيين واشتباكات مع الشرطة أسفرت عن اعتقال 45 شخصاً وإصابة 43 آخرين. واستعداداً للمظاهرة، أعلنت الشرطة نشر تعزيزات أمنية وإغلاق طرق رئيسية، بينما حدد رئيس الوزراء آيزنكوت موعداً لاجتماع طارئ لمجلس الأمن القومي لمناقشة العنف والتحريض.",
+    "وحث نتنياهو أنصاره على الحفاظ على السلمية، مع استمراره في وصف الحكومة الجديدة بأنها خاضعة لسيطرة داعمي الإرهاب. من جانبه، انتقد آيزنكوت دعوات سلفه لتجنب العنف معتبراً إياها جوفاء ما دامت متبوعة بخطاب يحض على الكراهية، وذلك في ظل اتهامات متواصلة يوجهها نتنياهو لسياسيين عرب مثل منصور عباس."
+   ]
+  },
+  {
+   "id": "32e7ecd025e1",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+   "date": "2026-12-26T11:30:00Z",
+   "countries": [
+    "IND"
+   ],
+   "score": 5,
+   "title": "India’s women Gen Z protesters fighting for change",
+   "title_en": "India’s women Gen Z protesters fighting for change",
+   "summary_en": "Young women in India are leading a growing Gen Z protest movement demanding political change despite facing a severe government crackdown.",
+   "body_en": [
+    "After 12 years in power, India's right-wing BJP government is confronting major political opposition from determined youth, particularly women. The movement began expanding from online dissent in May 2026 into nationwide demonstrations that resulted in the resignation of the country's education minister.",
+    "As participants persist with street demonstrations, authorities have responded with extensive detentions and arrests."
+   ],
+   "title_fa": "زنان معترض نسل زد در هند برای تغییر مبارزه می‌کنند",
+   "summary_fa": "زنان جوان در هند در حال رهبری جنبش اعتراضی رو به رشدی از نسل زد هستند که علی‌رغم سرکوب شدید دولتی، خواستار تغییرات سیاسی است.",
+   "body_fa": [
+    "پس از ۱۲ سال حضور در قدرت، دولت راست‌گرای بهاراتیا جاناتا (بی‌جی‌پی) در هند با چالش سیاسی بزرگی از سوی جوانان و به‌ویژه زنان مصمم روبرو شده است. این جنبش از مه ۲۰۲۶ از نارضایتی‌های اینترنتی به تظاهرات گسترده سراسری بدل شد و به استعفای وزیر آموزش هند انجامید.",
+    "با تداوم حضور معترضان در خیابان‌ها، دولت با بازداشت‌ها و دستگیری‌های گسترده به این تظاهرات پاسخ داده است."
+   ],
+   "title_ar": "نساء الجيل زد في الهند يتظاهرن من أجل التغيير",
+   "summary_ar": "تقود شابات في الهند حراكاً احتجاجياً متصاعداً لجيل زد يطالب بالتغيير السياسي، على الرغم من مواجهتهن حملة قمع حكومية صارمة.",
+   "body_ar": [
+    "بعد ۱۲ عاماً في السلطة، تواجه حكومة حزب بهاراتيا جاناتا اليمينية في الهند تحدياً سياسياً كبيراً مدفوعاً بحراك شبابي تقوده النساء على وجه الخصوص. وكان الحراك قد تحول منذ مايو ۲۰۲۶ من احتجاجات عبر الإنترنت إلى مظاهرات حاشدة في مختلف أنحاء البلاد، مما أدى إلى استقالة وزير التعليم الهندي.",
+    "ومع مواصلة المتظاهرين النزول إلى الشوارع، ردت السلطات بحملات احتجاز واعتقالات جماعية."
    ]
   },
   {

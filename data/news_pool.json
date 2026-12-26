@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:59:51Z",
+ "updated": "2026-12-26T21:54:39Z",
  "items": [
   {
    "id": "f089590f2783",
@@ -1733,7 +1733,8 @@
     "PSE"
    ],
    "desc": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-   "score": 5
+   "score": 5,
+   "skip": true
   },
   {
    "id": "8893567b161f",
@@ -2479,6 +2480,254 @@
    "desc": "عاد المسافرون عبر مطار بيروت إلى قطع طريق طويل سيراً على الأقدام يجرّون حقائب السفر، في مشهد بات مألوفاً طوال أسابيع من المظاهرات التي يحشدها حزب الله",
    "score": 8,
    "dup_of": "da48a7f04681"
+  },
+  {
+   "id": "9f92ca6717ab",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T21:38:10Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "score": 9
+  },
+  {
+   "id": "48bf71ab2064",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T19:03:59Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "TUR"
+   ],
+   "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "score": 8
+  },
+  {
+   "id": "836ed3c6ec27",
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T18:27:47Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "score": 7
+  },
+  {
+   "id": "e7622979c9bc",
+   "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+   "date": "2026-12-26T20:22:46Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+   "score": 8,
+   "dup_of": "cc452220385a"
+  },
+  {
+   "id": "b4aae85d55a2",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "date": "2026-12-26T17:54:47Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "score": 8,
+   "dup_of": "11d604c86061"
+  },
+  {
+   "id": "b76f39a3635e",
+   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+   "date": "2026-12-26T19:35:39Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese authorities, who are seeking to disarm the Iran-backed group.",
+   "score": 7,
+   "dup_of": "836ed3c6ec27"
+  },
+  {
+   "id": "81a98a3a0a05",
+   "title": "Israeli strikes on Gaza kill at least 11, including child",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+   "date": "2026-12-26T18:17:40Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry.",
+   "score": 7,
+   "dup_of": "374cef7b45f5"
+  },
+  {
+   "id": "66149607de46",
+   "title": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
+   "date": "2026-12-26T20:26:30Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah Iran's foreign ministry said on Saturday the deadlock between the Iraqi government and Kataeb Hezbollah should be resolved through dialogue. \"It is expected that all parties, exercising restraint and recognising the sensitivity of the situation, will refrain from any actions or statements that could exacerbate differences, create divisions, or undermine national cohesion,\" the ministry said in a statement. It said Tehran supported \"every step that would strengthen national unity, maintain calm, and consolidate st",
+   "score": 7
+  },
+  {
+   "id": "71e31080617d",
+   "title": "Israeli military says it struck senior Hezbollah member",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-senior-hezbollah-member",
+   "date": "2026-12-26T19:42:31Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israeli military says it struck senior Hezbollah member The Israeli military said on Saturday it struck a senior Hezbollah member in the Mount Lebanon area of Lebanon \"to remove an immediate threat.” It did not yet provide any details about the member's identity. The strike south of Beirut was the closest to the Lebanese capital since Israel and Hezbollah agreed to a US-brokered ceasefire in June. There was no immediate statement from Hezbollah, and no immediate reports of casualties.",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "7e719c6b67bc",
+   "title": "Israel kills freed Palestinian prisoner in Gaza strike, reports say",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say",
+   "date": "2026-12-26T19:01:54Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel kills freed Palestinian prisoner in Gaza strike, reports say Israel killed Shakib al-Awiwi, a freed Palestinian prisoner, in a strike on Gaza City, Al Jazeera reported, citing local sources. Originally from Hebron in the occupied West Bank, Awiwi was deported to Gaza after his release from an Israeli prison. He headed the Hamas office responsible for the occupied West Bank, based in Gaza, according to Al Jazeera. The Israeli army said earlier on Saturday that it had targeted a senior Hamas member in Gaza, without naming him. The Times of Israel cited an Israeli military source as saying",
+   "score": 7
+  },
+  {
+   "id": "c47d96cf98ff",
+   "title": "Gulf states condemn Riyadh missile attack that killed two women",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gulf-states-condemn-riyadh-missile-attack-killed-two-women",
+   "date": "2026-12-26T18:27:24Z",
+   "countries": [
+    "KWT",
+    "QAT",
+    "SAU"
+   ],
+   "desc": "Gulf states condemn Riyadh missile attack that killed two women Kuwait , Qatar , and the Gulf Cooperation Council (GCC) condemned the missile attack in Saudi Arabia 's capital, Riyadh, which caused the deaths of two women and wounded dozens. The two women were killed by falling debris which came from an intercepted cruise missile, according to Saudi Civil Defence. Saudi authorities said 24 people have been injured, adding that the missile was launched by the Houthis, who announced earlier in the day that they had targeted two power stations in Riyadh.",
+   "score": 6,
+   "dup_of": "11d604c86061"
+  },
+  {
+   "id": "bb8e8daf6b5f",
+   "title": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+   "date": "2026-12-26T19:29:58Z",
+   "countries": [
+    "EGY",
+    "SAU",
+    "SYR",
+    "YEM"
+   ],
+   "desc": "Two women were killed and 24 people were injured on Saturday by falling debris from a Houthi cruise missile intercepted over Saudi Arabia’s Riyadh region, authorities said. In a statement, the Saudi Civil Defence’s spokesperson said the deceased were an Egyptian woman and a Syrian woman. Meanwhile, the injured comprised eight Saudi citizens and 16 others of Yemeni, Syrian, Egyptian, Bangladeshi, Filipino, Indian and Ethiopian nationalities. The Civil Defence said the falling debris caused “limited property damage to civilian facilities”. Authorities responded immediately to the incident, imple",
+   "score": 8,
+   "dup_of": "11d604c86061"
+  },
+  {
+   "id": "9883c375cb79",
+   "title": "ECB chief questions PSL spending; Multan Sultans owner terms remarks ‘colonial and racist’",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053953/ecb-chief-questions-psl-spending-multan-sultans-owner-terms-remarks-colonial-and-racist",
+   "date": "2026-12-26T19:06:14Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "England and Wales Cricket Board (ECB) chief executive Richard Gould has questioned the financial sustainability of the Pakistan Super League’s (PSL) recent big-money player signings , prompting a strong response from Multan Sultans owner and chief executive Gohar Shah, who described the remarks as “colonial and racist”. Speaking on TalkSPORT during the lunch break on the opening day of England’s second Test against South Africa in Centurion on Saturday, Gould expressed surprise at the sums being offered by PSL franchises, questioning how the league could sustain spending approaching Indian Pre",
+   "score": 2
+  },
+  {
+   "id": "5e11accc3d41",
+   "title": "Hasina's supporters take to streets in Bangladesh as ex-PM reaffirms plan to return from exile",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053919/hasinas-supporters-take-to-streets-in-bangladesh-as-ex-pm-reaffirms-plan-to-return-from-exile",
+   "date": "2026-12-26T19:09:51Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina said she would not be deterred by a death warrant ‌and would return home on Monday , while the government dismissed her plan as political theatre. The 79-year-old, who fled to India after a student-led uprising toppled her government in August 2024, plans to return via the Benapole land ​border on Monday despite the death sentence handed down to her in absentia. Around 15,000 Aw",
+   "score": 7,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "ee2de179fc5f",
+   "title": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053956/avalanche-falling-boulder-kill-7-in-india-occupied-kashmir-after-heavy-snowfall",
+   "date": "2026-12-26T19:16:20Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "An avalanche killed at least three people in India-occupied Kashmir on Saturday, while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region. The region experienced its heaviest rain and snowfall in December compared with recent decades, and heavy snowfall is forecast to continue until Dec 28. The avalanche occurred in the Gurez area of occupied Kashmir and disrupted road connectivity. The local administration said snow clearance operations were underway to restore road connectivity and facilitate movement. It also s",
+   "score": 3
+  },
+  {
+   "id": "0c5d7a7ad85d",
+   "title": "World in 2026: A year of fire, fury, fall and freeze",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+   "date": "2026-12-26T17:51:17Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+   "score": 2
+  },
+  {
+   "id": "64db3165a184",
+   "title": "الجيش الإسرائيلي يعلن استهداف مسؤول عسكري كبير في حزب الله بوسط لبنان",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cjg44z9v7rz3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T21:50:00Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "الجيش الإسرائيلي، يقول إنه استهدف، مساء السبت، قيادياً كبيراً في الجناح العسكري لجماعة حزب الله في منطقة جبل لبنان جنوبي بيروت من دون الكشف عن هويته أو تحديد ما إذا كان قُتل.",
+   "score": 9,
+   "dup_of": "9f92ca6717ab"
   }
  ]
 }
