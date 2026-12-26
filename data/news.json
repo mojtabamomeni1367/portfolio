@@ -1,7 +1,387 @@
 {
- "updated": "2026-12-26T10:10:42Z",
- "count": 382,
+ "updated": "2026-12-26T17:59:51Z",
+ "count": 398,
  "items": [
+  {
+   "id": "374cef7b45f5",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-ten-palestinians-gaza-dawn",
+   "date": "2026-12-26T17:29:43Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli attacks kill ten Palestinians in Gaza since dawn",
+   "title_en": "Israeli attacks kill ten Palestinians in Gaza since dawn",
+   "summary_en": "Israeli military operations across Gaza killed two Palestinians on Saturday evening, bringing the total death toll in the enclave since dawn to 10.",
+   "body_en": [
+    "According to Palestinian news agency Wafa, one Palestinian was killed by gunfire west of Khan Younis in southern Gaza, while another died in an Israeli drone strike near the Al-Tayaran junction in central Gaza City."
+   ],
+   "title_fa": "حملات اسرائیل از زمان بامداد ۱۰ فلسطینی را در غزه کشت",
+   "summary_fa": "عملیات نظامی اسرائیل در سراسر غزه در غروب شنبه دو فلسطینی را به شهادت رساند و شمار کشته‌شدگان در این باریکه از زمان بامداد را به ۱۰ نفر رساند.",
+   "body_fa": [
+    "به گزارش خبرگزاری فلسطینی وفا، یک فلسطینی بر اثر شلیک گلوله در غرب خان یونس در جنوب غزه و دیگری در حمله پهپادی اسرائیل در نزدیکی چهارراه الطیران در مرکز شهر غزه جان باختند."
+   ],
+   "title_ar": "الهجمات الإسرائيلية تقتل عشرة فلسطينيين في غزة منذ الفجر",
+   "summary_ar": "أسفرت العمليات العسكرية الإسرائيلية في أنحاء قطاع غزة عن مقتل فلسطينيين اثنين مساء السبت، ما يرفع حصيلة القتلى في القطاع منذ الفجر إلى 10.",
+   "body_ar": [
+    "ووفقاً لوكالة الأنباء الفلسطينية (وفا)، قُتل فلسطيني برصاص القوات الإسرائيلية غرب خان يونس جنوب قطاع غزة، بينما قُتل آخر إثر استهداف طائرة مسيرة إسرائيلية لمجموعة قرب مفترق الطيران وسط مدينة غزة."
+   ]
+  },
+  {
+   "id": "b09d9e1e312d",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "date": "2026-12-26T16:55:29Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "title_en": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "summary_en": "An oil tanker caught fire in the Strait of Hormuz after striking a naval mine, according to the Iranian navy.",
+   "body_en": [
+    "The incident marks the fifth oil tanker to catch fire following a naval mine collision in the strategic waterway over the past two days."
+   ],
+   "title_fa": "ایران می‌گوید یک نفتکش پس از برخورد با مین دریایی در هرمز آتش گرفته است",
+   "summary_fa": "به گفته نیروی دریایی ایران، یک نفتکش پس از برخورد با مین دریایی در تنگه هرمز دچار آتش‌سوزی شد.",
+   "body_fa": [
+    "این حادثه پنجمین مورد از آتش‌سوزی نفتکش‌ها بر اثر برخورد با مین‌های دریایی در این آبراه راهبردی طی دو روز گذشته است."
+   ],
+   "title_ar": "إيران تقول إن ناقلة نفط اشتعلت فيها النيران بعد اصطدامها بلغم بحري في هرمز",
+   "summary_ar": "أفادت البحرية الإيرانية بأن ناقلة نفط تعرضت لحريق في مضيق هرمز عقب اصطدامها بلغم بحري.",
+   "body_ar": [
+    "وتعد هذه الحادثة الخامسة لتردد أنباء عن اشتعال النيران في ناقلات نفط إثر اصطدامها بألغام البحرية في هذا الممر المائي الاستراتيجي خلال اليومين الماضيين."
+   ]
+  },
+  {
+   "id": "5d35c3f20efe",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "date": "2026-12-26T16:23:08Z",
+   "countries": [
+    "IRN",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "title_en": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "summary_en": "A Houthi drone strike killed seven civilians and wounded 60 others at a school housing displaced people in Taiz, according to Yemeni government authorities.",
+   "body_en": [
+    "Yemeni government forces spokesperson Majed Abdullah al-Nuzaily accused the Houthis of shelling residential areas and committing crimes against civilians in Taiz. The strike comes as fighting in the area intensified, with Houthi forces seizing control of the strategic Mount al-Arous overlooking Taiz and attempting to enter the city, prompting residents to flee overnight. Taiz's governor released a video claiming the city's defences were adequate to repel the advance.",
+    "The Saudi-led coalition backing the Yemeni government announced airstrikes against Houthi drone and missile manufacturing facilities, alongside operations against four vessels allegedly smuggling supplies to the group. Separately, Saudi authorities reported that intercepted missile debris killed two women and injured 24 in Riyadh, while the Houthis claimed attacks on two power stations in the Saudi capital."
+   ],
+   "title_fa": "گزارش‌ها از کشته شدن هفت نفر در حمله پهپادی حوثی‌ها به مدرسه‌ای در شهر تعز یمن حکایت دارد",
+   "summary_fa": "به گفته مقام‌های دولت یمن، حمله پهپادی حوثی‌ها به مدرسه‌ای محل اسکان آوارگان در تعز، به کشته شدن هفت غیرنظامی و زخمی شدن ۶۰ نفر دیگر انجامید.",
+   "body_fa": [
+    "ماجد عبدالله النذیلی، سخنگوی نیروهای دولتی یمن، حوثی‌ها را به گلوله‌باران مناطق مسکونی و ارتکاب جنایت علیه غیرنظامیان در تعز متهم کرد. این حمله در حالی صورت می‌گیرد که درگیری‌ها در منطقه شدت یافته و نیروهای حوثی با تصرف کوه استراتژیک العروس مشرف بر تعز، در تلاش برای ورود به شهر هستند که این امر موجب فرار شبانه ساکنان شده است. با این حال، استاندار تعز ویدیوئی منتشر کرد و مدعی شد دفاع از شهر برای دفع پاتک حوثی‌ها کافی است.",
+    "ائتلاف تحت رهبری عربستان سعودی که از دولت یمن حمایت می‌کند، از حملات هوایی به کارگاه‌های ساخت موشک و پهپاد حوثی‌ها و همچنین اقدام علیه چهار شناور حامل محموله‌های قاچاق برای این گروه خبر داد. از سوی دیگر، مقام‌های سعودی اعلام کردند سقوط آوار موشک رهگیری‌شده باعث کشته شدن دو زن و زخمی شدن ۲۴ نفر در ریاض شده است، در حالی که حوثی‌ها مسئولیت حمله به دو نیروگاه در پایتخت عربستان را بر عهده گرفتند."
+   ],
+   "title_ar": "أنباء عن مقتل سبعة أشخاص في هجوم بطائرة مسيرة للحوثيين على مدرسة بمدينة تعز اليمنية",
+   "summary_ar": "أفادت السلطات الحكومية اليمنية بأن هجوماً بطائرة مسيرة شنها الحوثيون على مدرسة تؤوي نازحين في تعز أسفر عن مقتل سبعة مدنيين وإصابة 60 آخرين.",
+   "body_ar": [
+    "اتهم المتحدث باسم القوات الحكومية اليمنية، ماجد عبد الله النزيلي، الحوثيين بقصف مناطق سكنية وارتكاب جرائم بحق المدنيين في تعز. وجاء الهجوم مع تصاعد القتال في المنطقة، حيث سيطرت قوات الحوثيين على جبل العروس الاستراتيجي المطل على تعز ومحاولتهم التقدم نحو المدينة، مما دفع السكان للفرار ليلاً. ورغم ذلك، بث محافظ تعز مقطع فيديو أكد فيه أن دفاعات المدينة كافية لردع الهجوم.",
+    "من جانبه، أعلن التحالف الذي تقوده السعودية دعماً للحكومة اليمنية عن شن غارات جوية استهدفت ورشاً لتصنيع الصواريخ والطائرات المسيرة التابعة للحوثيين، بالإضافة إلى استهداف أربع سفن قال إنها تهرب إمدادات للجماعة. وعلى صعيد متصل، ذكرت السلطات السعودية أن حطام صاروخ تم اعترضه أسفر عن مقتل إمرأتين وإصابة 24 آخرين في الرياض، بينما أعلن الحوثيون استهداف محطتي كهرباء في العاصمة السعودية."
+   ]
+  },
+  {
+   "id": "c01ece5839ee",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T16:14:23Z",
+   "countries": [
+    "BGD"
+   ],
+   "score": 7,
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "title_en": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "summary_en": "Supporters of Bangladesh's ousted former Prime Minister Sheikh Hasina have mounted blockades across major roads and staged protests ahead of her announced return to the country on Monday.",
+   "body_en": [
+    "Activists from the banned Awami League party erected barricades in the central district of Faridpur, cutting off more than 20 southern and south-western districts from the capital. Security forces reported that three Border Guard Bangladesh vehicles were set on fire, two people suffered gunshot wounds, and several others were injured during the violence. Tensions have also heightened in the border town of Benapole, where authorities set up 43 police checkpoints, ordered local hotels to vacate outsiders, and suspended all land port import and export activities.",
+    "Sheikh Hasina went into exile in India following a student-led mass uprising in 2024 and was subsequently sentenced to death in absentia over a violent crackdown on protests. Despite the sentence, she released a statement saying a death warrant does not frighten her and reiterating her intention to return to Bangladesh via the Benapole border crossing."
+   ],
+   "title_fa": "افزایش ناآرامی‌ها در یک شهر مرزی بنگلادش پیش از بازگشت برنامه‌ریزی‌شده شیخ حسینه",
+   "summary_fa": "طرفداران شیخ حسینه، نخست‌وزیر برکنارشده بنگلادش، در آستانه بازگشت اعلام‌شده او به کشور در روز دوشنبه، جاده‌های اصلی را مسدود کرده و دست به تظاهرات زده‌اند.",
+   "body_fa": [
+    "فعالان حزب ممنوع‌الفعالیت آوامی لیگ با برپایی راهبندان در منطقه مرکزی فریدپور، ارتباط بیش از ۲۰ منطقه جنوبی و جنوب غربی را با پایتخت قطع کردند. نیروهای امنیتی گزارش دادند که در جریان این خشونت‌ها، سه خودروی مرزبانی بنگلادش به آتش کشیده شد، دو نفر دچار جراحت ناشی از تیراندازی شدند و چندین نفر دیگر نیز زخمی گردیدند. تنش‌ها همچنین در شهر مرزی بناپول افزایش یافته است؛ جایی که مقامات ۴۳ بازرسی پلیس ایجاد کرده، دستور تخلیه افراد غیربومی از هتل‌ها را صادر نموده و تمام فعالیت‌های واردات و صادرات از بندر زمینی را به حالت تعلیق درآورده‌اند.",
+    "شیخ حسینه پس از قیام مردمی به رهبری دانشجویان در سال ۲۰۲۴ به هند تبعید شد و متعاقباً به دلیل سرکوب خشونت‌آمیز اعتراضات، غیاباً به اعدام محکوم گردید. با وجود این حکم، او با انتشار بیانیه‌ای اعلام کرد که حکم اعدام او را نمی‌ترساند و بر تصمیم خود برای بازگشت به بنگلادش از طریق گذرگاه مرزی بناپول تأکید کرد."
+   ],
+   "title_ar": "تصاعد الاضطرابات في مدينة حدودية ببنغلاديش قبل العودة المقررة لشيخ حسينة",
+   "summary_ar": "أغلق أنصار رئيسة وزراء بنغلاديش المقالة شيخ حسينة الطرق الرئيسية ونظموا احتجاجات قبل عودتها المعلنة إلى البلاد يوم الاثنين.",
+   "body_ar": [
+    "أقام ناشطون من حزب رابطة عوامي الحظر حاجزاً في منطقة فريدبور المركزية، مما أدى إلى قطع أكثر من 20 منطقة جنوبية وجنوبية غربية عن العاصمة. وأفادت قوات الأمن بأن ثلاث سيارات تابعة لحرس الحدود البنغلاديشي أُضرمت فيها النيران، وأصيب شخصان بأعيرة نارية، وجُرح آخرون خلال أعمال العنف. كما تصاعدت التوترات في مدينة بينابول الحدودية، حيث أنشأت السلطات 43 نقطة تفتيش للشرطة، وأمرت الفنادق المحلية بإخلاء الزوار من غير الصحفيين، وتعليق كافة عمليات الاستيراد والتصدير عبر المنفذ البري.",
+    "وكانت شيخ حسينة قد فرت إلى الهند إثر انتفاضة شعبية قادها الطلاب عام 2024، وصدر بحقها لاحقاً حكم بالإعدام غيابياً على خلفية القمع العنيف للمظاهرات. ورغم الحكم، أصدرت بياناً أكدت فيه أن أمر الإعدام لا يخيفها، مجددة نيتها العودة إلى بنغلاديش عبر معبر بينابول الحدودي."
+   ]
+  },
+  {
+   "id": "b016e3348cf8",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
+   "date": "2026-12-26T15:40:25Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+   "title_en": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+   "summary_en": "Israeli military strikes across Gaza killed eight Palestinians, including a small child, on Saturday, according to the Palestinian Civil Defense.",
+   "body_en": [
+    "Mahmoud Basal, a spokesperson for the Civil Defense, reported at least five targeted strikes taking place from early Saturday. The Israeli military confirmed it carried out multiple strikes targeting militants, claiming to have named at least 20 Hamas fighters targeted since Prime Minister Gadi Eisenkot took office on December 10. Health officials reported that at least 57 Palestinians have been killed in attacks since the change in Israeli leadership.",
+    "The renewed strikes come amid diplomatic pressure from Washington and U.S. President Donald Trump's Board of Peace demanding that Hamas disarm. Hamas has criticized the Board of Peace for focusing solely on disarming Palestinian groups while ignoring ongoing Israeli attacks that violate the 2025 ceasefire agreement."
+   ],
+   "title_fa": "مقام‌های فلسطینی: حملات اسرائیل به غزه هشت کشته بر جای گذاشت",
+   "summary_fa": "به گفته دفاع مدنی فلسطین، در پی حملات نظامی اسرائیل به قطاع غزه در روز شنبه، هشت فلسطینی از جمله یک کودک خردسال کشته شدند.",
+   "body_fa": [
+    "محمود بصل، سخنگوی دفاع مدنی، از وقوع دست‌کم پنج عملیات هدفمند از ساعات اولیه روز شنبه خبر داد. ارتش اسرائیل تایید کرد که چندین حمله علیه شبه‌نظامیان انجام داده و مدعی شد که از زمان آغاز به کار گادی آیزنکوت، نخست‌وزیر اسرائیل در ۱۰ دسامبر، دست‌کم ۲۰ شبه‌نظامی حماس را هدف قرار داده است. مقام‌های بهداشتی اعلام کردند که از زمان تغییر در رهبری اسرائیل، دست‌کم ۵۷ فلسطینی در حملات کشته شده‌اند.",
+    "این حملات جدید در میان فشارهای دیپلماتیک واشنگتن و شورای صلح دونالد ترامپ، رئیس‌جمهور آمریکا برای خلع سلاح حماس صورت می‌گیرد. حماس از شورای صلح به دلیل تمرکز صرف بر خلع سلاح گروه‌های فلسطینی و نادیده گرفتن حملات مداوم اسرائیل در نقض توافق آتش‌بس ۲۰۲۵ انتقاد کرده است."
+   ],
+   "title_ar": "مسؤولون فلسطينيون: غارات إسرائيلية على غزة تقتل ثمانية أشخاص",
+   "summary_ar": "أسفرت غارات عسكرية إسرائيلية على قطاع غزة يوم السبت عن مقتل ثمانية فلسطينيين، بينهم طفل صغير، وفقاً للدفاع المدني الفلسطيني.",
+   "body_ar": [
+    "وأفاد محمود بصل، المتحدث باسم الدفاع المدني، بوقوع ما لا يقل عن خمس عمليات استهداف منذ ساعات الصباح الأولى من يوم السبت. وأكد الجيش الإسرائيلي أنه نفذ عدة ضربات استهدفت مسلحين، مدعياً تحديد أسماء 20 مقاتلاً على الأقل من حماس تم استهدافهم منذ تولى رئيس الوزراء غادي آيزنكوت منصبه في 10 ديسمبر. وأفاد مسؤولون صحيون بمقتل 57 فلسطينياً على الأقل في الهجمات منذ تغيير القيادة الإسرائيلية.",
+    "وتأتي هذه الضربات الجديدة وسط ضغوط دبلوماسية من واشنطن ومجلس السلام التابع للرئيس الأمريكي دونالد ترامب للمطالبة بنزع سلاح حماس. وقد انتقدت حركة حماس مجلس السلام لتركيزه الحصري على قضية سلاح المقاومة وتجاهله الهجمات الإسرائيلية المستمرة التي تنتهك اتفاق وقف إطلاق النار لعام 2025."
+   ]
+  },
+  {
+   "id": "11d604c86061",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-women-killed-saudi-arabia-after-missile-interception",
+   "date": "2026-12-26T15:34:18Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Two women killed in Saudi Arabia after missile interception",
+   "title_en": "Two women killed in Saudi Arabia after missile interception",
+   "summary_en": "Falling debris from an intercepted cruise missile killed two women in the Riyadh region, according to Saudi Civil Defence.",
+   "body_en": [
+    "Saudi Civil Defence blamed the Houthis for launching the missile. Earlier the same day, the Houthis announced targeting two power stations in Riyadh and a radar station in Khamis Mushait."
+   ],
+   "title_fa": "کشته شدن دو زن در عربستان سعودی پس از رهگیری موشک",
+   "summary_fa": "به گفته سازمان دفاع مدنی عربستان سعودی، سقوط آوار ناشی از رهگیری و انهدام یک موشک کروز به کشته شدن دو زن در منطقه ریاض انجامید.",
+   "body_fa": [
+    "سازمان دفاع مدنی عربستان، حوثی‌ها را مسئول این حمله دانست. پیشتر در همان روز، حوثی‌ها اعلام کرده بودند که دو نیروگاه برق در ریاض و یک ایستگاه رادار را در خمیس مشیط هدف قرار داده‌اند."
+   ],
+   "title_ar": "مقتل إمرأتين في السعودية بعد اعتراض صاروخ",
+   "summary_ar": "أفاد الدفاع المدني السعودي بمقتل إمرأتين في منطقة الرياض إثر سقوط حطام ناتج عن اعتراض صاروخ كروز وتدميره.",
+   "body_ar": [
+    "وحمل الدفاع المدني السعودي الحوثيين المسؤولية عن الهجوم. وكان الحوثيون قد أعلنوا في وقت سابق من اليوم نفسه استهداف محطتي كهرباء في الرياض ومحطة رادار في خميس مشيط."
+   ]
+  },
+  {
+   "id": "9d98bc7421e2",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
+   "date": "2026-12-26T15:19:23Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "score": 6,
+   "title": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+   "title_en": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+   "summary_en": "PTI Chairman Barrister Gohar Ali Khan has accused India's intelligence agency of involvement in domestic terrorist activities and urged the Pakistani government to bring all outlawed militant groups to justice.",
+   "body_en": [
+    "Speaking during a visit to offer condolences after a lethal suicide bombing at a funeral in Khyber district, Gohar asserted that India's Research and Analysis Wing (RAW) and the Balochistan Liberation Army (BLA) were involved in attacks across Pakistan. He urged the federal administration to engage the international community to formally designate the BLA as a terrorist organization and expose India's alleged backing of militancy.",
+    "Gohar also criticized the federal government's declaration of emergency and governor's rule in Khyber Pakhtunkhwa, calling the measure unconstitutional. He demanded the immediate restoration of the elected provincial government, maintaining that counter-terrorism measures require joint efforts between federal and local authorities."
+   ],
+   "title_fa": "تحریک انصاف، هند را به دامن‌زدن به تروریسم در پاکستان متهم کرد و خواستار محاکمه گروه‌های تروریستی شد",
+   "summary_fa": "بارستر گوهر علی خان، رئیس حزب تحریک انصاف، دستگاه اطلاعاتی هند را به دست داشتن در اقدامات تروریستی داخلی متهم کرد و از دولت پاکستان خواست همه گروه‌های شبه‌نظامی غیرقانونی را پیگرد کند.",
+   "body_fa": [
+    "گوهر در جریان دیداری برای تسلیت‌گویی پس از یک حمله انتحاری مرگبار در یک مراسم تشییع جنازه در منطقه خیبر، اظهار داشت که جناح تحقیق و تحلیل هند (RAW) و ارتش آزادی‌بخش بلوچستان (BLA) در حملات سراسر پاکستان دست دارند. وی از دولت فدرال خواست با جامعه بین‌المللی رایزنی کند تا ارتش آزادی‌بخش بلوچستان به‌طور رسمی به عنوان یک سازمان تروریستی شناخته شود و حمایت ادعایی هند از تروریسم افشا گردد.",
+    "گوهر همچنین از اعلام وضعیت فوق‌العاده و حکومت فرمانداری دولت فدرال در خیبر پختونخوا انتقاد کرد و این اقدام را غیرقانونی دانست. وی خواستار بازگرداندن فوری دولت استانی منتخب شد و تأکید کرد که مبارزه با تروریسم نیازمند تلاش‌های مشترک میان مقامات فدرال و محلی است."
+   ],
+   "title_ar": "حركة الإنصاف تتهم الهند بتأجيج الإرهاب في باكستان وتطالب الحكومة بتقديم الجماعات الإرهابية للعدالة",
+   "summary_ar": "اتهم رئيس حركة الإنصاف، الباراستر گوهر علي خان، وكالة الاستخبارات الهندية بالضلوع في الأنشطة الإرهابية المحلية، ودعا الحكومة الباكستانية إلى تقديم جميع الجماعات المسلحة المحظورة إلى العدالة.",
+   "body_ar": [
+    "وفي كلمة ألقاها خلال زيارة لتقديم التعازي عقب تفجير انتحاري مميت في جنازة بمنطقة خيبر، أكد گوهر ضلوع جناح البحث والتحليل الهندي (RAW) وجيش تحرير بلوعستان (BLA) في الهجمات عبر باكستان. وحث الإدارة الاتحادية على التواصل مع المجتمع الدولي لإدراج جيش تحرير بلوعستان رسمياً كمنظمة إرهابية وكشف الدعم الهندي المزعوم للإرهاب.",
+    "كما انتقد گوهر إعلان الحكومة الاتحادية حالة الطوارئ وفرض حكم المحافظ في خيبر بختونخوا، واصفاً الإجراء بأنه غير دستوري. وطالب بالإعادة الفورية للحكومة الإقليمية المنتخبة، مؤكداً أن مكافحة الإرهاب تتطلب جهوداً مشتركة بين السلطات الاتحادية والمحلية."
+   ]
+  },
+  {
+   "id": "c47f9575518f",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa",
+   "date": "2026-12-26T14:16:34Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "One killed and 16 injured in air strike on Sanaa",
+   "title_en": "One killed and 16 injured in air strike on Sanaa",
+   "summary_en": "An air strike on a warehouse next to a school in the Bani al-Harith district of Sanaa killed one person and wounded at least 16 others, according to Houthi-affiliated media.",
+   "body_en": [],
+   "title_fa": "یک کشته و ۱۶ زخمی در حمله هوایی به صنعا",
+   "summary_fa": "به گزارش رسانه‌های وابسته به حوثی‌ها، در پی حمله هوایی به انبار کالا در مجاورت یک مدرسه در منطقه بنی حارث صنعا، یک نفر کشته و دست‌کم ۱۶ نفر زخمی شدند.",
+   "body_fa": [],
+   "title_ar": "قتيل و16 جريحاً في غارة جوية على صنعاء",
+   "summary_ar": "أسفرت غارة جوية استهدفت مستودعاً مجاوراً لمدرسة في مديرية بني الحارث بالعاصمة اليمنية صنعاء عن مقتل شخص وإصابة 16 آخرين على الأقل، وفقاً لوسائل إعلام تابعة للحوثيين.",
+   "body_ar": []
+  },
+  {
+   "id": "971e6fdf6113",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-child-gaza",
+   "date": "2026-12-26T14:14:24Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli forces kill child in Gaza",
+   "title_en": "Israeli forces kill child in Gaza",
+   "summary_en": "Israeli forces shot and killed a Palestinian child in Beit Lahiya in northern Gaza, according to media reports.",
+   "body_en": [
+    "According to Al Jazeera, the child was killed by Israeli gunfire. Four other Palestinians were also killed across Gaza over the preceding two days."
+   ],
+   "title_fa": "کشته شدن یک کودک در غزه به دست نیروهای اسرائیلی",
+   "summary_fa": "طبق گزارش‌های رسانه‌ای، نیروهای اسرائیلی یک کودک فلسطینی را در بیت‌لاهیا در شمال غزه به تیر بسته و به قتل رساندند.",
+   "body_fa": [
+    "به گزارش شبکه الجزیره، این کودک بر اثر شلیک گلوله نیروهای اسرائیلی کشته شده است. همچنین طی دو روز گذشته، چهار فلسطینی دیگر نیز در مناطق مختلف غزه جان باخته‌اند."
+   ],
+   "title_ar": "القوات الإسرائيلية تقتل طفلاً في غزة",
+   "summary_ar": "قتلت القوات الإسرائيلية طفلاً فلسطينياً بالرصاص في بيت لاهيا بشمال قطاع غزة، وفقاً لتقارير إعلامية.",
+   "body_ar": [
+    "وذكرت قناة الجزيرة أن الطفل قُتل بنيران إسرائيلية. كما قُتل أربعة فلسطينيين آخرين في قطاع غزة خلال اليومين الماضيين."
+   ]
+  },
+  {
+   "id": "8893567b161f",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+   "date": "2026-12-26T13:13:59Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "title_en": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "summary_en": "At least four Palestinians were killed and a young girl was wounded in Israeli attacks across the Gaza Strip on Saturday.",
+   "body_en": [
+    "Medical sources reported that an attack west of Beit Lahiya killed two Palestinians and injured a girl. Another drone strike on the Shati refugee camp west of Gaza City killed two more people. The Israeli military claimed its forces in northern Gaza eliminated two individuals who crossed the occupied \"Yellow Line\" boundary and posed an immediate threat.",
+    "Separately, Gaza's Deputy Minister of Health, Maher Shamia, highlighted the severe impact of the conflict on women at a health conference on Saturday. He stated that more than 38,000 women and girls have been killed during the war, while nearly three-quarters of pregnant women in Gaza currently face serious health complications."
+   ],
+   "title_fa": "حملات اسرائیل به غزه دست‌کم چهار کشته و یک مجروح بر جای گذاشت",
+   "summary_fa": "در پی حملات روز شنبه اسرائیل در نقاط مختلف نوار غزه، دست‌کم چهار فلسطینی کشته شدند و یک دختربچه مجروح شد.",
+   "body_fa": [
+    "منابع پزشکی گزارش دادند که در حمله به غرب بیت‌لاهیا دو فلسطینی کشته و یک دختربچه مجروح شد. حمله پهپادی دیگری به اردوگاه شاطئ در غرب شهر غزه نیز جان دو نفر دیگر را گرفت. ارچم اسرائیل مدعی شد نیروهایش در شمال غزه دو فرد را که از \"خط زرد\" عبور کرده و تهدیدی مستقیم ایجاد کرده بودند، از پا درآورده‌اند.",
+    "در رویدادی دیگر، ماهر شامیه، معاون وزیر بهداشت غزه، در کنفرانسی سلامت به بررسی پیامدهای سنگین جنگ بر زنان پرداخت. وی اعلام کرد بیش از ۳۸ هزار زن و دختر در طول جنگ کشته شده‌اند و نزدیک به سه چهارم زنان باردار در غزه با عوارض شدید بهداشتی مواجه هستند."
+   ],
+   "title_ar": "هجمات إسرائيلية على غزة تقتل أربعة فلسطينيين على الأقل وتصيب طفلة",
+   "summary_ar": "قُتل أربعة فلسطينيين على الأقل وأُصيبت طفلة في هجمات إسرائيلية استهدفت مناطق متفرقة من قطاع غزة يوم السبت.",
+   "body_ar": [
+    "وذكرت مصادر طبية أن هجوماً غرب بيت لاهيا أسفر عن مقتل فلسطينيين اثنين وإصابة طفلة، بينما قُتل شخصان آخران في ضربة بطائرة مسيرة على مخيم الشاطئ غرب مدينة غزة. واعتبر الجيش الإسرائيلي أن قواته في شمال غزة قضت على شخصين عبرا \"الخط الأصفر\" وشكلا خطراً مباشراً.",
+    "من جهة أخرى، سلط نائب وزير الصحة في غزة، ماهر شامية، الضوء على الآثار الكارثية للحرب على النساء خلال مؤتمر صحفي يوم السبت. وأوضح أن أكثر من 38 ألف امرأة وفتاة قُتلن خلال الحرب، في حين تعاني نحو ثلاثة أرباع النساء الحوامل في غزة من مضاعفات صحية خطيرة."
+   ]
+  },
+  {
+   "id": "ddcc033ff960",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israel-braces-more-anti-arab-violence-netanyahu-rallies-supporters",
+   "date": "2026-12-26T13:04:52Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 6,
+   "title": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+   "title_en": "'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+   "summary_en": "A senior Israeli official has warned that the country is near another political assassination as authorities prepare to increase police forces ahead of opposition demonstrations in Tel Aviv led by Benjamin Netanyahu.",
+   "body_en": [
+    "The protest movement targets Prime Minister Gadi Eisenkot's new administration over its reliance on support from Palestinian lawmakers. Recent right-wing rallies have been marked by violent attacks against Palestinian citizens, police, and journalists, prompting concerns of escalated unrest and leading to numerous arrests.",
+    "In response to the growing incitement and violent encounters, Prime Minister Eisenkot announced plans for a dedicated meeting to address the issue, accusing opposition figures of encouraging hostility. Meanwhile, law enforcement officials are seeking broader legal powers to clamp down on masked individuals participating in the demonstrations."
+   ],
+   "title_fa": "«یک ترور سیاسی دیگر»: اسرائیل در پی تلاش نتانیاهو برای بسیج حامیانش، خود را برای خشونت‌های ضدعربی بیشتر آماده می‌کند",
+   "summary_fa": "یک مقام ارشد اسرائیلی هشدار داده است که کشور در آستانه یک ترور سیاسی دیگر قرار دارد، در حالی که مقامات خود را برای افزایش نیروهای پلیس پیش از تظاهرات مخالفان به رهبری بنیامین نتانیاهو در تل‌آویو آماده می‌کنند.",
+   "body_fa": [
+    "جنبش اعتراضی، دولت جدید گادی آیزنکوت را به دلیل اتکا به حمایت نمایندگان فلسطینی هدف قرار داده است. راهپیمایی‌های اخیر جناح راست با حملات خشونت‌آمیز علیه شهروندان فلسطینی، پلیس و خبرنگاران همراه بوده که نگرانی‌ها از گسترش ناآرامی‌ها را افزایش داده و به بازداشت‌های متعدد انجامیده است.",
+    "در پاسخ به افزایش تحریفات و درگیری‌های خشونت‌آمیز، گادی آیزنکوت نخست‌وزیر از برنامه‌ریزی برای برگزاری جلسه‌ای ویژه جهت رسیدگی به این مسئله خبر داد و رهبران اپوزیسیون را به تحریک کینه و نفرت متهم کرد. در همین حال، مقامات انتظامی خواستار اختیارات قانونی بیشتری برای مقابله با افراد نقابدار در تظاهرات هستند."
+   ],
+   "title_ar": "«أغتيال سياسي آخر»: إسرائيل تستعد لمزيد من العنف المناهض للعرب مع حشد نتنياهو لأنصاره",
+   "summary_ar": "حذر مسؤول إسرائيلي رفيع من أن البلاد على شفا اغتيال سياسي آخر، في وقت تستعد فيه السلطات لمضاعفة التواجد الشرطي قبل تظاهرات للمعارضة في تل أبيب بقيادة بنيامين نتنياهو.",
+   "body_ar": [
+    "تستهدف الحركة الاحتجاجية حكومة غادي آيزنكوت الجديدة بسبب اعتمادها على دعم النواب الفلسطينيين. وقد شهدت المسيرات الأخيرة لليمين اعتداءات عنيفة ضد المواطنين الفلسطينيين والشرطة والصحفيين، مما أثار مخاوف من تصاعد الاضطرابات وأدى إلى اعتقالات عديدة.",
+    "ورداً على تصاعد التحريض والمواجهات العنيفة، أعلن رئيس الوزراء غادي آيزنكوت عن عقد اجتماع خاص لمناقشة هذه القضية، متهماً قادة المعارضة بالتحريض على الكراهية. وفي الوقت نفسه، تسعى سلطات إنفاذ القانون إلى الحصول على صلاحيات قانونية أوسع للتعامل مع المشاركين الملثمين في التظاهرات."
+   ]
+  },
+  {
+   "id": "cc452220385a",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+   "date": "2026-12-26T12:38:46Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "LBN"
+   ],
+   "score": 8,
+   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "title_en": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "summary_en": "Iraqi security forces have deployed across Baghdad following threats from Kataib Hezbollah targeting the US Embassy area and businesses linked to Prime Minister Ali al-Zaidi.",
+   "body_en": [
+    "The interior and defense ministries ordered security units to reinforce measures across the capital and firmly confront any law violations. The directives came after Kataib Hezbollah warned residents to stay at least 250 meters away from the US Embassy, threatened al-Zaidi's commercial partners, and urged depositors to withdraw funds from a bank affiliated with him.",
+    "Tensions between the central government and Kataib Hezbollah have escalated as al-Zaidi seeks to bring armed factions under state authority, including forcing the group from a stronghold after an oil smuggling scandal. The group also claimed responsibility for a recent drone attack on a US base in Kuwait."
+   ],
+   "title_fa": "عراق در پی تهدیدهای ستیزه‌جویان مورد حمایت ایران، امنیت را در سراسر بغداد تشدید کرد",
+   "summary_fa": "در پی تهدیدهای گردان‌های حزب‌الله علیه محوطه سفارت آمریکا و کسب‌وکارهای مرتبط با نخست‌وزیر علی الزیدی، نیروهای امنیتی عراق در سراسر بغداد مستقر شده‌اند.",
+   "body_fa": [
+    "وزارتخانه‌های کشور و دفاع عراق به واحدهای امنیتی دستور دادند تا تدابیر را در سراسر پایتخت تقویت کرده و با هرگونه نقض قانون قاطعانه برخورد کنند. این دستورها پس از آن صادر شد که گردان‌های حزب‌الله به ساکنان هشدار داد حداقل ۲۵۰ متر از سفارت آمریکا فاصله بگیرند، شرکای تجاری الزیدی را تهدید کرد و از سپرده‌گذاران خواست اموال خود را از یک بانک مرتبط با او خارج کنند.",
+    "تنش‌ها میان دولت مرکزی و گردان‌های حزب‌الله در حالی بالا گرفته که الزیدی تلاش می‌کند گروه‌های مسلح را تحت سلطه دولت درآورد، از جمله اخراج این گروه از یکی از پایگاه‌هایش پس از یک رسوایی قاچاق نفت. این گروه همچنین مسئولیت حمله پهپادی اخیر به یک پایگاه آمریکایی در کویت را بر عهده گرفته است."
+   ],
+   "title_ar": "العراق يشدد الإجراءات الأمنية في بغداد بعد تهديدات من مقاتلين مدعومين من إيران",
+   "summary_ar": "انتشرت قوات الأمن العراقية في أنحاء بغداد عقب تهديدات وجّهتها كتائب حزب الله استهدفت محيط السفارة الأمريكية وأعمالاً مرتبطة برئيس الوزراء علي الزيدي.",
+   "body_ar": [
+    "وجّهت وزارتا الداخلية والدفاع الوحدات الأمنية بتعزيز التدابير في جميع أنحاء العاصمة والتصدي بحزم لأي خرق للقانون. وجاءت هذه الأوامر بعد أن حذرت كتائب حزب الله السكان والمدنيين من الاقتراب من السفارة الأمريكية بمسافة تقل عن 250 متراً، وهددت الشركاء التجاريين للزيدي، ودعت المودعين إلى سحب أموالهم من بنك مرتبط به.",
+    "وتصاعدت التوترات بين الحكومة المركزية وكتائب حزب الله في وقت يسعى فيه الزيدي لإخضاع الفصائل المسلحة لسلطة الدولة، بما في ذلك إرغام المجموعة على الانسحاب من أحد معاقلها عقب فضيحة تهريب نفط. كما أعلنت المجموعة مسؤوليتها عن هجوم بطائرة مسيرة استهدف مؤخراً قاعدة أمريكية في الكويت."
+   ]
+  },
+  {
+   "id": "4f4f3da618b1",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iraqi-delegation-in-iran-for-talks-on-tanker-attacks-factions-security-source/article71858951.ece",
+   "date": "2026-12-26T12:16:00Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "score": 8,
+   "title": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+   "title_en": "Iraqi delegation in Iran for talks on tanker attacks, factions: security source",
+   "summary_en": "A high-level Iraqi political and security delegation arrived in Tehran to hold discussions regarding recent attacks on oil tankers and efforts to bring pro-Iran armed groups under state control.",
+   "body_en": [
+    "The delegation, led by Hadi al-Ameri, includes senior security, military, and energy officials. The visit follows attacks on more than 10 oil tankers off Iraq's southern coast, leading Prime Minister Ali al-Zaidi to form a committee to investigate the motives behind the incidents during a period of heightened pressure from Washington to disarm armed factions.",
+    "Relations between Baghdad and Tehran have grown tense as al-Zaidi attempts to integrate factional weapons under central government control. Kataeb Hezbollah has refused to cooperate with these disarmament initiatives and recently claimed a drone attack against a target in Kuwait."
+   ],
+   "title_fa": "یک منبع امنیتی: هیئت عراقی برای گفتگو درباره حملات به نفتکش‌ها و گروه‌های مسلح در ایران است",
+   "summary_fa": "یک هیئت بلندپایه سیاسی و امنیتی عراق برای گفتگو درباره حملات اخیر به نفتکش‌ها و تلاش‌ها برای تحت کنترل دولت درآوردن گروه‌های مسلح هوادار ایران، وارد تهران شد.",
+   "body_fa": [
+    "این هیئت به سرپرستی هادی العامری، شامل مقامات ارشد امنیتی، نظامی و انرژی است. این سفر پس از حمله به بیش از ۱۰ نفتکش در سواحل جنوبی عراق انجام می‌شود؛ حملاتی که باعث شد نخست‌وزیر علی الزیدی در میان فشارهای واشنگتن برای خلع سلاح گروه‌های مسلح، کمیته‌ای را برای بررسی انگیزه‌های پشت این حادثه‌ها تشکیل دهد.",
+    "روابط بغداد و تهران در پی تلاش‌های الزیدی برای انحصار سلاح در دست دولت مرکزی متشنج شده است. گردان‌های حزب‌الله از همکاری با این طرح‌های خلع سلاح خودداری کرده و اخیراً مسئولیت یک حمله پهپادی به هدفی در کویت را بر عهده گرفته است."
+   ],
+   "title_ar": "مصدر أمني: وفد عراقي في إيران لإجراء محادثات حول الهجمات على ناقلات النفط والفصائل",
+   "summary_ar": "وصل وفد سياسي وأمني عراقي رفيع المستوى إلى تهران لإجراء مباحثات بشأن الهجمات الأخيرة على ناقلات النفط والجهود المبذولة لإخضاع الجماعات المسلحة الموالية لإيران لسلطة الدولة.",
+   "body_ar": [
+    "ويضم الوفد الذي يترأسه هادي العامري مساعدة كبار المسؤولين الأمنيين والعسكريين وفي مجال الطاقة. وتأتي الزيارة أعقاب هجمات استهدفت أكثر من 10 ناقلات نفط قبالة سواحل العراق الجنوبية، ما دفع رئيس الوزراء علي الزيدي إلى تشكيل لجنة للتحقيق في دوافع هذه الحوادث وسط ضغوط متزايدة من واشنطن لنزع سلاح الفصائل المسلحة.",
+    "وتشهد العلاقات بين بغداد وتهران توتراً في ظل محاولات الزيدي حصر السلاح بيده السلطة المركزية. وتأبي كتائب حزب الله التعاون مع جهود نزع السلاح هذه، وقد أعلنت مؤخراً مسؤوليتها عن هجوم بطائرة مسيرة استهدف موقعاً في الكويت."
+   ]
+  },
   {
    "id": "a725f74a0a49",
    "lang": "en",
@@ -30,6 +410,66 @@
    ]
   },
   {
+   "id": "3e37f3da1f57",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say",
+   "date": "2026-12-26T09:02:24Z",
+   "countries": [
+    "EGY",
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
+   "title_en": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
+   "summary_en": "Egyptian President Abdel Fattah el-Sisi initiated a telephone call with Israel's new Prime Minister Gadi Eisenkot to foster relations with the new leadership in Tel Aviv, according to a senior Egyptian presidential source.",
+   "body_en": [
+    "Although the Egyptian presidency officially stated that Sisi received the call from Eisenkot, the presidential source told Middle East Eye that Cairo requested the conversation. Official statements following the exchange reflected different priorities, with Israel emphasizing the disarmament of Hamas and Egypt highlighting the implementation of US President Donald Trump's plan for Gaza, including a ceasefire and reconstruction.",
+    "An Egyptian foreign ministry official noted that Cairo's relationship with the new administration will continue to be governed by the 1979 peace treaty, judging the Israeli government by its actions. Meanwhile, security coordination between the two nations has maintained institutional continuity through ongoing communications between Egypt's General Intelligence Service and the Mossad."
+   ],
+   "title_fa": "به گفته منابع، السیسی به امید تقویت روابط با اسرائیل با آیزنکوت تماس گرفت",
+   "summary_fa": "به گفته یک منبع ارشد در ریاست‌جمهوری مصر، عبدالفتاح السیسی رئیس‌جمهور مصر برای توسعه روابط با رهبری جدید تل‌آویو، آغازگر تماس تلفنی با گادی آیزنکوت نخست‌وزیر جدید اسرائیل بوده است.",
+   "body_fa": [
+    "اگرچه ریاست‌جمهوری مصر رسماً اعلام کرد که السیسی این تماس را از آیزنکوت دریافت کرده است، منبع مذکور به میدل ایست ای گفت که قاهره خواهان این گفتگو بوده است. بیانیه‌های رسمی منتشرشده پس از این گفتگو نشان‌دهنده اولویت‌های متفاوت دو طرف بود؛ در حالی که اسرائیل بر خلع سلاح حماس تأکید داشت، مصر بر اجرای طرح دونالد ترامپ رئیس‌جمهور آمریکا برای غزه، شامل آتش‌بس و بازسازی تمرکز کرد.",
+    "یک مقام وزارت امور خارجه مصر اشاره کرد که روابط قاهره با دولت جدید همچنان بر پایه پیمان صلح ۱۹۷۹ خواهد بود و مصر دولت اسرائیل را بر اساس اقداماتش ارزیابی می‌کند. در همین حال، هماهنگی‌های امنیتی میان دو کشور از طریق ارتباطات مداوم میان سازمان اطلاعات عمومی مصر و موساد در سطح نهادی ادامه دارد."
+   ],
+   "title_ar": "مصادر تقول إن السيسي بادر بالاتصال بإيزنكوت أملاً في تعزيز العلاقات مع إسرائيل",
+   "summary_ar": "بادَرَ الرئيس المصري عبد الفتاح السيسي بإجراء اتصال هاتفي مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت بهدف تعزيز العلاقات مع القيادة الجديدة في تل أبيب، وفقاً لمصدر رفيع في الرئاسة المصرية.",
+   "body_ar": [
+    "على الرغم من أن الرئاسة المصرية أعلنت رسمياً أن السيسي تلقى الاتصال من آيزنكوت، أفاد المصدر الرئاسي لميدل إيست إي بأن القاهرة هي التي طلبت المحادثة. وأظهرت البيانات الرسمية عقب الاتصال تباين أولويات الطرفين؛ حيث ركزت إسرائيل على تجريد حركة حماس من السلاح، بينما شددت مصر على تنفيذ خطة الرئيس الأمريكي دونالد ترامب بشأن غزة، بما في ذلك وقف إطلاق النار وإعادة الإعمار.",
+    "وأشار مسؤول في وزارة الخارجية المصرية إلى أن علاقات القاهرة مع الحكومة الجديدة ستظل محكومة بمعاهدة السلام لعام 1979، وأن مصر ستحكم على الحكومة الإسرائيلية من خلال أفعالها. في غضون ذلك، استمر التنسيق الأمني بين البلدين على المستوى المؤسسي من خلال الاتصالات المستمرة بين جهاز المخابرات العامة المصري والموساد."
+   ]
+  },
+  {
+   "id": "1545a677045c",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-artillery-attack-kills-two-palestinians-northern-gaza",
+   "date": "2026-12-26T07:46:23Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Israeli artillery attack kills two Palestinians in northern Gaza",
+   "title_en": "Israeli artillery attack kills two Palestinians in northern Gaza",
+   "summary_en": "An Israeli artillery bombardment on Beit Lahia in the northern Gaza Strip killed two Palestinians and injured several others, according to local medical sources.",
+   "body_en": [
+    "In a separate incident earlier, medical staff at Al-Aqsa Hospital reported that Israeli forces shot and wounded an elderly woman east of Deir el-Balah in the central Gaza Strip."
+   ],
+   "title_fa": "حمله توپخانه‌ای اسرائیل به کشته شدن دو فلسطینی در شمال غزه انجامید",
+   "summary_fa": "به گفته منابع پزشکی محلی، گلوله‌باران توپخانه‌ای اسرائیل در بیت‌لاهیا واقع در شمال نوار غزه، به کشته شدن دو فلسطینی و مجروح شدن چند تن دیگر انجامید.",
+   "body_fa": [
+    "در رویدادی جداگانه در همان روز، کادر پزشکی بیمارستان الاقصی گزارش دادند که نیروهای اسرائیلی یک زن مسن را در شرق دیرالبلح در مرکز نوار غزه هدف تیراندازی قرار داده و مجروح کردند."
+   ],
+   "title_ar": "قصف مدفعي إسرائيلي يودي بحياة فلسطينيين اثنين في شمال غزة",
+   "summary_ar": "أسفر قصف مدفعي إسرائيلي على بيت لاهيا شمال قطاع غزة عن مقتل فلسطينيين اثنين وإصابة آخرين بجروح، وفقاً لمصادر طبية محلية.",
+   "body_ar": [
+    "وفي حادث آخر في وقت سابق، أفاد كوادر طبيون في مستشفى الأقصى بأن القوات الإسرائيلية أطلقت النار على امرأة مسنة شرقي دير البلح وسط قطاع غزة مما أدى إلى إصابتها."
+   ]
+  },
+  {
    "id": "da48a7f04681",
    "lang": "en",
    "source": "Al Jazeera",
@@ -54,6 +494,33 @@
    "summary_ar": "اشتبك أنصار حزب الله مع قوات الأمن اللبنانية بالقرب من مقر الحكومة في بيروت بعد تعليق احتجاجاتهم لمدة يومين بمناسبة عيد الميلاد.",
    "body_ar": [
     "وكانت الجماعة قد أوقفت مظاهراتها مؤقتاً لإتاحة المجال للاحتفال بالأعياد قبل أن تستأنف تحركاتها في الشارع بالقرب من المقرات الحكومية."
+   ]
+  },
+  {
+   "id": "734dbd7ca264",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us",
+   "date": "2026-12-26T06:38:12Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
+   "title_en": "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
+   "summary_en": "Iranian Foreign Minister Abbas Araghchi stated that Tehran is not taking part in any serious ceasefire negotiations with the United States.",
+   "body_en": [
+    "In an interview with TASS news agency, Araghchi said there are currently no serious talks occurring on the matter and noted a lack of major initiatives from Washington since the US midterm elections. He added that Iran views recent US actions, including economic pressure and sanctions, as a sign of desperation following military operations."
+   ],
+   "title_fa": "عراقچی می‌گوید ایران در هیچ مذاکره «جدی» آتش‌بس با آمریکا شرکت نمی‌کند",
+   "summary_fa": "عباس عراقچی، وزیر امور خارجه ایران اعلام کرد که تهران در هیچ مذاکره جدی برای آتش‌بس با ایالات متحده شرکت نمی‌کند.",
+   "body_fa": [
+    "عراقچی در گفتگو با خبرگزاری تاس گفت که در حال حاضر هیچ گفتگوی جدی در این باره وجود ندارد و اشاره کرد که از زمان انتخابات میان‌دوره‌ای آمریکا، اقدام جدی از سوی واشنگتن دیده نشده است. وی افزود که ایران اقدامات اخیر آمریکا، از جمله فشار اقتصادی و تحریم‌ها را نشانه‌ای از استیصال این کشور در پی اقدامات نظامی می‌داند."
+   ],
+   "title_ar": "عراقجي يقول إن إيران لا تخوض أي مفاوضات \"جدية\" مع الولايات المتحدة بشأن وقف إطلاق النار",
+   "summary_ar": "صرح وزیر الخارجية الإيراني عباس عراقجي بأن تهران لا تشارك في أي مفاوضات جدية مع الولايات المتحدة بشأن وقف إطلاق النار.",
+   "body_ar": [
+    "وقال عراقجي في مقابلة مع وكالة تاس الروسية إنه لا توجد مفاوضات جدية تجري حالياً بشأن هذا الموضوع، مشيراً إلى عدم وجود أي تحركات جادة من جانب واشنطن منذ انتخابات منتصف الولاية الأمريكية. وأضاف أن إيران ترى أن واشنطن لجأت مجدداً إلى الضغوط الاقتصادية والعقوبات بسبب عجزها في ظل هذه الأعمال العسكرية."
    ]
   },
   {
