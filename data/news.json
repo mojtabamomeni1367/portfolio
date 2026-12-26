@@ -1,7 +1,121 @@
 {
- "updated": "2026-12-26T01:25:11Z",
- "count": 377,
+ "updated": "2026-12-26T10:10:42Z",
+ "count": 382,
  "items": [
+  {
+   "id": "a725f74a0a49",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/two-militants-killed-in-intelligence-based-operation-in-northwest-pakistan/article71858733.ece",
+   "date": "2026-12-26T09:45:29Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 6,
+   "title": "Two militants killed in intelligence-based operation in northwest Pakistan",
+   "title_en": "Two militants killed in intelligence-based operation in northwest Pakistan",
+   "summary_en": "Police and security forces in Pakistan killed two militants belonging to Fitna-al-Khawarij during an intelligence-based operation in Khyber Pakhtunkhwa's Bannu district.",
+   "body_en": [
+    "Security personnel came under fire from the home of a militant identified as Hameed, also known as Maidal, prompting a retaliatory engagement. Following the shootout, authorities recovered two Kalashnikov rifles and ammunition, while several suspects were detained during the raid."
+   ],
+   "title_fa": "کشته شدن دو شبه‌نظامی در عملیات اطلاعاتی در شمال غربی پاکستان",
+   "summary_fa": "نیروهای پلیس و امنیتی پاکستان طی یک عملیات بر پایه داده‌های اطلاعاتی در منطقه بنو در خیبر پختونخوا، دو شبه‌نظامی وابسته به فتنة الخوارج را به قتل رساندند.",
+   "body_fa": [
+    "نیروهای امنیتی از داخل خانه یکی از شبه‌نظامیان به نام حمید معروف به میدل هدف تیراندازی قرار گرفتند که منجر به درگیری متقابل شد. پس از پایان درگیری، دو قبضه سلاح کلاشنیکف و مقادیری ammunition کشف شد و چند مظنون نیز بازداشت شدند."
+   ],
+   "title_ar": "مقتل مسلحين اثنين في عملية استخباراتية شمال غربي پاکستان",
+   "summary_ar": "قتلت الشرطة وقوات الأمن الباكستانية مسلحين اثنين ينتميان إلى \"فتنة الخوارج\" خلال عملية استخباراتية في منطقة بنو بمقاطعة خيبر بختونخوا.",
+   "body_ar": [
+    "تعرضت القوات الأمنية لإطلاق نار من منزل مسلح يُدعى حميد والمعروف بـ \"ميدل\"، مما ادى إلى رد القوات وتبادل إطلاق النار. وأسفرت العملية عن ضبط بندقيتين من طراز كلاشنكوف وذخائر، إضافة إلى اعتقال عدد من المشتبه بهم."
+   ]
+  },
+  {
+   "id": "da48a7f04681",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+   "date": "2026-12-26T07:22:36Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 6,
+   "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "title_en": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+   "summary_en": "Supporters of Hezbollah clashed with Lebanese security forces near the government headquarters in Beirut following a two-day pause in protests for Christmas.",
+   "body_en": [
+    "The group had briefly suspended its demonstrations to accommodate holiday celebrations before resuming street actions near government buildings."
+   ],
+   "title_fa": "درگیری طرفداران حزب‌الله با نیروهای امنیتی در بیروت پس از کریسمس",
+   "summary_fa": "طرفداران حزب‌الله پس از وقفه‌ای دو روزه در اعتراضات به مناسبت کریسمس، با نیروهای امنیتی لبنان در نزدیکی مقر حکومت در بیروت درگیر شدند.",
+   "body_fa": [
+    "این گروه تظاهرات خود را موقتاً برای برگزاری جشن‌های کریسمس متوقف کرده بود و پس از آن تحرکات خیابانی خود را در اطراف ساختمان‌های دولتی از سر گرفت."
+   ],
+   "title_ar": "اشتباك أنصار حزب الله مع قوات الأمن في بيروت بعد عيد الميلاد",
+   "summary_ar": "اشتبك أنصار حزب الله مع قوات الأمن اللبنانية بالقرب من مقر الحكومة في بيروت بعد تعليق احتجاجاتهم لمدة يومين بمناسبة عيد الميلاد.",
+   "body_ar": [
+    "وكانت الجماعة قد أوقفت مظاهراتها مؤقتاً لإتاحة المجال للاحتفال بالأعياد قبل أن تستأنف تحركاتها في الشارع بالقرب من المقرات الحكومية."
+   ]
+  },
+  {
+   "id": "e5304bebb63e",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+   "date": "2026-12-26T06:26:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 6,
+   "title": "War and inflation define uncertain future prospects for Iranians",
+   "title_en": "War and inflation define uncertain future prospects for Iranians",
+   "summary_en": "Iranians are facing severe economic hardship and uncertainty following a year of conflict with the United States and Israel, marked by soaring inflation and rising commodity prices.",
+   "body_en": [
+    "Data from the Statistical Center of Iran shows annual inflation rising significantly, with food and beverage prices climbing dramatically. Citizens report reducing household consumption and facing challenges with basic expenses amid ongoing US pressure and severe energy shortages.",
+    "President Masoud Pezeshkian warned of potential tough conditions ahead due to energy shortfalls, while Central Bank Governor Abdolnaser Hemmati assured that essential reserves remain secured to handle economic challenges."
+   ],
+   "title_fa": "جنگ و تورم چشم‌انداز نامطمئن آینده را برای ایرانیان رقم می‌زند",
+   "summary_fa": "ایرانیان پس از یک سال درگیری با ایالات متحده و اسرائیل، با دشواری‌های شدید اقتصادی و نااطمینانی روبرو هستند؛ وضعیتی که با تورم صعودی و افزایش قیمت کالاها همراه شده است.",
+   "body_fa": [
+    "آمار مرکز آمار ایران نشان‌دهنده افزایش چشمگیر تورم سالانه و جهش شدید قیمت مواد غذایی و آشامیدنی است. شهروندان از کاهش مصرف خانوار و مشکلات تامین هزینه‌های اولیه در سایه فشارهای مداوم آمریکا و کمبود شدید انرژی خبر می‌دهند.",
+    "رییس‌جمهور مسعود پزشکیان نسبت به احتمال شرایط سخت‌تر به دلیل کمبود انرژی هشدار داده است، در حالی که عبدالمجید همتی، رییس کل بانک مرکزی، تأکید کرده که ذخایر کالاهای اساسی برای مدیریت چالش‌های اقتصادی تأمین شده است."
+   ],
+   "title_ar": "الحرب والتضخم يحددان آفاقاً غير مؤكدة للمستقبل لدى الإيرانيين",
+   "summary_ar": "يواجه الإيرانيون صعوبات اقتصادية حادة وحالة من عدم اليقين بعد عام من الصراع مع الولايات المتحدة وإسرائيل، ويتجلى ذلك في ارتفاع التضخم وزيادة أسعار السلع.",
+   "body_ar": [
+    "تظهر بيانات مركز الإحصاء الإيراني ارتفاعاً كبيراً في التضخم السنوي وزيادة حادة في أسعار المواد الغذائية والمشروبات. ويفيد مواطنون بتقليص الاستهلاك الأسري ومواجهة صعوبات في تغطية النفقات الأساسية ظل الضغوط الأمريكية المستمرة والنقص الحاد في الطاقة.",
+    "وكان الرئيس مسعود بزشكيان قد حذر من ظروف قد تكون أكثر صعوبة بسبب نقص الطاقة، بينما أكد عبد الناصر همتي، محافظ البنك المركزي الإيراني، توفير الاحتياطيات الأساسية لمواجهة التحديات الاقتصادية."
+   ]
+  },
+  {
+   "id": "c9330db8c64f",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "date": "2026-12-26T06:09:11Z",
+   "countries": [
+    "LBN"
+   ],
+   "score": 6,
+   "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "title_en": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "summary_en": "Tensions between the Lebanese government and Hezbollah over state control of weapons have raised questions among political analysts about the future of the country's power-sharing system.",
+   "body_en": [
+    "Following recent escalations and actions by the Lebanese army to restrict military transport, the government led by President Joseph Aoun and Prime Minister Nawaf Salam has sought to assert state authority over all armaments. In response, Hezbollah has staged street demonstrations to pressure the state and counter efforts to dismantle its military capacity.",
+    "Analysts suggest the ongoing standoff could lead to broader discussions around reshaping the Taif Agreement's political balance, as both sides attempt to leverage their positions."
+   ],
+   "title_fa": "دولت در برابر حزب‌الله: آیا سیستم سیاسی لبنان می‌تواند تغییر کند؟",
+   "summary_fa": "تنش‌ها میان دولت لبنان و حزب‌الله بر سر کنترل دولتی سلاح، پرسش‌هایی را در میان تحلیل‌گران سیاسی درباره آینده سیستم تقسیم قدرت در این کشور برانگیخته است.",
+   "body_fa": [
+    "پس از تشدید درگیری‌ها و اقدامات ارتش لبنان برای محدود کردن ترانزیت نظامی، دولت به رهبری جوزف عون و نخست‌وزیر نواف سلام تلاش کرده است حاکمیت دولت را بر تمامی تسلیحات اعمال کند. در پاسخ، حزب‌الله برای اعمال فشار بر دولت و مقابله با تلاش‌ها جهت خلع سلاح خود، تظاهرات خیابانی برگزار کرده است.",
+    "تحلیل‌گران می‌گویند این بن‌بست مداوم ممکن است به بحث‌های گسترده‌تری درباره بازنگری در موازنه سیاسی توافق طائف منجر شود، زیرا هر دو طرف در تلاش برای تثبیت مواضع خود هستند."
+   ],
+   "title_ar": "الحكومة مقابل حزب الله: هل يمكن أن يتغير النظام السياسي في لبنان؟",
+   "summary_ar": "أثارت التوترات بين الحكومة اللبنانية وحزب الله بشأن سيطرة الدولة على السلاح تساؤلات لدى المحللين السياسيين حول مستقبل نظام تقاسم السلطة في البلاد.",
+   "body_ar": [
+    "عقب التصعيد الأخير وإجراءات الجيش اللبناني للحد من نقل المواد المتفجرة، سعت الحكومة برئاسة جوزيف عون ورئيس الوزراء نواف سلام إلى فرض سلطة الدولة على جميع الأسلحة. ورداً على ذلك، نظم حزب الله مظاهرات في الشوارع للضغط على الحكومة ومواجهة محاولات إنهاء نشاطه العسكري.",
+    "ويرى محللون أن المواجهة الحالية قد تؤدي إلى نقاشات أوسع حول إعادة تشكيل التوازن السياسي المنصوص عليه في اتفاق الطائف، في ظل محاولة كل طرف تعزيز موقفه."
+   ]
+  },
   {
    "id": "827300df60d8",
    "lang": "en",
@@ -27,6 +141,36 @@
    "summary_ar": "اتفقت الأحزاب المؤيدة لإعادة توحيد قبرص على تشكيل حكومة جديدة في جمهورية شمال قبرص التركية عقب الانتخابات التي جرت في أوائل ديسمبر.",
    "body_ar": [
     "أعلنت رئيسة الوزراء القادمة سيلا أوسار إنجيرلي يوم الجمعة أن حزبها \"التركي الجمهوري\" من وسط اليسار، والذي فاز بـ 25 مقعداً من أصل 50 مقعداً في الانتخابات، سينضم إليه ثلاثة نواب من حزب آخر لتشكيل حكومة ائتلافية. وتعد هذه المرة الأولى منذ عام 2019 التي يكون فيها الرئيس ورئيس الوزراء مؤيدين لحل فدرالي لتقسيم الجزيرة."
+   ]
+  },
+  {
+   "id": "3f6c451e21eb",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+   "date": "2026-12-25T20:46:47Z",
+   "countries": [
+    "IND"
+   ],
+   "score": 5,
+   "title": "India, Nepal committed to taking ties to new heights: Modi",
+   "title_en": "India, Nepal committed to taking ties to new heights: Modi",
+   "summary_en": "Indian Prime Minister Narendra Modi and Nepalese Prime Minister Balendra Shah reaffirmed their commitment to strengthening bilateral friendship and elevating cooperation during a phone conversation. The leaders reviewed progress on decisions made during Shah's state visit to India the previous month.",
+   "body_en": [
+    "During the call, Modi and Shah touched upon the implementation of the 'Viksit Bharat and Samunnat Nepal' vision document finalized during Shah's visit, which aims to boost engagement in economic, energy, connectivity, and health sectors. The vision document was signed alongside eight pacts and an economic package worth 24,000 crore Nepalese rupees announced by India.",
+    "The bilateral outreach follows a period of strain regarding a long-standing border dispute over Lipulekh, Limpiyadhura, and Kalapani. Both countries previously agreed to direct their foreign secretaries to address outstanding boundary issues via established bilateral mechanisms."
+   ],
+   "title_fa": "مودی: هند و نپال متعهد به ارتقای روابط به سطوح جدیدی هستند",
+   "summary_fa": "نارندرا مودی، نخست‌وزیر هند، و بالندرا شاه، نخست‌وزیر نپال، در یک گفتگوی تلفنی بر تعهد خود برای تقویت دوستی دوجانبه و ارتقای همکاری‌ها تاکید کردند. رهبران دو کشور پیشرفت‌های صورت‌گرفته در اجرای تصمیمات اتخاذشده در جریان سفر ماه گذشته شاه به هند را بررسی کردند.",
+   "body_fa": [
+    "در این گفتگو، مودی و شاه درباره اجرای سند چشم‌انداز «بهارات توسعه‌یافته و نپال پیشرفته» که در سفر شاه نهایی شده بود و هدف آن تقویت همکاری‌ها در بخش‌های اقتصادی، انرژی، ارتباطات و سلامت است، گفتگو کردند. این سند چشم‌انداز همراه با هشت توافق‌نامه و یک بسته اقتصادی به ارزش ۲۴ هزار میلیارد روپیه نپال از سوی هند امضا شده بود.",
+    "این رایزنی‌های دوجانبه پس از دوره‌ای از تنش‌ها در مورد اختلافات مرزی دیرینه بر سر لیپولخ، لمپیاذورا و کالاپانی انجام می‌شود. دو کشور پیشتر توافق کرده بودند به معاونان وزرای خارجه خود ماموریت دهند تا مسائل باقی‌مانده مرزی را از طریق سازوکارهای دوجانبه پیگیری کنند."
+   ],
+   "title_ar": "مودي: الهند والنيبال ملتزمتان بالارتقاء بالعلاقات إلى آفاق جديدة",
+   "summary_ar": "أكد رئيس الوزراء الهندي ناريندرا مودي ونظيره النيبالي باليندرا شاه التزامهما بتعزيز الصداقة الثنائية ورفع مستوى التعاون خلال اتصال هاتفي. وراجع الزعماء التقدم الأحرز في تنفيذ القرارات المتخذة خلال زيارة شاه للهند في الشهر السابق.",
+   "body_ar": [
+    "تطرق مودي وشاه خلال الاتصال إلى تنفيذ وثيقة الرؤية الشاملة الموقعة خلال زيارة شاه، والتي تهدف إلى تعزيز التعاون في مجالات الاقتصاد والطاقة والربط والصحة. وتزامنت هذه الوثيقة مع توقيع ثماني اتفاقيات وإعلان الهند عن حزمة الاقتصاد بقيمة 24,000 كرور روبية نيبالية.",
+    "وتأتي هذه التطورات بعد فترة من التوتر بشأن النزاع الحدودي الطويل حول مناطق ليبوليخ وليملياذورا وكالاباني. وكان البلدان قد اتفقا في وقت سابق على توجيه وكيلي وزارة الخارجية للعمل على حل القضايا الحدودية العالقة عبر الآليات الثنائية المعتمدة."
    ]
   },
   {
