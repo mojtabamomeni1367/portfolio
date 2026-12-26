@@ -2,7 +2,7 @@
 slug: "pakistan-afghanistan-tensions-paktika"
 lang: fa
 title: "تنش پاکستان و افغانستان؛ سه آزمون پس از پکتیکا"
-date: 2026-12-25
+date: 2026-12-26
 countries: PAK, AFG
 topics: mena-sa, security
 summary: "تنش پاکستان و افغانستان پس از پکتیکا، همکاری امنیتی، حمایت از غیرنظامیان، وضعیت مهاجران و تجارت مرزی را به سه آزمون برای دیپلماسی منطقه‌ای تبدیل کرده است."

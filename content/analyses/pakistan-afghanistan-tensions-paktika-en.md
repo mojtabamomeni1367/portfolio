@@ -2,7 +2,7 @@
 slug: "pakistan-afghanistan-tensions-paktika"
 lang: en
 title: "Pakistan-Afghanistan tensions: Three tests after Paktika"
-date: 2026-12-25
+date: 2026-12-26
 countries: PAK, AFG
 topics: mena-sa, security
 summary: "Pakistan-Afghanistan tensions after Paktika put security cooperation, civilian protection, refugee returns and border trade at the centre of regional diplomacy."

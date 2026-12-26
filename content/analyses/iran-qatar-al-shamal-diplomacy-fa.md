@@ -2,7 +2,7 @@
 slug: "iran-qatar-al-shamal-diplomacy"
 lang: fa
 title: "روابط ایران و قطر؛ آزمون دیپلماسی پس از حادثه الشمال"
-date: 2026-12-25
+date: 2026-12-26
 countries: IRN, QAT
 topics: mena-sa, security, iran-policy
 summary: "روابط ایران و قطر پس از حادثه الشمال با آزمون تازه‌ای مواجه است؛ آیا دوحه میانجی ایران و آمریکا می‌ماند و هزینه دیپلماتیک بحران برای تهران چه خواهد بود؟"

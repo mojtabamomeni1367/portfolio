@@ -2,7 +2,7 @@
 slug: "iran-france-cyber-diplomacy"
 lang: fa
 title: "روابط ایران و فرانسه؛ آیا پرونده سایبری راه دیپلماسی را می بندد؟"
-date: 2026-12-25
+date: 2026-12-26
 countries: IRN
 topics: iran-policy, security
 summary: "تماس دو رئیس جمهور نشانه حفظ کانال ارتباطی است؛ آزمون اصلی، امکان تفکیک و مدیریت اختلافات و تبدیل رایزنی به اقدام است."

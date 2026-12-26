@@ -2,7 +2,7 @@
 slug: "iran-france-cyber-diplomacy"
 lang: en
 title: "Iran-France Relations: Will the Cyber Dispute Close the Door to Diplomacy?"
-date: 2026-12-25
+date: 2026-12-26
 countries: IRN
 topics: iran-policy, security
 summary: "Presidential contact preserves a diplomatic channel; the real test is whether the disputes can be managed separately and dialogue leads to action."

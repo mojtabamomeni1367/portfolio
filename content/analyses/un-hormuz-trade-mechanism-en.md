@@ -2,7 +2,7 @@
 slug: "un-hormuz-trade-mechanism"
 lang: en
 title: "UN mechanism for Hormuz: Can Tehran and Washington agree on civilian trade?"
-date: 2026-12-25
+date: 2026-12-26
 countries: IRN
 topics: iran-policy, security
 summary: "A limited UN trade initiative could reduce the human costs of the crisis, but only with the political consent of the parties to the conflict."

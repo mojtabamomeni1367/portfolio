@@ -2,7 +2,7 @@
 slug: "iran-qatar-al-shamal-diplomacy"
 lang: en
 title: "Iran-Qatar relations: A diplomatic test after Al Shamal"
-date: 2026-12-25
+date: 2026-12-26
 countries: IRN, QAT
 topics: mena-sa, security, iran-policy
 summary: "Iran-Qatar relations face a new diplomatic test after Al Shamal. Will Doha continue mediating between Tehran and Washington, and at what cost to Iran?"
