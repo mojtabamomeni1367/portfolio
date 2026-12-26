@@ -1,7 +1,783 @@
 {
  "month": "2026-12",
- "count": 211,
+ "count": 237,
  "items": [
+  {
+   "id": "7050cc2b7c46",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "date": "2026-12-11T21:41:24Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 8,
+   "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "title_en": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "summary_en": "Israeli strikes across Gaza have killed 10 Palestinians on Gadi Eisenkot's first full day as Israel's prime minister. The casualties included a former national basketball player and a young married couple sheltering in a tent.",
+   "body_en": [
+    "The strikes hit several areas including northern Gaza City, the Zaytun neighbourhood, and the Maghazi and Nuseirat refugee camps, with the Israeli military confirming it targeted military operatives. The Palestinian Olympic Committee reported that former national basketball player Mousa Khaled Mousa was among the dead, bringing the tally of sports and youth figures killed in the conflict to 1,023.",
+    "The violence coincided with Eisenkot taking office after the Knesset voted 58 to 50 to confirm his government, which has committed to implementing Donald Trump's plan for Gaza. Meanwhile, a Hamas spokesperson called on Trump's Board of Peace to pressure Israel to implement a ceasefire and establish international monitoring."
+   ],
+   "title_fa": "حملات اسرائیل در نخستین روز نخست‌وزیری گادی آیزنکوت ۱۰ نفر را در غزه کشت",
+   "summary_fa": "در نخستین روز کامل نخست‌وزیری گادی آیزنکوت، حملات اسرائیل در سراسر غزه به کشته شدن ۱۰ فلسطینی انجامید. در میان کشته‌شدگان یک بازیکن پیشین تیم ملی بسکتبال و یک زوج جوان ساکن در چادر دیده می‌شوند.",
+   "body_fa": [
+    "این حملات چندین منطقه از جمله شمال شهر غزه، محله زیتون و اردوگاه‌های آوارگان مغازی و نصیرات را هدف قرار داد و ارتش اسرائیل اعلام کرد که نیروهای نظامی را هدف گرفته است. کمیته المپیک فلسطین گزارش داد که موسی خالد موسی، بازیکن پیشین تیم ملی بسکتبال، از جمله جان‌باختگان است؛ رویدادی که شمار جان‌باختگان سازمان‌های ورزشی و جوانان فلسطینی را به ۱۰۲۳ نفر رساند.",
+    "این خشونت‌ها هم‌زمان با آغاز به کار آیزنکوت پس از رأی اعتماد ۵۸ به ۵۰ کنست به دولتش رخ داد؛ دولتی که وعده داده طرح دونالد ترامپ برای غزه را اجرا کند. در همین حال، سخنگوی حماس از شورای صلح ترامپ خواست تا برای اجرای آتش‌بس و راه‌اندازی سازوکاری بین‌المللی جهت نظارت بر موارد نقض، به اسرائیل فشار بیاورد."
+   ],
+   "title_ar": "ضربات إسرائيلية تقتل 10 في غزة في أول يوم لغادي آيزنكوت كرئيس للوزراء",
+   "summary_ar": "أسفرت ضربات إسرائيلية في مختلف أنحاء قطاع غزة عن مقتل 10 فلسطينيين في أول يوم كامل لغادي آيزنكوت رئيساً لوزراء إسرائيل. وكان من بين القتلى لاعب سابق في المنتخب الوطني لكرة السلة وزوجان شابان كانا يحتميان في خيمة.",
+   "body_ar": [
+    "واستهدفت الغارات عدة مناطق شملت شمال مدينة غزة، وحي الزيتون، ومخيمي المغازي والنصيرات للاجئين، في حين أكد الجيش الإسرائيلي استهدافه ناشطين عسكريين. وأفادت اللجنة الأولمبية الفلسطينية بمقتل لاعب المنتخب الوطني السابق لكرة السلة موسى خالد موسى، ما رفع عدد القتلى في المنظمات الرياضية والشبابية إلى 1023 شخصاً.",
+    "وتزامنت هذه التطورات مع تولي آيزنكوت مهام منصبه بعد موافقة الكنيست بأغلبية 58 صوتاً مقابل 50 على حكومته التي تعهدت بتنفيذ خطة دونالد ترامب بشأن غزة. وفي الوقت نفسه، دعا متحدث باسم حماس مجلس السلام التابع لترامب إلى الضغط على إسرائيل لتنفيذ وقف إطلاق النار وتفعيل آلية دولية لمراقبة الانتهاكات."
+   ]
+  },
+  {
+   "id": "f63238c89e42",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+   "date": "2026-12-11T18:02:58Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "title_en": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+   "summary_en": "Israel's new Prime Minister Gadi Eisenkot pledged to expand the military and its reservist ranks during his first full day in office. He also met with former prime minister and current opposition leader Benjamin Netanyahu.",
+   "body_en": [
+    "On his first full day as prime minister on Friday, Eisenkot announced plans to enlarge the armed forces and call up more reservists. During the day, he held a meeting with his predecessor Benjamin Netanyahu, who now leads the opposition."
+   ],
+   "title_fa": "آیزنکوت، نخست‌وزیر جدید اسرائیل، وعده تقویت ارتش را داد و در نخستین روز کاری با نتانیاهو دیدار کرد",
+   "summary_fa": "گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در نخستین روز کامل کاری خود وعده داد که توان ارتش و شمار نیروهای ذخیره را افزایش دهد. او همچنین با بنیامین نتانیاهو، نخست‌وزیر پیشین و رهبر کنونی اپوزیسیون، دیدار کرد.",
+   "body_fa": [
+    "آیزنکوت روز جمعه در نخستین روز کامل کاری خود در مقام نخست‌وزیری، برنامه‌هایی را برای تقویت نیروهای مسلح و افزایش صفوف نیروهای ذخیره اعلام کرد. او در این روز دیداری نیز با سلف خود، بنیامین نتانیاهو، که اکنون رهبری اپوزیسیون را بر عهده دارد، برگزار کرد."
+   ],
+   "title_ar": "آيزنكوت رئيس وزراء إسرائيل يتعهد بتعزيز الجيش ويلتقي نتنياهو في أول يوم له بالمنصب",
+   "summary_ar": "تعهد غادي آيزنكوت، رئيس الوزراء الإسرائيلي الجديد، بزيادة حجم الجيش وتوسيع صفوف قوات الاحتياط في أول يوم كامل له في المنصب. كما التقى بسلفه بنيامين نتنياهو، الذي يتزعم المعارضة حالياً.",
+   "body_ar": [
+    "أعلن آيزنكوت يوم الجمعة، في أول يوم كامل له كرئيس للوزراء، عن خطط لتعزيز القوات المسلحة وزيادة أعداد جنود الاحتياط. وعقد خلال اليوم اجتماعاً مع سلفه بنيامين نتنياهو، الذي يقود المعارضة في الوقت الراهن."
+   ]
+  },
+  {
+   "id": "e542a975d2cf",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261211-iraq-closes-kurdistan-border-crossings-iran",
+   "date": "2026-12-11T17:25:59Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "score": 8,
+   "title": "Iraq closes Kurdistan border crossings with Iran",
+   "title_en": "Iraq closes Kurdistan border crossings with Iran",
+   "summary_en": "Iraq is shutting down its border crossings with Iran and sealing parts of their shared frontier to combat illegal cross-border trafficking. Tehran, however, views the measures as part of an effort directed by the United States to increase pressure on Iran.",
+   "body_en": [
+    "Baghdad stated that the shutdown of crossings and sealing of border sections are intended to combat cross-border trafficking. In contrast, Iranian officials view the closures as an effort driven by Washington to tighten restrictions on Tehran."
+   ],
+   "title_fa": "عراق گذرگاه‌های مرزی اقلیم کردستان با ایران را می‌بندد",
+   "summary_fa": "عراق در حال بستن گذرگاه‌های مرزی خود با ایران و مسدود کردن بخش‌هایی از مرز مشترک دو کشور است. بغداد هدف از این اقدام را مبارزه با قاچاق غیرقانونی مرزی عنوان می‌کند، اما تهران این انسدادها را بخشی از تلاش‌های تحت هدایت ایالات متحده برای افزایش فشار بر ایران می‌داند.",
+   "body_fa": [
+    "بغداد اعلام کرده است که تعطیلی گذرگاه‌ها و مسدودسازی بخش‌هایی از مرز با هدف مقابله با قاچاق فرامرزی صورت می‌گیرد. در مقابل، مقامات تهران این اقدامات را حرکتی هدایت‌شده از سوی واشینگتن در راستای تشدید فشارها بر کشورشان ارزیابی می‌کنند."
+   ],
+   "title_ar": "العراق يغلق المعابر الحدودية في كردستان مع إيران",
+   "summary_ar": "يقوم العراق بإغلاق المعابر الحدودية مع إيران وإغلاق أجزاء من حدودهما المشتركة لمكافحة التهريب غير المشروع عبر الحدود. ومن جانبها، ترى طهران في هذه الإجراءات جزءاً من مساعٍ تقودها الولايات المتحدة لتشديد الخناق على إيران.",
+   "body_ar": [
+    "أعلنت بغداد أن إغلاق المعابر وإحكام السيطرة على قطاعات من الحدود يهدفان إلى التصدي لعمليات التهريب غير المشروعة عبر الحدود. وفي المقابل، تعتبر طهران أن هذه الخطوة تأتي ضمن مسعى تدفعه واشنطن لتشديد الضغوط على إيران."
+   ]
+  },
+  {
+   "id": "9639c87c9313",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cj752yd3e9z4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T15:37:21Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "مسؤول عسكري إسرائيلي لبي بي سي: تسليم خرائط أنفاق غزة ضمن مطالب إسرائيل لنزع سلاح الفصائل",
+   "title_en": "Israeli military official tells BBC: Handing over Gaza tunnel maps is among Israel's demands for disarming factions",
+   "summary_en": "A senior Israeli military official told the BBC that Israel's terms for disarming Palestinian factions include handing over complete maps of the tunnel network in the Gaza Strip alongside weapons and rockets.",
+   "body_en": [
+    "Speaking anonymously, the official stated that this demand is endorsed by Israel's military and political leadership, though it remains unclear whether it was officially relayed to mediators or Palestinian factions. He also noted that the Israeli military currently controls over 60 percent of the Gaza Strip, having expanded beyond the ceasefire agreement's Yellow Line for security and operational reasons.",
+    "The official added that the military relies on intelligence but lacks complete information on all tunnels, noting that troops have destroyed all discovered passages except for a few kept for training purposes, while Israel assesses that Hamas continued developing underground capabilities during the ceasefire."
+   ],
+   "title_fa": "یک مقام نظامی اسرائیل به بی‌بی‌سی: تحویل نقشه‌های تونل‌های غزه از جمله شروط اسرائیل برای خلع سلاح گروه‌ها است",
+   "summary_fa": "یک مقام ارشد نظامی اسرائیل به بی‌بی‌سی گفت که شروط اسرائیل برای خلع سلاح گروه‌های فلسطینی، علاوه بر تحویل سلاح‌ها و راکت‌ها، شامل ارائه نقشه‌های کامل شبکه تونل‌ها در نوار غزه است.",
+   "body_fa": [
+    "این مقام که نخواست نامش فاش شود توضیح داد که این خواسته مورد تایید سطوح نظامی و سیاسی اسرائیل است، گرچه هنوز مشخص نیست که رسماً به میانجی‌ها یا گروه‌های فلسطینی منتقل شده باشد. او همچنین گفت ارتش اسرائیل اکنون بیش از ۶۰ درصد مساحت غزه را در کنترل دارد و به دلایل امنیتی و عملیاتی از «خط زرد» توافق آتش‌بس فراتر رفته است.",
+    "وی افزود ارتش به اطلاعات خود متکی است اما داده‌های کاملی از تمام تونل‌ها ندارد و همه گذرگاه‌های کشف‌شده به جز تعداد اندکی برای مقاصد آموزشی منهدم شده‌اند؛ این در حالی است که به برآورد نهادهای نظامی، حماس در دوران آتش‌بس به توسعه توانمندی‌های زیرزمینی خود ادامه داده است."
+   ],
+   "title_ar": "مسؤول عسكري إسرائيلي لبي بي سي: تسليم خرائط أنفاق غزة ضمن مطالب إسرائيل لنزع سلاح الفصائل",
+   "summary_ar": "صرح مسؤول عسكري إسرائيلي رفيع لبي بي سي بأن شروط إسرائيل لنزع سلاح الفصائل الفلسطينية تشمل تسليم خرائط كاملة لشبكة الأنفاق في قطاع غزة، إلى جانب تسليم الأسلحة والصواريخ.",
+   "body_ar": [
+    "أوضح المسؤول دون الكشف عن هويته أن هذا المطلب يحظى بدعم القيادتين العسكرية والسياسية، ولم يُعرف ما إذا كان قد نُقل للوسطاء أو الفصائل. وأضاف أن الجيش الإسرائيلي يسيطر حالياً على أكثر من 60% من مساحة القطاع بعد تجاوزه الخط الأصفر المحدد في اتفاق وقف إطلاق النار لأسباب أمنية وعملياتية.",
+    "وذكر المسؤول أن الجيش يعتمد على معلوماته الاستخباراتية لكنه لا يملك معطيات كاملة عن جميع الأنفاق، مشيراً إلى تدمير معظم ما جرى اكتشافه باستثناء مواقع قليلة لأغراض التدريب، في حين تعتقد المؤسسة العسكرية أن حماس واصلت تطوير قدراتها تحت الأرض خلال التهدئة."
+   ]
+  },
+  {
+   "id": "882a3727a729",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050581/new-israel-government-reinstates-military-detention-for-violent-west-bank-settlers",
+   "date": "2026-12-11T15:33:56Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "New Israel government reinstates military detention for violent West Bank settlers",
+   "title_en": "New Israel government reinstates military detention for violent West Bank settlers",
+   "summary_en": "Israel's new government under Gadi Eisenkot announced it would reinstate military administrative detention for Israeli settlers who commit violence in the occupied West Bank.",
+   "body_en": [
+    "The Defence Ministry, now headed by Avigdor Liberman, stated that the measure allows military authorities to detain individuals for renewable six-month terms without charge or trial. The policy had been revoked for Israeli citizens under the previous government led by Benjamin Netanyahu, though it is routinely applied to Palestinians.",
+    "Liberman said a small group of rioters was undermining the settlement enterprise and damaging support for Israel in the United States and globally, pledging to combat the issue through a coordinated interagency effort."
+   ],
+   "title_fa": "دولت جدید اسرائیل بازداشت نظامی شهرک‌نشینان خشن در کرانه باختری را احیا می‌کند",
+   "summary_fa": "دولت جدید اسرائیل به رهبری گادی آیزنکوت اعلام کرد که بازداشت اداری نظامی را برای شهرک‌نشینان اسرائیلی مرتکب خشونت در کرانه باختری اشغالی دوباره برقرار می‌کند.",
+   "body_fa": [
+    "وزارت دفاع که اکنون ریاست آن بر عهده آویگدور لیبرمن است، اعلام کرد این بازداشت نظامی امکان حبس شش‌ماهه افراد بدون تفهیم اتهام یا محاکمه با قابلیت تمدید را فراهم می‌کند. این اقدام در دولت پیشین به ریاست بنیامین نتانیاهو برای شهروندان اسرائیلی لغو شده بود، هرچند به‌طور گسترده علیه فلسطینی‌ها اعمال می‌شود.",
+    "لیبرمن بیان کرد که گروهی اندک از آشوبگران به پروژه شهرک‌سازی و پایگاه‌های حامی اسرائیل در ایالات متحده و جهان آسیب می‌زنند و وعده داد که از طریق تلاش هماهنگ بین‌سازمانی برای ریشه‌کنی این پدیده اقدام خواهد کرد."
+   ],
+   "title_ar": "الحكومة الإسرائيلية الجديدة تعيد فرض الاعتقال العسكري على المستوطنين العنيفين في الضفة الغربية",
+   "summary_ar": "أعلنت حكومة غادي آيزنكوت الجديدة في إسرائيل إعادة تطبيق إجراءات الاعتقال الإداري العسكري بحق المستوطنين الإسرائيليين الذين يرتكبون أعمال عنف في الضفة الغربية المحتلة.",
+   "body_ar": [
+    "أوضحت وزارة الدفاع برئاسة أفيغدور ليبرمان أن هذا الإجراء، الذي يسمح بالاحتجاز العسكري لمدة ستة أشهر قابلة للتمديد دون محاكمة أو توجيه تهم، كان قد أُلغي بحق المواطنين الإسرائيليين في عهد الحكومة السابقة برئاسة بنيامين نتنياهو رغم استمرار استخدامه على نطاق واسع ضد الفلسطينيين.",
+    "وذكر ليبرمان أن قلة من المشاغبين يضرون بالمشروع الاستيطانی ومراكز دعم إسرائيل في الولايات المتحدة وحول العالم، متعهداً بالقضاء على هذه الظاهرة عبر تنسيق مشترك بين الأجهزة المعنية."
+   ]
+  },
+  {
+   "id": "6de4e6488072",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050553/pak-afghan-border-crossings-to-remain-closed-until-security-improves-minister-tells-senate",
+   "date": "2026-12-11T12:58:37Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "score": 7,
+   "title": "Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
+   "title_en": "Pak-Afghan border crossings to remain closed until security improves, minister tells Senate",
+   "summary_en": "Pakistan's Parliamentary Affairs Minister Tariq Fazal Chaudhry told the Senate that border crossings with Afghanistan will remain closed until the security situation improves and cross-border terrorism ceases, while acknowledging the closure has hurt bilateral trade.",
+   "body_en": [
+    "Addressing the Senate, the minister stressed that security remains the government's top priority, arguing that authorities in Kabul can stop cross-border infiltration and halt attacks planned from Afghan soil. He pointed to the recent deadly assault on the Reko Diq project site in Balochistan, which killed Pakistani and foreign workers and was planned in Afghanistan, as an example of ongoing threats.",
+    "Chaudhry acknowledged that border closures enforced since October 2025 have severely disrupted bilateral transit trade, affecting farmers and communities on both sides. He stated that while relations are not ideal, Islamabad remains in communication with Kabul's interim administration to resolve the issue."
+   ],
+   "title_fa": "وزیر پاکستانی در سنا: گذرگاه‌های مرزی پاکستان و افغانستان تا زمان بهبود امنیت بسته خواهند ماند",
+   "summary_fa": "طارق فضل چوهدری، وزیر امور پارلمانی پاکستان، در مجلس سنا اعلام کرد گذرگاه‌های مرزی با افغانستان تا زمان بهبود اوضاع امنیتی و توقف تروریسم و نفوذ فرامرزی بسته خواهد ماند، هرچند اذعان کرد که این انسداد به تجارت دوجانبه آسیب زده است.",
+   "body_fa": [
+    "این وزیر در مجلس سنا تأکید کرد که امنیت اولویت اصلی دولت است و حاکمان کابل توانایی جلوگیری از نفوذ فرامرزی و حملات سازمان‌دهی‌شده از خاک افغانستان را دارند. او با اشاره به حمله اخیر به پروژه ریکودیک در بلوچستان که به کشته شدن اتباع پاکستانی و خارجی منجر شد، بیان کرد که این حمله در افغانستان برنامه‌ریزی شده بود.",
+    "چوهدری یادآور شد که بسته شدن مرزها از اکتبر ۲۰۲۵ به تجارت دوجانبه، کشاورزان و معیشت ساکنان مناطق مرزی در هر دو کشور آسیب شدید وارد کرده است، و افزود که با وجود نامطلوب بودن روابط، اسلام‌آباد همچنان با اداره موقت کابل برای حل این موضوع در تماس است."
+   ],
+   "title_ar": "وزير يبلغ مجلس الشيوخ بأن المعابر الحدودية بين باكستان وأفغانستان ستظل مغلقة حتى يتحسن الأمن",
+   "summary_ar": "أعلن وزير الشؤون البرلمانية الباكستاني طارق فضل تشودري أن إسلام آباد لن تعيد فتح المعابر الحدودية مع أفغانستان حتى يتحسن الوضع الأمني ويتوقف التسلل والإرهاب، معترفاً بتأثر التجارة الثنائية جراء الإغلاق.",
+   "body_ar": [
+    "أكد الوزير أمام مجلس الشيوخ أن أمن البلاد يظل الأولوية القصوى، مشيراً إلى أن حكام كابول قادرون على منع استخدام أراضيهم لشن هجمات على باكستان بعدما كشفت التحقيقات والاتصالات وجود ملاذات آمنة للجماعات الإرهابية هناك. وأشار إلى الهجوم الذي استهدف موقع مشروع ريكو ديك في بلوشستان وخلف قتلى بينهم أجانب، معتبراً أنه خُطط له داخل أفغانستان.",
+    "وأوضح تشودري أن إغلاق الحدود، الذي بدأ في أكتوبر 2025، ألحق أضراراً بالغة بحركة التجارة والمزارعين والمجتمعات الحدودية على جانبي البلدين، مضيفاً أن إسلام آباد لا تزال على تواصل مع الإدارة المؤقتة في كابول للبحث عن حلول رغم أن العلاقات بين الطرفين ليست مثالية حالياً."
+   ]
+  },
+  {
+   "id": "9b7d3874fd76",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-defence-policy-bill-would-block-trumps-department-of-war-rebranding-push-for-iran-war-details/article71803319.ece",
+   "date": "2026-12-11T08:41:12Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 7,
+   "title": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
+   "title_en": "U.S. defence policy bill would block Trump's 'Department of War' rebranding, push for Iran war details",
+   "summary_en": "U.S. lawmakers are finalising a defence policy bill for next year that rejects President Donald Trump's initiative to rename the Department of Defence as the \"Department of War.\" The proposed legislation also requires the Pentagon to disclose the full costs of the Iran war and share findings from its investigation into a deadly strike on an Iranian elementary school.",
+   "body_en": [
+    "Separate versions of the National Defence Authorisation Act released by the House and Senate armed services committees omit statutory language needed to authorise Trump's executive order rebranding the department. The bills also require defense officials to deliver a report by April assessing the overall cost of the conflict with Iran, including damages to American military bases in the region, which exceed initial estimates of $48 billion.",
+    "The legislation further demands reports on the missile attack against Shajareh Tayyebe Elementary School, which killed over 165 people, and a drone strike that killed six U.S. soldiers in Kuwait. In addition, the bills would curb Defence Secretary Pete Hegseth's authority by requiring formal notice and written explanations before high-ranking generals and admirals can be dismissed."
+   ],
+   "title_fa": "لایحه سیاست دفاعی آمریکا تغییر نام وزارت دفاع به «وزارت جنگ» را مسدود کرده و خواستار جزئیات جنگ ایران می‌شود",
+   "summary_fa": "قانون‌گذاران آمریکایی در حال نهایی کردن یک لایحه سیاست دفاعی برای سال آینده هستند که طرح دونالد ترامپ برای تغییر نام وزارت دفاع به «وزارت جنگ» را رد می‌کند. این لایحه پیشنهادی همچنین پنتاگون را ملزم می‌کند تا هزینه‌های کامل جنگ ایران و نتایج تحقیقات درباره حمله مرگبار به یک دبستان در ایران را ارائه دهد.",
+   "body_fa": [
+    "نسخه‌های ارائه‌شده از لایحه مجوز دفاع ملی توسط کمیته‌های نیروهای مسلح مجلس نمایندگان و سنا، فاقد متن قانونی لازم برای تایید فرمان اجرایی ترامپ در تغییر نام این وزارتخانه هستند. این لوایح همچنین مقامات دفاعی را ملزم می‌کنند تا ماه آوریل گزارشی درباره هزینه کلی جنگ با ایران، از جمله ارزیابی خسارات واردشده به پایگاه‌های نظامی آمریکا در منطقه که فراتر از برآورد اولیه ۴۸ میلیارد دلاری است، ارائه دهند.",
+    "این لایحه علاوه بر این خواستار انتشار گزارش‌هایی درباره حمله موشکی به دبستان شجره طیبه در ایران با بیش از ۱۶۵ کشته و همچنین حمله پهپادی منجر به کشته شدن شش سرباز آمریکایی در کویت شده است. افزون بر این، طرح‌های مذکور اختیارات پیت هگست، وزیر دفاع، را با ملزم کردن وی به ارائه اخطار قبلی و توضیحات کتبی پیش از برکناری ژنرال‌ها و دریاسالاران ارشد محدود می‌کند."
+   ],
+   "title_ar": "مشروع قانون السياسة الدفاعية الأمريكية يعرقل خطة ترامب لإعادة تسمية «وزارة الحرب» ويطالب بتفاصيل حرب إيران",
+   "summary_ar": "يقترب المشرعون الأمريكيون من صياغة مشروع قانون السياسة الدفاعية للعام المقبل، والذي يرفض خطة الرئيس دونالد ترامب لإعادة تسمية وزارة الدفاع رسميًا إلى «وزارة الحرب». كما يلزم التشريع المقترح البنتاغون بتقديم التكلفة الإجمالية لحرب إيران وإعلان نتائج تحقيقه في الضربة الصاروخية التي استهدفت مدرسة ابتدائية إيرانية.",
+   "body_ar": [
+    "تخلو النسختان اللتان أصدرتهما لجنتا القوات المسلحة في مجلسي النواب والشيوخ لمشروع قانون تفويض الدفاع الوطني من الصياغة اللازمة لتفويض أمر ترامب التنفيذي بشأن إعادة التسمية. وتلزم مسودتا القانون البنتاغون بتقديم تقرير بحلول شهر أبريل يوضح التكاليف الإجمالية للنزاع مع إيران، بما في ذلك تقييم الأضرار التي لحقت بالقواعد الأمريكية في المنطقة والتي تتجاوز التقديرات الأولية البالغة 48 مليار دولار.",
+    "ويطالب التشريع أيضاً بالكشف عن تقارير التحقيق في الضربة الصاروخية على مدرسة شجرة طيبة الابتدائية في إيران، والتي أسفرت عن مقتل أكثر من 165 شخصاً، إضافة إلى الهجوم بطائرة مسيرة الذي أودى بحياة ستة جنود أمريكيين في الكويت. فضلاً عن ذلك، ستلزم البنود وزير الدفاع بيت هيغسيث بتقديم إخطار مسبق وتبريرات خطية قبل إقالة أي من كبار القادة العسكريين."
+   ]
+  },
+  {
+   "id": "a3496db626da",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-house-backs-resolution-seeking-to-end-iran-war/article71803194.ece",
+   "date": "2026-12-11T08:28:47Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 8,
+   "title": "U.S. House backs resolution seeking to end Iran war",
+   "title_en": "U.S. House backs resolution seeking to end Iran war",
+   "summary_en": "The U.S. House of Representatives narrowly passed a resolution aimed at halting the war with Iran unless authorized by Congress. Four Republicans joined Democrats to approve the measure by a vote of 213 to 208.",
+   "body_en": [
+    "The vote comes shortly after Republican midterm election losses and ahead of a new Congress in which Democrats will hold majorities in both chambers. Democrats, who have pledged to halt the conflict that started on February 28, argue that President Donald Trump entered a prolonged war without a defined strategy, noting that the Constitution assigns war powers solely to Congress.",
+    "Prior to the vote, the Trump administration opposed the measure, which was introduced by Republican Representative Thomas Massie. The White House stated that the resolution would lack the force of law, jeopardize American military forces, and infringe upon Trump's authority as commander-in-chief."
+   ],
+   "title_fa": "حمایت مجلس نمایندگان آمریکا از قطعنامه‌ای با هدف پایان دادن به جنگ ایران",
+   "summary_fa": "مجلس نمایندگان آمریکا با اکثریتی شکننده قطعنامه‌ای را با هدف متوقف ساختن جنگ با ایران، مگر در صورت مجوز کنگره، تصویب کرد. با همراهی چهار نماینده جمهوری‌خواه با دموکرات‌ها، این مصوبه با ۲۱۳ رأی موافق در برابر ۲۰۸ رأی مخالف تصویب شد.",
+   "body_fa": [
+    "این رأی‌گیری اندکی پس از شکست‌های انتخاباتی جمهوری‌خواهان در انتخابات میان‌دوره‌ای و پیش از آغاز به کار کنگره جدید انجام شد؛ کنگره‌ای که در آن دموکرات‌ها اکثریت هر دو مجلس را به دست خواهند گرفت. دموکرات‌ها که وعده پایان دادن به این درگیری آغاز شده در ۲۸ فوریه را داده‌اند، معتقدند دونالد ترامپ کشور را بدون راهبردی مشخص وارد جنگی طولانی کرده است و یادآور شدند که قانون اساسی حق اعلام جنگ را منحصراً به کنگره واگذار کرده است.",
+    "پیش از این رأی‌گیری، دولت ترامپ با این طرح پیشنهادی توماس ماسی، نماینده جمهوری‌خواه، مخالفت کرد. کاخ سفید اعلام کرد که این قطعنامه فاقد ضمانت اجرایی قانونی است، نیروهای آمریکایی را به خطر می‌اندازد و اختیارات ترامپ را به عنوان فرمانده کل قوا تضعیف می‌کند."
+   ],
+   "title_ar": "مجلس النواب الأمريكي يؤيد قراراً يهدف إلى إنهاء حرب إيران",
+   "summary_ar": "وافق مجلس النواب الأمريكي بأغلبية ضئيلة على قرار يهدف إلى وقف الحرب مع إيران ما لم يصرح بها الكونغرس. وانضم أربعة جمهوريين إلى الديمقراطيين لتمرير الإجراء بأغلبية 213 صوتاً مقابل 208 أصوات.",
+   "body_ar": [
+    "ويأتي هذا التصويت بعد فترة وجيزة من هزائم انتخابية تكبدها الجمهوريون في انتخابات التجديد النصفي، وقبل بدء الكونغرس الجديد الذي سيشهد أغلبية ديمقراطية في كلا المجلسين. وقد تعهد الديمقراطيون بإنهاء الصراع الذي اندلع في 28 فبراير، معتبرين أن الرئيس دونالد ترامب أدخل البلاد في حرب طويلة دون استراتيجية محددة، ومذكرين بأن الدستور يمنح صلاحية إعلان الحرب للكونغرس فقط.",
+    "وقبيل التصويت، أعلنت إدارة ترامب معارضتها للقرار الذي طرحه النائب الجمهوري توماس ماسي. وقالت الإدارة إن القرار يفتقر إلى قوة القانون، ومن شأنه تعريض القوات الأمريكية للخطر وتقويض صلاحيات ترامب بصفته قائداً أعلى للقوات المسلحة."
+   ]
+  },
+  {
+   "id": "87bf3a715db9",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-ousts-netanyahu-as-israels-pm-but-challenges-await/article71802736.ece",
+   "date": "2026-12-11T07:59:44Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 9,
+   "title": "Eisenkot ousts Netanyahu as Israel’s PM but challenges await",
+   "title_en": "Eisenkot ousts Netanyahu as Israel’s PM but challenges await",
+   "summary_en": "Former military chief Gadi Eisenkot was sworn in as Israel's prime minister after winning a narrow 58-50 confidence vote for his minority coalition in the Knesset.",
+   "body_en": [
+    "The Yashar party founder secured power with outside backing from Arab parties and an agreement with United Torah Judaism, a longtime partner of Benjamin Netanyahu's party. The diverse governing coalition includes centrist, secular, left-leaning, and ultra-Orthodox factions.",
+    "Forming the government required significant compromises, such as Eisenkot softening his stance on ending military draft exemptions for ultra-Orthodox yeshiva students to gain United Torah Judaism's support. This concession directly conflicts with coalition partner Yisrael Beytenu, a right-wing party that insists on universal military conscription."
+   ],
+   "title_fa": "آیزنکوت نتانیاهو را از نخست‌وزیری اسرائیل کنار زد، اما چالش‌ها در انتظارند",
+   "summary_fa": "گادی آیزنکوت، فرمانده پیشین ارتش، پس از پیروزی شکننده با ۵۸ رأی در برابر ۵۰ رأی در رأی اعتماد کنست به ائتلاف اقلیت خود، به عنوان نخست‌وزیر اسرائیل سوگند یاد کرد.",
+   "body_fa": [
+    "بنیان‌گذار حزب یاشار با تکیه بر حمایت بیرونی احزاب عرب و توافق با حزب «یهودیت توراتی متحد»، که متحد دیرین حزب بنیامین نتانیاهو بود، قدرت را به دست گرفت. این ائتلاف حاکم متکثر شامل جناح‌های میانه‌رو، سکولار، متمایل به چپ و حریدی است.",
+    "تشکیل این دولت نیازمند مصالحه‌هایی بود؛ از جمله اینکه آیزنکوت برای جلب حمایت یهودیت توراتی متحد، از موضع خود در لغو معافیت خدمت سربازی برای بیشتر مردان حریدی مشغول به تحصیلات دینی عقب‌نشینی کرد. این امتیاز با مواضع حزب راست‌گرای «اسرائیل بیتنو»، دیگر عضو ائتلاف که خواهان خدمت سربازی سراسری است، در تضاد قرار دارد."
+   ],
+   "title_ar": "آيزنكوت يطيح بنتنياهو من رئاسة وزراء إسرائيل لكن التحديات بانتظاره",
+   "summary_ar": "أدى رئيس الأركان الأسبق غادي آيزنكوت اليمين الدستورية رئيساً لوزراء إسرائيل عقب فوزه بفارق ضئيل في تصويت الثقة داخل الكنيست لصالح حكومته الائتلافية ذات الأقلية بواقع 58 صوتاً مقابل 50.",
+   "body_ar": [
+    "نجح مؤسس حزب يشار في الوصول إلى السلطة بدعم خارجي من الأحزاب العربية وبفضل اتفاق أُبرم مع كتلة «يهودوت هتوراه»، الحليف القديم لحزب بنيامين نتنياهو. ويضم هذا الائتلاف الحاكم خليطاً من أطراف سياسية وسطية، وعلمانية، ويسارية، وحريدية متشددة.",
+    "وقد استلزم جمع هذه الأطراف تقديم تنازلات، إذ تراجع آيزنكوت عن موقفه المطالب بإنهاء إعفاء طلاب المعاهد الدينية من اليهود المتشددين (الحريديم) من الخدمة العسكرية لضمان دعم يهودوت هتوراه. ويتعارض هذا التنازل تماماً مع موقف حزب «إسرائيل بيتنا» اليميني المشارك في الائتلاف، والذي يطالب بفرض التجنيد الشامل."
+   ]
+  },
+  {
+   "id": "443b3d5a6735",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-us-discuss-trade-security-regional-issues-in-bilateral-talks-held-after-nearly-a-decade/article71803024.ece",
+   "date": "2026-12-11T07:42:51Z",
+   "countries": [
+    "PAK"
+   ],
+   "score": 7,
+   "title": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+   "title_en": "Pakistan, U.S. discuss trade, security, regional issues in bilateral talks held after nearly a decade",
+   "summary_en": "Pakistan and the United States held Bilateral Political Consultations in Islamabad following a hiatus of nearly ten years, focusing on trade, investment, energy, counterterrorism, and regional security. The talks also addressed the U.S.-Iran war and Pakistan's mediatory efforts to achieve regional stability.",
+   "body_en": [
+    "The sessions were led by Pakistani Foreign Secretary Asim Iftikhar Ahmad and U.S. Under Secretary of State for Political Affairs Allison Hooker. Washington commended Pakistan's role in facilitating dialogue between the U.S. and Iran, which had produced a memorandum of understanding in Islamabad in June, though the resulting ceasefire suffered subsequent strain.",
+    "Discussions encompassed bilateral cooperation across critical minerals, technology, aviation, and academic exchanges. The U.S. delegation conveyed condolences for the recent militant attack on the Reko Diq mining project, and both governments voiced mutual concern regarding terrorist groups operating from havens in Afghanistan."
+   ],
+   "title_fa": "پاکستان و آمریکا در مذاکرات دوجانبه پس از نزدیک به یک دهه، درباره تجارت، امنیت و مسائل منطقه‌ای گفتگو کردند",
+   "summary_fa": "پاکستان و ایالات متحده پس از وقفه‌ای نزدیک به ده سال، رایزنی‌های سیاسی دوجانبه‌ای را در اسلام‌آباد با محوریت تجارت، سرمایه‌گذاری، انرژی، مبارزه با تروریسم و امنیت منطقه‌ای برگزار کردند. در این مذاکرات همچنین به موضوع جنگ آمریکا و ایران و تلاش‌های میانجی‌گرانه پاکستان برای دستیابی به ثبات منطقه‌ای پرداخته شد.",
+   "body_fa": [
+    "ریاست این نشست‌ها را عاصم افتخار احمد، قائم‌مقام وزارت امور خارجه پاکستان، و آلیسون هوکر، معاون امور سیاسی وزیر خارجه آمریکا، بر عهده داشتند. واشینگتن از نقش میانجی پاکستان در تسهیل گفتگو میان آمریکا و ایران که در ژوئن به توافق تفاهم‌نامه اسلام‌آباد انجامید، قدردانی کرد؛ هرچند این آتش‌بس پس از مدتی با تنش مواجه شد.",
+    "مذاکرات شامل همکاری‌های دوجانبه در حوزه‌های مواد معدنی حیاتی، فناوری، هوانوردی و تبادلات دانشگاهی بود. هیئت آمریکایی همچنین در پی حمله شبه‌نظامیان به پروژه معدنی ریکودیک ابراز تسلیت کرد و دو طرف نگرانی‌های جدی خود را پیرامون فعالیت گروه‌های تروریستی از پناهگاه‌هایشان در افغانستان ابراز داشتند."
+   ],
+   "title_ar": "باكستان والولايات المتحدة تبحثان التجارة والأمن والقضايا الإقليمية في محادثات ثنائية عُقدت بعد انقطاع دام قرابة عقد",
+   "summary_ar": "عقدت باكستان والولايات المتحدة مشاورات سياسية ثنائية في إسلام آباد بعد انقطاع دام نحو عقد من الزمن، حيث ركزت المحادثات على تعزيز التجارة والاستثمار والطاقة ومكافحة الإرهاب والأمن الإقليمي. وتطرقت المباحثات أيضاً إلى حرب الولايات المتحدة وإيران والجهود الدبلوماسية التي تبذلها باكستان لتحقيق الاستقرار في المنطقة.",
+   "body_ar": [
+    "ترأس المباحثات وكيل وزارة الخارجية الباكستانية عاصم افتخار أحمد ووكيلة وزارة الخارجية الأمريكية للشؤون السياسية أليسون هوكر. وأشادت واشنطن بجهود الوساطة الباكستانية بين الولايات المتحدة وإيران التي أسفرت عن توقيع مذكرة تفاهم في إسلام آباد خلال شهر يونيو الماضي، رغم التوترات التي واجهت اتفاق وقف إطلاق النار لاحقاً.",
+    "وشملت المشاورات بحث تعزيز التعاون الثنائي في قطاعات التعدين والمعادن الحيوية وتكنولوجيا المعلومات والطيران والتبادل الأكاديمي. كما قدم الجانب الأمريكي تعازيه في ضحايا الهجوم المسلح الأخير على مشروع منجم «ريكو ديك»، في حين أعرب الجانبان عن قلقهما البالغ إزاء نشاط الجماعات الإرهابية التي تتخذ من ملاذات آمنة في أفغانستان منطلقاً لعملياتها."
+   ]
+  },
+  {
+   "id": "6841c8d41057",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050535/israels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy",
+   "date": "2026-12-11T07:29:44Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "PSE"
+   ],
+   "score": 8,
+   "title": "Israel’s new leader offers Trump openings on Gaza, Iran diplomacy",
+   "title_en": "Israel’s new leader offers Trump openings on Gaza, Iran diplomacy",
+   "summary_en": "Gadi Eisenkot has become Israel's prime minister at the head of a fragile minority coalition following the ouster of Benjamin Netanyahu. Analysts suggest his more restrained approach may provide U.S. President Donald Trump with a more cooperative partner on challenges involving Gaza and Iran.",
+   "body_en": [
+    "Eisenkot's government is viewed as more receptive to converting military gains into diplomatic arrangements, potentially aiding Trump's initiatives in Gaza, stalled negotiations regarding Lebanon and Syria, and a strategy of economic pressure on Iran rather than immediate new strikes. However, the coalition has affirmed its security-first posture to the Knesset, aiming to dismantle Hamas's military and governing capabilities while showing no signs of endorsing Palestinian statehood.",
+    "The new administration in Israel may also display greater willingness to address settler violence in the West Bank and accommodate U.S. requests on humanitarian aid and reconstruction for Gaza. These changes come as U.S. public approval of Israel has dropped to historic lows, potentially easing strained relations with Washington before Democrats assume control of Congress."
+   ],
+   "title_fa": "رهبر جدید اسرائیل فرصت‌هایی را در دیپلماسی غزه و ایران برای ترامپ فراهم می‌کند",
+   "summary_fa": "گادی آیزنکوت در پی برکناری بنیامین نتانیاهو، به عنوان نخست‌وزیر و در رأس یک دولت اقلیت شکننده روی کار آمد. تحلیلگران معتقدند رویکرد خوددارانه‌تر او ممکن است شریکی همکارتر را برای دونالد ترامپ در زمینه چالش‌های مربوط به غزه و ایران فراهم کند.",
+   "body_fa": [
+    "دولت آیزنکوت متمایل‌تر به تبدیل دستاوردهای نظامی به توافقات دیپلماتیک دانسته می‌شود که می‌تواند به طرح‌های ترامپ در غزه، مذاکرات متوقف‌شده پیرامون لبنان و سوریه، و نیز تکیه بر فشارهای اقتصادی علیه ایران به‌جای حملات جدید کمک کند. با این حال، این ائتلاف در سند ارائه‌شده به کنست بر حفظ رویکرد امنیتی و نابودی توان نظامی و حکومتی حماس تأکید کرده و نشانه‌ای از تمایل به تشکیل کشور فلسطین ارائه نداده است.",
+    "دولت جدید اسرائیل همچنین ممکن است تمایل بیشتری برای مقابله با خشونت شهرک‌نشینان در کرانه باختری و همراهی با درخواست‌های آمریکا در خصوص کمک‌های بشردوستانه و بازسازی غزه نشان دهد. این تحولات در شرایطی رخ می‌دهد که حمایت عمومی در آمریکا از اسرائیل به پایین‌ترین حد در دهه‌های اخیر رسیده و این امر می‌تواند پیش از به دست گرفتن قدرت در کنگره توسط دموکرات‌ها، از تنش‌های دوجانبه بکاهد."
+   ],
+   "title_ar": "الزعيم الجديد لإسرائيل يمنح ترامب فرصاً في دبلوماسية غزة وإيران",
+   "summary_ar": "تولى غادي آيزنكوت رئاسة وزراء إسرائيل على رأس ائتلاف أقلية هش بعد الإطاحة بـ بنيامين نتنياهو. ويرى محللون أن نهجه الأكثر اعتدالاً قد يوفر للرئيس الأمريكي دونالد ترامب شريكاً أكثر تعاوناً في التعامل مع ملفات غزة وإيران.",
+   "body_ar": [
+    "ويُنظر إلى حكومة آيزنكوت على أنها أكثر استعداداً لتحويل المكاسب العسكرية إلى تسويات دبلوماسية، وهو ما قد يدعم مبادرات ترامب في غزة، والمفاوضات المتعثرة بشأن لبنان وسوريا، واعتماد الضغوط الاقتصادية على إيران بدلاً من شن ضربات جديدة. ومع ذلك، أكد الائتلاف في وثيقته المقدمة إلى الكنيست التزامه بنهج أمني يهدف إلى تفكيك قدرات حماس العسكرية والحكومية، دون أي مؤشرات على قبوله بإقامة دولة فلسطينية.",
+    "وقد تبدي الإدارة الجديدة في إسرائيل مرونة أكبر في التعامل مع عنف المستوطنين في الضفة الغربية والاستجابة لطلبات واشنطن بشأن المساعدات الإنسانية وإعادة إعمار غزة. وتأتي هذه التغيرات في ظل تراجع التأييد الشعبي الأمريكي لإسرائيل إلى أدنى مستوياته، مما قد يحد من تدهور العلاقات قبيل تولي الديمقراطيين السيطرة على الكونغرس."
+   ]
+  },
+  {
+   "id": "67d9d4f0fa2a",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+   "date": "2026-12-11T06:44:48Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+   "title_en": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+   "summary_en": "Following the Knesset's approval of a new governing coalition led by Prime Minister Gadi Eisenkot, former Israeli prime minister Ehud Olmert criticised the domestic and international damage wrought by Benjamin Netanyahu. The vote ended Netanyahu's prolonged tenure and pushed him into the opposition.",
+   "body_en": [
+    "Eisenkot assumed office after winning a tight parliamentary vote of 58 to 50, assembling a broad coalition that includes his Yashar party, centrist, right-wing, ultra-orthodox, and Arab lawmakers. In an interview, Olmert observed that Netanyahu's political influence appears broken after he challenged the election results and engaged in incendiary rhetoric against political opponents.",
+    "Olmert warned that repairing Israel's standing abroad will require significant policy changes, pointing out that ongoing military actions and the death of nearly 75,000 Palestinians have severely ruined the country's reputation. He also called on the incoming government to establish an independent inquiry into the October 7 Hamas attacks and to halt controversial West Bank settlement expansion."
+   ],
+   "title_fa": "«خسارت به اسرائیل عظیم است»: ایهود اولمرت درباره میراث نتانیاهو و امیدها به آیزنکوت",
+   "summary_fa": "در پی تصویب ائتلاف دولتی جدید در کنست به رهبری گادی آیزنکوت، نخست‌وزیر جدید، ایهود اولمرت، نخست‌وزیر اسبق اسرائیل، به انتقاد از آسیب‌های داخلی و بین‌المللی واردشده توسط بنیامین نتانیاهو پرداخت. این رأی‌گیری به دوران طولانی حکومت نتانیاهو پایان داد و او را به جناح مخالف فرستاد.",
+   "body_fa": [
+    "آیزنکوت پس از کسب ۵۸ رأی موافق در برابر ۵۰ رأی مخالف در یک رأی‌گیری پرتنش در پارلمان، دولت خود را با ائتلافی از حزب یاشار، احزاب میانه‌رو، جناح راست، حریدی‌ها و نمایندگان عرب تشکیل داد. اولمرت در مصاحبه‌ای اظهار داشت که نفوذ سیاسی نتانیاهو پس از اعتراض به نتایج انتخابات و اتخاذ لحن تند علیه رقبای سیاسی از میان رفته به نظر می‌رسد.",
+    "اولمرت هشدار داد که ترمیم جایگاه بین‌المللی اسرائیل مستلزم تغییرات اساسی در سیاست‌هاست، زیرا عملیات نظامی مداوم و کشته شدن نزدیک به ۷۵ هزار فلسطینی وجهه کشور را تخریب کرده است. او همچنین از دولت جدید خواست تا تحقیقات مستقلی پیرامون رویدادهای مربوط به حملات هفتم اکتبر حماس آغاز کرده و طرح شهرک‌سازی در کرانه باختری را متوقف کند."
+   ],
+   "title_ar": "«الضرر اللاحق بإسرائيل هائل»: إيهود أولمرت يتحدث عن إرث نتنياهو وآماله المعلقة على آيزنكوت",
+   "summary_ar": "في أعقاب مصادقة الكنيست على حكومة ائتلافية جديدة برئاسة غادي آيزنكوت، وجّه رئيس الوزراء الإسرائيلي الأسبق إيهود أولمرت انتقادات حادة للأضرار الداخلية والدولية التي خلّفها بنيامين نتنياهو. وبذلك التصويت، انتهت فترة ولاية نتنياهو الطويلة في السلطة لينتقل إلى صفوف المعارضة.",
+   "body_ar": [
+    "تولى آيزنكوت رئاسة الوزراء بعد فوز ائتلافه في تصويت برلماني حاسم بأغلبية 58 صوتاً مقابل 50، مشكلاً ائتلافاً يضم حزبه «يشار» إلى جانب قوى من الوسط واليمين والحريديم ونواب عرب. وأشار أولمرت في مقابلة إلى أن نفوذ نتنياهو السياسي قد تبدد على ما يبدو بعد تشكيكه في نتائج الانتخابات ولجوئه إلى خطاب تحريضي ضد المعارضين.",
+    "وحذر أولمرت من أن إعادة ترميم مكانة إسرائيل الدولية تتطلب تغييرات سياسية ملموسة، مشيراً إلى أن العمليات العسكرية المستمرة ومقتل نحو 75 ألف فلسطيني قد ألحقا أضراراً بالغة بسمعتها. كما دعا الحكومة الجديدة إلى فتح تحقيق مستقل في أحداث هجمات السابع من أكتوبر ووقف خطط التوسع الاستيطاني في الضفة الغربية."
+   ]
+  },
+  {
+   "id": "06bc777d4e88",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/at-unsc-india-condemns-pakistan-weaponising-afghanistans-access-to-world-in-breach-of-international-standards/article71802796.ece",
+   "date": "2026-12-11T05:45:26Z",
+   "countries": [
+    "AFG",
+    "IND",
+    "PAK"
+   ],
+   "score": 7,
+   "title": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards",
+   "title_en": "At UNSC, India condemns Pakistan \"weaponising\" Afghanistan's access to world in breach of international standards",
+   "summary_en": "Speaking at the UN Security Council, India's permanent representative condemned Pakistan for cutting off landlocked Afghanistan's access to global markets and ports. New Delhi described the measures as a deliberate weaponisation of geographical vulnerabilities that violates international norms and UN declarations.",
+   "body_en": [
+    "Ambassador P. Harish stated that the survival of millions must not be held hostage to regional geopolitics, noting India's efforts to facilitate Afghan trade through air corridors and tariff-free access. He also pointed out that India considers itself a contiguous neighbour to Afghanistan via the Wakhan Corridor.",
+    "The Indian envoy raised alarm over Pakistani airstrikes and cross-border firing, citing UN figures of 33 civilian casualties. He also highlighted the humanitarian burden caused by Pakistan forcibly deporting millions of Afghan refugees, as well as the deep humanitarian emergency and restrictions on women in Afghanistan."
+   ],
+   "title_fa": "در شورای امنیت، هند «سلاح‌سازی» پاکستان از دسترسی افغانستان به جهان را نقض استانداردهای بین‌المللی خواند و محکوم کرد",
+   "summary_fa": "نماینده دائم هند در سازمان ملل متحد طی سخنانی در شورای امنیت، اقدام پاکستان در قطع دسترسی افغانستان محصور در خشکی به بازارهای جهانی و بنادر را محکوم کرد. دهلی نو این اقدام را استفاده تعمدی از آسیب‌پذیری‌های جغرافیایی به عنوان ابزار فشار خواند و آن را نقض هنجارهای بین‌المللی و بیانیه‌های سازمان ملل دانست.",
+   "body_fa": [
+    "سفیر پی. هاریش با تأکید بر اینکه معیشت میلیون‌ها نفر نباید گروگان مقتضیات ژئوپلیتیکی شود، به تلاش‌های هند در تسهیل تجارت افغانستان از طریق دالان‌های هوایی و دسترسی بدون تعرفه اشاره کرد. او همچنین گفت که هند از طریق دالان واخان خود را همسایه متصل به افغانستان می‌داند.",
+    "نماینده هند با استناد به آمار سازمان ملل درباره ۳۳ تلفات غیرنظامی، از حملات هوایی و تیراندازی‌های مرزی پاکستان ابراز نگرانی کرد. وی همچنین به فشارهای ناشی از اخراج اجباری میلیون‌ها پناهجوی افغان توسط پاکستان، بحران عمیق انسانی و محدودیت‌های اعمال‌شده علیه زنان در افغانستان پرداخت."
+   ],
+   "title_ar": "في مجلس الأمن.. الهند تدين \"استخدام\" باكستان وصول أفغانستان إلى العالم \"كسلاح\" في انتهاك للمعايير الدولية",
+   "summary_ar": "دان المندوب الدائم للهند لدى الأمم المتحدة، في كلمة أمام مجلس الأمن، قيام باكستان بقطع وصول أفغانستان غير الساحلية إلى الأسواق والموانئ العالمية. واعتبرت نيودلهي هذه الإجراءات استخداماً متعمداً لنقاط الضعف الجغرافية كسلاح، بما ينتهك الأعراف الدولية وإعلانات الأمم المتحدة.",
+   "body_ar": [
+    "وصرح السفير بي. هاريش بأنه لا يجوز رهن معيشة الملايين بالمصالح الجيوسياسية، مشيراً إلى جهود بلاده في تسهيل تجارة أفغانستان عبر الممرات الجوية والإعفاء الجمركي. كما أكد أن الهند تعتبر نفسها جارة متصلة بأفغانستان عبر ممر واخان.",
+    "وأبدى المندوب الهندي قلقه إزاء الغارات الجوية وإطلاق النار عبر الحدود من جانب باكستان، مستشهداً بأرقام أممية تفيد بسقوط 33 ضحية من المدنيين. كما تطرق إلى الأعباء الناتجة عن الترحيل القسري لملايين اللاجئين الأفغان من باكستان، والأزمة الإنسانية العميقة والقيود المفروضة على النساء في البلاد."
+   ]
+  },
+  {
+   "id": "fb340d7f75cc",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc",
+   "date": "2026-12-11T05:25:03Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "score": 8,
+   "title": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
+   "title_en": "Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC",
+   "summary_en": "Pakistan has informed the United Nations Security Council that it reserves the right to defend itself against cross-border terrorism originating in Afghanistan. Ambassador Syed Haider Shah stated that over 4,700 Pakistanis have been killed by Afghanistan-based terrorism over the past three years.",
+   "body_en": [
+    "Shah pointed to a recent attack on a camp near the Reko Diq mining project, located roughly 20 miles from the Afghan border, which killed six Pakistanis, two South Africans, and one Australian. He accused the Taliban of maintaining ties with groups such as the Tehreek-i-Taliban Pakistan, the Balochistan Liberation Army, and Al Qaeda, while alleging that unnamed foreign states are funding proxies in Afghanistan to target Pakistan.",
+    "The envoy also warned of advanced weapons left behind by international forces that could be acquired by militant networks, and urged the UN mission to address the illicit weapons trade and Hawala-based terrorism financing. Furthermore, he noted deteriorating conditions inside Afghanistan, highlighting restricted rights for women and underfunded humanitarian operations, while calling for Afghan refugees to be reintegrated into their homeland."
+   ],
+   "title_fa": "نماینده پاکستان در شورای امنیت: پاکستان حق دفاع از خود در برابر تروریسم فرامرزی از مبدأ افغانستان را محفوظ می‌دارد",
+   "summary_fa": "پاکستان به شورای امنیت سازمان ملل متحد اعلام کرد حق دفاع از خود در برابر تروریسم فرامرزی برخاسته از خاک افغانستان را محفوظ می‌دارد. سفیر سید حیدر شاه اظهار داشت که طی سه سال گذشته بیش از ۴۷۰۰ پاکستانی در پی حملات تروریستی از مبدأ افغانستان جان باخته‌اند.",
+   "body_fa": [
+    "سفیر شاه به حمله اخیر به اردوگاهی در نزدیکی پروژه معدنی ریکودیک در حدود ۲۰ مایلی مرز افغانستان اشاره کرد که در آن شش پاکستانی، دو شهروند آفریقای جنوبی و یک استرالیایی کشته شدند. او طالبان را به ارتباط با گروه‌هایی از جمله تحریک طالبان پاکستان، ارتش آزادی‌بخش بلوچستان و القاعده متهم کرد و مدعی شد برخی کشورهای نامشخص با حمایت مالی از این گروه‌ها در پی ضربه زدن به امنیت پاکستان هستند.",
+    "این دیپلمات همچنین نسبت به تجهیزات و تسلیحات پیشرفته برجامانده از نیروهای بین‌المللی که می‌تواند به دست این گروه‌ها بیفتد هشدار داد و از مأموریت سازمان ملل خواست تا بر جلوگیری از تجارت غیرقانونی سلاح و تأمین مالی تروریسم از طریق شبکه حواله تمرکز کند. وی علاوه بر این به وضعیت رو به وخامت داخلی افغانستان، از جمله نقض حقوق زنان و کمبود شدید بودجه‌های امدادی اشاره کرد و خواستار بازگشت پناهجویان افغان به کشورشان شد."
+   ],
+   "title_ar": "المبعوث الباكستاني يبلغ مجلس الأمن: باكستان تحتفظ بحق الدفاع عن النفس ضد الإرهاب العابر للحدود من أفغانستان",
+   "summary_ar": "أبلغت باكستان مجلس الأمن التابع للأمم المتحدة بأنها تحتفظ بحق الدفاع عن النفس في مواجهة الإرهاب العابر للحدود والقادم من أفغانستان. وصرح السفير سيد حيدر شاه بأن أكثر من 4700 باكستاني لقوا حتفهم جراء هجمات إرهابية مصدرها أفغانستان خلال السنوات الثلاث الماضية.",
+   "body_ar": [
+    "وأشار شاه إلى هجوم وقع مؤخراً على موقع قرب مشروع ريكو ديك للتعدين، الواقع على مسافة نحو 20 ميلاً من الحدود الأفغانية، وأسفر عن مقتل ستة باكستانيين ومواطنين من جنوب أفريقيا وأسترالي. واتهم السفير حركة طالبان بالارتباط بجماعات مسلحة مثل حركة طالبان باكستان وجيش تحرير بلوشستان وتنظيم القاعدة، مؤكداً أن دولاً لم يسمها تقدم الدعم لتلك الفصائل لزعزعة استقرار بلاده.",
+    "كما حذر المبعوث من وقوع الأسلحة والمعدات المتطورة التي خلفتها القوات الدولية في أيدي الجماعات الإرهابية، داعياً بعثة الأمم المتحدة إلى التركيز على مكافحة الاتجار غير المشروع بالسلاح وشبكات الحوالة غير القانونية. ولفت شاه أيضاً إلى تدهور الأوضاع الإنسانية وحقوق النساء داخل أفغانستان ونقص تمويل برامج الإغاثة، مشدداً على ضرورة إعادة اللاجئين الأفغان إلى بلادهم."
+   ]
+  },
+  {
+   "id": "433d904d9fcc",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
+   "date": "2026-12-11T05:00:48Z",
+   "countries": [
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
+   "title_en": "Nine child ice-cream sellers killed in airstrike as ‘entire generation’ pays for war in Yemen",
+   "summary_en": "An airstrike on a residential room in the southern Yemeni town of Turbah killed nine children who worked selling ice cream. The incident occurred amid renewed hostilities between Houthi rebels and government forces, during which more than 400 children have been killed or injured.",
+   "body_en": [
+    "The blast hit early in the morning on November 27 near an ice-cream distributor, where the children resided after traveling from an area roughly 25 miles away to earn money for their families. The Houthis condemned the strike as a war crime, while the local Yemeni government claimed no aerial operations were carried out in the area that day and placed the blame on the Houthis.",
+    "The strike comes following an escalation of hostilities that began in September, ending a ceasefire and precipitating broader regional fallout, including Houthi attacks on Riyadh in retaliation for Saudi airstrikes. According to Save the Children, at least 424 children have been casualties among 1,683 recorded since fighting resumed."
+   ],
+   "title_fa": "کشته شدن ۹ کودک بستنی‌فروش در حمله هوایی در یمن همزمان با تاوان دادن «یک نسل کامل» در جنگ",
+   "summary_fa": "یک حمله هوایی به اتاقی مسکونی در شهر تربه واقع در جنوب یمن، به کشته شدن ۹ کودک بستنی‌فروش انجامید. این رویداد در میان ازسرگیری درگیری‌ها بین حوثی‌ها و نیروهای دولتی رخ داد که طی آن بیش از ۴۰۰ کودک کشته یا زخمی شده‌اند.",
+   "body_fa": [
+    "این انفجار صبحگاه ۲۷ نوامبر در نزدیکی یک مرکز توزیع بستنی رخ داد، جایی که این کودکان پس از آمدن از منطقه‌ای در فاصله حدود ۲۵ مایلی برای تأمین هزینه‌های خانواده‌هایشان در آن زندگی می‌کردند. حوثی‌ها این حمله را محکوم کرده و آن را جنایت جنگی خواندند، در حالی که دولت محلی یمن انجام هرگونه عملیات هوایی در آن روز را رد کرد و حوثی‌ها را مسئول این مرگ‌ها دانست.",
+    "این حمله پس از تشدید مجدد درگیری‌ها از ماه سپتامبر رخ داد که به آتش‌بس پایان داد و به پیامدهای منطقه‌ای از جمله حملات حوثی‌ها به ریاض در پاسخ به حملات هوایی عربستان سعودی منجر شد. بر اساس گزارش سازمان بین‌المللی نجات کودکان، دست‌کم ۴۲۴ کودک در میان ۱۶۸۳ قربانی ثبت‌شده از زمان آغاز مجدد جنگ آسیب دیده یا جان باخته‌اند."
+   ],
+   "title_ar": "مقتل تسعة أطفال يبيعون المثلجات في غارة جوية وسط دفع «جيل كامل» ثمن الحرب في اليمن",
+   "summary_ar": "قُتل تسعة أطفال يعملون في بيع المثلجات إثر غارة جوية استهدفت غرفة سكنية في مدينة التربة بجنوب اليمن. ووقع الحادث في ظل تجدد القتال بين الحوثيين والقوات الحكومية، والذي أسفر عن مقتل وإصابة أكثر من 400 طفل.",
+   "body_ar": [
+    "واستهدفت الغارة صباح يوم 27 نوفمبر موقعاً قرب مستودع لتوزيع المثلجات كان الأطفال يقيمون فيه بعد انتقالهم من منطقة تبعد نحو 25 ميلاً للمساعدة في إعالة أسرهم. وندد الحوثيون بالهجوم ووصفوه بأنه جريمة حرب، بينما نفت الحكومة اليمنية المحلية تنفيذ أي غارات جوية في المنطقة ذلك اليوم وحمّلت الحوثيين المسؤولية.",
+    "وتأتي الضربة في أعقاب تصاعد الأعمال القتالية التي استؤنفت في سبتمبر منهية فترة من التهدئة، وما تبعها من تصعيد إقليمي شمل ضربات حوثية استهدفت العاصمة السعودية الرياض رداً على غارات جوية. وتفيد بيانات منظمة «أنقذوا الأطفال» بأن 424 طفلاً على الأقل سقطوا بين قتيل وجريح من أصل 1683 ضحية مسجلة منذ تجدد المعارك."
+   ]
+  },
+  {
+   "id": "d3ccf511cc7a",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T04:22:31Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+   "title_en": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+   "summary_en": "Israel's new prime minister, Gadi Eisenkot, has led his first cabinet meeting, promising to govern for all citizens following the confirmation of his minority coalition in parliament. The vote ended the lengthy rule of Benjamin Netanyahu, who pledged to mount fierce opposition to the new government.",
+   "body_en": [
+    "Eisenkot, leading the Yashar party within a diverse alliance of 58 seats, announced plans to form a state commission of inquiry into the security failures surrounding the 7 October 2023 attacks and to mend international partnerships. He also stated his government would pursue the implementation of US President Donald Trump's 20-point peace plan for Gaza while aiming to dismantle Hamas, crack down on extremist settler violence against Palestinians in the West Bank, and address attacks against Arab citizens.",
+    "Netanyahu condemned the new administration as a \"government of fraud and lies\" and declared he would actively campaign to dismantle it. While foreign figures including Trump congratulated Eisenkot, Hamas announced that Palestinians would maintain their resistance to secure their rights."
+   ],
+   "title_fa": "گادی آیزنکوت نخست‌وزیر اسرائیل پس از کنار زدن نتانیاهو نخستین جلسه کابینه را برگزار کرد",
+   "summary_fa": "گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، پس از کسب رأی اعتماد ائتلاف اقلیت خود در پارلمان، اولین جلسه کابینه را تشکیل داد و وعده داد که برای همه شهروندان کار کند. این رأی‌گیری به دوران طولانی حکومت بنیامین نتانیاهو پایان داد، در حالی که او وعده داده است با دولت جدید به شدت مقابله کند.",
+   "body_fa": [
+    "آیزنکوت، رهبر حزب یاشار در رأس ائتلافی ناهمگون با ۵۸ کرسی، اعلام کرد قصد دارد یک کمیسیون تحقیق دولتی درباره ناکامی‌های امنیتی مرتبط با حملات ۷ اکتبر ۲۰۲۳ تشکیل دهد و روابط با متحدان بین‌المللی را ترمیم کند. او همچنین اظهار داشت که دولتش برای اجرای طرح صلح ۲۰ ماده‌ای دونالد ترامپ، رئیس‌جمهور آمریکا، در غزه و انحلال حماس، مقابله با خشونت شهرک‌نشینان افراطی علیه فلسطینی‌ها در کرانه باختری و رسیدگی به حملات علیه شهروندان عرب تلاش خواهد کرد.",
+    "نتانیاهو دولت جدید را «دولت فریب و دروغ» خواند و تأکید کرد که برای ساقط کردن آن مبارزه خواهد کرد. در حالی که رهبرانی چون ترامپ به آیزنکوت تبریک گفتند، حماس اعلام کرد که فلسطینی‌ها برای احقاق حقوق ملی خود به مقاومت ادامه خواهند داد."
+   ],
+   "title_ar": "رئيس الوزراء الإسرائيلي غادي آيزنكوت يرأس أول اجتماع للحكومة بعد إطاحة نتنياهو",
+   "summary_ar": "ترأس رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت أول اجتماع لحكومته، متعهداً بالعمل من أجل جميع المواطنين بعد نيل حكومته الائتلافية ذات الأقلية ثقة البرلمان. وأنهى هذا التصويت حقبة حكم بنيامين نتنياهو الطويلة، والذي تعهد بدوره بمعارضة الحكومة الجديدة بشراسة.",
+   "body_ar": [
+    "أعلن آيزنكوت، زعيم حزب يشار الذي يقود ائتلافاً متنوعاً يضم 58 مقعداً، اعتزامه تشكيل لجنة تحقيق رسمية في الإخفاقات الأمنية المحيطة بهجمات 7 أكتوبر 2023، وترميم العلاقات مع الحلفاء الدوليين. كما أوضح أن حكومته ستعمل على تنفيذ خطة السلام المكونة من 20 نقطة التي طرحها الرئيس الأمريكي دونالد ترامب بشأن غزة بهدف تفكيك حماس، والتصدي لعنف المستوطنين المتطرفين ضد الفلسطينيين في الضفة الغربية، ومعالجة الهجمات ضد المواطنين العرب.",
+    "ووصف نتنياهو الحكومة الجديدة بأنها \"حكومة احتيال وأكاذيب\"، معلناً خوض صراع يومي لإسقاطها. وفي حين هنأت شخصيات دولية من بينها ترامب رئيس الوزراء الجديد، أكدت حركة حماس مواصلة الفلسطينيين مقاومتهم لانتزاع حقوقهم الوطنية."
+   ]
+  },
+  {
+   "id": "7e8d1acfb0ff",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+   "date": "2026-12-11T04:16:11Z",
+   "countries": [
+    "IRN"
+   ],
+   "score": 9,
+   "title": "US House votes again to end war on Iran, with support of four Republicans",
+   "title_en": "US House votes again to end war on Iran, with support of four Republicans",
+   "summary_en": "The US House of Representatives has passed a resolution directing the end of American military involvement in the war on Iran unless authorized by Congress, backed by four Republicans.",
+   "body_en": [
+    "The measure passed 213-208 on Thursday under the 1973 War Powers Resolution, championed by Republican Thomas Massie and Democrat Ro Khanna. Republicans Warren Davidson, Brian Fitzpatrick, and Nancy Mace joined Massie and Democrats in voting for the proposal. It represents the fourth time the House has approved such a resolution since the conflict began on February 28.",
+    "The White House opposed the vote, arguing that the resolution infringes on the president's constitutional authority and poses risks to US and allied forces. The measure lacks an enforcement mechanism, establishes no deadline for withdrawal, and does not cut funds, though Massie and Khanna are separately organizing efforts to oppose temporary government funding bills that finance the war."
+   ],
+   "title_fa": "مجلس نمایندگان آمریکا بار دیگر و با حمایت چهار جمهوری‌خواه به پایان جنگ با ایران رأی داد",
+   "summary_fa": "مجلس نمایندگان آمریکا با حمایت چهار نماینده جمهوری‌خواه، قطعنامه‌ای را تصویب کرد که خواهان پایان دادن به مشارکت نظامی این کشور در جنگ علیه ایران در صورت عدم مجوز کنگره است.",
+   "body_fa": [
+    "این طرح روز پنجشنبه با رأی ۲۱۳ در مقابل ۲۰۸ بر اساس قانون اختیارات جنگی مصوب ۱۹۷۳ تصویب شد؛ طرحی که با رهبری تامس مسیِ جمهوری‌خواه و رو کانا نماینده دموکرات پیش رفت. نمایندگان جمهوری‌خواه وارن دیویدسون، برایان فیتزپاتریک و نانسی میس نیز همراه با مسی و دموکرات‌ها از آن حمایت کردند. این چهارمین باری است که مجلس نمایندگان از زمان آغاز درگیری در ۲۸ فوریه چنین قطعنامه‌ای را تصویب می‌کند.",
+    "کاخ سفید با این اقدام مخالفت کرد و مدعی شد قطعنامه اختیارات قانون اساسی رئیس‌جمهور دونالد ترامپ را نقض می‌کند و خطراتی متوجه نیروهای آمریکایی و متحدانش می‌سازد. این مصوبه فاقد ضمانت اجرایی است، ضرب‌الاجلی برای خروج تعیین نمی‌کند و بودجه جنگ را قطع نمی‌کند، هرچند مسی و کانا در اقدامی جداگانه در پی مخالفت با هرگونه بودجه موقت دولتی هستند که منابع مالی جنگ با ایران را پایان ندهد."
+   ],
+   "title_ar": "مجلس النواب الأمريكي يصوت مجدداً لإنهاء الحرب على إيران بدعم من أربعة جمهوريين",
+   "summary_ar": "صوت مجلس النواب الأمريكي لصالح قرار يهدف إلى إنهاء المشاركة العسكرية الأمريكية في الحرب على إيران ما لم يمنح الكونغرس تفويضاً بذلك، وحظي الإجراء بدعم أربعة نواب جمهوريين.",
+   "body_ar": [
+    "تمت الموافقة على الإجراء يوم الخميس بأغلبية 213 صوتاً مقابل 208 استناداً إلى قانون صلاحيات الحرب الصادر عام 1973، بمبادرة من النائب الجمهوري توماس ماسي والديمقراطي رو خانا. وانضم النواب الجمهوريون وارن ديفيدسون وبرايان فيتزباتريك ونانسي ميس إلى ماسي والديمقراطيين في دعم القرار. وتعد هذه المرة الرابعة التي يمرر فيها المجلس قراراً مماثلاً منذ اندلاع الحرب في 28 فبراير.",
+    "وأعرب البيت الأبيض عن معارضته القاطعة، معتبراً أن القرار يمس الصلاحيات الدستورية للرئيس دونالد ترامب ويخلق مخاطر تهدد القوات الأمريكية وحلفاءها. ولا يحدد الإجراء مهلة زمنية للانسحاب أو آلية تنفيذ جديدة ولا يقطع تمويل الحرب، غير أن ماسي وخانا يسعيان بشكل منفصل لحث النواب على رفض أي تمويل حكومي مؤقت لا ينهي تمويل العمليات العسكرية ضد إيران."
+   ]
+  },
+  {
+   "id": "7edd6a2f3805",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece",
+   "date": "2026-12-11T03:49:55Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "score": 8,
+   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+   "title_en": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
+   "summary_en": "Saudi Crown Prince Mohammed bin Salman will not attend the upcoming G20 summit in Florida due to escalating strikes on the kingdom by Yemen's Houthis, according to a senior Saudi official. Foreign Minister Prince Faisal bin Farhan will lead the delegation while the Crown Prince oversees national security.",
+   "body_en": [
+    "The decision comes after Houthi forces struck a prominent skyscraper in Riyadh, injuring more than a dozen people in the second such high-rise attack in the capital within a week. The Saudi-led coalition has faced growing challenges in repelling missile and drone assaults that have repeatedly hit critical energy sites, King Khalid International Airport, and other infrastructure.",
+    "Riyadh has sought direct United States military support to carry out strikes against the Houthis, though US President Donald Trump has resisted those requests. The Iran-backed group continues to control large areas of Yemen, including Sanaa, and has recently secured further territory along the Red Sea coast."
+   ],
+   "title_fa": "ولیعهد عربستان در پی تشدید حملات حوثی‌ها در نشست سران گروه ۲۰ در فلوریدا شرکت نمی‌کند",
+   "summary_fa": "یک مقام ارشد سعودی اعلام کرد که در پی تشدید حملات حوثی‌های یمن علیه عربستان، محمد بن سلمان ولیعهد این کشور در نشست آتی سران گروه ۲۰ در فلوریدا شرکت نخواهد کرد. شاهزاده فیصل بن فرحان، وزیر امور خارجه، ریاست هیئت سعودی را بر عهده خواهد داشت و ولیعهد برای نظارت بر امنیت کشور در عربستان می‌ماند.",
+   "body_fa": [
+    "این تصمیم پس از آن اتخاذ شد که نیروهای حوثی دومین آسمان‌خراش را طی کمتر از یک هفته در ریاض هدف قرار دادند که به زخمی شدن بیش از ده نفر منجر شد. ائتلاف به رهبری عربستان برای مقابله با حملات فزاینده موشکی و پهپادی حوثی‌ها به زیرساخت‌ها، فرودگاه بین‌المللی ملک خالد و تاسیسات انرژی با چالش‌های جدی مواجه بوده است.",
+    "ریاض خواهان حمایت نظامی ایالات متحده برای حمله به حوثی‌ها شده است، اما دونالد ترامپ، رئیس‌جمهور آمریکا، تاکنون در برابر این درخواست‌ها مقاومت کرده است. حوثی‌های مورد حمایت ایران بخش‌های وسیعی از یمن از جمله صنعا را در اختیار دارند و در امتداد سواحل دریای سرخ نیز مناطقی را به تصرف خود درآورده‌اند."
+   ],
+   "title_ar": "ولي العهد السعودي يتغيب عن قمة مجموعة العشرين في فلوريدا مع تصاعد هجمات الحوثيين",
+   "summary_ar": "أفاد مسؤول سعودي رفيع بأن ولي العهد الأمير محمد بن سلمان سيتغيب عن قمة مجموعة العشرين المقبلة في فلوريدا بسبب تصاعد هجمات الحوثيين على المملكة. وسيقود وزير الخارجية الأمير فيصل بن فرحان وفد المملكة بينما يبقى ولي العهد لمتابعة الأوضاع الأمنية.",
+   "body_ar": [
+    "جاء هذا القرار عقب استهداف الحوثيين ناطحة سحاب بارزة في الرياض، مما أسفر عن إصابة أكثر من 12 شخصاً، في ثاني هجوم يطال برجاً في العاصمة خلال أقل من أسبوع. ويواجه التحالف بقيادة السعودية صعوبات في صد الهجمات المتصاعدة بالصواريخ والطائرات المسيرة، والتي استهدفت مطار الملك خالد الدولي ومنشآت للطاقة وبنى تحتية أخرى.",
+    "وسعت المملكة للحصول على دعم عسكري من الولايات المتحدة لشن ضربات على الحوثيين، غير أن الرئيس دونالد ترامب أبدى تحفظاً على تلك المساعي حتى الآن. وتسيطر جماعة الحوثيين المدعومة من إيران على مناطق واسعة في اليمن تشمل العاصمة صنعاء، وحققت تقدماً ميدانياً على طول ساحل البحر الأحمر."
+   ]
+  },
+  {
+   "id": "3dd14c936808",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+   "date": "2026-12-11T00:38:41Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+   "title_en": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+   "summary_en": "World leaders and regional officials have reacted to Gadi Eisenkot becoming Israel's prime minister and ending Benjamin Netanyahu's tenure. While Western allies welcomed prospects for improved cooperation, Palestinian factions and regional states voiced continued concerns over Israeli policy.",
+   "body_en": [
+    "US President Donald Trump congratulated Eisenkot by phone, praising his leadership and scheduling future discussions, while the Board of Peace, the European Union, France, and the United Kingdom also expressed optimism for renewed dialogue and regional stability. Newly appointed Foreign Minister Yair Lapid held initial contacts with the United Arab Emirates and European diplomats.",
+    "Palestinian and regional reactions remained guarded; Hamas warned that the leadership change does not erase responsibility for past actions and demanded full adherence to ceasefire and aid terms in Gaza. In Iran, Supreme National Security Council Secretary Mohsen Rezaei denounced Netanyahu's past record, as observers noted Eisenkot is likely to maintain a resolute stance on regional security."
+   ],
+   "title_fa": "واکنش‌های جهانی به برکناری نتانیاهو و نخست‌وزیری آیزنکوت در اسرائیل",
+   "summary_fa": "رهبران جهان و مقامات منطقه‌ای به نخست‌وزیری گادی آیزنکوت و پایان دوران بنیامین نتانیاهو در اسرائیل واکنش نشان دادند. در حالی که متحدان غربی از چشم‌انداز بهبود همکاری‌ها استقبال کردند، گروه‌های فلسطینی و کشورهای منطقه بر تداوم نگرانی‌ها نسبت به سیاست‌های اسرائیل تأکید کردند.",
+   "body_fa": [
+    "دونالد ترامپ، رئیس‌جمهور آمریکا، در تماسی تلفنی به آیزنکوت تبریک گفت و او را ستود و نهادهایی چون هیئت صلح، اتحادیه اروپا، فرانسه و بریتانیا نیز به احیای گفتگوها و ثبات منطقه‌ای ابراز امیدواری کردند. یائیر لاپید، وزیر امور خارجه جدید اسرائیل، نیز گفتگوهای اولیه‌ای را با امارات متحده عربی و دیپلمات‌های اروپایی انجام داد.",
+    "واکنش‌های منطقه‌ای و فلسطینی محتاطانه بود؛ حماس هشدار داد که تغییر دولت ماهیت اقدامات پیشین اسرائیل را تغییر نمی‌دهد و خواستار پایبندی کامل به شروط آتش‌بس و ورود کمک‌ها به غزه شد. در ایران، محسن رضایی، دبیر شورای عالی امنیت ملی، از کارنامه نتانیاهو به شدت انتقاد کرد و تحلیل‌گران نیز خاطرنشان کردند که آیزنکوت رویکرد سختگیرانه امنیتی را در منطقه ادامه خواهد داد."
+   ],
+   "title_ar": "ردود فعل دولية بعد إطاحة آيزنكوت بنتنياهو من رئاسة الوزراء في إسرائيل",
+   "summary_ar": "توالت ردود الفعل الدولية والإقليمية عقب تولي غادي آيزنكوت رئاسة الوزراء في إسرائيل وإنهاء حكم بنيامين نتنياهو. وفي حين رحب حلفاء غربيون بفرص تعزيز التعاون، أعربت فصائل فلسطينية ودول في المنطقة عن استمرار مخاوفها إزاء السياسات الإسرائيلية.",
+   "body_ar": [
+    "هنأ الرئيس الأمريكي دونالد ترامب آيزنكوت في اتصال هاتفي مشيداً بقيادته، كما عبر \"مجلس السلام\" والاتحاد الأوروبي وفرنسا وبريطانيا عن تطلعهم لتجديد الحوار وتعزيز الاستقرار في المنطقة. وأجرى وزير الخارجية الجديد يائير لابيد اتصالات أولية شملت الإمارات ودبلوماسيين أوروبيين.",
+    "في المقابل اتسمت المواقف الإقليمية والفلسطينية بالحذر؛ إذ حذرت حركة حماس من أن تغير الحكومة لا يعفي قادتها من المسؤولية، مطالبة بالالتزام الكامل بوقف إطلاق النار وإدخال المساعدات إلى غزة. وفي إيران، هاجم أمين المجلس الأعلى للأمن القومي محسن رضائي سياسات نتنياهو، وسط ترجيحات بمواصلة آيزنكوت التعامل بحزم مع القضايا الأمنية الإقليمية."
+   ]
+  },
+  {
+   "id": "05d4f51dd1de",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-11T00:12:22Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "title_en": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+   "summary_en": "Gadi Eisenkot has formed a diverse minority coalition to replace Benjamin Netanyahu as Israel's prime minister, signaling a shift toward more diplomatic engagement. Despite promises to unify the public, his administration faces deep internal divisions and persistent security challenges.",
+   "body_en": [
+    "Eisenkot's coalition plans to crack down on unauthorized settler outposts while maintaining state-approved West Bank settlements, alongside setting up a state Commission of Inquiry into the 7 October 2023 security failures. However, his platform stops short of endorsing a Palestinian state, reaffirms commitments to dismantle Hamas, and seeks to block Iran's nuclear progress.",
+    "Domestically, the fragile coalition faces immediate friction over proposals to end military draft exemptions for ultra-Orthodox citizens. Netanyahu has condemned the incoming leadership as illegitimate, indicating that Eisenkot will confront strong opposition while attempting to hold his diverse government together."
+   ],
+   "title_fa": "گادی آیزنکوت نخست‌وزیر جدید اسرائیل شد؛ این رخداد چگونه می‌تواند این کشور را تغییر دهد؟",
+   "summary_fa": "گادی آیزنکوت با تشکیل یک ائتلاف ناهمگون و اقلیت جایگزین بنیامین نتانیاهو به عنوان نخست‌وزیر اسرائیل شد و از تغییر رویکرد به سوی دیپلماسی بیشتر خبر داد. با وجود وعده او برای متحد کردن جامعه، دولت وی با اختلافات شدید داخلی و چالش‌های امنیتی مستمر روبرو است.",
+   "body_fa": [
+    "برنامه‌های ائتلاف آیزنکوت شامل برخورد با پایگاه‌های غیرقانونی شهرک‌نشینان هم‌زمان با حفظ شهرک‌های مورد تایید دولت در کرانه باختری، و همچنین تشکیل کمیسیون تحقیق دولتی در مورد ناکامی‌های ۷ اکتبر ۲۰۲۳ است. با این حال، مرام‌نامه او اشاره‌ای به تشکیل کشور فلسطین نکرده و بر نابودی توان حماس و جلوگیری از دستیابی ایران به سلاح هسته‌ای تأکید دارد.",
+    "در عرصه داخلی، این ائتلاف شکننده در خصوص پایان دادن به معافیت حریدی‌ها از خدمت سربازی با اختلافات فوری روبرو است. از سوی دیگر، نتانیاهو این دولت را نامشروع خوانده است، امری که نشان می‌دهد آیزنکوت برای حفظ انسجام دولت متنوع خود با مخالفتی سرسخت مواجه خواهد بود."
+   ],
+   "title_ar": "غادي آيزنكوت رئيساً جديداً لوزراء إسرائيل – كيف قد يغير ذلك البلاد؟",
+   "summary_ar": "شكل غادي آيزنكوت ائتلاف أقلية متنوعاً ليحل محل بنيامين نتنياهو في رئاسة وزراء إسرائيل، مشيراً إلى توجه أكبر نحو العمل الدبلوماسي. ورغم تعهداته بتوحيد الإسرائيليين، تواجه حكومته انقسامات داخلية حادة وتحديات أمنية متواصلة.",
+   "body_ar": [
+    "تتضمن خطط ائتلاف آيزنكوت مواجهة البؤر الاستيطانية العشوائية مع الإبقاء على المستوطنات المعتمدة من الدولة في الضفة الغربية، وتشكيل لجنة تحقيق رسمية في إخفاقات 7 أكتوبر 2023. ومع ذلك، لم يشر برنامج حكومته إلى إقامة دولة فلسطينية، بل شدد على القضاء على حركة حماس ومنع إيران من امتلاك أسلحة نووية.",
+    "وعلى الصعيد الداخلي، يواجه الائتلاف الهش خلافات وشيكة حول إلغاء إعفاء اليهود المتزمتين (الحريديم) من التجنيد الإجباري. في غضون ذلك، هاجم نتنياهو القيادة الجديدة واصفاً إياها بحكومة غير شرعية، ما يضع آيزنكوت أمام معارضة قوية أثناء محاولته الحفاظ على تماسك حكومته المتنوعة."
+   ]
+  },
+  {
+   "id": "cf928e830ba8",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/hamas-vows-palestinians-will-continue-resistance-under-new-israeli-government/article71801671.ece",
+   "date": "2026-12-10T23:02:00Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Hamas vows Palestinians will continue resistance under new Israeli government",
+   "title_en": "Hamas vows Palestinians will continue resistance under new Israeli government",
+   "summary_en": "Hamas said the Palestinian people will keep up their resistance following the replacement of Benjamin Netanyahu by former army chief Gadi Eisenkot as Israel's prime minister. The group stated that shifts in Israeli leadership do not alter the country's nature.",
+   "body_en": [
+    "In a statement, the group maintained that Palestinians would continue to hold fast to their full national rights. It added that changes of governments within the Zionist entity do not affect its reality as a settler-colonial replacement project."
+   ],
+   "title_fa": "حماس تأکید کرد که فلسطینی‌ها در دوره دولت جدید اسرائیل به مقاومت ادامه خواهند داد",
+   "summary_fa": "حماس اعلام کرد که در پی برکناری بنیامین نتانیاهو و جایگزینی او با گادی آیزنکوت، رئیس سابق ارتش به عنوان نخست‌وزیر اسرائیل، مردم فلسطین به مقاومت خود ادامه خواهند داد. این جنبش تأکید کرد که تغییر چهره‌ها و دولت‌ها ماهیت این کشور را عوض نمی‌کند.",
+   "body_fa": [
+    "این جنبش در بیانیه‌ای تأکید کرد که فلسطینی‌ها با تمسک به تمامی حقوق ملی خود به مقاومت ادامه خواهند داد. این بیانیه افزود که دگرگونی چهره‌ها یا دولت‌ها در رژیم صهیونیستی واقعیت آن را به عنوان یک پروژه استعماری-استیطانی تغییر نمی‌دهد."
+   ],
+   "title_ar": "حماس تؤكد أن الفلسطينيين سيواصلون المقاومة في ظل الحكومة الإسرائيلية الجديدة",
+   "summary_ar": "أعلنت حركة حماس أن الشعب الفلسطيني سيواصل مقاومته عقب إطاحة بنيامين نتنياهو وتولي رئيس أركان الجيش الأسبق غادي آيزنكوت منصب رئيس الوزراء في إسرائيل. وقالت الحركة إن تغيير الوجوه أو الحكومات لا يغير من طبيعة إسرائيل.",
+   "body_ar": [
+    "وقالت الحركة في بيان إن الشعب الفلسطيني سيستمر في مقاومته متمسكاً بحقوقه الوطنية الكاملة. وأضافت أن تغيير الوجوه أو الحكومات داخل الكيان الصهيوني لا يغير من حقيقته كمشروع إحلالي استيطاني استعماري."
+   ]
+  },
+  {
+   "id": "69d70d984942",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-congratulates-israels-new-pm-eisenkot-axios-reports",
+   "date": "2026-12-10T22:58:34Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 8,
+   "title": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+   "title_en": "Trump congratulates Israel's new PM Eisenkot, Axios reports",
+   "summary_en": "US President Donald Trump spoke with newly appointed Israeli Prime Minister Gadi Eisenkot to congratulate him on securing parliamentary approval to establish a minority government, according to Axios.",
+   "body_en": [
+    "Axios, citing an Israeli official, reported that Trump contacted the former Israeli military chief following the vote on Thursday that authorised him to lead the new government."
+   ],
+   "title_fa": "گزارش اکسیوس از تبریک ترامپ به آیزنکوت، نخست‌وزیر جدید اسرائیل",
+   "summary_fa": "به گزارش اکسیوس، دونالد ترامپ، رئیس‌جمهور آمریکا، در گفت‌وگویی با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، کسب تأییدیه پارلمان برای تشکیل یک دولت اقلیت را به او تبریک گفت.",
+   "body_fa": [
+    "اکسیوس به نقل از یک مقام اسرائیلی گزارش داد که ترامپ پس از رأی‌گیری روز پنج‌شنبه در پارلمان که این فرمانده پیشین ارتش اسرائیل را مجاز به رهبری دولت جدید کرد، با او تماس گرفته است."
+   ],
+   "title_ar": "ترامب يهنئ رئيس الوزراء الإسرائيلي الجديد آيزنكوت، بحسب أكسيوس",
+   "summary_ar": "أفاد موقع أكسيوس بأن الرئيس الأمريكي دونالد ترامب تحدث مع رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت وهنأه بعد نيله موافقة البرلمان على تشكيل حكومة أقلية.",
+   "body_ar": [
+    "وذكر موقع أكسيوس، نقلاً عن مسؤول إسرائيلي، أن ترامب تواصل مع رئيس أركان الجيش الإسرائيلي الأسبق عقب تصويت يوم الخميس الذي منحه التفويض لقيادة الحكومة الجديدة."
+   ]
+  },
+  {
+   "id": "c24c413170d4",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+   "date": "2026-12-10T22:55:10Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 9,
+   "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "title_en": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+   "summary_en": "Gadi Eisenkot has been sworn in as Israel's prime minister after winning a 58-50 confidence vote in the Knesset, bringing an end to Benjamin Netanyahu's tenure.",
+   "body_en": [
+    "Addressing the Knesset, Eisenkot pledged to repair internal divisions and rebuild the country's international standing. He secured power at the head of a minority coalition that includes right-wing settlers, the centre-left, and an ultra-Orthodox faction, alongside backing from the Mansour Abbas-led United Arab List. Meanwhile, the Joint List abstained, and one member of Eisenkot's Yashar party voted against the government.",
+    "Netanyahu fiercely attacked the incoming administration during his final address, accusing Eisenkot of aiming to eliminate the Jewish state. Eisenkot outlined security and diplomatic priorities, including the dismantling of Hamas's rule in Gaza, pursuing regional diplomacy, and establishing a state commission of inquiry into the October 7 attacks."
+   ],
+   "title_fa": "گادی آیزنکوت با کنار زدن بنیامین نتانیاهو به عنوان نخست‌وزیر اسرائیل سوگند یاد کرد",
+   "summary_fa": "گادی آیزنکوت پس از کسب رأی اعتماد در کنست با ۵۸ رأی موافق در برابر ۵۰ رأی مخالف، به عنوان نخست‌وزیر اسرائیل سوگند یاد کرد و به دوران زمامداری بنیامین نتانیاهو پایان داد.",
+   "body_fa": [
+    "آیزنکوت در سخنرانی خود در کنست متعهد شد که شکاف‌های داخلی را ترمیم کرده و جایگاه بین‌المللی اسرائیل را بازسازی کند. او ریاست ائتلافی اقلیت متشکل از شهرک‌نشینان راست‌گرا، جناح چپ میانه، و یک فراکسیون حریدی جداشده از بلوک نتانیاهو را بر عهده گرفته و از حمایت فهرست متحد عربی به رهبری منصور عباس برخوردار شد. هم‌زمان، نمایندگان فهرست مشترک رأی ممتنع دادند و یک عضو حزب یاشار به دولت رأی مخالف داد.",
+    "نتانیاهو در آخرین سخنرانی خود به تندی به دولت جدید تاخت و آیزنکوت را متهم کرد که به دنبال نابودی دولت یهود است. در مقابل، آیزنکوت بر نابودی حکومت حماس در غزه، پیگیری امنیت از مسیر دیپلماسی منطقه‌ای، و تشکیل کمیسیون تحقیق دولتی درباره وقایع هفتم اکتبر تأکید کرد."
+   ],
+   "title_ar": "غادي آيزنكوت يؤدي اليمين رئيساً لوزراء إسرائيل ويطيح ببنيامين نتنياهو",
+   "summary_ar": "أدى غادي آيزنكوت اليمين الدستورية رئيساً لوزراء إسرائيل بعد نيل حكومته ثقة الكنيست بواقع 58 صوتاً مقابل 50، لينهي بذلك حكم بنيامين نتنياهو.",
+   "body_ar": [
+    "تعهد آيزنكوت في كلمته أمام الكنيست برأب الصدع والانقسام الداخلي واستعادة مكانة البلاد الدولية. وتولى السلطة على رأس ائتلاف أقلية يضم مستوطنين يمينيين وتيار الوسط واليسار وكتلة حريدية انشقت عن معسكر نتنياهو، مستنداً إلى دعم القائمة العربية الموحدة بقيادة منصور عباس، في حين امتنع نواب القائمة المشتركة عن التصويت وصوّت أحد نواب حزب يشار ضد الحكومة.",
+    "وهاجم نتنياهو الحكومة الجديدة بشدة في خطابه الأخير، زاعماً أن آيزنكوت يسعى للقضاء على الدولة اليهودية. من جانبه، حدد آيزنكوت ملامح برنامجه الحكومي الذي تضمن إنهاء حكم حماس في غزة، والسعي لتحقيق الأمن عبر الدبلوماسية الإقليمية، وإنشاء لجنة تحقيق رسمية في أحداث السابع من أكتوبر."
+   ]
+  },
+  {
+   "id": "3416e4ea1235",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-new-government-doesnt-change-israels-settler-colonial-nature",
+   "date": "2026-12-10T22:34:10Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 7,
+   "title": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'",
+   "title_en": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'",
+   "summary_en": "Hamas stated that the formation of a new Israeli government does not alter Israel's settler-colonial nature or absolve its leaders of accountability for crimes.",
+   "body_en": [
+    "The group stated that Palestinian steadfastness disrupted the plans of the preceding Israeli government and will defeat any schemes threatening Palestinian rights. Hamas also demanded that the new government fully adhere to the requirements of a ceasefire, withdrawal, and the delivery of aid into Gaza."
+   ],
+   "title_fa": "حماس: دولت جدید «ماهیت استعمارگر-شهرک‌نشین» اسرائیل را تغییر نمی‌دهد",
+   "summary_fa": "حماس اعلام کرد که تشکیل دولت جدید در اسرائیل، ماهیت استعمارگر-شهرک‌نشین آن را تغییر نمی‌دهد و رهبرانش را از مسئولیت جنایات تبرئه نمی‌کند.",
+   "body_fa": [
+    "این جنبش در بیانیه‌ای اعلام کرد که پایداری مردم فلسطین برنامه‌های دولت پیشین اسرائیل را ناکام گذاشت و هر طرحی را که به حقوق آنها لطمه بزند شکست خواهد داد. حماس همچنین تأکید کرد که دولت جدید موظف است تمام الزامات مربوط به آتش‌بس، خروج نیروها و ورود کمک‌ها به غزه را به طور کامل رعایت کند."
+   ],
+   "title_ar": "حماس تقول إن الحكومة الجديدة لا تغير من «طبيعة إسرائيل الاستعمارية الاستيطانية»",
+   "summary_ar": "أكدت حركة حماس أن تشكيل حكومة إسرائيلية جديدة لا يغير من طبيعة إسرائيل الاستعمارية الاستيطانية ولا يعفي قادتها من مسؤولية الجرائم.",
+   "body_ar": [
+    "وأوضحت الحركة في بيان أن صمود الشعب الفلسطيني أحبط مخططات الحكومة الإسرائيلية السابقة وسيفشل أي مشاريع تمس حقوقه. كما طالبت حماس الحكومة الجديدة بالالتزام التام بمتطلبات وقف إطلاق النار والانسحاب وإدخال المساعدات إلى غزة."
+   ]
+  },
+  {
+   "id": "59819c617150",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congratulates-israels-eisenkot-and-seeks-progress-gaza-plan",
+   "date": "2026-12-10T22:22:01Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "score": 8,
+   "title": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
+   "title_en": "US congratulates Israel's Eisenkot, seeks progress on Gaza peace place",
+   "summary_en": "The United States embassy in Israel has congratulated Prime Minister Gadi Eisenkot and urged him to advance the 20-Point Peace Plan for Gaza.",
+   "body_en": [
+    "In a statement, the embassy expressed eagerness to maintain close cooperation with Israel on shared priorities, including countering Iranian aggression, broadening the Abraham Accords, and implementing the Gaza peace plan.",
+    "The Abraham Accords established normalised ties between Israel and three Arab nations—Morocco, Bahrain, and the United Arab Emirates—in 2020."
+   ],
+   "title_fa": "آمریکا به آیزنکوت تبریک گفت و خواستار پیشرفت در طرح صلح غزه شد",
+   "summary_fa": "سفارت ایالات متحده در اسرائیل ضمن تبریک به گادی آیزنکوت، نخست‌وزیر اسرائیل، او را به پیشبرد «طرح صلح ۲۰ ماده‌ای برای غزه» تشویق کرد.",
+   "body_fa": [
+    "این سفارتخانه در بیانیه‌ای از تمایل خود برای ادامه همکاری نزدیک با اسرائیل در اولویت‌های مشترک، از جمله مقابله با اقدامات تهاجمی ایران، گسترش توافق‌های ابراهیم و اجرای طرح صلح غزه خبر داد.",
+    "توافق‌های ابراهیم به عادی‌سازی روابط میان اسرائیل و سه کشور عربی امارات متحده عربی، بحرین و مراکش در سال ۲۰۲۰ اشاره دارد."
+   ],
+   "title_ar": "الولايات المتحدة تهنئ آيزنكوت وتسعى لتحقيق تقدم بشأن خطة السلام في غزة",
+   "summary_ar": "هنأت سفارة الولايات المتحدة في إسرائيل رئيس الوزراء غادي آيزنكوت وحثته على المضي قدماً في \"خطة السلام المكونة من 20 نقطة بشأن غزة\".",
+   "body_ar": [
+    "وأعربت السفارة في بيان عن تطلعها لمواصلة العمل الوثيق مع إسرائيل بشأن الأولويات المشتركة، بما في ذلك جهود مواجهة العدوان الإيراني، وتوسيع نطاق اتفاقيات إبراهيم، وتنفيذ خطة السلام في غزة.",
+    "يُذكر أن اتفاقيات إبراهيم تشير إلى تطبيع العلاقات بين إسرائيل وثلاث دول عربية في عام 2020، وهي الإمارات العربية المتحدة والبحرين والمغرب."
+   ]
+  },
+  {
+   "id": "3395749f3640",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-pm-says-ready-new-phase-relations-israel",
+   "date": "2026-12-10T22:13:17Z",
+   "countries": [
+    "ISR"
+   ],
+   "score": 7,
+   "title": "British prime minister says ready for ‘new phase’ of relations with Israel",
+   "title_en": "British prime minister says ready for ‘new phase’ of relations with Israel",
+   "summary_en": "UK Prime Minister Andy Burnham congratulated Gadi Eisenkot on forming a new government and expressed readiness to begin a new phase in bilateral relations.",
+   "body_en": [
+    "Burnham stated that it is time for change and that he will engage with the new prime minister to advance UK-Israel ties. He voiced hope that this development would help restore momentum toward a two-state solution, resolve the humanitarian crisis in Gaza, and establish security for Israelis and Palestinians."
+   ],
+   "title_fa": "نخست‌وزیر بریتانیا از آمادگی برای «مرحله جدیدی» از روابط با اسرائیل خبر داد",
+   "summary_fa": "اندی برنهام، نخست‌وزیر بریتانیا، تشکیل دولت جدید را به گادی آیزنکوت تبریک گفت و از آمادگی برای آغاز مرحله‌ای تازه در روابط دو کشور خبر داد.",
+   "body_fa": [
+    "برنهام در بیانیه‌ای اعلام کرد که اکنون زمان تغییر فرارسیده است و با همین رویکرد با نخست‌وزیر جدید ارتباط برقرار خواهد کرد. او ابراز امیدواری کرد که این مقطع به احیای راه‌حل دو کشوری، پایان بحران انسانی در غزه و تأمین صلح و امنیت برای اسرائیلی‌ها و فلسطینی‌ها کمک کند."
+   ],
+   "title_ar": "رئيس الوزراء البريطاني يعلن استعداده لـ«مرحلة جديدة» من العلاقات مع إسرائيل",
+   "summary_ar": "هنأ رئيس الوزراء البريطاني آندي بيرنهام غادي آيزنكوت بتشكيل حكومة جديدة، معرباً عن استعداده لبدء مرحلة جديدة في العلاقات الثنائية.",
+   "body_ar": [
+    "وقال بيرنهام في بيان إن الوقت قد حان للتغيير وبدء مرحلة جديدة في العلاقات بين البلدين، مشيراً إلى أنه سيتواصل مع رئيس الوزراء الجديد بهذا التوجه. وأعرب عن أمله في أن تسهم هذه اللحظة في إعادة إحياء حل الدولتين، وإنهاء الأزمة الإنسانية في غزة، وتحقيق الأمن والسلام للإسرائيليين والفلسطينيين."
+   ]
+  },
   {
    "id": "a46a2c077a56",
    "lang": "en",
