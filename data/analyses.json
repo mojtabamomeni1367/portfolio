@@ -1,6 +1,42 @@
 {
- "count": 33,
+ "count": 34,
  "items": [
+  {
+   "id": "abu-issa-killing-hezbollah-2026",
+   "date": "2026-12-27",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Abu Issa killed near Beirut: Where is the June ceasefire heading?",
+     "summary": "The Abu Issa killing, targeting Hezbollah's military chief of staff, was Israel's first strike near Beirut since June. It tests the ceasefire, the disarmament file and Hezbollah's relations with the Lebanese state at the same time.",
+     "focus_keyword": "Abu Issa killing",
+     "image": "",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-en.html"
+    },
+    "fa": {
+     "title": "ترور ابو عیسی در حومه بیروت؛ آتش بس ژوئن به کجا می رود؟",
+     "summary": "ترور ابو عیسی، رئیس ستاد نظامی حزب الله، نخستین حمله اسرائیل به حومه بیروت از ژوئن است؛ این حمله آتش بس، پرونده خلع سلاح و رابطه حزب الله با دولت لبنان را هم زمان آزمایش می کند.",
+     "focus_keyword": "ترور ابو عیسی",
+     "image": "",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-fa.html"
+    },
+    "ar": {
+     "title": "اغتيال أبو عيسى في ضاحية بيروت: إلى أين يتجه وقف إطلاق النار؟",
+     "summary": "اغتيال أبو عيسى، رئيس أركان حزب الله العسكري، هو أول ضربة إسرائيلية قرب بيروت منذ يونيو، ويختبر في آن واحد وقف إطلاق النار وملف نزع السلاح وعلاقة حزب الله بالدولة اللبنانية.",
+     "focus_keyword": "اغتيال أبو عيسى",
+     "image": "",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-ar.html"
+    }
+   },
+   "added": "2026-12-27T13:43:32Z"
+  },
   {
    "id": "iran-france-cyber-diplomacy",
    "date": "2026-12-26",
