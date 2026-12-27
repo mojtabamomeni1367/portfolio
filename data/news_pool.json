@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:06:06Z",
+ "updated": "2026-12-27T13:31:15Z",
  "items": [
   {
    "id": "b5c8d942cae8",
@@ -1934,6 +1934,405 @@
    ],
    "desc": "اقتصاد کشورهای خلیج فارس قرن‌هاست با دریا پیوند دارد از ماهیگیری و تجارت مروارید گرفته تا صادرات نفت و گاز و تبدیل شدن منطقه به یکی از مراکز اصلی انرژی و تجارت جهانی.",
    "score": 8
+  },
+  {
+   "id": "5a3370fc666b",
+   "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
+   "date": "2026-12-27T12:35:57Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
+   "score": 8
+  },
+  {
+   "id": "c172c2893d35",
+   "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+   "date": "2026-12-27T11:29:28Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
+   "score": 1
+  },
+  {
+   "id": "17b670dd278c",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+   "date": "2026-12-27T11:24:35Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+   "score": 8,
+   "dup_of": "2e3de16adc44"
+  },
+  {
+   "id": "f35f95b48e11",
+   "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+   "date": "2026-12-27T11:16:44Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+   "score": 8,
+   "dup_of": "17b670dd278c"
+  },
+  {
+   "id": "249fd04e76e4",
+   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "date": "2026-12-27T11:11:06Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+   "score": 6,
+   "dup_of": "e5304bebb63e"
+  },
+  {
+   "id": "0f5d9331a96d",
+   "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+   "date": "2026-12-27T11:09:07Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+   "score": 4
+  },
+  {
+   "id": "4fe1915883a5",
+   "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "date": "2026-12-27T09:41:08Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+   "score": 7
+  },
+  {
+   "id": "f1c14383f346",
+   "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "date": "2026-12-27T09:15:20Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+   "score": 4,
+   "dup_of": "2e3de16adc44"
+  },
+  {
+   "id": "c95f5711f399",
+   "title": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+   "date": "2026-12-27T09:00:30Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+   "score": 5,
+   "dup_of": "836ed3c6ec27"
+  },
+  {
+   "id": "748405ef02b2",
+   "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+   "date": "2026-12-27T07:17:03Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+   "score": 7,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "6fb8eee9613a",
+   "title": "One killed as two trains collide in northern Egypt",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "date": "2026-12-27T06:59:13Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
+   "score": 3
+  },
+  {
+   "id": "2d6897c799d3",
+   "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "date": "2026-12-27T06:58:06Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
+   "score": 4,
+   "dup_of": "0f5d9331a96d"
+  },
+  {
+   "id": "1fefefc8fd97",
+   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+   "date": "2026-12-27T06:00:43Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying : “Stop quoting laws to men with swords.” Majid al-Ansari, an adviser to the unofficial global mediator in chief , Qatar’s prime minister, has enjoyed a un",
+   "score": 4
+  },
+  {
+   "id": "ea10c2ef5793",
+   "title": "Israel: Gadi Eisenkot holds emergency meeting",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+   "date": "2026-12-27T09:52:58Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. France 24 correspondent Noga Tarnopolsky reports from Jerusalem,",
+   "score": 6
+  },
+  {
+   "id": "de93faf6a21b",
+   "title": "Pro-Netanyahu supporters clash with police, set fires",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+   "date": "2026-12-27T09:51:51Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime minister Benjamin Netanyahu clashed with police during demonstrations in Tel Aviv, leaving dozens injured, including at least 31 security personnel. Netanyahu has accused his successor of working with supporters of terrorism by cooperating with Arab political parties. Eliza Herbert reports.",
+   "score": 7,
+   "dup_of": "09781ebd3ef4"
+  },
+  {
+   "id": "584fed7518af",
+   "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "date": "2026-12-27T09:31:58Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "9e9ed10ada8a",
+   "title": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+   "date": "2026-12-27T06:03:18Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Lebanese authorities reported a series of Israeli strikes in the east of the country on Sunday, outside the area named in an Israeli military evacuation warning issued before an attack on a building in the town of Nabi Sheet. The strikes follow an earlier attack near the capital, Beirut, that killed a senior Hezbollah military commander. Follow our liveblog for the latest updates.",
+   "score": 4,
+   "dup_of": "f35f95b48e11"
+  },
+  {
+   "id": "51183ffaac93",
+   "title": "Chenab at Punjab's Marala and Khanki in low flood after rains, release of water from India",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054143/chenab-at-punjabs-marala-and-khanki-in-low-flood-after-rains-release-of-water-from-india",
+   "date": "2026-12-27T12:12:10Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "LAHORE: The Chenab river at Marala and Khanki headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. A senior official of the Punjab Irrigation Department confirmed to Dawn that the river had entered low flood at Marala following the rise in water levels. He said the situation was not dangerous at present but could worsen if water levels continued to rise, potentially pushing the river into medium or high flood levels. “There is no issue at all at the moment. But",
+   "score": 3
+  },
+  {
+   "id": "de8282e5aaa9",
+   "title": "14 travellers stranded in AJK's Leepa Valley after heavy snowfall rescued by army personnel: state media",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054135/14-travellers-stranded-in-ajks-leepa-valley-after-heavy-snowfall-rescued-by-army-personnel-state-media",
+   "date": "2026-12-27T10:43:27Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "The Pakistan Army rescued 14 travellers stranded in Azad Jammu and Kashmir’s Leepa Valley due to heavy snowfall, state media reported on Sunday. State broadcaster Radio Pakistan reported that army personnel evacuated and transported the tourists to safe locations in coordination with the district administration. In another operation, five people were rescued by the army after a vehicle belonging to a sub-divisional officer of the Roads Department was caught in a glacier-related incident. All five occupants were injured in the incident, two of whom were in critical condition, Radio Pakistan rep",
+   "score": 2
+  },
+  {
+   "id": "23b65e92acf5",
+   "title": "TikToker booked over 'disseminating misinformation' on social media, assaulting NCCIA Lahore team",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054150/tiktoker-booked-over-disseminating-misinformation-on-social-media-assaulting-nccia-lahore-team",
+   "date": "2026-12-27T12:47:08Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading information and anti-state content on social media. However, the NCCIA failed to arrest the TikToker during the raid on his residence in Lahore. A separate first information report (FIR) was also registered against him and six others by a sub-inspector serving with the agency for attacking the team at the Defence police station. According to the NCCIA’s FIR, availab",
+   "score": 1
+  },
+  {
+   "id": "e6d8cc206932",
+   "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor",
+   "date": "2026-12-27T06:20:49Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. “If any perpetrator is spotted along the border, he or she will be arrested under the law relating to crimes against humanity,” chief prosecutor Aminul Islam told reporters in the border district of Jessore. “They wil",
+   "score": 7,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "7f9b54b917d3",
+   "title": "Madhubala recovering well, says Four Paws expert",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053970/madhubala-recovering-well-says-four-paws-expert",
+   "date": "2026-12-27T04:08:26Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: A senior expert representing international animal welfare organisation Four Paws (FP) has expressed satisfaction over ailing Safari elephant Madhubala’s condition, stating that she is recovering well. “She is showing good signs of healing and recovery from her wounds and the fracture (at the carpal joint). Her movement has improved, indicating that her muscles are strengthening,” Dr Amir Khalil of FP, who recently left Karachi after spending some days with Safari elephants , told Dawn on Saturday. He added that Madhubala’s last laboratory tests indicated that she’s free of any bacteri",
+   "score": 1
+  },
+  {
+   "id": "9a1c8b523342",
+   "title": "Sheikh Hasina to arrive in Kolkata on December 27, day ahead of planned return to Bangladesh",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+   "date": "2026-12-27T10:01:25Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Cultural organisation erects stage in Petrapole for Sheikh Hasina’s address; Awami League yet to confirm if it will take place",
+   "score": 7,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "7092fb221d15",
+   "title": "Pakistan acted as backchannel between U.S., Taliban in case of missing Afghan-American: report",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-acted-as-backchannel-between-us-taliban-in-case-of-missing-afghan-american/article71861460.ece",
+   "date": "2026-12-27T08:05:41Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Islamabad relayed written messages between Washington and the Taliban and facilitated a visit by a U.S. delegation to Afghanistan to collect DNA samples from Habibi's remains, says diplomatic sources",
+   "score": 7,
+   "dup_of": "27e3da22a363"
+  },
+  {
+   "id": "3ea389310404",
+   "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+   "date": "2026-12-26T21:30:47Z",
+   "countries": [
+    "IRN",
+    "IRQ",
+    "KWT",
+    "LBN"
+   ],
+   "desc": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
+   "score": 8
+  },
+  {
+   "id": "acec3a8e0c23",
+   "title": "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c6x22jgxgk45o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T13:13:33Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "هم‌زمان با خاکسپاری پیکر فوزیه مجد، آهنگساز و از پیشگامان پژوهش موسیقی نواحی ایران، خبر درگذشت دو هنرمند دیگر، محمود فرهمند، نوازنده و سازنده برجسته تار، و مسعود فردمنش، شاعر و ترانه‌سرای نام‌آشنای موسیقی پاپ، با واکنش گسترده اهالی موسیقی ایران روبه‌رو شد.",
+   "score": 2
+  },
+  {
+   "id": "5719405a64a0",
+   "title": "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm933l8yevwdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T12:27:38Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "مسعود پزشکیان، رئیس‌جمهور ایران، لایحه بودجه سال ۱۴۰۶ را به مجلس ارائه کرد و گفت که وضعیت «نه جنگ و نه صلح» برنامه‌ریزی برای اداره کشور را با ابهام و مشکل روبه‌رو کرده است. در حالی که دولت در نظر دارد وابستگی بودجه عمومی به درآمد حاصل از صادرات نفت خام را قطع کند، همچنان صادرات روزانه بیش از یک میلیون بشکه نفت برای سال آینده پیش‌بینی شده است.",
+   "score": 7
+  },
+  {
+   "id": "16c9b060c1b6",
+   "title": "مسؤول فلسطيني لبي بي سي: تركيا وضعت رئيس حركة حماس تحت الحماية خشية أن تغتاله إسرائيل",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/ck622q9j9xj2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T08:29:30Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "TUR"
+   ],
+   "desc": "قال مسؤول فلسطيني لبي بي سي إن تركيا فرضت حماية أمنية مشددة على رئيس حركة حماس خليل الحية، وقيدت اتصالاته، بعد رصد رسائل سرية تشير إلى مخطط إسرائيلي لاغتيال قادة الحركة في إسطنبول.",
+   "score": 7,
+   "dup_of": "48bf71ab2064"
   }
  ]
 }
