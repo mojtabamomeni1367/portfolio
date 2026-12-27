@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:31:15Z",
+ "updated": "2026-12-27T19:54:25Z",
  "items": [
   {
    "id": "b5c8d942cae8",
@@ -2333,6 +2333,733 @@
    "desc": "قال مسؤول فلسطيني لبي بي سي إن تركيا فرضت حماية أمنية مشددة على رئيس حركة حماس خليل الحية، وقيدت اتصالاته، بعد رصد رسائل سرية تشير إلى مخطط إسرائيلي لاغتيال قادة الحركة في إسطنبول.",
    "score": 7,
    "dup_of": "48bf71ab2064"
+  },
+  {
+   "id": "9027f02aff57",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T16:40:24Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "6931c4df3f2a",
+   "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+   "date": "2026-12-27T18:46:51Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+   "score": 7,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "213c9ae9c087",
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "date": "2026-12-27T17:54:48Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+   "score": 7,
+   "dup_of": "5719405a64a0"
+  },
+  {
+   "id": "135d9442008d",
+   "title": "Gaza’s displaced children share their wishes for 2027",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+   "date": "2026-12-27T16:31:03Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+   "score": 3
+  },
+  {
+   "id": "3c48e3649227",
+   "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+   "date": "2026-12-27T16:17:30Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+   "score": 8,
+   "dup_of": "9027f02aff57"
+  },
+  {
+   "id": "89d465f94817",
+   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "date": "2026-12-27T15:06:02Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+   "score": 9,
+   "dup_of": "b09d9e1e312d"
+  },
+  {
+   "id": "01c933298203",
+   "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+   "date": "2026-12-27T15:00:43Z",
+   "countries": [
+    "ISR",
+    "LBN",
+    "PSE"
+   ],
+   "desc": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+   "score": 4
+  },
+  {
+   "id": "98c27c9a2328",
+   "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+   "date": "2026-12-27T14:54:31Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+   "score": 3,
+   "dup_of": "135d9442008d"
+  },
+  {
+   "id": "30e08324d10d",
+   "title": "Israeli forces bombard several areas of southern Syria",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+   "date": "2026-12-27T13:09:16Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+   "score": 7,
+   "dup_of": "49709757522b"
+  },
+  {
+   "id": "c02386f180e7",
+   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+   "date": "2026-12-27T13:07:15Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
+   "score": 8,
+   "dup_of": "d8efb1a48ad7"
+  },
+  {
+   "id": "e6e93b252931",
+   "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+   "date": "2026-12-27T13:03:18Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "b8226264c2ae",
+   "title": "Demonstrators clash with police in violent Israel protests – video",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
+   "date": "2026-12-27T18:22:59Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Protests in Tel Aviv have led to a clash with police and blocked a major highway. Benjamin Netanyahu has told supporters to continue demonstrations until the new government falls. Israel's new prime minister, Gadi Eisenkot, has pledged ‘firm action against those who resort to violence, injure people and engage in dangerous incitement’ Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters Continue reading...",
+   "score": 7,
+   "dup_of": "09781ebd3ef4"
+  },
+  {
+   "id": "d2a11d8dc79d",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "date": "2026-12-27T18:18:58Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facili",
+   "score": 8,
+   "dup_of": "2e3de16adc44"
+  },
+  {
+   "id": "7a259e8067f8",
+   "title": "Hezbollah commander killed near Beirut",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+   "date": "2026-12-27T13:36:18Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday.",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "19d379c799ad",
+   "title": "Thousands rally against Israel's new government, sparking clashes with police",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
+   "date": "2026-12-26T21:11:41Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Thousands took part in protests that led to clashes with police in Tel Aviv on Saturday night during demonstrations called by former Israeli premier Benjamin Netanyahu against his successor Gadi Eisenkot's government.",
+   "score": 7,
+   "dup_of": "09781ebd3ef4"
+  },
+  {
+   "id": "01af536e92e3",
+   "title": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+   "date": "2026-12-27T19:41:22Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame We earlier reported Houthi-run Al Masirah TV saying that air strikes by the Saudi-led coalition killed 11 people. Yemen's Houthis now say that Saudi strikes killed 18 people at the market in the besieged city of Taiz on Sunday, while government forces instead say a missile fired by the Iran-aligned group had hit the site. The Houthis' Al-Masirah TV station had reported that \"a Saudi air strike targeted the Mafraq market\" in southeast Taiz, later saying \"18 people are dead and 21 others wounded\", including children, accordin",
+   "score": 7,
+   "dup_of": "5d35c3f20efe"
+  },
+  {
+   "id": "6bb8ece0077e",
+   "title": "Hezbollah says commander's killing will have 'dangerous consequences'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-commanders-killing-will-have-dangerous-consequences",
+   "date": "2026-12-27T19:35:29Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Hezbollah says commander's killing will have 'dangerous consequences' Hezbollah warned Sunday that Israel's killing of the group's military commander would have \"dangerous consequences\", while also vowing to keep up long-running protests against government efforts to disarm it. Iran called Saturday's deadly strike on commander Mohammad Ali Sharaf a \"terrorist act\", while Lebanon's president condemned the latest Israeli attacks as a \"dangerous escalation\". The Israeli military also said it struck two Hezbollah military sites in the country's east on Sunday, though the Lebanese army said one had",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "006b48e5b3b5",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report",
+   "date": "2026-12-27T19:04:09Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says Forces belonging to Yemen’s internationally recognised government say the Houthis have launched 14 ballistic missiles and several explosive-laden drones towards the city of Taiz over the past 24 hours, according to Al Jazeera. Colonel Majid al-Nuzaili, a spokesman for the government forces, said one of the ballistic missiles landed in a market at the Sharab intersection, located on the northwestern outskirts of the city. A man loads mattresses atop a vehicle carrying people fleeing their neighbourhoods amid advances by",
+   "score": 7
+  },
+  {
+   "id": "a51bd4f6e897",
+   "title": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq",
+   "date": "2026-12-27T18:16:58Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say An explosive-laden drone hit a camp on Sunday belonging to an Iranian Kurdish opposition group northwest of Erbil in Iraq, two security sources told Reuters. It was not clear who launched the drone or whether the incident caused any casualties or damage. Iran has repeatedly struck the bases of Iranian Kurdish opposition ‌groups in Iraq's autonomous Kurdistan region, accusing the groups of carrying out attacks in Iran.",
+   "score": 7
+  },
+  {
+   "id": "955f75d0110d",
+   "title": "Israeli air strike kills one Palestinian in Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza",
+   "date": "2026-12-27T17:28:16Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli air strike kills one Palestinian in Gaza Israeli air strike on the Jabalia refugee camp in northern Gaza killed one Palestinian , Wafa reported. Medical sources told the agency that several other people were wounded in the attack on the al-Faluja area, on the camp’s western edge.",
+   "score": 6
+  },
+  {
+   "id": "5054a8d50fa2",
+   "title": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500",
+   "date": "2026-12-27T16:34:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months More than 6,500 miscarriages were recorded in Gaza between January and September, as the destruction of the territory's healthcare system and deteriorating living conditions continue to put pregnant women at risk, according to Palestinian health authorities and the United Nations Population Fund (UNFPA). The figures were revealed by Maher Shamiya, the deputy health minister in Gaza, at an obstetrics and gynaecology conference at al-Shifa Medical Complex in Gaza City on Saturday. More than 6,500 mis",
+   "score": 6
+  },
+  {
+   "id": "bdcf547ec531",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+   "date": "2026-12-27T16:09:40Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports Eleven people were killed and 21 were wounded in Yemen in what Houthi-run Al Masirah TV said on Sunday was a Saudi strike on a market in the country's Taiz governorate. Saudi Arabia did not immediately respond to a request for comment but has previously said the Saudi-led coalition fighting the Iran-aligned Houthis in Yemen takes all necessary measures to avoid civilian casualties. Al Masirah did not specify when the attack occurred.",
+   "score": 7
+  },
+  {
+   "id": "6340b789b59e",
+   "title": "Israeli forces kill young girl in central Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-young-girl-central-gaza",
+   "date": "2026-12-27T15:15:22Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli forces kill young girl in central Gaza Israeli forces have killed a young Palestinian girl in central Gaza, according to the Palestinian news agency Wafa. The girl was killed by Israeli gunfire east of Deir el-Balah on Sunday, Wafa reported. This brings the number of Palestinians killed by Israel since the so-called ceasefire in October 2025 to 6,654.",
+   "score": 6,
+   "dup_of": "971e6fdf6113"
+  },
+  {
+   "id": "43aa0de00646",
+   "title": "Houthis hit power station in Jeddah, Saudi Arabia",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+   "date": "2026-12-27T15:12:21Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Houthis hit power station in Jeddah, Saudi Arabia A Houthi missile has hit a transformer at a power station in Saudi Arabia, according to the spokesman for the Saudi-led coalition forces, Major General Turki al-Maliki. Al-Maliki said the missile hit a power station in Jeddah, which is one of the country's largest cities. The coalition said two missiles were intercepted and destroyed earlier on Sunday.",
+   "score": 9
+  },
+  {
+   "id": "330a07c6272f",
+   "title": "Will Israel lose its genocide case at the ICJ? Lawyer for Palestine and The Gambia explains",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains",
+   "date": "2026-12-27T11:43:57Z",
+   "countries": [
+    "BGD",
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Will Israel lose its genocide case at the ICJ? Lawyer for Palestine and The Gambia explains Submitted by Sondos Asem on Fri, 12/25/2026 - 10:32 Paul Reichler, who helped secure the historic Rohingya genocide ruling, explains its implications for Israel and how it advances international law Off South Africa has a stronger case against Israel than The Gambia did against Myanmar when it comes to proving that deliberately imposed conditions of life constitute an act of genocide, a veteran international lawyer has told Middle East Eye. Paul Reichler, who helped The Gambia secure a landmark genocide",
+   "score": 5
+  },
+  {
+   "id": "1de3c81d1504",
+   "title": "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+   "date": "2026-12-27T10:43:07Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut Submitted by MEE staff on Sun, 12/27/2026 - 09:14 The group says a funeral procession will be held in Beirut later on Sunday A man inspects the site of the overnight Israeli strike after the Israeli military struck a senior member of Hezbollah's military wing, in Dawhet el Hoss, south of Beirut, Lebanon, 27 December 2026 (Reuters/ Mohamed Azakir) Off Israel has killed Hezbollah's chief of staff, Bilal Abu Issa, in an air strike south of Beirut, the Lebanese group has announced. The Israeli military said it hit Abu I",
+   "score": 8,
+   "dup_of": "9f92ca6717ab"
+  },
+  {
+   "id": "9182ce34144b",
+   "title": "Israeli strike injures two rescue workers in Lebanon",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-injures-two-rescue-workers-lebanon",
+   "date": "2026-12-27T10:30:44Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israeli strike injures two rescue workers in Lebanon Lebanon's civil defence agency has said two of its rescue workers have been injured in an Israeli air strike on their vehicle. The rescue workers were on their way to rescue a blind woman near the site of an earlier attack in Beqaa Valley, according to the agency.",
+   "score": 6
+  },
+  {
+   "id": "83a0e52c15cc",
+   "title": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
+   "date": "2026-12-27T10:30:38Z",
+   "countries": [
+    "IRN",
+    "ISR",
+    "LBN"
+   ],
+   "desc": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America Submitted by Belen Fernandez on Tue, 12/01/2026 - 09:23 Neoconservative pundits are recycling tall tales of plots by Iran and its allies on the US doorstep to justify Trump's growing militarisation of the hemisphere US Secretary of State Marco Rubio (centre) speaks alongside other Trump administration officials at the Shield of the Americas Summit in Doral, Florida, on 7 March 2026 (Rebecca Blackwell/Pool via Reuters) Off With all the real-life problems out there in the world, leave it to a particularly nutty section of th",
+   "score": 4
+  },
+  {
+   "id": "325d78174324",
+   "title": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia",
+   "date": "2026-12-27T07:57:12Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia Saudi-led coalition air defences intercepted and destroyed two drones launched by Houthis toward the western part of Saudi Arabia, military spokesperson Major-General Turki al-Maliki said. التحالف: الدفاعات الجوية اعترضت ودمرت طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه غرب المملكة. https://t.co/kVmUpqBxiv — المتحدث الرسمي باسم قوات التحالف (@CJFCSpox) December 27, 2026",
+   "score": 7,
+   "dup_of": "11d604c86061"
+  },
+  {
+   "id": "cbf5a97dde61",
+   "title": "Two tankers catch fire after hitting naval mines, Iran says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-catch-fire-after-hitting-naval-mines-iran-says",
+   "date": "2026-12-27T07:21:11Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Two tankers catch fire after hitting naval mines, Iran says The Iranian Army says two tankers struck naval mines and caught fire, after entering a \"restricted area\" east of the Strait of Hormuz despite repeated warnings. In a statement carried by Mehr news agency, the army warned that \"US support would not ensure the safety of the vessels\", stressing that safe passage through the area requires compliance with the \"established instructions and regulations\".",
+   "score": 8,
+   "dup_of": "b09d9e1e312d"
+  },
+  {
+   "id": "43424a1832d3",
+   "title": "Palestinian died from wounds sustained in Israeli strike on Gaza",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-died-wounds-sustained-israeli-strike-gaza",
+   "date": "2026-12-27T07:04:05Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Palestinian died from wounds sustained in Israeli strike on Gaza A Palestinian has died from wounds sustained in an Israeli attack on Khan Younis area of Gaza, Al Jazeera reported. Earlier, a child was killed and several other people injured in a dawn air strike on the Zeitoun neighbourhood of Gaza City, Al Jazeera reported, citing a source at the Al Ahli Hospital. Since Saturday, Israeli attacks have killed 13 Palestinians in the devastated region, including Shakeeb Awewi, whom Hamas described as \"a member of the movement's West Bank leadership office\".",
+   "score": 5
+  },
+  {
+   "id": "d326fb32bf2a",
+   "title": "'Assassination's won't break will of Palestinians': Hamas condemns top fighter's killing",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/assassinations-wont-break-will-palestinians-hamas-condemns-top-fighters",
+   "date": "2026-12-27T06:08:01Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "'Assassination's won't break will of Palestinians': Hamas condemns top fighter's killing Hamas says the assassination of its leaders will not break the will of the Palestinian people or succeed in “extinguishing the flame of resistance”. The Palestinian group was responding to Israel’s assassination of leader its fighter, Shakib Awawi, in an attack on Gaza City. “The assassination of the leader Shakib Awawi is a new crime added to the record of the Zionist enemy,” Hamas said, according to Al Jazeera. “These crimes will only increase the steadfastness and determination of the Palestinian people",
+   "score": 7,
+   "dup_of": "7e719c6b67bc"
+  },
+  {
+   "id": "c319a8130f2f",
+   "title": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
+   "date": "2026-12-27T17:02:32Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for giving GB provincial status, creating South Punjab province Bhutto scion envisions ‘Benazir Pakistan’; stresses democracy, fair elections In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the possible creation of a Karachi province by separat",
+   "score": 5
+  },
+  {
+   "id": "0a473c3be49f",
+   "title": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054183/tarar-takes-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+   "date": "2026-12-27T19:26:04Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional speeches” after they reiterated their firm opposition to the separation of Karachi from Sindh. Tarar’s statement came shortly after President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari wrapped up their speeches at Garhi Khuda Bakhsh — evoking a sense of déjà vu . The PPP’s senior leadership had gathered at Garhi Khuda Bakhsh to mark the 19th death anniversary of former prime minister Benazir Bhutto. President Zardari called Karachi the “jugular vein” of Sindh, stated he would not sign any doc",
+   "score": 5,
+   "dup_of": "c319a8130f2f"
+  },
+  {
+   "id": "cc8e3fe3b96c",
+   "title": "Chenab in low flood at Punjab headworks after rains, release of water from India",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054143/chenab-in-low-flood-at-punjab-headworks-after-rains-release-of-water-from-india",
+   "date": "2026-12-27T17:15:40Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal Dam. According to the Flood Forecasting Division’s website , all other rivers in the province were flowing normally, with no flooding. As of 9pm, Chenab was carrying a flow of 135,822 cusecs, less than the afternoon flow of 149,258 cusecs. The outflow and inflow at Marala Headworks were steady; those at Khanki Headworks were falling, while the flows at the d",
+   "score": 4
+  },
+  {
+   "id": "c880fde9721c",
+   "title": "Kalat records -12ºC, Quetta -5°C as cold winds sweep through Balochistan",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054179/kalat-records-12oc-quetta-5c-as-cold-winds-sweep-through-balochistan",
+   "date": "2026-12-27T18:20:34Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological Department’s (PMD) Regional Meteorological Centre in Quetta, the PDMA said Turbat registered the province’s highest maximum temperature for Sunday of 22.5°C. The PMD’s website also stated the -12°C minimum temperatures for Kalat, while mercury fell to -7°C in Chagai district’s Dalbandin, and to -5°C in Nokundi and Quetta. In other parts of the country, the minimum tempe",
+   "score": 2
+  },
+  {
+   "id": "edd9eb6822ee",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah commander",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054168/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-commander",
+   "date": "2026-12-27T16:52:24Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "Israel carried out a series of airstrikes on Sunday in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, security officials and witnesses told Reuters , a day after it killed the group’s military commander. The strikes mark an escalation in Israeli military action in Lebanon since Prime Minister Gadi Eisenkot took office earlier this month. Israel said its actions were intended to remove immediate threats to its civilians and forces. Israel’s new Defence Minister Avigdor Lieberman said following the strikes that Israel would operate across all fronts to prevent its enemies from recoverin",
+   "score": 8
+  },
+  {
+   "id": "553ecc5a4b64",
+   "title": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
+   "date": "2026-12-27T15:59:17Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power distribution sector. The government is in the process of privatising three companies in Discos Batch-I: the Islamabad Electric Supply Company (Iesco), the Faisalabad Electric Supply Company (Fesco) and the Gujranwala Electric Power Company (Gepco). On Sunday, the Privatisation Commission said its proposed refor",
+   "score": 3
+  },
+  {
+   "id": "242d303cd698",
+   "title": "3 killed, 6 injured in snow-related accidents across AJK",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+   "date": "2026-12-27T18:22:08Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "MUZAFFARABAD: At least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in the mountainous areas of Azad Jammu and Kashmir (AJK) over the past 24 hours, while one person went missing after a bridge collapsed into the Neelum River, officials said on Sunday. The director general of the State Disaster Management Authority (SDMA), Saeedur Rehman Qureshi, told reporters that two tourists were killed and another injured when a huge boulder rolled down a hillside and struck their double-cabin pickup near Upper Neelum village in Neelum Valley",
+   "score": 2
+  },
+  {
+   "id": "322001af74b3",
+   "title": "13 Israeli police officers injured, 10 protesters arrested during anti-govt rally in Tel Aviv",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054159/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-govt-rally-in-tel-aviv",
+   "date": "2026-12-27T16:58:52Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Thirteen Israeli police officers were injured and 10 protesters were arrested during clashes between police and supporters of opposition leader Benjamin Netanyahu at an anti-government demonstration in Tel Aviv on Saturday. Thousands of protesters broke through police barricades and blocked the Ayalon Highway during a major right-wing rally against Prime Minister Gadi Eisenkot’s government, Israel’s Channel 12 reported, adding that protesters set fires and launched fireworks at police officers. Police declared the gathering on the highway “unlawful” and deployed stun grenades, mounted officers",
+   "score": 7,
+   "dup_of": "09781ebd3ef4"
+  },
+  {
+   "id": "690fd67bd35e",
+   "title": "Shattering stereotypes",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054077/shattering-stereotypes",
+   "date": "2026-12-27T17:32:39Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "EARLIER this month, India’s home minister, Amit Shah, used the derogatory term ‘ kathmulla ’ to refer to Muslims during a Rajya Sabha debate. His remark has angered the country’s Muslim community, which has called it an Islamophobic insult. The term reflects how, over the past century, Hindutva imaginaries have reduced Muslim men to caricatures of bigoted, extremist religious fanatics. For decades, Hindutva discourse has projected and reinforced this image both locally and globally. However, Abu Bakar, the main protagonist of the hugely popular Pakistani drama ‘Dar-i-Nijaat’, has challenged th",
+   "score": 1
+  },
+  {
+   "id": "292e0d12f535",
+   "title": "COMMENT: Pakistan needs to fix Test cricket woes amid PSL spotlight",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2053993/comment-pakistan-needs-to-fix-test-cricket-woes-amid-psl-spotlight",
+   "date": "2026-12-27T15:22:22Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Twenty20 league cricket is in flux these days. Media organisations are churning out story after story on international Twenty20 players joining the Pakistan Super League (PSL) whose franchises in a jaw-dropping stance are offering ultra-lucrative deals to prominent professionals. Keeping in view the intense traditional rivalry between India and Pakistan, the players preferring the PSL over the Indian Premier League (IPL) — the long-established cash-rich platform for the world’s top-tier players of the shortest format — have added spice to the unusual development. Only time will tell if the new",
+   "score": 1
+  },
+  {
+   "id": "f89c03f1032c",
+   "title": "At least 549 people killed in 1,740 terrorism-related incidents in Pakistan's Khyber Pakhtunkhwa in 2026",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/at-least-549-people-killed-in-1740-terrorism-related-incidents-in-pakistans-khyber-pakhtunkhwa-in-2026/article71862809.ece",
+   "date": "2026-12-27T17:06:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Police also claimed to have recovered around 8,000 kilograms of explosives, 214 hand grenades, 156 pistols, 172 rifles, and more than 3,500 rounds of ammunition",
+   "score": 7
+  },
+  {
+   "id": "1a577316032f",
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+   "date": "2026-12-27T16:36:56Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "It was not immediately clear whether there was any link between that incident and ‌the shelling that damaged the pumping station, which ​is located near Israel's area of operations",
+   "score": 6
+  },
+  {
+   "id": "0a3a1012adfe",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
+   "date": "2026-12-27T16:01:33Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
+   "score": 8,
+   "dup_of": "d8efb1a48ad7"
+  },
+  {
+   "id": "6487574f4dc3",
+   "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+   "date": "2026-12-27T15:44:46Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "The strikes mark an escalation in Israeli military action ‌in Lebanon ⁠since Prime Minister Gadi Eisenkot took office earlier this month",
+   "score": 8,
+   "dup_of": "edd9eb6822ee"
+  },
+  {
+   "id": "44728f998971",
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+   "date": "2026-12-27T14:42:35Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+   "score": 8
+  },
+  {
+   "id": "2fcbf365ec10",
+   "title": "درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cm2kk5gv35d4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T15:29:40Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "گادی آیزنکوت، نخست‌وزیر اسرائیل، در پی وقوع یک اعتراض خشونت‌آمیز دیگر علیه دولتش، از رهبران تمام طیف‌های سیاسی خواست تا مسئولانه رفتار کنند. او اظهار داشت که مردم حق دارند از دیدگاه‌های خود دفاع کنند، اما خواستار برخورد قاطع با کسانی شد که به خشونت دامن می‌زنند یا به آن متوسل می‌شوند. اعتراضات شنبه به درگیری خشونت‌آمیز با پلیس انجامید که در جریان آن بیش از ۱۰۰ نفر بازداشت شدند.",
+   "score": 7,
+   "dup_of": "09781ebd3ef4"
+  },
+  {
+   "id": "2f9bd7b8487d",
+   "title": "إصابات عديدة في اشتباكات بين متظاهرين مؤيدين لنتنياهو والشرطة الإسرائيلية",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6zxx88x22wyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T15:53:57Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "استخدمت شرطة مكافحة الشغب قنابل صوتية بينما اخترق مئات المتظاهرين الحواجز ووصلوا إلى الطريق السريع الرئيسي في تل أبيب.",
+   "score": 7,
+   "dup_of": "2fcbf365ec10"
+  },
+  {
+   "id": "e90ea9ecd327",
+   "title": "إيران: سنواصل عملنا النووي \"بعزم أكبر من ذي قبل\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cqvggm99en79o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T17:26:16Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي يؤكد أنه لم يطرأ أي تراجع على وتيرة الأنشطة النووية الإيرانية أو على نطاقها، ويتهم الوكالة الدولية للطاقة الذرية بالسعي لتقييم آثار الضربات العسكرية لصالح خصوم طهران...",
+   "score": 8,
+   "dup_of": "44728f998971"
+  },
+  {
+   "id": "7ef48e06d3b6",
+   "title": "العراق: كيف يمكن احتواء التصعيد الجاري بين الحكومة وكتائب حزب الله؟",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c6rmm7vn7elko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T17:43:40Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "أعلن مكتب القائد العام للقوات المسلحة العراقية، السبت 26 ديسمبر/كانون الأول 2026، رفع درجة الإنذار ومستوى الاستعداد القتالي إلى أقصى مستوياتهما في عموم البلاد، في أعقاب تهديدات أطلقتها كتائب حزب الله العراقية، طالت السفارة الأمريكية في بغداد ومصالح اقتصادية مرتبطة برئيس الوزراء العراقي، علي الزيدي.",
+   "score": 7,
+   "dup_of": "c02386f180e7"
   }
  ]
 }
