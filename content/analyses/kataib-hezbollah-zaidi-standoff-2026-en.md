@@ -10,6 +10,8 @@ focus_keyword: "Kataib Hezbollah"
 seo_title: "Kataib Hezbollah vs al-Zaidi: Iraq's arms monopoly and Iran"
 meta_description: "Analysis of Kataib Hezbollah's standoff with Ali al-Zaidi's government: threats to the PM's interests, Baghdad's alert, a stand-down order and Iran's mediation."
 translated: true
+image: /assets/uploads/kataib-hezbollah-zaidi-standoff-2026.jpg
+image_alt: "Iraqi Prime Minister Ali al-Zaidi speaking"
 ---
 On December 26, Kataib Hezbollah told residents near the US embassy in Baghdad to stay at least 250 metres away from 6pm. The group accused Iraqi Prime Minister Ali al-Zaidi of crossing a "red line" by arresting its members. However, the main threat targeted the prime minister's personal interests. According to The National, Abu Mujahid al-Assaf, the group's security official, gave depositors at Al-Janoob Bank, which the group links to al-Zaidi, and employees of his companies three days to withdraw their money or quit.
 

@@ -10,6 +10,8 @@ focus_keyword: "Abu Issa killing"
 seo_title: "Abu Issa killing: Hezbollah, the Lebanese state and the ceasefire"
 meta_description: "Analysis of the Abu Issa killing near Beirut: Israel's message under Eisenkot, the Lebanese government's response and the test for the June ceasefire."
 translated: true
+image: /assets/uploads/abu-issa-killing-hezbollah-2026.jpg
+image_alt: "Smoke rising over residential buildings after an air strike"
 ---
 The Abu Issa killing on the evening of December 26 was Israel's first strike near Beirut since June. The Israeli military said it had targeted Bilal Abu Issa, Hezbollah's military chief of staff, in the Dohat al-Hoss area southeast of Beirut. Hezbollah confirmed his death the following day and called it a "treacherous Israeli attack". According to AFP, his real name was Mohammad Ali Sharaf, and Lebanon's health ministry said three people were killed, including a woman.
 
