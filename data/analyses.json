@@ -1,6 +1,78 @@
 {
- "count": 33,
+ "count": 35,
  "items": [
+  {
+   "id": "kataib-hezbollah-zaidi-standoff-2026",
+   "date": "2026-12-27",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "topics": [
+    "iran-policy",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Kataib Hezbollah versus al-Zaidi: Testing Iraq's state monopoly on arms and Tehran's role",
+     "summary": "After the arrest of its members, Kataib Hezbollah threatened the Iraqi prime minister's personal interests and then ordered its fighters to stand down. The crisis tests both the al-Zaidi government and Iran's mediation.",
+     "focus_keyword": "Kataib Hezbollah",
+     "image": "/assets/uploads/kataib-hezbollah-zaidi-standoff-2026.jpg",
+     "url": "analysis/kataib-hezbollah-zaidi-standoff-2026-en.html"
+    },
+    "fa": {
+     "title": "کتائب حزب الله در برابر الزیدی؛ آزمون انحصار سلاح در عراق و نقش تهران",
+     "summary": "کتائب حزب الله پس از بازداشت اعضایش، منافع شخصی نخست وزیر عراق را تهدید کرد و سپس به نیروهایش دستور توقف داد؛ این بحران، توان دولت الزیدی و میانجیگری ایران را هم زمان می سنجد.",
+     "focus_keyword": "کتائب حزب الله",
+     "image": "/assets/uploads/kataib-hezbollah-zaidi-standoff-2026.jpg",
+     "url": "analysis/kataib-hezbollah-zaidi-standoff-2026-fa.html"
+    },
+    "ar": {
+     "title": "كتائب حزب الله في مواجهة الزيدي: اختبار حصر السلاح في العراق ودور طهران",
+     "summary": "بعد اعتقال عدد من أعضائها، هددت كتائب حزب الله المصالح الشخصية لرئيس الوزراء العراقي ثم أمرت مقاتليها بالتريث؛ وتختبر هذه الأزمة في آن واحد حكومة الزيدي والوساطة الإيرانية.",
+     "focus_keyword": "كتائب حزب الله",
+     "image": "/assets/uploads/kataib-hezbollah-zaidi-standoff-2026.jpg",
+     "url": "analysis/kataib-hezbollah-zaidi-standoff-2026-ar.html"
+    }
+   },
+   "added": "2026-12-27T13:46:56Z"
+  },
+  {
+   "id": "abu-issa-killing-hezbollah-2026",
+   "date": "2026-12-27",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Abu Issa killed near Beirut: Where is the June ceasefire heading?",
+     "summary": "The Abu Issa killing, targeting Hezbollah's military chief of staff, was Israel's first strike near Beirut since June. It tests the ceasefire, the disarmament file and Hezbollah's relations with the Lebanese state at the same time.",
+     "focus_keyword": "Abu Issa killing",
+     "image": "/assets/uploads/abu-issa-killing-hezbollah-2026.jpg",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-en.html"
+    },
+    "fa": {
+     "title": "ترور ابو عیسی در حومه بیروت؛ آتش بس ژوئن به کجا می رود؟",
+     "summary": "ترور ابو عیسی، رئیس ستاد نظامی حزب الله، نخستین حمله اسرائیل به حومه بیروت از ژوئن است؛ این حمله آتش بس، پرونده خلع سلاح و رابطه حزب الله با دولت لبنان را هم زمان آزمایش می کند.",
+     "focus_keyword": "ترور ابو عیسی",
+     "image": "/assets/uploads/abu-issa-killing-hezbollah-2026.jpg",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-fa.html"
+    },
+    "ar": {
+     "title": "اغتيال أبو عيسى في ضاحية بيروت: إلى أين يتجه وقف إطلاق النار؟",
+     "summary": "اغتيال أبو عيسى، رئيس أركان حزب الله العسكري، هو أول ضربة إسرائيلية قرب بيروت منذ يونيو، ويختبر في آن واحد وقف إطلاق النار وملف نزع السلاح وعلاقة حزب الله بالدولة اللبنانية.",
+     "focus_keyword": "اغتيال أبو عيسى",
+     "image": "/assets/uploads/abu-issa-killing-hezbollah-2026.jpg",
+     "url": "analysis/abu-issa-killing-hezbollah-2026-ar.html"
+    }
+   },
+   "added": "2026-12-27T13:43:32Z"
+  },
   {
    "id": "iran-france-cyber-diplomacy",
    "date": "2026-12-26",
