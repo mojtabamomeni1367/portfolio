@@ -1,6 +1,41 @@
 {
- "count": 35,
+ "count": 36,
  "items": [
+  {
+   "id": "iran-us-direct-talks-conditions",
+   "date": "2026-12-28",
+   "countries": [
+    "IRN"
+   ],
+   "topics": [
+    "iran-policy",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Direct Iran–US talks: a new channel or new conditions?",
+     "summary": "A reported proposal for direct contact highlights disputes over the sequence of commitments and mediation. Neither side has confirmed that negotiations have begun or agreed on terms.",
+     "focus_keyword": "Direct Iran–US talks",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/iran-us-direct-talks-conditions-en.html"
+    },
+    "fa": {
+     "title": "مذاکره مستقیم ایران و آمریکا؛ تغییر کانال یا تغییر شروط؟",
+     "summary": "پیشنهاد تماس مستقیم، اختلاف بر سر ترتیب تعهدات و نقش میانجی ها را برجسته کرده است. هنوز آغاز رسمی مذاکره یا توافق بر سر شروط گزارش نشده است.",
+     "focus_keyword": "مذاکره مستقیم ایران و آمریکا",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/iran-us-direct-talks-conditions-fa.html"
+    },
+    "ar": {
+     "title": "المفاوضات المباشرة بين إيران والولايات المتحدة: قناة جديدة أم شروط جديدة؟",
+     "summary": "يسلط المقترح المعلن للاتصال المباشر الضوء على الخلاف بشأن ترتيب الالتزامات والوساطة. ولم يؤكد الطرفان بدء المفاوضات أو الاتفاق على الشروط.",
+     "focus_keyword": "المفاوضات المباشرة بين إيران والولايات المتحدة",
+     "image": "/assets/uploads/iran-us-talks-three-fronts-2026.jpg",
+     "url": "analysis/iran-us-direct-talks-conditions-ar.html"
+    }
+   },
+   "added": "2026-12-28T08:55:03Z"
+  },
   {
    "id": "kataib-hezbollah-zaidi-standoff-2026",
    "date": "2026-12-27",
