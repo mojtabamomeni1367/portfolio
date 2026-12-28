@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:20:43Z",
+ "updated": "2026-12-28T11:41:53Z",
  "items": [
   {
    "id": "49709757522b",
@@ -1933,6 +1933,577 @@
    "desc": "جماعة أنصار الله الحوثية تقول إنها هاجمت محطة كهرباء، وما وصفته بأنه \"هدف حساس\" في العاصمة الرياض.",
    "score": 7,
    "dup_of": "43aa0de00646"
+  },
+  {
+   "id": "11fda0c2d361",
+   "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T10:32:44Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Snowfall in Indian-administered Kashmir has exceeded the total recorded in any winter over the past decade, the weather department says.",
+   "score": 2
+  },
+  {
+   "id": "704da69c51b0",
+   "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+   "date": "2026-12-28T10:29:32Z",
+   "countries": [
+    "QAT"
+   ],
+   "desc": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+   "score": 3
+  },
+  {
+   "id": "025c25e50b6a",
+   "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "date": "2026-12-28T10:15:52Z",
+   "countries": [
+    "YEM"
+   ],
+   "desc": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+   "score": 6
+  },
+  {
+   "id": "ffe140594f41",
+   "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+   "date": "2026-12-28T09:41:47Z",
+   "countries": [
+    "TUR"
+   ],
+   "desc": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+   "score": 1
+  },
+  {
+   "id": "20aa23e6268c",
+   "title": "Why Netanyahu needs chaos",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+   "date": "2026-12-28T07:21:08Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "The goal is to bring down the new government but not hold new elections.",
+   "score": 4
+  },
+  {
+   "id": "d4df80c19e06",
+   "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+   "date": "2026-12-28T07:20:59Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+   "score": 6,
+   "dup_of": "97d18a6044c6"
+  },
+  {
+   "id": "a4a3d392a409",
+   "title": "Israeli air strike interrupts live report in eastern Lebanon",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+   "date": "2026-12-28T07:12:14Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+   "score": 6,
+   "dup_of": "edd9eb6822ee"
+  },
+  {
+   "id": "0184bf29ff93",
+   "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+   "date": "2026-12-28T07:11:29Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+   "score": 8
+  },
+  {
+   "id": "b4b013de13b6",
+   "title": "Three explosions in Beirut’s southern suburbs",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "date": "2026-12-28T02:16:37Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+   "score": 6,
+   "dup_of": "97d18a6044c6"
+  },
+  {
+   "id": "621fe59684ea",
+   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+   "date": "2026-12-28T06:40:12Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the G",
+   "score": 4
+  },
+  {
+   "id": "7023789f0c7d",
+   "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+   "date": "2026-12-28T03:33:01Z",
+   "countries": [
+    "ISR",
+    "LBN"
+   ],
+   "desc": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes. Initial media reports citing unnamed sources suggested Israel had conducted new air strikes, which both an Israeli military official and Hezbollah quickly denied. Read our liveblog to see how the day's events unfolded.",
+   "score": 6,
+   "dup_of": "d4df80c19e06"
+  },
+  {
+   "id": "dcd969fbf0de",
+   "title": "Iran claims 'US defeat on Iran' behind attack on Cuba",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-claims-us-defeat-iran-behind-attack-cuba",
+   "date": "2026-12-28T10:58:45Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran claims 'US defeat on Iran' behind attack on Cuba Ebrahim Azizi, chairman of the National Security and Foreign Policy Commission of the Iranian parliament, claimed the US attack on Cuba is “an attempt by President Donald Trump to escape the impasse of his defeat in Iran”. Speaking on Iranian state television, Azizi said \"the Americans – and Trump in particular – have taken this action to break out of this impasse and the psychological state it has created.” He called on the government and armed forces of Cuba “to take a lesson from the Iranian people and expel the Americans from their regi",
+   "score": 5
+  },
+  {
+   "id": "8d1587135f9a",
+   "title": "Iran condemns US 'military aggression' against Cuba",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-condemns-us-military-aggression-against-cuba",
+   "date": "2026-12-28T10:45:32Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran condemns US 'military aggression' against Cuba Iran's foreign ministry on Monday condemned what it described as US \"military aggression\" against Cuba, after President Donald Trump said Washington had carried out a strike in Havana. \"I have just learnt that the United States has carried out a military act of aggression against Cuba,\" ministry spokesman Esmaeil Baqaei said during a weekly press conference. \"We condemn this crime, this military aggression, in the strongest terms.\"",
+   "score": 5,
+   "dup_of": "dcd969fbf0de"
+  },
+  {
+   "id": "f87c96743dc7",
+   "title": "Israeli settler violence and settlement expansion reach record highs in 2026",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/israeli-settler-violence-2026-reach-record-highs",
+   "date": "2026-12-28T09:00:09Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli settler violence and settlement expansion reach record highs in 2026 Submitted by Mera Aladam on Thu, 12/17/2026 - 23:06 More than 2,500 settler attacks against Palestinians have been recorded, as displacement surges and Israel accelerates settlement expansion across the occupied West Bank Israeli settlers watch Palestinian farmers picking olives in the village of Turmus Ayya, north east of Ramallah in the occupied West Bank, on 21 October 2026 (Zain Jaafar/AFP) Off The year 2026 was meant to bring Palestinians some respite following the signing of a ceasefire agreement in Gaza, intend",
+   "score": 7
+  },
+  {
+   "id": "10832fa9a28d",
+   "title": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+   "date": "2026-12-28T11:11:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units, President Zardari voiced his opposition to the possible creation of a Karachi province, saying that the metropolis was the “jugular vein of Sindh”. “I say for my Sindhu mother: no one sells their mother,” the president told a huge gathering in Larkana’s Garhi Khuda Bakhsh to mark the 19th death anniversary of former pr",
+   "score": 6,
+   "dup_of": "c319a8130f2f"
+  },
+  {
+   "id": "e2eb97596a45",
+   "title": "3 terrorists killed in intelligence-based operation in KP's Hangu: state media",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054357/3-terrorists-killed-in-intelligence-based-operation-in-kps-hangu-state-media",
+   "date": "2026-12-28T10:42:40Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Security forces have killed three terrorists and injured several others in an intelligence-based operation (IBO) in Khyber Pakhtunkhwa’s Hangu district, state-run Radio Pakistan reported on Monday. The IBO was carried out in Hangu’s Ghalochina village, the outlet reported citing security sources. The terrorists were involved in attacks against security forces and civilians, and were effectively targeted during the security forces’ relentless counter-terrorism campaign under the vision ‘Azm-i-Istehkam’, Radio Pakistan added. A large quantity of weapons and ammunition was also recovered from the",
+   "score": 6
+  },
+  {
+   "id": "1521a4d86f2d",
+   "title": "Ousted prime minister Sheikh Hasina says denied entry into Bangladesh",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054337/ousted-prime-minister-sheikh-hasina-says-denied-entry-into-bangladesh",
+   "date": "2026-12-28T08:04:15Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday she had been denied entry to her homeland by Dhaka authorities as she attempted to return from exile in India. “This is my country. My father liberated the country. Now, the authority, the illegal authority actually, they didn’t allow me to go,” she told reporters at the Petrapole crossing in India’s West Bengal state. “They locked the gate and also placed trucks and containers so that we cannot go out.” #WATCH | Petrapole, West Bengal | After being denied entry to Bangladesh, ousted PM Sheikh Hasina says, \"I will go back very soon.",
+   "score": 8,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "efb074498100",
+   "title": "PM expresses commitment to resolving business community's woes in meeting with FPCCI chief",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054352/pm-expresses-commitment-to-resolving-business-communitys-woes-in-meeting-with-fpcci-chief",
+   "date": "2026-12-28T08:36:28Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "In a meeting with the newly elected president of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI), Prime Minister Shehbaz Sharif on Monday expressed his commitment to resolving the problems of the business community and stabilising the country’s economy. In a statement, the Prime Minister’s Office said that S.M. Tanveer, the new FPCCI chief, called on the premier. The premier congratulated Tanveer on assuming office and expressed his commitment to resolving the business community’s problems and stabilising the country’s economy, the statement said. وزیراعظم محمد شہباز شریف ",
+   "score": 3
+  },
+  {
+   "id": "295495c9bd62",
+   "title": "PM Shehbaz assures AJK of Centre's support amid heavy snowfall, landslides",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054347/pm-shehbaz-assures-ajk-of-centres-support-amid-heavy-snowfall-landslides",
+   "date": "2026-12-28T07:52:03Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Prime Minister Shehbaz Sharif on Monday assured the Azad Jammu and Kashmir (AJK) government of the federal government’s assistance amid recent heavy snowfall in the region. Officials said on Sunday that at least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in AJK’s mountainous areas, while one person went missing after a bridge collapsed into the Neelum River. In a telephone conversation with AJK Prime Minister Syed Iftikhar Ali Gillani on Monday, PM Shehbaz expressed deep grief over the loss of precious human lives. Ac",
+   "score": 3
+  },
+  {
+   "id": "f86de9e014c4",
+   "title": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border",
+   "date": "2026-12-28T06:00:52Z",
+   "countries": [
+    "EGY",
+    "KWT",
+    "PAK",
+    "QAT",
+    "SAU",
+    "TUR"
+   ],
+   "desc": "Pakistan, along with Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye, on Sunday expressed concern at the renewed escalation in Sudan amid a civil war in the country, the Foreign Office (FO) said late on Sunday. Last week, the rival armies in the war clashed ‌near the border with Ethiopia after the Sudanese Armed Forces and residents said the paramilitary Rapid Support Forces (RSF) had launched an attack from within Ethiopian territory. Sudan’s military-led ​government had ​been warning for weeks that the ‌RSF ⁠were amassing forces inside Ethiopia in an attempt to ​bolster ​a ⁠new eastern front ",
+   "score": 5
+  },
+  {
+   "id": "15e75c9224ec",
+   "title": "Kabul hasn’t pulled out of Pakistan peace talks, says Muttaqi",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054299/kabul-hasnt-pulled-out-of-pakistan-peace-talks-says-muttaqi",
+   "date": "2026-12-28T02:36:32Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "KARACHI: Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but Islamabad’s demands are unacceptable and uni­mplementable, Taliban For­­eign Minister Amir Khan Muttaqi has told Al Jazeera. The two neighbours have been locked in a cycle of cross-border attacks since late last year, with the fighting killing dozens of people on both sides and disrupting trade and travel. A truce was negotiated in Qatar’s capital Doha in October 2025, but soon collapsed. Afghan Foreign Minister Amir Khan Muttaqi tells Al Jazeera in an exclusive interview that Kabul remains committ",
+   "score": 8,
+   "dup_of": "5a3370fc666b"
+  },
+  {
+   "id": "73b5edcf11fe",
+   "title": "Traders urge govt to refine, renegotiate several free-trade agreements",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054290/traders-urge-govt-to-refine-renegotiate-several-free-trade-agreements",
+   "date": "2026-12-28T03:17:20Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking to the media at the FPCCI regional office here on Sunday, the newly elected president of the FPCCI, S.M. Tanveer, called for a long-term industrial policy covering at least 10 years and demanded a reduction in electricity tariffs for industries to below nine US cents per unit to improve their competitiveness. The newly ",
+   "score": 3
+  },
+  {
+   "id": "fc282cb87bd8",
+   "title": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+   "date": "2026-12-28T07:54:48Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "A shopkeeper uses a weighing scale to weigh firewood at a shop — Fahim Siddiqi/White Star KARACHI: Gas loadshedding and soaring prices of liquefied petroleum gas (LPG) have forced low-income households in many parts of Karachi to make do with traditional wood-fired stoves for everyday cooking, taking many families back to the era when firewood was the primary source of fuel for preparing meals. Karachi, like other parts of the country, has been facing a serious gas crisis. The Sui Southern Gas Company had promised to provide gas during the three meal times in winter, but in many areas, gas eit",
+   "score": 3
+  },
+  {
+   "id": "57373cd0737a",
+   "title": "Judicial body to probe KP placer gold contracts, says Kundi",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054283/judicial-body-to-probe-kp-placer-gold-contracts-says-kundi",
+   "date": "2026-12-28T04:35:10Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "SUKKUR: Khyber Pakhtunkhwa Governor Faisal Karim Kundi on Sunday said a judicial commission had been constituted to investigate placer gold contracts awarded by the non-functional provincial government, adding that around 800 mining leases had also been cancelled . Talking to the media, the governor alleged that the non-functional KP government had awarded five-year placer gold contracts worth Rs4 billion. He claimed that around 90 kilograms of gold were extracted every month, with 80 per cent of it being smuggled to Afghanistan. The judicial commission would investigate the entire matter, he ",
+   "score": 2
+  },
+  {
+   "id": "2fdae3965215",
+   "title": "Nat­ional Highway Authority teams mobilised to clear roads",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054293/national-highway-authority-teams-mobilised-to-clear-roads",
+   "date": "2026-12-28T03:12:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The Nat­ional Highway Authority (NHA) and the Gilgit-Baltistan (GB) authorities are scrambling manpower and machinery for clearing roads covered by snow so that the locals and tourists in Khyber Pakhtunkhwa (KP) and GB do not face travel disruptions. On the directives of Federal Minister for Comm­unications Abdul Aleem Khan, the NHA chairman issued urgent instructions to all field formations in the snow affected areas to remain on high alert amid severe weather and snowfall across the region. According to an NHA spokesperson, snowfall is currently underway in Low­ari Tunnel, Chitral",
+   "score": 2
+  },
+  {
+   "id": "c7bffc649d6c",
+   "title": "Iran says clear protocol must for bombed nuclear sites inspection",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054289/iran-says-clear-protocol-must-for-bombed-nuclear-sites-inspection",
+   "date": "2026-12-28T03:24:55Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "TEHRAN: The Iranian Atomic Energy Organisation chief affirmed on Sunday that any inspection of nuclear facilities, which were jointly bombed by US and Israel, must be based on a clear and specific protocol. “Current security and wartime conditions do not permit inspections to take place without mutually agreed-upon arrangements,” Mohammad Eslami said while speaking at the 27th Exhibition of Research and Technology Achievements. He said the regulations of the International Atomic Energy Agency (IAEA) do not include a specific protocol for handling nuclear facilities that have come under militar",
+   "score": 8
+  },
+  {
+   "id": "bb69ef0034b9",
+   "title": "Govt eyes vaccine self-reliance amid supply concerns",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054285/govt-eyes-vaccine-self-reliance-amid-supply-concerns",
+   "date": "2026-12-28T04:10:39Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Cabinet committee on local vaccine production to meet this week • Annual vaccine imports projected to surge from $340m to $1.2bn by 2030 • Pharma industry seeks binding 10-year procurement contracts ISLAMABAD: Pakistan is stepping up efforts to become self-reliant in vaccine production amid rising import costs and concerns over supply disruptions, with the Cabinet Committee on Indigenous Vaccine Manufacturing, headed by the law minister, scheduled to meet this week. The federal cabinet has already granted approval to the draft ‘National Policy for Advancing Indigenous Vaccine Production’, de",
+   "score": 2
+  },
+  {
+   "id": "4452b6b19f41",
+   "title": "Regu­latory fram­ework after Discos privatisation proposed",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054295/regulatory-framework-after-discos-privatisation-proposed",
+   "date": "2026-12-27T23:42:09Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Ahead of the priva­tisation of three power distribution compa­nies (Discos) before the end of fiscal year 2026-27, the Privatisation Com­mi­ssion on Sunday unv­eiled details of a proposed post-priv­atisation regu­latory fram­ework aimed at tran­s­fo­rming the coun­try’s ail­ing power distri­bution sector. The proposed reforms are designed to reduce distribution losses and the fina­ncial burden on the national exch­equer, mob­ilise domestic and foreign investment, improve oper­ational effici­ency and del­iver better and more reli­able electricity services to consumers, while ensuring",
+   "score": 2
+  },
+  {
+   "id": "8d1c420b91a6",
+   "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
+   "date": "2026-12-28T11:20:31Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Sheikh Hasina’s ouster from power in 2024 and eventual attempt to return to Bangladesh two years later has been a closely watched international development across the globe",
+   "score": 4,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "24e25b04f7f7",
+   "title": "Denied entry to Bangladesh, Sheikh Hasina says she will attempt again next month | As it happened",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece",
+   "date": "2026-12-28T11:14:29Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "“They (Bangladesh side) did not tell us anything. They put everything under lock and key and started throwing bombs. We cannot risk lives of so many people,” said Ms. Hasina after an unsuccessful attempt to reach her homeland.",
+   "score": 4,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "05907079fa03",
+   "title": "Sheikh Hasina came to India legally at Bangladesh government’s request, says official",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+   "date": "2026-12-28T09:51:50Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "India responds to Dhaka’s extradition demand, saying the former Bangladesh Prime Minister has expressed her intention to return to her country of her own free will",
+   "score": 7,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "180fb6c0c546",
+   "title": "Iran says it received ‘message’ from U.S. on direct talks",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece",
+   "date": "2026-12-28T09:21:31Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Tehran describes the communication as psychological warfare after reports that U.S. officials sought negotiations to avert further escalation",
+   "score": 9,
+   "dup_of": "1784c56be499"
+  },
+  {
+   "id": "f2fc20bcd4a6",
+   "title": "Sheikh Hasina denied entry into Bangladesh as she attempts to return two years after fleeing to India",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece",
+   "date": "2026-12-28T07:44:39Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "The former Prime Minister said she would return to New Delhi and announce a new date of return",
+   "score": 8,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "8d47090d152a",
+   "title": "Alleged BNP leader among three held with firearms ahead of Hasina’s planned Bangladesh return",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/alleged-bnp-leader-among-three-held-with-firearms-ahead-of-hasinas-planned-bangladesh-return/article71864056.ece",
+   "date": "2026-12-28T05:21:39Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Petrapole is near the railhead town of Bongaon. Bangladesh Nationalist Party is the ruling party in the neighbouring country",
+   "score": 6,
+   "dup_of": "c01ece5839ee"
+  },
+  {
+   "id": "9a83a1569209",
+   "title": "Eisenkot creates task force to tackle violence after 100 arrested during riots",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-creates-task-force-to-tackle-violence-after-100-arrested-during-riots/article71863951.ece",
+   "date": "2026-12-28T05:08:24Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Saturday's demonstration was the third consecutive weekly protest called by Netanyahu since Eisenkot's government took office on December 10",
+   "score": 6,
+   "dup_of": "ea10c2ef5793"
+  },
+  {
+   "id": "5bf7d71f028e",
+   "title": "Sheikh Hasina arrives in Kolkata, heads for Petrapole border: Awami League leader",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71863834.ece",
+   "date": "2026-12-28T05:00:49Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Security has been tightened along the India-Bangladesh border at Petrapole in West Bengal's North 24 Parganas district following the announcement, with the BSF intensifying surveillance and deploying additional personnel",
+   "score": 7,
+   "dup_of": "0184bf29ff93"
+  },
+  {
+   "id": "6c2d47ece2b3",
+   "title": "Oil falls as U.S. push for direct talks with Iran reduces West Asia tensions",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-west-asia-tensions/article71863847.ece",
+   "date": "2026-12-28T04:50:32Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Brent futures ​were down 55 cents, or 0.61%, ⁠at $90.25 a barrel at 0139 GMT, while U.S. West Texas Intermediate futures were down 50 cents, or 0.62%, at $80.43",
+   "score": 7,
+   "dup_of": "1784c56be499"
+  },
+  {
+   "id": "8ddd371cb04e",
+   "title": "Israeli forces kill four in Gaza including 11-year-old girl: civil defence",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-forces-kill-four-in-gaza-including-11-year-old-girl-civil-defence/article71863890.ece",
+   "date": "2026-12-28T03:34:42Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "At least 84 Palestinians have been killed since Gadi Eisenkot's new government took office on December 10, according to an AFP tally based on figures from Gaza's Health Ministry",
+   "score": 7,
+   "dup_of": "8893567b161f"
+  },
+  {
+   "id": "0c5d7a7ad85d",
+   "title": "World in 2026: A year of fire, fury, fall and freeze",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/world-in-2026-a-year-of-fire-fury-fall-and-freeze/article71860111.ece",
+   "date": "2026-12-27T02:12:50Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "From the U.S.-Israel war on Iran and the continuing conflict in Ukraine to Europe’s protest wave and the rise of the far right, Netanyahu’s fall in Israel and the U.S.-China summits that produced a trade truce, the world saw disruptions deepen even as the great powers maintained a fragile stability",
+   "score": 2
+  },
+  {
+   "id": "127cd3c9381b",
+   "title": "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c9777j33p31no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T05:59:17Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "«وقتی کلیسای سوخته را دیدم، اشکم سرازیر شد، هنوز هم غم آن را با خود دارم. هر روز که وارد کلیسا می‌شوم یا به آن فکر می‌کنم، گریه‌ام می‌گیرد.» کشیش بشار فوادله این سخنان را در گفت‌وگو با بی‌بی‌سی موندو از روستای طیبه، تنها روستای کاملا مسیحی‌نشین کرانه باختری، بیان می‌کند. او می‌گوید: «برای سنگ‌ها گریه نمی‌کنم. برای تاریخ رستگاری در تک‌تک چیزهای داخل کلیسا گریه می‌کنم: کتاب مقدس و صلیبی که سوختند، همین‌ طور درخت کریسمس و آخور، همه چیزهایی که به خود ما و تاریخمان پیوند دارند.»",
+   "score": 6
+  },
+  {
+   "id": "332c836dce26",
+   "title": "الشيخة حسينة المحكومة بالإعدام تظهر من منفاها وتطالب بالعودة إلى بنغلاديش",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cwn88xp5kx8mo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T11:20:04Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "نقلت وكالة رويترز عن كبير ممثلي ​الادعاء في محكمة الجرائم الدولية ‌في ⁠بنغلاديش، أمين ​الإسلام، قوله إن داكا ستنفذ حكم الإعدام ​الصادر بحق الشيخة حسينة ⁠إذا عبرت إلى ​بلادها.",
+   "score": 8,
+   "dup_of": "0184bf29ff93"
   }
  ]
 }
