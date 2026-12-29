@@ -1,6 +1,78 @@
 {
- "count": 36,
+ "count": 38,
  "items": [
+  {
+   "id": "iran-1406-budget-fiscal-pressure",
+   "date": "2026-12-29",
+   "countries": [
+    "IRN"
+   ],
+   "topics": [
+    "iran-policy",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "Iran's 1406 Budget: Can the Domestic Economy Sustain the Cost of War?",
+     "summary": "Iran's 1406 budget bill outlines the fiscal gap, planned central bank borrowing and trade-offs between reconstruction, household welfare and debt.",
+     "focus_keyword": "Iran's 1406 budget",
+     "image": "/assets/uploads/iran-1406-budget-cover.jpg",
+     "url": "analysis/iran-1406-budget-fiscal-pressure-en.html"
+    },
+    "fa": {
+     "title": "بودجه ۱۴۰۶ ایران؛ آیا انتقال هزینه جنگ به اقتصاد داخلی پایدار است؟",
+     "summary": "لایحه بودجه ۱۴۰۶ ایران چه تصویری از کسری عملیاتی، استقراض از بانک مرکزی، قدرت خرید خانوارها و توان بازسازی کشور در شرایط محاصره نفتی ارائه می دهد؟",
+     "focus_keyword": "بودجه ۱۴۰۶ ایران",
+     "image": "/assets/uploads/iran-1406-budget-cover.jpg",
+     "url": "analysis/iran-1406-budget-fiscal-pressure-fa.html"
+    },
+    "ar": {
+     "title": "موازنة إيران لعام 1406: هل يتحمل الاقتصاد الداخلي تكلفة الحرب؟",
+     "summary": "ماذا يكشف مشروع موازنة إيران لعام 1406 عن العجز التشغيلي والاقتراض من البنك المركزي والقدرة الشرائية وإعادة الإعمار؟",
+     "focus_keyword": "موازنة إيران لعام 1406",
+     "image": "/assets/uploads/iran-1406-budget-cover.jpg",
+     "url": "analysis/iran-1406-budget-fiscal-pressure-ar.html"
+    }
+   },
+   "added": "2026-12-29T09:54:28Z"
+  },
+  {
+   "id": "west-bank-settlement-expansion-eisenkot",
+   "date": "2026-12-29",
+   "countries": [
+    "ISR",
+    "PSE",
+    "SAU"
+   ],
+   "topics": [
+    "mena-sa",
+    "security"
+   ],
+   "versions": {
+    "en": {
+     "title": "West Bank settlement expansion in 2026: a test for Eisenkot",
+     "summary": "West Bank settlement expansion tests Eisenkot's policy toward Palestinians, civilian protection and Saudi Arabia's conditions for normalization with Israel.",
+     "focus_keyword": "West Bank settlement expansion",
+     "image": "/assets/uploads/west-bank-settlement-cover.jpg",
+     "url": "analysis/west-bank-settlement-expansion-eisenkot-en.html"
+    },
+    "fa": {
+     "title": "شهرک سازی در کرانه باختری در ۲۰۲۶؛ آزمون دولت آیزنکوت",
+     "summary": "تصمیم های دولت آیزنکوت درباره شهرک سازی در کرانه باختری، امنیت فلسطینیان و شروط عربستان را در مسیر عادی سازی روابط با اسرائیل بررسی می کنیم.",
+     "focus_keyword": "شهرک سازی در کرانه باختری",
+     "image": "/assets/uploads/west-bank-settlement-cover.jpg",
+     "url": "analysis/west-bank-settlement-expansion-eisenkot-fa.html"
+    },
+    "ar": {
+     "title": "الاستيطان في الضفة الغربية عام 2026: اختبار حكومة آيزنكوت",
+     "summary": "تحلل هذه المادة قرارات حكومة آيزنكوت بشأن الاستيطان وحماية الفلسطينيين وشروط السعودية للتطبيع مع إسرائيل.",
+     "focus_keyword": "الاستيطان في الضفة الغربية",
+     "image": "/assets/uploads/west-bank-settlement-cover.jpg",
+     "url": "analysis/west-bank-settlement-expansion-eisenkot-ar.html"
+    }
+   },
+   "added": "2026-12-29T09:54:28Z"
+  },
   {
    "id": "iran-us-direct-talks-conditions",
    "date": "2026-12-28",
