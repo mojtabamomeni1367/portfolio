@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:44:30Z",
+ "updated": "2026-12-30T06:42:04Z",
  "items": [
   {
    "id": "d06b94d951a7",
@@ -1275,6 +1275,360 @@
    ],
    "desc": "یک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس بازداشت کردند و به آمریکا بردند. یک سال بعد، مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از همکارانش همچنان در قدرتند.",
    "score": 5
+  },
+  {
+   "id": "478d159f6d7d",
+   "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "date": "2026-12-30T02:30:36Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "score": 8,
+   "dup_of": "f0bd3163a9d1"
+  },
+  {
+   "id": "0bc867c4b2f8",
+   "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+   "date": "2026-12-30T00:00:00Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+   "score": 4,
+   "dup_of": "d06b94d951a7"
+  },
+  {
+   "id": "9ee8781cc9e2",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+   "date": "2026-12-29T23:42:03Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "desc": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+   "score": 8,
+   "dup_of": "cc8d7ce89054"
+  },
+  {
+   "id": "56ac321370bd",
+   "title": "The best year: In 1176BCE, the ‘downfall of civilisation’ gave many their first taste of freedom | Josephine Quinn",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/the-best-year-1176bce-downfall-civilisation-freedom-bronze-age-collapse",
+   "date": "2026-12-30T06:00:14Z",
+   "countries": [
+    "EGY"
+   ],
+   "desc": "It spelled disaster for the rich and powerful – but for peasant farmers, traders and artisans, the bronze age collapse offered a new beginning In the eighth year of his reign, dated by the best scholarly guess to 1177BCE, the Egyptian pharaoh Ramesses III repelled coordinated attacks on his kingdom from land and sea. According to the account carved on the wall of his mortuary temple at Luxor, the aggressors were foreigners who had already menaced the eastern coasts of the Mediterranean. Despite Ramesses’ claim to have prevailed, these battles terminally weakened his empire, and the dramatic ev",
+   "score": 1
+  },
+  {
+   "id": "386320aef888",
+   "title": "Lebanon’s video game developers on a quest to remake their country",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+   "date": "2026-12-30T05:00:11Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut. In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police. Continue reading...",
+   "score": 3
+  },
+  {
+   "id": "999953328a15",
+   "title": "Islamabad serves as ‘mediator of choice’ in major disputes: envoy",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054716/islamabad-serves-as-mediator-of-choice-in-major-disputes-envoy",
+   "date": "2026-12-30T03:18:11Z",
+   "countries": [
+    "IRN",
+    "PAK"
+   ],
+   "desc": "WASHINGTON: Pakistan has often been the “mediator of choice” in major international disputes, as demonstrated during the Iran-US war, Islamabad’s ambassador in Washington, Rizwan Saeed Sheikh, observed on Monday. Linking the country’s diplomatic role to Quaid-i-Azam Muhammad Ali Jinnah’s vision of Pakistan as “the pivot of the world”, the ambassador described how the country’s strategic location further enhances its global significance. Speaking at the inauguration of a “Quaid Corner” at the Pakistan embassy in Washington, Ambassador Sheikh said Islamabad had repeatedly demonstrated its abilit",
+   "score": 5
+  },
+  {
+   "id": "cae529881bad",
+   "title": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+   "date": "2026-12-29T23:29:16Z",
+   "countries": [
+    "JOR",
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry. During a meeting between Petroleum Mini­ster Ali Pervaiz Malik and Jordanian Ambassador Dr Maen Khreasat, both sides decided to appoint focal persons and arrange virtual business-to-business sessions to fast-track practical collaboration. During the meeting, the two countries agreed that there is significant potential to deepen cooperation and tran",
+   "score": 6
+  },
+  {
+   "id": "165729c5dfa5",
+   "title": "National Assembly panel proposes 15-year agriculture plan",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054676/national-assembly-panel-proposes-15-year-agriculture-plan",
+   "date": "2026-12-30T03:38:19Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Assembly Standing Committee on National Food Security on Tuesday recommended formulating and implementing a comprehensive, consistent, long-term 15-year ‘National Agriculture Development Plan’ to ensure the sustainable revival, growth, and modernisation of the agricultural sector. The committee meeting, chaired by MNA Syed Hussain Tariq, stressed that agricultural policies and strategies should maintain continuity rather than undergo frequent changes and new experiments every year. The committee underscored the importance of a clearly defined roadmap, supported by speci",
+   "score": 3
+  },
+  {
+   "id": "690d308cd8fc",
+   "title": "Karachi shivers as mercury stays in single digits",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054651/karachi-shivers-as-mercury-stays-in-single-digits",
+   "date": "2026-12-29T23:31:14Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Mercury remained in single digits in Karachi for the second consecutive day as people continued to endure cold and dry weather on Tuesday. According to the Met Office, the minimum temperature recorded in Karachi was 9 degrees Celsius. The maximum temperature was 24°C, while relative humidity in the morning and evening was 24 per cent and 7pc, respectively. The Met Office said cold and dry weather was likely to prevail over most parts of the province, while misty/foggy mornings were likely in upper and central parts of the province. It said the maximum and minimum temperatures were exp",
+   "score": 1
+  },
+  {
+   "id": "c0bf3ab4aff5",
+   "title": "Death toll from Bangladesh unrest over Hasina rises to 17",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054694/death-toll-from-bangladesh-unrest-over-hasina-rises-to-17",
+   "date": "2026-12-30T04:28:55Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with one of the nation’s most feted cricketers among scores arrested. The unrest, which spread across a quarter of Bangladesh’s 64 districts, has raised fears of a wider campaign of reprisals against Hasina supporters in the nation of 170 million people where she tried to return on Monday. After the 79-year-old’s aborted attempt to walk across the border, clashes erupted between Awami League supporters, rival politic",
+   "score": 8,
+   "dup_of": "8a5b189aea4d"
+  },
+  {
+   "id": "d4372c06b6b2",
+   "title": "Industry itself to repay relief debt: Awais",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054719/industry-itself-to-repay-relief-debt-awais",
+   "date": "2026-12-30T03:05:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Power Mini­ster Awais Leghari has said the debt raised (from banks) under the tariff financing arrangement (to fund the reduction in industrial electricity tariffs ) would be serviced exclusively by the industrial sector, with no other category of consumers bearing its burden. “The rate of Rs25.20 per unit , or nine US cents, includes the debt service surcharge, as well as the repayment and servicing costs of the new financing facility. In line with the prime minister’s clear instructions, the benefit was intended exclusively for industry, covering all units, large and small,” the min",
+   "score": 3
+  },
+  {
+   "id": "2fa5916bd9ce",
+   "title": "Minister meets Bangladesh premier, opposition leader",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054700/minister-meets-bangladesh-premier-opposition-leader",
+   "date": "2026-12-30T03:47:43Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "DHAKA: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal on Tuesday met Bangladeshi Prime Minister Tarique Rahman and Leader of the Opposition Dr Md Shafiqur Rahman to discuss ways to strengthen bilateral relations and expand cooperation in areas of mutual interest. Minister of State-I for Foreign Affairs Humaiun Kobir, Minister of State-II for Foreign Affairs Shama Obaed and Pakistani High Commissioner Imran Hai­der were also present at the meeting with the premier. Separately, during a meeting with Opposition Leader Dr Md Shafiqur Rahman, both sides discussed mat",
+   "score": 5
+  },
+  {
+   "id": "e50e81e8db32",
+   "title": "Helpline launched to help sugarcane growers",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054701/helpline-launched-to-help-sugarcane-growers",
+   "date": "2026-12-29T23:30:03Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The government on Tuesday launched the Mera Kisan Helpline to assist sugarcane growers across the country and ensure fair, transparent procurement during the ongoing harvesting season. According to a press release from the Ministry of National Food Security, the initiative reflects the government’s commitment to protecting farmers’ rights, promoting transparency in agricultural markets, preventing exploitation, and ensuring timely payments to sugarcane growers. Farmers and middlemen can reach the toll-free helpline at 0800-78633 — available 24/7 across all mobile networks — for info",
+   "score": 2
+  },
+  {
+   "id": "01eb22eb0f89",
+   "title": "AJK PM assesses losses after bridge collapse",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+   "date": "2026-12-30T02:52:14Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Tuesday visited snowbound Sharda in Neelum Valley to inspect the site of a bridge collapse and meet families affected by the incident. The visit came a day after Prime Minister She­hbaz Sharif called Mr Gillani to express sorrow over the losses caused by heavy rains and snowfall in AJK and asked him to personally visit Neelum Valley to assess the situation. Accompanied by PML-N AJK president Shah Ghulam Qadir, Legislative Assembly Speaker Chaudhry Tariq Farooq and Education Minister Umair Naeem, Mr Gillani inspected ",
+   "score": 2
+  },
+  {
+   "id": "e5900a63e86f",
+   "title": "Graduating from the IMF",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2054712/graduating-from-the-imf",
+   "date": "2026-12-30T05:10:38Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PAKISTAN’S growing credibility with lenders and rating agencies after coming perilously close to default is no mean achievement. But with the IMF programme due to expire in October 2027, two questions arise. Will Pakistan’s political economy permit the reforms needed to stand on its own feet? Or will another programme be required? Pakistan’s economy has stabilised but not reformed. Many of the adjustments treat symptoms rather than causes. Unless that changes, completing another programme is unlikely to end dependence on the Fund. The foreign exchange constraint: The deeper weakness is an inab",
+   "score": 3
+  },
+  {
+   "id": "9855f6b59ef3",
+   "title": "U.S. envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-envoy-says-theres-no-date-yet-for-next-syria-israel-talks-as-he-pushes-for-constructive-dialogue/article71871531.ece",
+   "date": "2026-12-30T06:18:10Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Israel seized control of a UN-patrolled buffer zone in southern Syria in December 2024, immediately after the ouster of former Syrian President Bashar Assad in an insurgent offensive",
+   "score": 7,
+   "dup_of": "b85b1d194b7c"
+  },
+  {
+   "id": "8c8a13d483d2",
+   "title": "Former Israeli PM Netanyahu refuses to vacate official residence",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/former-israeli-pm-netanyahu-refuses-to-vacate-official-residence/article71871515.ece",
+   "date": "2026-12-30T06:03:39Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Netanyahu was supposed to vacate the residence by January 10 under an agreement to allow the new Prime Minister Eisenkot to move into the house, i24NEWS reported",
+   "score": 6
+  },
+  {
+   "id": "0e80fec05c7e",
+   "title": "Tanker at Saudi refinery hit by projectile: maritime agency",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
+   "date": "2026-12-30T05:45:31Z",
+   "countries": [
+    "SAU",
+    "YEM"
+   ],
+   "desc": "Saudi Civil Defense issued an alert for Jazan province earlier, and the Houthis claimed four attacks against the kingdom including on three energy facilities and one on Abha International Airport",
+   "score": 8
+  },
+  {
+   "id": "81d63a3b2962",
+   "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece",
+   "date": "2026-12-30T05:20:30Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "An Indian government source indicated that Mohamed Ikram Abdul Latheef, the Under Secretary for Strategic Communications at the Maldivian President's Office, was likely trying to enter the country on the wrong visa",
+   "score": 5
+  },
+  {
+   "id": "aad37f03d2ca",
+   "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/north-korean-leader-vows-to-expand-nuclear-arsenal-and-condemns-us-over-cuba-strike/article71871108.ece",
+   "date": "2026-12-30T00:37:02Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The North Korean leader condemned U.S. airstrikes on Cuba as the Trump administration's latest “tyrannical and outrageous” use of force, following military actions in Venezuela and Iran",
+   "score": 4
+  },
+  {
+   "id": "6456ba218daf",
+   "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+   "date": "2026-12-29T07:06:38Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "This turn of developments is deeply concerning and has serious implications for peace and stability in the region, the MEA said in a brief statement",
+   "score": 5
+  },
+  {
+   "id": "8543b58ee5ad",
+   "title": "ترامپ: سلاح‌های کوبا ممکن است از ایران آمده باشد",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/c98rrk41mmp4t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T06:28:56Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "دونالد ترامپ می‌گوید که ایران ممکن است برخی از سلاح‌هایی را که در حملات آمریکا علیه کوبا هدف قرار گرفتند، تأمین کرده باشد. رئیس‌جمهور آمریکا در تلاش برای توجیه بمباران روز دوشنبه در هاوانا پس از انتقادات شدید در سازمان ملل، گفت که این خطر وجود دارد که کوبا پهپاد، موشک و اژدر به کارتل‌های مواد مخدر فروخته باشد یا از آنها برای ایجاد اختلال در کشتیرانی استفاده کرده باشد. او گفت: «این‌ها سلاح‌هایی بسیار قدرتمند هستند. برخی از آن‌ها فناوری قدیمی‌تری داشتند، اما با این حال بسیار نیرومند بودند. برخی دیگر از فناوری جدیدی برخوردار بودند و ما در حال بررسی منشأ آن‌ها هستیم؛ ممکن است از جانب ایران آمده با",
+   "score": 7,
+   "dup_of": "354dfeede961"
+  },
+  {
+   "id": "f7bc1f57e6ad",
+   "title": "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cr0qqwy28l0qo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T05:11:54Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "سال ۲۰۲۶ شاهد رویدادهایی بود که چهره اقتصاد جهانی را تغییر دادند؛ از جنگ ایران گرفته تا بحران‌هایی که صنعت هوش مصنوعی با آنها روبه‌رو شد و افزایش شدید قیمت نفت که به رشد چشمگیر تورم و نرخ بهره در بانک‌های مرکزی بزرگ جهان منجر شد.",
+   "score": 4
+  },
+  {
+   "id": "677e32af4df2",
+   "title": "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/c5n44y0jmlwko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T03:01:14Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "علی زیدی، نخست‌وزیر عراق، در بحبوحه افزایش فشارهای آمریکا برای محدود کردن نفوذ تهران، دستور داده است ارتباط تیپ دوازدهم با جنبش «نجبا»، گروهی نزدیک به ایران، قطع و نیروهای آن در هیئت حشد شعبی ادغام شوند. اما این جنبش چیست، چگونه شکل گرفته و چه نقشی در عراق و سوریه ایفا کرده است؟",
+   "score": 7,
+   "dup_of": "da05f652d841"
+  },
+  {
+   "id": "0501894e7c2b",
+   "title": "ترامب يقول إن الانقسام بين الجمهوريين والديمقراطيين يدفع إيران إلى \"المماطلة\" في التوصل لاتفاق",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/c3n00jz2z5xko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T00:10:10Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "يعزو الرئيس الأمريكي دونالد ترامب سبب عدم التوصل إلى اتفاق مع إيران إلى التهديدات التي يوجهها الديمقراطيون للحزب الجمهوري.",
+   "score": 7
+  },
+  {
+   "id": "30de43e10f05",
+   "title": "كتائب حزب الله العراقية تؤكد التزامها باتفاق تنظيم السلاح، وتقول إن لقاء الزيدي \"أحبط محاولات إثارة الفتنة\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/cxvggejyml1ro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T06:25:47Z",
+   "countries": [
+    "IRQ",
+    "LBN"
+   ],
+   "desc": "أكدت كتائب حزب الله العراقية المدعومة من إيران التزامها باتفاق تنظيم سلاح الفصائل المسلحة، غداة لقاء جمع أمينها العام برئيس الوزراء العراقي علي فالح الزيدي، دون أن تعلن صراحة موافقتها على تسليم سلاحها.",
+   "score": 8
   }
  ]
 }
