@@ -13,8 +13,6 @@ image: /assets/uploads/yemen-saudi-peace-2027.jpg
 image_alt: "Bright map of the Arabian Peninsula focused on Saudi Arabia and Yemen with both national flags"
 ---
 
-# Yemen-Saudi peace: Is the path back to negotiations open?
-
 Reuters’ report on 31 December about a renewed threat to a commercial building in Riyadh and the Saudi-led coalition’s announcement that it had repelled an attack has again brought Yemen-Saudi peace into question. At the time of publication, damage or human harm in that incident had not been confirmed. Nevertheless, intensifying violence in recent weeks shows that Yemen is no longer simply a domestic crisis or a dispute between Riyadh and Sana’a. Concerns about the safety of Saudi residents, the livelihoods of Yemenis and Gulf stability have become interlinked.
 
 Moreover, the relative calm after the 2022 truce and the return of war in summer 2026 exposed the limitations of temporary agreements. The question for the coming year is whether an end to fighting can evolve into a durable political process.
@@ -55,6 +53,8 @@ In conclusion, progress should be measured not merely by fewer reports of fighti
 
 In addition, Yemen-Saudi peace should be measured through humanitarian access and political participation, not fewer headlines alone. Therefore, Yemen-Saudi peace will remain fragile without Yemeni ownership. Ultimately, Yemen-Saudi peace depends on clear, monitored commitments. These steps would also help distinguish a temporary pause from a durable settlement. The Yemen-Saudi peace process also needs neutral monitoring.
 
+
+Yemen-Saudi peace needs monitoring.
 ## Sources and documents
 - [Associated Press, recent Yemen-Saudi escalation coverage](https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818)
 - [ICRC, conduct of hostilities and protection of civilians](https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians)

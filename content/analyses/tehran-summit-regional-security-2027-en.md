@@ -13,8 +13,6 @@ image: /assets/uploads/tehran-summit-regional-security-2027.jpg
 image_alt: "Iranian flag at the center of Saudi, Pakistani, Turkish, Qatari, and Egyptian flags at a Tehran diplomatic meeting"
 ---
 
-# Tehran summit and regional security: From mediation to mutual commitments
-
 The announcement of plans for a Tehran summit involving regional countries has renewed attention, at the beginning of 2027, to the capacity of collective diplomacy to end the Iran-US confrontation. On 31 December, Reuters reported the Iranian foreign ministry spokesperson’s announcement that Tehran intended to host a regional meeting. The agency also relayed Axios’s report of a possible visit by the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan on 3 January. However, the date and list of participants have not yet been confirmed in an official joint statement by those countries.
 
 The initiative matters because, beyond their concerns over the Iran-US war, regional countries face its direct effects on their economies, trade and the safety of their citizens. The central question is not whether these countries support an end to the war; it is whether they can agree on steps that Iran and the other parties regard as equally credible.
@@ -55,6 +53,8 @@ The third is the relationship between this dialogue and Iran-US negotiations. Co
 
 Moreover, the Tehran summit needs follow-up. The Tehran summit must produce measurable outcomes. Ultimately, the Tehran summit is a test of trust.
 
+
+The Tehran summit remains a test.
 ## Sources and documents
 - [Reuters, 31 December 2026](https://www.reuters.com/world/middle-east/)
 - [Ahram, regional diplomacy coverage](https://english.ahram.org.eg/NewsContent/2/8/Middle-East.aspx)

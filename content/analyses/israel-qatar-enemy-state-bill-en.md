@@ -13,8 +13,6 @@ image: /assets/uploads/israel-qatar-enemy-state-bill.jpg
 image_alt: "Israeli and Qatari flags beside a diplomatic conference table"
 ---
 
-# Israel-Qatar relations: Could Bennett's bill close the mediation channel?
-
 Israel-Qatar relations are again at the centre of political disputes in Israel in the closing days of 2026. Former prime minister and Knesset member Naftali Bennett announced on 29 December that he had submitted legislation seeking to designate Qatar an enemy state. According to the Jerusalem Post report, if enacted, the proposal could prohibit Israelis from receiving salaries from Qatar or working on its behalf. Bennett also wants Israeli institutions to treat Qatar as an adversarial state. The significance of the bill lies in its potential to turn a political dispute into legal restrictions.
 
 ## Israel-Qatar relations: a question beyond party competition
@@ -49,6 +47,8 @@ In addition, Israel-Qatar relations should be assessed on three separate levels:
 
 
 This makes Israel-Qatar relations a practical test.
+
+This tests Israel-Qatar relations.
 ## Sources and documents
 - [Jerusalem Post, Israel and Qatar coverage](https://www.jpost.com/middle-east)
 - [UN Security Council Resolution 2803 (2025)](https://docs.un.org/en/S/RES/2803(2025))
