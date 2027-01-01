@@ -1,13 +1,13 @@
 ---
 slug: "tehran-summit-regional-security-2027"
 lang: en
-title: "Tehran summit and regional security: From mediation to mutual commitments"
+title: "Tehran summit and regional security: 3 tests for mediation"
 date: 2027-01-01
 countries: IRN, SAU, PAK, TUR, QAT, EGY
 topics: iran-policy, mena-sa, security
 summary: "The proposed Tehran summit offers a chance to assess regional diplomacy, mutual trust, and commitments that can be followed up."
 focus_keyword: "Tehran summit"
-seo_title: "Tehran summit: three tests for regional security"
+seo_title: "Tehran summit: 3 tests for regional security"
 meta_description: "The proposed Tehran summit offers a chance to assess regional diplomacy, mutual trust, and commitments that can be followed up."
 image: /assets/uploads/tehran-summit-regional-security-2027.jpg
 image_alt: "Iranian flag at the center of Saudi, Pakistani, Turkish, Qatari, and Egyptian flags at a Tehran diplomatic meeting"
@@ -25,11 +25,11 @@ On the margins of the Doha Forum on 5 December 2026, the foreign ministers of Ir
 
 Iran hosting the same grouping may therefore represent the next stage of an effort pursued in Doha rather than the birth of a new alliance. That distinction matters: Tehran’s role as host signals recognition of the need to engage Iran, but does not indicate acceptance of all Iranian proposals or a change in the nature of the other countries’ defence commitments.
 
-## Regional security: A shared expression with different meanings
+## Tehran summit and regional security: a shared expression
 
 The idea of security grounded in cooperation among regional countries has a history in Iranian foreign policy. In 2019, Hassan Rouhani’s administration presented the Hormuz Peace Endeavour to the United Nations. Paragraph eight of UN Security Council Resolution 598 of 1987 also requested the Secretary-General to examine ways to strengthen regional stability in consultation with Iran, Iraq and other regional states. This history shows that proposing regional cooperation does not, by itself, constitute institutional change.
 
-For Tehran, a regional security framework could provide a setting that recognises Iran’s role in decisions about its neighbourhood’s security and reduces its vulnerability to escalation. For other countries, however, respect for sovereignty, security of trade and the ability to maintain security relations with external partners also matter. These interests need not be contradictory, but agreeing on their precise meaning is more difficult than accepting a common label.
+At the Tehran summit, a regional security framework could provide a setting that recognises Iran’s role in decisions about its neighbourhood’s security and reduces its vulnerability to escalation. For other countries, however, respect for sovereignty, security of trade and the ability to maintain security relations with external partners also matter. These interests need not be contradictory, but agreeing on their precise meaning is more difficult than accepting a common label.
 
 The Regional Quartet’s statement in Berlin on 18 December supported inclusive regional dialogue with respect for sovereignty and territorial integrity. On the same day the group also met France, Germany, Italy and the United Kingdom. The eight-country statement emphasised navigation security, ending harm to civilian infrastructure and support for diplomacy.
 
@@ -51,10 +51,10 @@ The second is the substance of mutual undertakings. If the parties agree on prin
 
 The third is the relationship between this dialogue and Iran-US negotiations. Collective regional contacts can help establish conditions for an agreement, but the decision to end the war still depends on the principal parties reaching a settlement. The success of the Tehran summit should be measured by observable changes in the parties’ conduct, not merely by the number of ministers attending. This continues the site's earlier discussion of Iran’s meeting with Mecca Pact members; the central question now is whether political contacts become commitments that can be followed up.
 
-Moreover, the Tehran summit needs follow-up. The Tehran summit must produce measurable outcomes. Ultimately, the Tehran summit is a test of trust.
+Moreover, the Tehran summit needs follow-up and measurable outcomes.
 
 
-The Tehran summit remains a test.
+
 ## Sources and documents
 - [Reuters, 31 December 2026](https://www.reuters.com/world/middle-east/)
 - [Ahram, regional diplomacy coverage](https://english.ahram.org.eg/NewsContent/2/8/Middle-East.aspx)

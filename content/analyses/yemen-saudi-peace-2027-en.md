@@ -23,7 +23,7 @@ In this context, the protection of civilians must be separated from the politica
 
 Furthermore, that standard applies irrespective of the identity of the party involved, in Yemen as well as Saudi Arabia. The United Nations has also reported intensifying coalition attacks in Yemen and increasing civilian vulnerability. No military claim alone should substitute for an independent investigation into the circumstances of civilians. The legal assessment of individual incidents requires sufficient evidence, and the public information currently available does not justify a definitive ruling on the latest incident.
 
-## The Saudi economy and Yemen’s livelihood crisis
+## Yemen-Saudi peace and livelihood needs
 
 By comparison, the International Monetary Fund’s July report described Saudi economic resilience alongside disrupted trade and weakened non-oil activity. It projected non-oil growth of 2.6 percent for 2026, a figure that represents neither the final outcome for the year nor an independent estimate of the cost of the Yemen war. The IMF also stressed the importance of economic diversification, investor confidence and public resource management.
 
@@ -33,7 +33,7 @@ By contrast, Yemen faces different conditions. In a statement dated 8 December, 
 
 As a result, these figures show that a truce must produce tangible changes in daily life in Yemen. Restoring access to food, enabling regular incomes and allowing humanitarian organisations to continue their work form part of the practical value of an agreement. If fighting stops but families remain unable to meet basic needs, social confidence in political promises will remain weak.
 
-## Why a regional agreement cannot replace a Yemeni political process
+## Yemen-Saudi peace and the Yemeni political process
 
 Meanwhile, at the Security Council meeting on 2 December, UN Special Envoy Hans Grundberg stressed the need for an inclusive settlement involving Yemenis and addressing regional security concerns. On 17 December he met Iranian officials, seeking support to prevent further escalation and resume dialogue. This meeting demonstrates that a diplomatic channel remains open, not that Tehran or Ansar Allah has accepted a peace plan.
 
@@ -41,7 +41,7 @@ In addition, Iran may have a role in reducing tensions because of its relations 
 
 In December 2023, the roadmap under discussion at the United Nations envisaged stopping hostilities, paying public-sector salaries, reviving oil exports and reducing movement restrictions. These commitments did not signify full implementation at the time. Past experience suggests that Yemen-Saudi peace needs monitorable arrangements and domestic dialogue. The release of detained UN and humanitarian personnel also has practical significance: on 30 December, the UN Secretary-General renewed his call for their unconditional release.
 
-## Three possible paths for 2027
+## Yemen-Saudi peace: three paths for 2027
 
 The first is a limited agreement to reduce cross-border violence. It could improve everyday security and create an opening for broader negotiations, but without addressing Yemen’s political disputes, it would remain fragile.
 
@@ -49,12 +49,12 @@ The second is a continuing conflict without a decisive change in the parties’ 
 
 The third path links regional de-escalation to a phased settlement under UN auspices. This requires political will among the Yemeni parties, support from regional powers and implementation of humanitarian commitments. It is the more demanding path, but offers greater prospects for durable peace.
 
-In conclusion, progress should be measured not merely by fewer reports of fighting, but by sustained civilian protection, humanitarian access and the emergence of a genuine political process within Yemen. This discussion complements the site's previous analysis of the consequences of the Saudi-Houthi war.
-
-In addition, Yemen-Saudi peace should be measured through humanitarian access and political participation, not fewer headlines alone. Therefore, Yemen-Saudi peace will remain fragile without Yemeni ownership. Ultimately, Yemen-Saudi peace depends on clear, monitored commitments. These steps would also help distinguish a temporary pause from a durable settlement. The Yemen-Saudi peace process also needs neutral monitoring.
+In conclusion, Yemen-Saudi peace should be measured through sustained civilian protection, humanitarian access and the emergence of a genuine political process within Yemen. Furthermore, protecting civilians remains a central test. Moreover, reliable monitoring can make local commitments clearer. By contrast, a temporary truce offers no political settlement. As a result, aid access should be tracked alongside security. This discussion complements the site's previous analysis of the consequences of the Saudi-Houthi war.
 
 
-Yemen-Saudi peace needs monitoring.
+
+
+
 ## Sources and documents
 - [Associated Press, recent Yemen-Saudi escalation coverage](https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818)
 - [ICRC, conduct of hostilities and protection of civilians](https://www.icrc.org/en/law-and-policy/conduct-hostilities-and-protection-civilians)
