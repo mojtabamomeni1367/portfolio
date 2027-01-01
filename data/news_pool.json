@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:58:17Z",
+ "updated": "2027-01-01T17:31:01Z",
  "items": [
   {
    "id": "c7773449803b",
@@ -2030,6 +2030,511 @@
    "desc": "قال الرئيس الأمريكي دونالد ترامب، يوم الخميس، إنه لم يتخذ بعد قراراً بشأن استئناف الضربات العسكرية ضد إيران، وفق ما صرح في مقابلة مع موقع \"أكسيوس\" الإخباري.",
    "score": 9,
    "dup_of": "3ba7fa6b4cae"
+  },
+  {
+   "id": "b03f61a69359",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T16:22:45Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "score": 8
+  },
+  {
+   "id": "02eb53c2e05f",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "lang": "en",
+   "source": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T13:10:09Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "score": 3
+  },
+  {
+   "id": "c72b7d12c142",
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+   "date": "2027-01-01T17:06:40Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+   "score": 6
+  },
+  {
+   "id": "23844ff5e6ad",
+   "title": "Israeli tanks advance in southern Syria on first day of 2027",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+   "date": "2027-01-01T16:47:45Z",
+   "countries": [
+    "ISR",
+    "SYR"
+   ],
+   "desc": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+   "score": 8
+  },
+  {
+   "id": "7d95a6f7658c",
+   "title": "Kashmiri man mourns 28 family members killed in avalanche",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+   "date": "2027-01-01T15:42:13Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+   "score": 3,
+   "dup_of": "02eb53c2e05f"
+  },
+  {
+   "id": "397bc49ce899",
+   "title": "Tens of thousands rally in Istanbul in support of Palestine",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+   "date": "2027-01-01T15:14:24Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "TUR"
+   ],
+   "desc": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+   "score": 5
+  },
+  {
+   "id": "cd757636e75b",
+   "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+   "date": "2027-01-01T14:51:36Z",
+   "countries": [
+    "ISR"
+   ],
+   "desc": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+   "score": 5
+  },
+  {
+   "id": "97ea3580afa7",
+   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "date": "2027-01-01T14:47:35Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+   "score": 6
+  },
+  {
+   "id": "5cc433e592a9",
+   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "date": "2027-01-01T13:54:17Z",
+   "countries": [
+    "ISR",
+    "PSE",
+    "TUR"
+   ],
+   "desc": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+   "score": 5,
+   "dup_of": "397bc49ce899"
+  },
+  {
+   "id": "f97526023dfe",
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "date": "2027-01-01T13:20:02Z",
+   "countries": [
+    "IRN",
+    "QAT"
+   ],
+   "desc": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+   "score": 7,
+   "dup_of": "197e8585c756"
+  },
+  {
+   "id": "74905583c3cd",
+   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "date": "2027-01-01T12:54:02Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+   "score": 7,
+   "dup_of": "b03f61a69359"
+  },
+  {
+   "id": "49cc5435ae50",
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+   "date": "2027-01-01T12:01:22Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+   "score": 3,
+   "dup_of": "02eb53c2e05f"
+  },
+  {
+   "id": "614c0a7df735",
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "date": "2027-01-01T15:56:35Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue read",
+   "score": 8,
+   "dup_of": "b03f61a69359"
+  },
+  {
+   "id": "81504489fa2b",
+   "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+   "date": "2027-01-01T13:34:34Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
+   "score": 8,
+   "dup_of": "b03f61a69359"
+  },
+  {
+   "id": "097da07faddc",
+   "title": "14 killed in Israeli strikes on Gaza",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "date": "2027-01-01T11:43:12Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been killed in Gaza since October 7, 2023. France 24 correspondent Noga Tarnopolsky reports the latest from Jerusalem.",
+   "score": 8,
+   "dup_of": "b03f61a69359"
+  },
+  {
+   "id": "d83e03ebaec8",
+   "title": "Unifil begins final year in Lebanon",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+   "date": "2027-01-01T09:28:48Z",
+   "countries": [
+    "LBN"
+   ],
+   "desc": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation and tensions continue to mount, with Hezbollah supporters protesting against the government's efforts to disarm the Iran-backed group. Ophelie Jacobson has the latest.",
+   "score": 7,
+   "dup_of": "150a274c4578"
+  },
+  {
+   "id": "f3bb4e4f91b9",
+   "title": "Gaza and West Bank: Palestinians still facing death and violence",
+   "lang": "en",
+   "source": "UN News",
+   "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+   "date": "2026-12-31T12:00:00Z",
+   "countries": [
+    "PSE"
+   ],
+   "desc": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+   "score": 4
+  },
+  {
+   "id": "0fb7d1edd9e1",
+   "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "date": "2027-01-01T14:52:15Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI). Addressing his weekly press briefing, FO spokesperson Sajjad Haider Khan said that professional crickets were free to choose where they play and regr",
+   "score": 3
+  },
+  {
+   "id": "bde3c853681e",
+   "title": "‘There will be retribution’: DG ISPR warns Afghan Taliban against harbouring terrorist groups",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055210/there-will-be-retribution-dg-ispr-warns-afghan-taliban-against-harbouring-terrorist-groups",
+   "date": "2027-01-01T11:52:19Z",
+   "countries": [
+    "AFG"
+   ],
+   "desc": "Inter-Services Public Relations (ISPR) Director General Lieutenant General Ahmed Sharif Chaudhry has warned the Afghan Taliban of “retribution” if it continues to harbour terrorist groups on its soil. He made the remarks in an interview with The Correspondent’s Caitlin Doornbos, which was released on Friday. During the interview, the military spokesperson spoke of terrorism emanating from the neighbouring country and Pakistan’s kinetic and diplomatic actions in this regard. “We are telling the Afghans that we have got nothing against you […] you just need to control them [terrorist groups]. Do",
+   "score": 8
+  },
+  {
+   "id": "89b7d601d8f2",
+   "title": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
+   "date": "2027-01-01T14:02:26Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP). As a result, the electoral watchdog issued a final warning that their membership would be suspended on Jan 16 if they did not comply by Jan 15. According to a list issued by the ECP, the defaulters include 24 senators, 100 members of the National Assembly, 192 members of the Punjab Assembly, 50 members of the Sindh Assembly, 52 members of the Khy",
+   "score": 4
+  },
+  {
+   "id": "183be3c87b97",
+   "title": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
+   "date": "2027-01-01T12:40:00Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Due to a renewed spike in global oil prices , the government has extended until Jan 7 the special arrangement on petrol pricing under which it recovered a partial amount of the petroleum development levy (PDL) from refineries, it emerged on Friday. Last year on Oct 31, the government changed the petrol pricing mechanism by reducing the PDL on locally produced petrol from Rs80 per unit to Rs65.29 per litre. Under the mechanism, the refineries were required to absorb a Rs14.71 per litre differential to keep government revenue targets unaffected. The move came after the rising public p",
+   "score": 3
+  },
+  {
+   "id": "036b28a273f5",
+   "title": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
+   "date": "2027-01-01T12:52:30Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the massive avalanche that buried GG Sheikh village in the Himalayan Gurez Valley, federal minister Jitendra Singh said on Thursday, when the disaster was first reported three days after it occurred as survivors managed to reach a network signal and call for help. Teams of rescuers had to cross areas of 14-foot-deep snow, s",
+   "score": 3,
+   "dup_of": "02eb53c2e05f"
+  },
+  {
+   "id": "efd1829ee16b",
+   "title": "Inflation rises to 10pc in December on costly food, energy",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+   "date": "2027-01-01T13:49:04Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: Inflation rose to 10 per cent in December from 9.7pc a month earlier , as a sharp increase in wheat flour prices and higher electricity charges outweighed the impact of falling petroleum and vegetable prices, the Pakistan Bureau of Statistics said on Friday. The increase in inflation for the second consecutive month pushed the annual rate back into double digits after remaining below 10pc in October and November. Inflation, measured by the Consumer Price Index (CPI), stood at 5.6pc in December 2025. The increase was more pronounced in rural areas, where inflation accelerated to 10.9",
+   "score": 4
+  },
+  {
+   "id": "a2c2f5da090a",
+   "title": "Dar directs timely fulfilment of commitments to sustain GSP+ framework",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055222/dar-directs-timely-fulfilment-of-commitments-to-sustain-gsp-framework",
+   "date": "2027-01-01T11:36:18Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Underscoring the importance of Pakistan’s Generalised Scheme of Preferences Plus (GSP+) status, Deputy Prime Minister and Foreign Minister Ishaq Dar on Friday directed that the requisite commitments be fulfilled within stipulated timelines to sustain the framework. According to the Foreign Office (FO), Dar chaired an inter-ministerial meeting to review Pakistan’s GSP+ status in Islamabad. Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar @MIshaqDar50 chaired an inter-ministerial meeting in Islamabad today to review Pakistan’s GSP Plus status. ​The meeting examined the framework",
+   "score": 4
+  },
+  {
+   "id": "049a02cc022b",
+   "title": "Pakistan, India exchange lists of prisoners, nuclear facilities: FO",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo",
+   "date": "2027-01-01T09:12:27Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "Islamabad and New Delhi on Friday exchanged lists of their respective nuclear installations as well as prisoners in custody, continuing the annual practice under agreements signed between the two nations in 1988 and 2008, respectively. Under the Agreement on the Prohibition of Atta­cks against Nuclear Insta­llations and Facilities , signed on December 31, 1988, both countries committed to annually share information about their nuclear installations and facilities. 🔊PR No.0️⃣1️⃣/2️⃣0️⃣2️⃣7️⃣ Annual Exchange of Lists of Nuclear Installations and Facilities between Pakistan and India 🔗⬇️ pic.twit",
+   "score": 7
+  },
+  {
+   "id": "086cfa415690",
+   "title": "Ben Stokes defends PSL’s big-money signings, says local players will eventually benefit",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055217/ben-stokes-defends-psls-big-money-signings-says-local-players-will-eventually-benefit",
+   "date": "2027-01-01T10:07:13Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Former England Test captain Ben Stokes has defended the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players , saying the investment could eventually translate into higher earnings for local cricketers. Speaking on the ‘ That’s Not Cricket’ podcast alongside former England team-mate Mark Wood, Stokes acknowledged concerns among Pakistani players over the disparity in salaries but said the spending was part of an effort to enhance the league’s profile and compete with the Indian Premier League (IPL). “I can understand why there is some frustration from the loc",
+   "score": 2
+  },
+  {
+   "id": "228516d3c606",
+   "title": "Saim Ayub hits record 264 not out as Kingsmen Academy post 537 in President’s Cup",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055218/saim-ayub-hits-record-264-not-out-as-kingsmen-academy-post-537-in-presidents-cup",
+   "date": "2027-01-01T10:11:55Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "Pakistan opener Saim Ayub struck a record-breaking unbeaten 264 to help Kingsmen Academy pile up 537 for four against Ghani Glass in the President’s Cup One-Day tournament at the State Bank Sports Complex in Karachi on Friday. Saim faced 141 deliveries, hitting 18 fours and 20 sixes in an innings that came at a strike rate of 187.23. His score is the highest by a Pakistani batter in List A cricket, surpassing Fakhar Zaman’s previous national record of 210 not out against Zimbabwe in Bulawayo in 2018. 2️⃣6️⃣4️⃣* FOR THE STAR! ⭐ Scintillating show of flair and class from Saim Ayub in the middle!",
+   "score": 1
+  },
+  {
+   "id": "2ebad4862804",
+   "title": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece",
+   "date": "2027-01-01T17:06:50Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "The Benapole Express and Betna Express had remained suspended from December 26 to 31 amid political instability, the Dhaka Tribune newspaper said",
+   "score": 3
+  },
+  {
+   "id": "9d77921b9f80",
+   "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+   "date": "2027-01-01T16:53:02Z",
+   "countries": [
+    "BGD",
+    "IND"
+   ],
+   "desc": "Tarique Rahman, Modi exchange greetings, days after row over Sheikh Hasina’s bid to return to her home country",
+   "score": 7
+  },
+  {
+   "id": "c86e6ac9d5ca",
+   "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece",
+   "date": "2027-01-01T16:34:20Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+   "score": 6,
+   "dup_of": "831b3dab18af"
+  },
+  {
+   "id": "5e459ddd1c33",
+   "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+   "date": "2027-01-01T14:10:42Z",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "desc": "Near-daily Israeli attacks in Gaza have continued since Mr. Eisenkot took office three weeks ago, as Washington and U.S. President Donald Trump’s Board of Peace push for Hamas to disarm",
+   "score": 8,
+   "dup_of": "b03f61a69359"
+  },
+  {
+   "id": "92537101ef27",
+   "title": "Pakistan says 19 terrorists killed in targeted strikes in Afghanistan",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+   "date": "2027-01-01T13:05:33Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "The strikes ⁠come a day after Pakistan’s military said it had evidence of Afghanistan’s involvement in the December 4 ‌attack on the Reko Diq copper-gold mine that killed eight",
+   "score": 9
+  },
+  {
+   "id": "f81eb47bb9c9",
+   "title": "Pakistan warns Afghan Taliban of 'retribution' if it continues to harbour terrorist groups",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece",
+   "date": "2027-01-01T13:05:22Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "Slamming the recent terror attacks on Wana Cadet College and the Reko Diq mine, Lt. Gen Ahmed Sharif Chaudhry said the Afghan rulers were not safeguarding the Muslims and instead looking after the “interest of the proxy, the highest bidder\"",
+   "score": 8,
+   "dup_of": "bde3c853681e"
+  },
+  {
+   "id": "66aab5fd106e",
+   "title": "Iran to host regional summit as U.S. weighs new attacks",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece",
+   "date": "2027-01-01T09:54:04Z",
+   "countries": [
+    "IRN",
+    "PAK",
+    "QAT"
+   ],
+   "desc": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
+   "score": 8,
+   "dup_of": "197e8585c756"
+  },
+  {
+   "id": "44a1fe823add",
+   "title": "گزارش‌ها از تلاش‌های دیپلماتیک تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cmp33q13l5v4o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T14:19:28Z",
+   "countries": [
+    "ARE",
+    "IRN"
+   ],
+   "desc": "همزمان با گزارش‌ها از افزایش تلاش‌ها برای جلوگیری دور تازه‌ای از درگیری‌ها، اسماعیل بقائی، سخنگوی وزارت خارجه ایران از برگزاری نشست وزیران خارجه پنج کشور منطقه در تهران در روزهای آینده خبر داده و انور قرقاش، مشاور رئیس دولت امارات متحده عربی در پیامی به مناسبت سال نو میلادی بر ضرورت اتخاذ رویکرد دیپلماتیک در تعامل با ایران، گفته است.",
+   "score": 8
+  },
+  {
+   "id": "235a5b4687c5",
+   "title": "السعودية وتركيا ومصر في اجتماع إقليمي في طهران لبحث \"التهديدات والتحديات الأمنية\"",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.com/arabic/articles/crx227qd90xxo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-01T14:15:14Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "الاجتماع بين 6 دول من الإقليم، يأتي في وقت تتصاعد فيه التوترات، والمخاوف من تجدد المواجهة العسكرية بين إيران والولايات المتحدة",
+   "score": 8,
+   "dup_of": "197e8585c756"
   }
  ]
 }
