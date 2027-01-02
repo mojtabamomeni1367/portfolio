@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:40:08Z",
+ "updated": "2027-01-02T06:32:16Z",
  "items": [
   {
    "id": "197e8585c756",
@@ -1176,6 +1176,926 @@
    "desc": "تتعرّض السلطات اللبنانية لضغوط متزايدة لتنفيذ قراراتها المتعلقة بنزع سلاح حزب الله الذي يرفض هذه الخطوة.",
    "score": 6,
    "dup_of": "97ea3580afa7"
+  },
+  {
+   "id": "c33b9f848408",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "date": "2027-01-02T06:01:19Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+   "score": 7
+  },
+  {
+   "id": "c33e5952675b",
+   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "date": "2027-01-02T05:59:33Z",
+   "countries": [
+    "QAT"
+   ],
+   "desc": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+   "score": 1
+  },
+  {
+   "id": "c41eb783e8ac",
+   "title": "Why did Trump attack Iran now?",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "date": "2027-01-02T05:47:36Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+   "score": 5
+  },
+  {
+   "id": "802fda94a895",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "date": "2027-01-02T04:35:53Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+   "score": 4
+  },
+  {
+   "id": "2f426653ef51",
+   "title": "Eyewitness captures moment US-Israel strike hits Iran",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "date": "2027-01-02T04:03:12Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+   "score": 6
+  },
+  {
+   "id": "e4f9e28fcd30",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "date": "2027-01-02T03:52:07Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+   "score": 10
+  },
+  {
+   "id": "ddc9c12f34a4",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "date": "2027-01-02T02:47:19Z",
+   "countries": [
+    "IRQ"
+   ],
+   "desc": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "score": 8,
+   "skip": true
+  },
+  {
+   "id": "28e9294cff50",
+   "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "date": "2027-01-02T01:30:16Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "score": 10,
+   "dup_of": "e4f9e28fcd30"
+  },
+  {
+   "id": "b26c846dca4d",
+   "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "date": "2027-01-02T01:29:08Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "score": 10
+  },
+  {
+   "id": "258c9fcee13c",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "date": "2027-01-02T00:24:43Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "score": 9,
+   "dup_of": "b26c846dca4d"
+  },
+  {
+   "id": "b66063ef195f",
+   "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "date": "2027-01-02T00:00:00Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The US and Israel have launched air attacks on Iran, prompting Iranian retaliation against targets across region.",
+   "score": 4
+  },
+  {
+   "id": "48ac70c1c111",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "date": "2027-01-01T23:42:40Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "score": 10
+  },
+  {
+   "id": "0e73b417719d",
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "lang": "en",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "date": "2027-01-01T23:14:56Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+   "score": 10,
+   "dup_of": "b26c846dca4d"
+  },
+  {
+   "id": "c9c2198a8855",
+   "title": "Trump’s fresh attempt to wipe our Iran’s leadership appears to be a second stab at the same goal",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+   "date": "2027-01-02T06:02:31Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading...",
+   "score": 6
+  },
+  {
+   "id": "d8705d376d3a",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "date": "2027-01-02T03:52:06Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. The United States president, Donald Trump, announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ",
+   "score": 5
+  },
+  {
+   "id": "7ebcc50266b8",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "date": "2027-01-02T02:24:40Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks. C",
+   "score": 4
+  },
+  {
+   "id": "b476db838882",
+   "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+   "date": "2027-01-02T01:26:08Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Donald Trump announced strikes against Iran, marking a return to major operations after a months-long lull in the conflict Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict The US and Israel launched joint strikes against Iran in the early hours of Saturday, marking a return to major operations after a months-long lull in the conflict . Iranian state media reported explosions across the nation, including the capital, Tehran, and the cities of Isfahan and Mashhad. Donald Trump ⁠said the ⁠US ​struck Iran in a missile, aerial ⁠and drone ",
+   "score": 4,
+   "dup_of": "802fda94a895"
+  },
+  {
+   "id": "d7f364073d77",
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "lang": "en",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "date": "2027-01-02T00:30:16Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict. Hakeem Jeffries, the incoming House speaker, vowed that congressional Democrats “will advance binding legislation to end the reckless and costly war of choice in Iran” early next week, as Democrats take control of both the US House and",
+   "score": 7,
+   "dup_of": "c33b9f848408"
+  },
+  {
+   "id": "25f1b77d75fb",
+   "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "date": "2027-01-02T04:41:36Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.",
+   "score": 4
+  },
+  {
+   "id": "4f0cbd8da143",
+   "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+   "lang": "en",
+   "source": "France 24",
+   "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+   "date": "2027-01-02T02:04:40Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+   "score": 10,
+   "dup_of": "b26c846dca4d"
+  },
+  {
+   "id": "e9137b91868a",
+   "title": "Saudi defence ministry says two missiles intercepted over Al-Kharj province",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-two-missiles-intercepted-over-al-kharj",
+   "date": "2027-01-02T06:15:02Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "Saudi defence ministry says two missiles intercepted over Al-Kharj province Saudi Arabia’s Ministry of Defence says its air defences have intercepted and destroyed two ballistic missiles launched from Iran towards the kingdom’s al-Kharj governorate. Hours earlier, the ministry said that five ballistic missiles launched from Iran toward al-Kharj governorate were intercepted and destroyed. The kingdom's civil defence authorities also issued, and later withdrew, danger alerts in Al Khobar and Dammam provinces.",
+   "score": 8
+  },
+  {
+   "id": "708258235a05",
+   "title": "IRGC says Israeli Hermes 450 drone shot down",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israeli-hermes-450-drone-shot-down",
+   "date": "2027-01-02T06:07:37Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "IRGC says Israeli Hermes 450 drone shot down The Islamic Revolutionary Guard Corps (IRGC) says the air defence unit of its Aerospace Force brought down an Israeli Hermes 450 drone, Iranian media reported. In a statement carried by Fars, the IRGC said previous clashes had turned the Strait of Hormuz into a “graveyard” for US drones, adding that it was “fully prepared” to confront an enemy that “does not want to learn its lesson”. “We will impose Iran’s power on it,” the statement said.",
+   "score": 6
+  },
+  {
+   "id": "4d16d1b9218a",
+   "title": "IRGC bans oil tankers from docking at Gulf, Gulf of Oman terminals",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals",
+   "date": "2027-01-02T05:43:16Z",
+   "countries": [
+    "IRN",
+    "OMN"
+   ],
+   "desc": "IRGC bans oil tankers from docking at Gulf, Gulf of Oman terminals Iran's Revolutionary Guards said they were prohibiting oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman from 5 pm Tehran time (1330 GMT), warning that any terminal defying the order would be considered a legitimate target, Iranian state TV reported. IRGC Navy Command, meanwhile, said that \"from now on, we will no longer need to track down vessels violating regulations in order to deal with violations\". \"We will strike the loading points of the offending vessels,\" Iranian media reported, according to Re",
+   "score": 9
+  },
+  {
+   "id": "ec1c78a00b60",
+   "title": "Iran's Qalibaf says Tehran will 'bury its enemies, avenge blood of our brothers'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-qalibaf-says-tehran-will-bury-its-enemies-avenge-blood-our",
+   "date": "2027-01-02T05:17:15Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Iran's Qalibaf says Tehran will 'bury its enemies, avenge blood of our brothers' Iranian Parliament Speaker Mohammad Bagher Qalibaf vows Tehran will “bury its enemies” and \"avenge the innocent blood of our brothers\". “We inflict unlimited and effective devastating blows on the criminal enemies and their allies in the region and beyond, and we will avenge the innocent blood of our brothers,” Ghalibaf writes on X. “The Iranian nation stands united and resolute and will bury its enemies. Sit back and watch how we defend our homeland to our last breath.”",
+   "score": 6
+  },
+  {
+   "id": "b0b6bc0672e6",
+   "title": "Debris from 'air defence interception' falls on Dubai building, one killed",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-air-defence-interception-falls-dubai-building-one-killed",
+   "date": "2027-01-02T05:06:08Z",
+   "countries": [
+    "ARE"
+   ],
+   "desc": "Debris from 'air defence interception' falls on Dubai building, one killed One person has been killed and two others injured after debris from an air defence interception fell on a building in Dubai’s Nad Al Sheba area, according to the Dubai Media Office. Earlier, AFP journalists reported that a second series of explosions rang out in Dubai on Saturday. The blasts came after residents received an alert message warning of \"potential missile threats\" and the defence ministry said its air defence systems had detected a \"missile threat\".",
+   "score": 8
+  },
+  {
+   "id": "d5d194b17321",
+   "title": "Iran calls for emergency UN Security Council meet to address 'aggression'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-calls-emergency-un-security-council-meet-address-aggression",
+   "date": "2027-01-02T04:49:25Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran calls for emergency UN Security Council meet to address 'aggression' Iran has called for an emergency meeting of the United Nations Security Council after the United States and Israel launched attacks across the country. \"In an urgent letter to the President of the Security Council and the Caretaker Secretary-General, Iran underscored the grave consequences of the U.S. and the Israeli regime’s acts of aggression against Iran,\" Iranian Mission to the UN said on X. \"Recalling the UNSC’s primary responsibility for maintaining international peace and security, Iran called for an emergency mee",
+   "score": 7
+  },
+  {
+   "id": "4d83d0c66eae",
+   "title": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae",
+   "date": "2027-01-02T04:38:53Z",
+   "countries": [
+    "ARE",
+    "IRN",
+    "JOR",
+    "SAU"
+   ],
+   "desc": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE Joran says its forces intercepted seven missiles from Iran, while Saudi Arabia issues all-clear in two provinces after danger alerts as Iran continues to target military infrastructure in the region. * Jordan’s military said it destroyed seven ballistic missiles launched from Iran targeting the kingdom, according to the state-run Petra news agency. A military spokesman said “Jordan will not allow any party to violate its airspace or infringe on its territory and sovereignty\". The spokesman urged residents to stay away from",
+   "score": 9
+  },
+  {
+   "id": "c8ade9f88019",
+   "title": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted",
+   "date": "2027-01-02T04:13:21Z",
+   "countries": [
+    "ARE",
+    "IRN",
+    "ISR",
+    "QAT"
+   ],
+   "desc": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted The Islamic Revolutionary Guard Corps (IRGC) says its attacks destroyed Israel's Ministry of Defence and fuel depots at the Al Minhad US base in the United Arab Emirates, as well as radar installations and fuel tanks at the Al Udeid air base in Qatar.",
+   "score": 9,
+   "dup_of": "4d83d0c66eae"
+  },
+  {
+   "id": "f6356f1fe1b6",
+   "title": "Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, killed",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ali-bagheri-kani-deputy-secretary-irans-supreme-national-security",
+   "date": "2027-01-02T03:53:53Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, killed Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, was killed in a US-Israeli attack on Iran, Mehr news agency reported. He is the second senior Iranian official to be killed in the strikes. Iranian media earlier reported the death of Saeed Jalili, a senior adviser to Iran's supreme leader and a former nuclear negotiator, his wife and son in a US-Israeli attack. Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, was killed in a US-Israeli strike (Pic ",
+   "score": 10
+  },
+  {
+   "id": "6ceebd45cab3",
+   "title": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
+   "date": "2027-01-02T03:44:49Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says Iran’s Atomic Energy Organisation has said the US and Israel have attacked the Fordow nuclear facility. The organisation did not provide details on the extent of the damage. The organisation said assessments conducted by the country’s nuclear safety regulator indicated that residents living near the facility faced “no risk of radiation contamination”, according to Iran’s Mehr news agency.",
+   "score": 9
+  },
+  {
+   "id": "2e49a0b77137",
+   "title": "'They will be utterly ruined': Iran's security threatens US, Israeli interests",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/they-will-be-utterly-ruined-irans-security-threatens-us-israeli",
+   "date": "2027-01-02T03:27:45Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "'They will be utterly ruined': Iran's security threatens US, Israeli interests Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, has said that Iran will \"strike hard at the interests of the US, the Zionist regime and all those engaged in the war\". “The brave people of Iran should rest assured that our powerful armed forces will deal heavy blows to the interests of the US, the Zionist regime and all participants in the war, in the region and even beyond it,” Rezaei wrote on X. \"We will teach the desperate enemy a historic and unforgettable lesson. They will be utterly ruined",
+   "score": 6
+  },
+  {
+   "id": "90f765479628",
+   "title": "Trump says '50-50, maybe 70-30' chance Iran's supreme leader and IRGC chief killed",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+   "date": "2027-01-02T03:19:05Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Trump says '50-50, maybe 70-30' chance Iran's supreme leader and IRGC chief killed US President Donald Trump has told The New York Times that there was a “50-50, maybe 70-30” chance that Iran's supreme leader and the head of the Islamic Revolutionary Guards Corps had been killed. “We’ll know maybe 24 or 48 hours,” he said, adding that he would know “when the body comes out. Trump told the newspaper that the US forces had struck what was believed to be a meeting that involved the supreme leader and IRGC chief. He also said he was not interested in more negotiations with Iran. “I don’t really wa",
+   "score": 10,
+   "dup_of": "e4f9e28fcd30"
+  },
+  {
+   "id": "427238ea4f7b",
+   "title": "Centcom says 'mother of all bombs' used to target IRGC on Iranian island",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-mother-all-bombs-used-target-irgc-iranian-island",
+   "date": "2027-01-02T03:06:22Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Centcom says 'mother of all bombs' used to target IRGC on Iranian island The US forces now attacking Iran used the largest non-nuclear bomb in the American arsenal, known as the “Mother of all Bombs, US Central Command (Centcom) said on X. The GBU-43 Massive Ordnance Air Blast bomb was dropped on Islamic Revolutionary Guard Corps (IRGC) forces on an Iranian island used \"to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz,\" Centcom said. During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Bl",
+   "score": 9
+  },
+  {
+   "id": "2b89aad2f4d4",
+   "title": "Qatar, Bahrain, UAE issue security warnings as Emirates suspends check-in temporarily",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-bahrain-uae-issue-security-warnings-emirates-suspends-check",
+   "date": "2027-01-02T02:59:29Z",
+   "countries": [
+    "ARE",
+    "BHR",
+    "IRN",
+    "ISR",
+    "QAT",
+    "SAU"
+   ],
+   "desc": "Qatar, Bahrain, UAE issue security warnings as Emirates suspends check-in temporarily Several Gulf states have issued security warnings and urged residents to take precautions amid escalating regional tensions following US-Israeli attacks on Iran: *Saudi Civil Defense says danger has passed in As Sulayyil governorate after issuing an emergency alert. * AFP journalists reported that a second series of explosions rang out in Dubai on Saturday. The blasts came after residents received an alert message warning of \"potential missile threats\" and the defence ministry said its air defence systems had",
+   "score": 8
+  },
+  {
+   "id": "c62ef1bb4570",
+   "title": "Israeli military asks Iranians living near military and nuclear sites to leave",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-asks-iranians-living-near-military-and-nuclear-sites",
+   "date": "2027-01-02T02:38:51Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Israeli military asks Iranians living near military and nuclear sites to leave The Israeli military has asked Iranians to leave the areas near military industry factories and nuclear sites. “Urgent warning to all individuals present in military industry factories and nuclear facilities, or near these sites, across Iran. You are located near dangerous weapons or infrastructure,” Israeli military's Persian-language spokesman, Lt. Col. (res.) Kamal Penhasi, said in a statement. “We ask that you leave these locations immediately and remain outside them until further notice. Your presence near thes",
+   "score": 7
+  },
+  {
+   "id": "fedcf7e346f8",
+   "title": "IRIB says US highway strikes 'likely a prelude to entry of terrorists' into Iran",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irib-says-us-highway-strikes-likely-prelude-entry-terrorists-iran",
+   "date": "2027-01-02T02:25:51Z",
+   "countries": [
+    "IRN",
+    "IRQ"
+   ],
+   "desc": "IRIB says US highway strikes 'likely a prelude to entry of terrorists' into Iran Iran's state broadcaster IRIB says that US bombing of highways in Lorestan Province, near the Iraqi border, was \"likely a prelude to the entry of armed terrorists into Iran\". US Bombing of Highways in Lorestan Province, Near the Iraqi Border; likely a prelude to the entry of armed terrorists into Iran. https://t.co/jBDwBsA0iU — IRIB (Islamic Republic of Iran Broadcasting) (@iribnews_irib) January 2, 2027",
+   "score": 6
+  },
+  {
+   "id": "077862fac389",
+   "title": "Iran's former nuclear negotiator Saeed Jalili and family killed in US-Israeli strike",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-former-nuclear-negotiator-saeed-jalili-and-family-killed-us",
+   "date": "2027-01-02T02:15:29Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Iran's former nuclear negotiator Saeed Jalili and family killed in US-Israeli strike Saeed Jalili, a senior adviser to Iran's supreme leader and a former nuclear negotiator was killed in a US-Israeli attack, Iran's state broadcaster Press TV reports. Iranian news outlet Raja News reported that Jalili’s wife, Fatemeh Sajjadi, and his son, Sajjad Jalili, were also killed. Jalili was the supreme leader’s representative on Iran’s Supreme National Security Council and served as its secretary and the country’s chief nuclear negotiator from 2007 to 2013. He also ran for president three times, most re",
+   "score": 10
+  },
+  {
+   "id": "2bd9eca133ca",
+   "title": "Highway linking two Iranian cities cut after US-Israel strikes destroy bridges",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/highway-linking-two-iranian-cities-cut-after-us-israel-strikes-destroy",
+   "date": "2027-01-02T02:08:37Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Highway linking two Iranian cities cut after US-Israel strikes destroy bridges Iranian state television says that a highway linking the northwestern cities of Urmia and Tabriz had been cut after US and Israeli attacks destroyed two bridges. “In the enemy’s aggression earlier, the Shahid Kalantari causeway bridge and the Aji Chay bridge… were destroyed,” state television quotes traffic police as saying, advising motorists to take alternative routes. Reporting by AFP",
+   "score": 7
+  },
+  {
+   "id": "0aa7c339f2c2",
+   "title": "Saudi defence ministry says five missiles launched from Iran intercepted",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted",
+   "date": "2027-01-02T02:03:01Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "Saudi defence ministry says five missiles launched from Iran intercepted Five ballistic missiles launched from Iran towards Saudi Arabia's al-Kharj governorate have been intercepted and destroyed, Saudi Arabia’s Ministry of Defence said on X. Al-Kharj is home to Prince Sultan airbase, which hosts US military personnel and has come under repeated Iranian attacks since the war began. Earlier, Saudi Civil Defence issued an all-clear in the governorate, moments after issuing an emergency alert.",
+   "score": 8,
+   "dup_of": "e9137b91868a"
+  },
+  {
+   "id": "af23a3ff4593",
+   "title": "IRGC launches 'first wave' of missiles and drones: 'Won't allow enemy to escape unscathed'",
+   "lang": "en",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-launches-first-wave-missiles-and-drones-wont-allow-enemy-escape",
+   "date": "2027-01-02T01:42:42Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "IRGC launches 'first wave' of missiles and drones: 'Won't allow enemy to escape unscathed' Iran’s Islamic Revolutionary Guard Corps (IRGC) has announced the launch of the first wave of missile and drone attacks against US and Israeli targets, pledging that Iran will \"not allow the aggressor enemy to escape unscathed\". “The aggressor enemy chose to start this war, but by the grace of God, when and how it ends will be in the hands of your brave and valiant sons,” the IRGC said in a statement carried by state broadcaster IRIB. “We will not allow the aggressor enemy to escape unscathed from the pr",
+   "score": 9,
+   "dup_of": "b26c846dca4d"
+  },
+  {
+   "id": "7b4baa820fba",
+   "title": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "date": "2027-01-02T04:29:31Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate. Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks. The rekindling of the unpopular war triggered by US-Israeli strikes in February comes just a day before Democrats take power in the US Congress as well as ahead of a planned meeting of Mid",
+   "score": 10,
+   "dup_of": "48ac70c1c111"
+  },
+  {
+   "id": "3352252ade75",
+   "title": "Regional foreign ministers to meet Iranian leaders tomorrow",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055357/regional-foreign-ministers-to-meet-iranian-leaders-tomorrow",
+   "date": "2027-01-02T04:00:55Z",
+   "countries": [
+    "IND",
+    "IRN",
+    "PAK"
+   ],
+   "desc": "• Talks to focus on diplomatic efforts to end Iran conflict • Pakistan, India exchange prisoner and nuclear facility lists ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to end the conflict involving the US, Israel and Iran, as regional tensions mount amid the possibility of renewed American military action. The Foreign Office spokesman confirmed the planned meeting at his weekly media briefing on Friday but declined to disclose its date, saying an announcement would be made later. “I am not ",
+   "score": 8
+  },
+  {
+   "id": "e3cd315f3bc6",
+   "title": "Hamza Shehbaz's courtesy call on Chaudhry Shujaat spurs speculations",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055319/hamza-shehbazs-courtesy-call-on-chaudhry-shujaat-spurs-speculations",
+   "date": "2027-01-02T04:13:36Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "PML-N’s Hamza Shahbaz meets PML-Q President Chaudhry Shujaat and his sons, including Salik Hussain (not in the picture). Shujaat’s support for Hamza had made his short stint as the chief minister possible in 2022. LAHORE: Prime Minister Shehbaz Sharif’s son Hamza Shahbaz has reached out to PML-Q head Chaudhry Shujaat Hussain, meeting him and his two sons at a time when his cousin, Chief Minister Maryam Nawaz, is embroiled in a bitter public confrontation with one of them, Federal Minister Chaudhry Salik Hussain. The meeting, ostensibly a courtesy call to inquire after the health of Shujaat, ha",
+   "score": 3
+  },
+  {
+   "id": "c1f1c3310382",
+   "title": "Nepra okays 11-paisa hike in base tariff",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
+   "date": "2027-01-02T03:03:07Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027. Effective from Jan 1 to Dec 31, following the government’s formal consent, the average base tariff of Rs33.49 per unit for CY27 is about 11 paise higher than the Rs33.38 per unit for CY26, calculated on the basis of an annual revenue requirement of Rs3.379tr for these Discos. The base rate also applies to K-Electric under the g",
+   "score": 3
+  },
+  {
+   "id": "bedbf1d8aae3",
+   "title": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+   "date": "2027-01-02T03:17:25Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "GILGIT/MUZAF­F­ARABAD: Landslides and avalanches blocked the Karakoram Highway (KKH) again on Friday, leaving large numbers of tourists and local passengers stranded in Gilgit-Baltistan, as authorities there and in Azad Jammu and Kashmir (AJK) war­ned against unnecessary travel ahead of more snowfall. GB police said the KKH, which had reopened on Thursday, was blocked at Tatapani in Diamer and near Hassanabad in Hunza. Travellers, including women, children and elderly people, were stuck in Chilas, Hunza and along the Baltistan road in freezing temperatures. The Baltistan, Astore Valley and Kar",
+   "score": 3
+  },
+  {
+   "id": "08f72f995773",
+   "title": "Minister says new canals ‘remain in consideration’",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
+   "date": "2027-01-02T03:38:47Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "LAHORE: With the proposal to create new provinces already divi­ding opinion across the political spectrum, Minister for Water Res­ources Moeen Wattoo has revived another contentious issue: the proposed construction of new canals. In an interview with DawnNewsTV, Mr Wattoo said the canal project remained on the table. He said the earlier decision of the Indus River System Authority (Irsa) on the availability of water for the proposed Cholistan canal had been referred back to the authority by the Council of Common Interests (CCI) after it became controversial. The project had not been abandoned,",
+   "score": 3
+  },
+  {
+   "id": "362a83faf4ff",
+   "title": "Ex-LHC judge seeks public input on judges’ evaluation rules",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055336/ex-lhc-judge-seeks-public-input-on-judges-evaluation-rules",
+   "date": "2027-01-02T02:59:27Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "• Wants 30-day public consultation on draft rules • Cautions against using disposal rates as the sole performance measure ISLAMABAD: As the Judicial Commission of Pakistan (JCP) prepares to reconvene on Jan 5 to finalise rules for evaluating high court judges, a former Lahore High Court (LHC) judge has urged the forum to make the draft public and seek feedback before approval. “Accountability must be real, but it must also be lawful, transparent and compatible with security of tenure. The rules by which judges are to be judged should be open to all,” said a letter sent on Friday to the JCP’s R",
+   "score": 3
+  },
+  {
+   "id": "da47c268c790",
+   "title": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+   "date": "2027-01-02T04:34:00Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "KARACHI: Water supply to Orangi and Metroville will be partially affected on Sunday (tomorrow) due to a 10-hour power suspension at the Hub Pumping Station for K-Electric’s annual maintenance work. A spokesperson for the Karachi Water and Sewerage Corporation (KWSC) said electricity supply to the pumping station would remain suspended from 10am to 8pm, resulting in an estimated shortfall of 50 million gallons per day. The city normally receives 100 million gallons per day (MGD) from the Hub system for parts of Districts Central and West. The spokesperson said supply from the Dhabeji and Gharo ",
+   "score": 2
+  },
+  {
+   "id": "4c044684f102",
+   "title": "Who needs an educated Pakistan?",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055378/who-needs-an-educated-pakistan",
+   "date": "2027-01-02T05:02:26Z",
+   "countries": [
+    "PAK"
+   ],
+   "desc": "IN Pakistan, 25.4 million children between the ages of five and 16 were out of school when we last counted our population. In Balochistan, a child of school-going age was more likely to have never att­ended school than to be attending one. Sindh, with less than half the school-age population of Punjab, had more children who had never been to school. And Punjab, the best-performing province, acco­u­n­­ted for 9.6m of the country’s out-of-school children. Imagine the national response if 25m people were to lose access to electricity tomorrow. There would be protests, parliamentary debates, emerg",
+   "score": 2
+  },
+  {
+   "id": "1ef3b7d086a3",
+   "title": "Rampant terrorism",
+   "lang": "en",
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2055374/rampant-terrorism",
+   "date": "2027-01-02T04:46:04Z",
+   "countries": [
+    "AFG",
+    "PAK"
+   ],
+   "desc": "THE new year has opened on a tragic note. On Thursday, the military announced the martyrdom of 23 soldiers — 18 in Noshki and the rest in South Waziristan. Both Balochistan and KP adjoin Afghanistan, and have borne the brunt of attacks carried out by terrorist groups, especially the BLA and TTP, which have found sanctuary across the border under the Taliban. The audacity of the attacks has been increasing; it points to the Afghan government’s incapacity — or perhaps its unwillingness — to rein in the terrorists. Publicly, the Taliban say that the only terrorist group operating from their soil ",
+   "score": 3
+  },
+  {
+   "id": "a350478a9f13",
+   "title": "A look at ‘mother of all bombs’ that U.S. Military says it used against Iran",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece",
+   "date": "2027-01-02T05:12:28Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The 21,000-pound munition is considered to be the most powerful non-nuclear bomb in the U.S. military arsenal and is typically carried by a C-130 cargo plane, not a fighter jet or bomber, due to its massive size",
+   "score": 4
+  },
+  {
+   "id": "7e79ced47e49",
+   "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
+   "date": "2027-01-02T05:07:30Z",
+   "countries": [
+    "IND"
+   ],
+   "desc": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened during the Rajya Sabha debate? What happens next?",
+   "score": 2
+  },
+  {
+   "id": "3ecdca7eed4f",
+   "title": "Six killed, 20 hurt in latest violence in Bangladesh after ex-premier Hasina’s failed bid to end exile",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/6-killed-20-hurt-in-latest-violence-in-bangladesh-after-ex-premier-hasinas-failed-bid-to-end-exile/article71882629.ece",
+   "date": "2027-01-02T04:32:18Z",
+   "countries": [
+    "BGD"
+   ],
+   "desc": "Security officials in central Bangladesh have opened fire on the supporters of deposed Prime Minister Sheikh Hasina, leaving at least six people dead and 20 others injured",
+   "score": 8,
+   "dup_of": "b33b0023a6b2"
+  },
+  {
+   "id": "cb15c1c78a8f",
+   "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
+   "date": "2027-01-02T03:58:05Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
+   "score": 7
+  },
+  {
+   "id": "47dd11ad29e6",
+   "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
+   "date": "2027-01-02T03:53:11Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "Prior to his death, Saeed Jalili served as the Supreme Leader Mojtaba Khamenei’s representative on the powerful Supreme National Security Council",
+   "score": 10,
+   "dup_of": "077862fac389"
+  },
+  {
+   "id": "dbaee2e5e8a6",
+   "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+   "date": "2027-01-02T03:49:48Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The fresh conflict, triggered after U.S. and Israel’s renewed strikes on Iran, has posed critical questions on the Iran’s new Supreme Leader Mojtaba Khamenei",
+   "score": 9,
+   "dup_of": "e4f9e28fcd30"
+  },
+  {
+   "id": "93b0f55e8498",
+   "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
+   "date": "2027-01-02T03:38:24Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "The U.S. and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February",
+   "score": 7,
+   "dup_of": "c33b9f848408"
+  },
+  {
+   "id": "6d261874c096",
+   "title": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece",
+   "date": "2027-01-02T03:20:46Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "The U.S. faces a complex challenge at Iran’s Pickaxe Mountain, where powerful bunker buster bombs face hardy geological formations. Success is also limited by a critical minerals crunch, and could force Trump to shift from total destruction to disabling surface infrastructure and subterranean access tunnels",
+   "score": 6
+  },
+  {
+   "id": "067dc2a0c718",
+   "title": "Iran missile fire forces Tel Aviv residents underground",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+   "date": "2027-01-02T02:48:49Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+   "score": 8,
+   "dup_of": "258c9fcee13c"
+  },
+  {
+   "id": "97be1ddf0b3e",
+   "title": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/us-allies-urged-restraint-before-strikes-on-iran/article71882521.ece",
+   "date": "2027-01-02T01:25:44Z",
+   "countries": [
+    "IRN",
+    "SAU"
+   ],
+   "desc": "British Prime Minister Andy Burnham spoke to Mr. Trump on Friday (January 1, 2027) evening to discuss the conflict in the West Asia and urged restraint on all sides, his office said in a statement.",
+   "score": 7
+  },
+  {
+   "id": "61fa30a05832",
+   "title": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
+   "lang": "en",
+   "source": "The Hindu",
+   "url": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
+   "date": "2027-01-01T22:37:04Z",
+   "countries": [
+    "IND",
+    "IRN"
+   ],
+   "desc": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran"
+  },
+  {
+   "id": "52895191fb36",
+   "title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T03:02:42Z",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "desc": "سعید جلیلی، نماینده رهبر جمهوری اسلامی ایران در شورای عالی امنیت ملی، به همراه فرزندش در حملات آمریکا و اسرائیل به ایران کشته شد. گفته شده است که همسر آقای جلیلی نیز بشدت زخمی شده است و برای درمان به یکی از بیمارستان‌ها‌ منتقل شده‌‌اند."
+  },
+  {
+   "id": "7f55ae18467f",
+   "title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T03:37:42Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "فرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود."
+  },
+  {
+   "id": "a2666ed4a1ff",
+   "title": "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.com/persian/articles/cv1jj5rzk1ggo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T00:44:27Z",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "desc": "وزارت دفاع آمریکا در گزارش سالانه خود از پیشرفت چشمگیر توان نظامی چین، از توسعه جنگنده‌های نسل ششم و افزایش تسلیحات هسته‌ای تا استفاده از هوش مصنوعی خبر داده است. این گزارش همچنین می‌گوید حمایت پکن از پاکستان در جریان بحران پهلگام، تلاش‌های چین برای بهبود روابط با هند را تحت تاثیر قرار داده است."
+  },
+  {
+   "id": "1a39f4839393",
+   "title": "آنچه گذشت؛ پزشکیان می‌گوید رهبر سابق پیش از جنگ دستور داده بود اختلافات با آمریکا از طریق مذاکره حل شود",
+   "lang": "fa",
+   "source": "BBC Persian",
+   "url": "https://www.bbc.co.uk/persian/live/cqdee2lz6518t?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:17:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "دونالد ترامپ یک روز پس از رایزنی مقام‌های ارشد امنیت ملی آمریکا درباره ایران گفت که هنوز درباره ازسرگیری حملات نظامی تصمیم نگرفته است. همزمان با تاکید عباس عراقچی بر آمادگی ایران برای جنگ، امیر قطر در تماس تلفنی با آقای ترامپ درباره تلاش‌های دیپلماتیک برای کاهش تنش‌ها و تضمین آزادی کشتیرانی گفت‌وگو کرد. مسعود پزشکیان نیز می‌گوید که علی خامنه‌ای پیش از آغاز جنگ دستور داده بود اختلافات با آمریکا از «طریق مذاکره» حل‌وفصل شود و تهران نیز در این مسیر انعطاف زیادی نشان داده بود."
+  },
+  {
+   "id": "92239b625a80",
+   "title": "هجمات متبادلة بين الولايات المتحدة وإسرائيل وإيران، وترامب يرجح مقتل مجتبى خامنئي",
+   "lang": "ar",
+   "source": "BBC Arabic",
+   "url": "https://www.bbc.co.uk/arabic/live/c60rr108y98nt?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T06:17:09Z",
+   "countries": [
+    "IRN"
+   ],
+   "desc": "أعلن الرئيس الأمريكي دونالد ترامب وإسرائيل شنّ هجوم عسكري جديد ضد إيران، فيما أكدت طهران أن قواتها المسلحة بدأت رداً عسكرياً وصفته بالساحق والحاسم."
   }
  ]
 }
